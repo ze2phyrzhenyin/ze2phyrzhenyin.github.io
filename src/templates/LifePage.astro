@@ -84,6 +84,9 @@ const photos: { src: string; alt: string; category: string }[] = [
         <a href={tfcUrl} target="_blank" rel="noopener" class="tfc-word">TÉFÉCÉ</a>
         <span>{lifeIntro.after}</span>
       </p>
+      <p class="life-intro">
+        {t('life.guides.before')}<a href={`https://zhaoyang.fr/guides/${lang}/`} class="guides-link">{t('life.guides.link')}</a>{t('life.guides.after')}
+      </p>
     </header>
     {photos.length === 0 ? (
       <div class="container-mid px-0 animate-fade-up delay-100">
@@ -149,6 +152,12 @@ const photos: { src: string; alt: string; category: string }[] = [
       color: rgb(var(--text-2));
       font-size: 0.95rem;
       line-height: 1.85;
+    }
+
+    .guides-link {
+      color: rgb(var(--text));
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
     .tfc-word {
