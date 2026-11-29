@@ -227,7 +227,7 @@ try {
         [[file.href, file.name, file.name]], `${where}: ${kind} link in Spanish`);
     }
     assert.equal(await page.locator('[data-current-video]').getAttribute('href'), newestFile(aiMethods, 'es', 'video').href, `${where}: video button in Spanish`);
-    assert(await page.locator('.row[aria-current="true"]').evaluateAll(items => items.length === 2 && items.every(item => item.dataset.deckLanguage === 'es')), `${where}: Spanish rows marked`);
+    assert(await page.locator('.row[aria-current="true"]').evaluateAll(items => items.length >= 1 && items.every(item => item.dataset.deckLanguage === 'es')), `${where}: Spanish rows marked`);
     await page.waitForFunction(() => { try { return !!document.getElementById('player').contentDocument.getElementById('clock') && document.getElementById('player').contentDocument.documentElement.lang.startsWith('es'); } catch { return false; } }, null, {timeout: 6000})
       .catch(() => { throw new Error(`${where}: the Spanish player does not load`); });
     // The video window: opens on the current language's MP4, closes, gives the focus back.

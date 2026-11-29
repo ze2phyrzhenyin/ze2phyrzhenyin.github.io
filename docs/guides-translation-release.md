@@ -66,6 +66,7 @@ click check.
   `GUIDE_PLAYWRIGHT_MODULE=… node resources/rex-pitch/browser-check.mjs`. Players (`demo/`), files,
   covers and slide pictures come from ppt-studio on rex-cli (`decks/rex-pitch/export.py`,
   `scripts/export_web.py decks/ai-methods/deck.py zh en es`); drop new `slides/slide-NN.png` files in and
-  the generator turns them into WebP.
+  the generator turns them into WebP. Since 2026-11-29 every `/guides/` file is stored and served on rex-cli,
+  not on rex-ovh (see AGENTS.md); `siteweb-rex` publishes it there.
 
 The guide index cards link each guide in the reader's language.

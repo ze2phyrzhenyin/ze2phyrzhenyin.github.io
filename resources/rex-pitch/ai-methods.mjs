@@ -1,5 +1,5 @@
 // The AI methods deck at /guides/rex-pitch/<locale>/ai-methods/. No script: the page has the player, how to present it and the files.
-// Source: ppt-studio on rex-cli, decks/ai-methods (v3 = commit a3a068d). Players: `scripts/export_web.py decks/ai-methods/deck.py zh en es`,
+// Source: ppt-studio on rex-cli, decks/ai-methods (v3 = commit a3a068d; v2 removed from the page on 2026-11-29 at the owner's request). Players: `scripts/export_web.py decks/ai-methods/deck.py zh en es`,
 // copied to public/guides/rex-pitch/ai-methods/demo/{zh,en,es}/ and demo/assets/. Files keep the owner's names as download names.
 // New upload: put a release at the top of `releases`, files in ai-methods/files/ as ai-methods-v<n>-<lang>[-compat].{pptx,mp4},
 // players and covers rebuilt from the same commit (cover/<lang>.webp = the player at ?capture=1&t=6.1, 1280 px).
@@ -29,19 +29,9 @@ export const deck = {
         es: files(3, 'es', 'Metodos-IA-v3-Espanol', '-compat')
       },
       note: {
-        zh: '新增第 6–11 页「标杆与研究驱动的 AI 开发方法」（例子是瓷砖店官网）和第 12–15 页「基于计算机操作的 AI 自动化」。',
-        en: 'Adds slides 6–11, “Benchmark & Research-Driven AI Development” (example: a tile shop website), and slides 12–15, “Computer Use & Workflow Automation”.',
-        fr: 'Ajoute les diapositives 6 à 11, « Benchmark & Research-Driven AI Development » (exemple : le site d’un magasin de carrelage), et 12 à 15, « Computer Use & Workflow Automation ».'
-      }},
-    {n: 2, uploaded: '2026-11-27 17:27', slides: 5, seconds: {en: 76.1, es: 76.1},
-      files: {
-        en: files(2, 'en', 'AI-methods-v2-English', '-compat'),
-        es: files(2, 'es', 'Metodos-IA-v2-Espanol', '-compat')
-      },
-      note: {
-        zh: 'Meta-Prompting 和 Agentic Engineering。',
-        en: 'Meta-Prompting and Agentic Engineering.',
-        fr: 'Meta-Prompting et Agentic Engineering.'
+        zh: '第 1–5 页 Meta-Prompting 和 Agentic Engineering；第 6–11 页「标杆与研究驱动的 AI 开发方法」，例子是瓷砖店官网；第 12–15 页「基于计算机操作的 AI 自动化」。',
+        en: 'Slides 1–5: Meta-Prompting and Agentic Engineering; 6–11: “Benchmark & Research-Driven AI Development”, with a tile shop website as the example; 12–15: “Computer Use & Workflow Automation”.',
+        fr: 'Diapositives 1 à 5 : Meta-Prompting et Agentic Engineering ; 6 à 11 : « Benchmark & Research-Driven AI Development », avec le site d’un magasin de carrelage comme exemple ; 12 à 15 : « Computer Use & Workflow Automation ».'
       }}
   ],
   copy: {
