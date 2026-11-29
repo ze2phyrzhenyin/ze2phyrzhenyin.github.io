@@ -56,10 +56,16 @@ click check.
   `resources/deck-methods/browser-check.mjs`. The reel under `demo/` and the files under
   `files/` come from the ppt-studio project on rex-cli (`scripts/export_web.py`); the
   generator marks the player pages `noindex` so the sitemap skips them.
-- `/guides/rex-pitch/{zh,en,fr}/`, new 2026-11-26: the owner's pitch backup kit (script, static
-  slides, animated deck). Generator `resources/rex-pitch/build.mjs --strict` (part of `npm run build`),
-  check `GUIDE_PLAYWRIGHT_MODULE=… node resources/rex-pitch/browser-check.mjs`. Everything under
-  `files/`, `slides/` and `demo/` comes from ppt-studio on rex-cli (`decks/rex-pitch/export.py`); drop
-  new `slides/slide-NN.png` files in and the generator turns them into WebP.
+- `/guides/rex-pitch/{zh,en,fr}/`: the owner's presentation decks (演讲 PPT). Since 2026-11-29 the
+  address is the collection (one cover per deck) and each deck has its own page,
+  `/guides/rex-pitch/<locale>/<slug>/`: `pitch/` (REX pitch, new 2026-11-26: script, static slides,
+  animated deck; old `#anchor` links on the collection are sent there) and `ai-methods/` (zh/en/es slides,
+  no script). Decks are described in `resources/rex-pitch/content.mjs` (pitch, shared constants) and
+  `ai-methods.mjs`, listed in `collection.mjs`; a new deck is one more module there. Generator
+  `resources/rex-pitch/build.mjs --strict` (part of `npm run build`), check
+  `GUIDE_PLAYWRIGHT_MODULE=… node resources/rex-pitch/browser-check.mjs`. Players (`demo/`), files,
+  covers and slide pictures come from ppt-studio on rex-cli (`decks/rex-pitch/export.py`,
+  `scripts/export_web.py decks/ai-methods/deck.py zh en es`); drop new `slides/slide-NN.png` files in and
+  the generator turns them into WebP.
 
 The guide index cards link each guide in the reader's language.
