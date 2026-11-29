@@ -7,7 +7,7 @@ export const hreflang = {zh: 'zh-Hans', en: 'en', fr: 'fr'};
 export const languageNames = {zh: '中文', en: 'EN', fr: 'FR'};
 
 // Shown under the title. Raise `version` and set `date` (Paris time) at each upload.
-export const release = {version: 1, date: '2026-11-29', time: '14:17'};
+export const release = {version: 1, date: '2026-11-29', time: '14:15'};
 
 export const ui = {
   zh: {
