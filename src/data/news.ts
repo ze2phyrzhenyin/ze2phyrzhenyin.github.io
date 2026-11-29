@@ -56,6 +56,16 @@ export const newsItems: NewsItem[] = [
       en: 'Participant',
       fr: 'Participant',
     },
+    image: {
+      src: '/images/news/entrepreneurial-pathway-toulouse-2026.webp',
+      width: 1200,
+      height: 900,
+      alt: {
+        zh: '五位参与者在紫色灯光的场地里合影。',
+        en: 'Five participants pose together in a venue lit in purple.',
+        fr: 'Cinq participants posent ensemble dans une salle éclairée en violet.',
+      },
+    },
   },
   {
     id: 'enac-vibe-coding-2026',
