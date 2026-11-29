@@ -25,3 +25,6 @@ resources/thesisforma-invitation/.*.build.html
 
 # Local Codex tutorial verification evidence
 .artifacts/codex-java/
+
+# Strings to translate, written by resources/gestion-projet/extract.mjs
+resources/gestion-projet/translate/src/

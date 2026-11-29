@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="fr" data-locale="fr" data-guide="gestion-projet">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
+<title>Révisions Gestion de projet · M1 MIAGE</title>
+<meta name="description" content="Guide de révision du cours Gestion de projet, M1 MIAGE FI : annales 2025 avec réponses rédigées, cas BÉCAR sur les risques, CM01 à CM04, notes de cours vérifiées, calculs PERT et coûts, épreuve de 30 minutes.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://zhaoyang.fr/guides/gestion-projet/fr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://zhaoyang.fr/guides/gestion-projet/zh/"><link rel="alternate" hreflang="en" href="https://zhaoyang.fr/guides/gestion-projet/en/"><link rel="alternate" hreflang="fr" href="https://zhaoyang.fr/guides/gestion-projet/fr/"><link rel="alternate" hreflang="x-default" href="https://zhaoyang.fr/guides/gestion-projet/en/">
+<link rel="icon" href="/guides/favicon.svg" type="image/svg+xml"><link rel="icon" href="/guides/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/guides/apple-touch-icon.png">
+<meta property="og:title" content="Révisions · Gestion de projet"><meta property="og:type" content="website"><meta property="og:url" content="https://zhaoyang.fr/guides/gestion-projet/fr/"><meta property="og:description" content="Guide de révision du cours Gestion de projet, M1 MIAGE FI : annales 2025 avec réponses rédigées, cas BÉCAR sur les risques, CM01 à CM04, notes de cours vérifiées, calculs PERT et coûts, épreuve de 30 minutes.">
+<script src="/guides/theme.js?v=20260924c"></script><script src="/guides/gestion-projet/early.js?v=e539ff16"></script>
+<link rel="stylesheet" href="/guides/gestion-projet/style.css?v=7397b64c"><link rel="stylesheet" href="/guides/theme.css?v=20260924c"><script defer src="/guides/gestion-projet/page.js?v=364e9ef3"></script>
+</head>
+<body>
+<a class="skip" href="#content">Aller au contenu</a>
+<header class="gpbar" id="bar"><a class="home" href="/guides/fr/">Tous les guides</a>
+<div class="tools" role="group" aria-label="Outils de la page"><button id="toc-toggle" type="button" aria-expanded="false" aria-controls="toc">Sommaire</button><button id="cover-toggle" type="button" aria-pressed="false" data-hide="Masquer les réponses" data-show="Afficher les réponses">Masquer les réponses</button>
+<div class="languages" role="group" aria-label="Langue"><a href="/guides/gestion-projet/zh/" lang="zh" hreflang="zh-Hans">中文</a><a href="/guides/gestion-projet/en/" lang="en" hreflang="en">EN</a><a href="/guides/gestion-projet/fr/" lang="fr" hreflang="fr" aria-current="page">FR</a></div>
+<button id="theme-toggle" type="button" data-dark="Sombre" data-light="Clair" data-to-dark="Passer au mode sombre" data-to-light="Passer au mode clair" aria-label="Passer au mode sombre">Sombre</button></div></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Sommaire"><ol>
+<li><a href="#plan">Parcours de révision</a><ol><li><a href="#plan-routes">Le temps qu’il vous reste</a></li><li><a href="#plan-method">La façon de répondre qui s’apprend le plus vite</a></li><li><a href="#plan-now">Un exercice de deux minutes, à faire maintenant</a></li></ol></li>
+<li><a href="#annales">Annales</a><ol><li><a href="#an-a">Partie A · Six questions de cours</a></li><li><a href="#an-becar">Partie B · BÉCAR, étude de cas sur les risques</a></li><li><a href="#an-b1">B1 Coter les neuf risques</a></li><li><a href="#an-b2">B2 Remplir la matrice</a></li><li><a href="#an-b3">B3 Préparer les mesures pour les deux dernières classes</a></li><li><a href="#an-vague">Corriger trois réponses vagues courantes</a></li></ol></li>
+<li><a href="#cm01">CM01 Fondamentaux</a><ol><li><a href="#cm01-projet">Montrer en quatre éléments qu’un cas est un projet</a></li><li><a href="#cm01-triangle">Triangle projet et arbitrage</a></li><li><a href="#cm01-exigences">Exigences et recette</a></li><li><a href="#cm01-cycle">Cycle de vie, phases et jalons</a></li></ol></li>
+<li><a href="#cm02">CM02 Délais et budget</a><ol><li><a href="#cm02-acteurs">Recenser toutes les parties prenantes et savoir qui décide</a></li><li><a href="#cm02-hypotheses">Transformer une « hypothèse raisonnable » en action de pilotage, avec les quatre étapes du CM</a></li><li><a href="#cm02-wbs">PBS, WBS, estimation</a></li><li><a href="#cm02-pert">PERT : construire et vérifier un chemin critique</a></li><li><a href="#cm02-couts">CJM, TJM, régie, forfait</a></li></ol></li>
+<li><a href="#cm03">CM03 Équipe et risques</a><ol><li><a href="#cm03-raci">OBS, RACI, RAPVIC</a></li><li><a href="#cm03-spheres">Les quatre sphères</a></li><li><a href="#cm03-conseil">Relation MOA–MOE et devoir de conseil</a></li><li><a href="#cm03-motivation">Motivation de l’équipe : Herzberg, Maslow, Goleman</a></li><li><a href="#cm03-risques">Registre, criticité, plan de prévention</a></li></ol></li>
+<li><a href="#cm04">CM04 Choix de méthode</a><ol><li><a href="#cm04-deux">Fabriquer et piloter</a></li><li><a href="#cm04-familles">Cinq familles de méthodes</a></li><li><a href="#cm04-choix">Démarche, matrice, critères éliminatoires</a></li><li><a href="#cm04-stages">Exercice du cours : application de gestion des stages</a></li><li><a href="#cm04-cas">Cas du cours</a></li></ol></li>
+<li><a href="#notes">Notes de cours</a><ol><li><a href="#n-debut">Par où commencer ?</a></li><li><a href="#n-raci">Organiser l’équipe et répartir les responsabilités</a></li><li><a href="#n-registre">Identifier les menaces et les opportunités</a></li><li><a href="#n-criticite">Évaluer la criticité et préparer une réponse</a></li><li><a href="#n-reponses">Choisir une réponse aux menaces et aux opportunités</a></li><li><a href="#n-sprint">Revue, rétrospective et planification du sprint</a></li><li><a href="#n-retro">Six façons d’animer une rétrospective</a></li><li><a href="#n-conflit">Distinguer le désaccord et la manière de le traiter</a></li><li><a href="#n-escalade">L’escalade saine et le leadership au service de l’équipe</a></li><li><a href="#n-suivi">Suivre l’avancement et préciser le vocabulaire</a></li><li><a href="#n-cas">Trois cas corrigés pour s’entraîner</a></li></ol></li>
+<li><a href="#test">Entraînement de 30 minutes</a><ol><li><a href="#t-sujet">Sujet</a></li><li><a href="#t-phrases">Avant le corrigé, dites ces cinq phrases</a></li><li><a href="#t-corrige">Corrigé indicatif</a></li></ol></li>
+<li><a href="#french">Français d’examen</a><ol><li><a href="#f-verbes">Les verbes de l’énoncé</a></li><li><a href="#f-mots">Douze mots sur lesquels on bute</a></li></ol></li>
+<li><a href="#sources">Sources</a><ol><li><a href="#s-cm">Où relire le cours</a></li><li><a href="#s-materiel">Documents utilisés et limites</a></li><li><a href="#s-biblio">Les cinq références des notes</a></li><li><a href="#s-prompt">Consigne utilisée pour cette synthèse (traduite du chinois)</a></li></ol></li>
+</ol></nav>
+<main id="content">
+<header class="mast"><h1>Révisions · Gestion de projet</h1>
+<p class="meta"><span lang="fr">Gestion de projet · M1 MIAGE FI · Université Toulouse Capitole</span></p>
+<p class="meta">D’après deux PDF, 32 pages : les notes de cours vérifiées (12 pages) et le guide de révision chinois-français (20 pages).</p>
+<p class="meta version">Version 1 · 29 novembre 2026, 14 h 17 (heure de Paris)</p></header>
+<section class="part" id="plan" data-anchor>
+<h2>Parcours de révision</h2>
+<section class="sec" id="plan-routes" data-anchor>
+<h3>Le temps qu’il vous reste</h3>
+<p><strong>Prenez d’abord quatre-vingt-dix minutes, jusqu’à savoir rédiger seul une réponse courte.</strong> Dans le sujet du 25 février 2025, la partie A compte 15 points bruts et la partie B 12 points bruts. Avec A.6 et la partie B, les questions sur les risques font <strong>14/27</strong>. Cette année, le CM01 p. 15 cite aussi les méthodes, les risques, le planning et le budget. Il demande une épreuve manuscrite, sans outil numérique, où le cours s’applique à un cas. Le format et le barème de cette année ne sont pas encore confirmés.</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Le temps qu’il vous reste</th><th scope="col">Comment l’employer</th><th scope="col">Ce qui doit rester sur la feuille, documents fermés</th></tr></thead>
+<tbody>
+<tr><th scope="row">30 minutes</th><td data-label="Comment l’employer">0–8 min : les mots-clés de A.1–A.6, de mémoire. 8–23 min : B.1–B.3, en menant au moins deux risques au bout des trois questions. 23–30 min : cachez les réponses et récrivez la question la plus faible.</td><td data-label="Ce qui doit rester sur la feuille, documents fermés">Six groupes de mots-clés, une matrice probabilité × gravité, deux réponses qui nomment un responsable et une action.</td></tr>
+<tr><th scope="row">90 minutes</th><td data-label="Comment l’employer">0–15 min : les six questions de cours. 15–45 min : le cas BÉCAR en entier. 45–60 min : un PERT à la main. 60–70 min : les coûts et la marge. 70–82 min : le choix de méthode. 82–90 min : correction, documents fermés.</td><td data-label="Ce qui doit rester sur la feuille, documents fermés">Les neuf risques sont tous classés. Vous savez calculer un chemin critique à la main, dire qui supporte le coût d’un dépassement et justifier le choix de méthode sous deux angles.</td></tr>
+<tr><th scope="row">3 heures</th><td data-label="Comment l’employer">Suivez d’abord le parcours de 90 minutes. Puis 25 min pour revoir vos points faibles dans les CM01/02, 20 min pour les CM03/04, 30 min pour l’épreuve chronométrée plus bas, 15 min pour comparer avec le corrigé et récrire.</td><td data-label="Ce qui doit rester sur la feuille, documents fermés">Une copie manuscrite corrigée et vos trois erreurs les plus fréquentes.</td></tr>
+</tbody></table></div>
+</section>
+<section class="sec" id="plan-method" data-anchor>
+<h3>La façon de répondre qui s’apprend le plus vite</h3>
+<p><strong>Ordre du raisonnement</strong> Entourez les faits de l’énoncé → dites quelle décision est à prendre → justifiez-la par une notion du cours → dites comment vous vérifierez. Si les faits sont complets, répondez directement. S’il manque une information qui changerait la décision, écrivez une hypothèse vérifiable. Une question de définition tient en général en une ou deux phrases.</p>
+<p><strong>Ordre de la rédaction</strong> « L’énoncé précise que … Je retiens donc … car … Je vérifierai … lors de … » S’il manque une information, ajoutez « Je fais l’hypothèse que … Si cette hypothèse est infirmée, je … »</p>
+<p><strong>Écrivez pour le correcteur</strong> Pour une même prévention de risque, « Je vais communiquer davantage » ne dit pas ce que vous comptez faire. Écrivez plutôt : « Avant le développement, la MOA fait tester une prise de commande à deux commerciaux. Elle valide le scénario avec eux. » Le correcteur voit alors qui est responsable, quand l’action a lieu et ce qui est vérifié. Les « deux commerciaux » sont un choix de cette réponse type.</p>
+</section>
+<section class="sec" id="plan-now" data-anchor>
+<h3>Un exercice de deux minutes, à faire maintenant</h3>
+<p><strong>Sujet</strong> Le salon de Berlin a lieu dans trois mois. Les commerciaux n’ont jamais essayé la nouvelle interface de commande. En trois phrases, écrivez le risque, la justification de sa cotation et ce qu’il faut faire aujourd’hui. Regardez ensuite <a href="#an-b3">R7 dans la partie B</a>.</p>
+<p><strong>Si vous bloquez, partez de ces trois débuts</strong> « Les commerciaux risquent de… » « Je retiens une gravité de… car… » « Dès le cadrage, la MOA… »</p>
+</section>
+</section>
+<section class="part" id="annales" data-anchor>
+<h2>Annales du 25 février 2025</h2>
+<section class="sec" id="an-a" data-anchor>
+<h3>Partie A · Six questions de cours</h3>
+<p>Le sujet du 25 février 2025 est une épreuve individuelle manuscrite de 2 heures. La partie A vaut 15 points bruts, la partie B 12. Le sujet annonce une note sur 20 et laisse choisir les exercices selon ses préférences et le temps restant, sans donner la formule de conversion. Les questions ci-dessous résument le sujet d’après une transcription antérieure. Les réponses rédigées et la cotation des neuf risques sont des exemples.</p>
+<article class="q" id="an-a1" data-anchor><h4><span class="qn">A1</span> <span class="f">Caractéristiques d’un projet</span> <span class="pts">2 points</span></h4>
+<div class="answer" data-answer><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p class="fr">Un projet réunit des activités coordonnées pour obtenir un résultat unique qui répond à un besoin précis. Il a un début, une fin et des moyens limités. La création d’un nouvel outil de commande constitue un projet. La saisie quotidienne des commandes relève ensuite du fonctionnement courant.</p><p class="memo">À relire : CM1 p. 21–25.</p></div></div></article>
+<article class="q" id="an-a2" data-anchor><h4><span class="qn">A2</span> <span class="f">MOA et MOE</span> <span class="pts">2 points</span></h4>
+<div class="answer" data-answer><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p class="fr">La maîtrise d’ouvrage (MOA) exprime le besoin, fixe les priorités métier et accepte le résultat lors de la recette. La maîtrise d’œuvre (MOE) propose la solution technique, la réalise, la teste et la livre. Pour un outil de commande, le service commercial peut porter la MOA et une équipe informatique assurer la MOE.</p><p class="memo">Passer du besoin des utilisateurs à une solution demande un échange entre les deux. À relire : CM1 p. 76–77 et, dans le CM2, la partie sur les rôles de chacun.</p></div></div></article>
+<article class="q" id="an-a3" data-anchor><h4><span class="qn">A3</span> <span class="f">Les trois contraintes et l’arbitrage</span> <span class="pts">3 points</span></h4>
+<div class="answer" data-answer><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p class="fr">Je distingue l’objectif et le niveau de qualité attendu, le délai à tenir et les moyens disponibles, dont le budget. Si le salon fixe la date de démonstration, je protège le parcours de commande indispensable et propose de différer une fonction secondaire. Je fais valider cet arbitrage par la MOA.</p><p class="memo">Dire qui décide de ce qui peut céder et quelles fonctions doivent rester ancre la réponse dans le cas. À relire : CM1 p. 41–43.</p></div></div></article>
+<aside class="ask"><p><strong>Cachez les réponses ci-dessus · 90 secondes</strong> Répondez à trois questions sur un cas d’ouverture de site web. Quelle condition montre que le projet est terminé ? Qui signe la recette ? Si la date est avancée et le budget fixe, quelle fonction reportez-vous à la version suivante ?</p></aside>
+<article class="q" id="an-a4" data-anchor><h4><span class="qn">A4</span> <span class="f">Composition du coût total</span> <span class="pts">2 points</span></h4>
+<div class="answer" data-answer><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p class="fr">Je chiffre le travail de l’équipe par profil (charge en jours-personnes × coût journalier). J’ajoute les achats ou locations, les prestations externes, les frais de fonctionnement et les déplacements liés au projet, en vérifiant ce qui est déjà inclus dans le coût journalier. L’enveloppe annoncée constitue une limite à comparer avec cette estimation.</p><p class="memo">À relire : CM2 p. 43–46 et 78–82.</p></div></div></article>
+<article class="q" id="an-a5" data-anchor><h4><span class="qn">A5</span> <span class="f">Les quatre sphères du chef de projet</span> <span class="pts">4 points</span></h4>
+<div class="answer" data-answer><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p class="fr">Objectifs et contraintes du projet : je suis les jalons, le budget et la qualité attendue. Parties prenantes : je fais arbitrer les priorités par les décideurs et je consulte les futurs utilisateurs. Équipe : je répartis la charge, développe les compétences et traite les conflits. Sphère personnelle : je gère mon stress, j’écoute les objections et je délègue clairement.</p><p class="memo">Retenez les quatre termes exacts et ajoutez une action à chacun. Pour les parties prenantes, citez le client ou les décideurs. Pour l’équipe, la répartition du travail ou la coopération. Pour la sphère personnelle, la gestion de soi ou la délégation. À relire : CM3 p. 16–20.</p></div></div></article>
+<article class="q" id="an-a6" data-anchor><h4><span class="qn">A6</span> <span class="f">Évaluer l’importance d’un risque</span> <span class="pts">2 points</span></h4>
+<div class="answer" data-answer><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p class="fr">La probabilité mesure la possibilité que l’événement se produise. La gravité mesure les conséquences s’il se produit. Sur les échelles retenues, la criticité se calcule par C = P × G. Pour P = 2 et G = 4, C vaut 8. Une gravité élevée peut justifier un plan de secours même si l’événement est peu probable.</p><p class="memo">Le produit sert à classer. Un même produit peut recouvrir des risques de nature différente : expliquez P et G séparément. À relire : CM3 p. 62–65.</p></div></div></article>
+<aside class="ask"><p><strong>Cachez les réponses ci-dessus · 90 secondes</strong> Écrivez seulement quatre groupes nominaux pour redire les quatre sphères du chef de projet, puis ajoutez un verbe à chacun. Expliquez ensuite pourquoi un risque coté P = 2 et G = 4 peut quand même demander un plan de secours.</p></aside>
+</section>
+<section class="sec" id="an-becar" data-anchor>
+<h3>Partie B · BÉCAR, étude de cas sur les risques</h3>
+<p>BÉCAR est une entreprise familiale de 230 salariés. Elle fabrique des sièges auto haut de gamme pour enfants, vendus par des distributeurs spécialisés. La France représente 65 % de son chiffre d’affaires. Le nouveau siège est plus léger, plus sûr et plus simple à installer. Il sera présenté au salon de Berlin dans 3 mois et lancé en France dans 5 mois. Les 4 mois suivants servent à ouvrir l’Allemagne, l’Angleterre, l’Espagne et l’Italie, à raison de 1 mois par pays. Le budget du projet entier est de 500 000 €. Il reste à décider si le site web sert à la communication ou ouvre la commande directe. Les distributeurs actuels ont besoin d’un CD de documentation technique. Le sujet prévoit aussi un logiciel de commande pour les commerciaux. Les cotations ci-dessous sont un exemple de jugement de candidat. Dans votre copie, donnez d’abord les hypothèses qui changent réellement la cotation.</p>
+<p><strong>Périmètre du cas</strong> Les neuf risques ci-dessous concernent le logiciel de prise de commande des commerciaux. Le salon a lieu dans trois mois. Le budget de 500 000 € couvre l’ensemble du projet.</p>
+<p><strong>Hypothèses pour l’exercice</strong> Les spécialistes informatiques sont partagés entre plusieurs projets. Les commerciaux doivent pouvoir prendre une commande en présence du client. Avant l’annonce publique, une fuite ferait perdre une partie de l’effet du lancement. Cela motive les notes ci-dessous.</p>
+</section>
+<section class="sec" id="an-b1" data-anchor>
+<h3><span class="qn">B1</span> Coter les neuf risques <span class="pts">4 points</span></h3>
+<div class="pair stack"><p>Échelle d’entraînement, si le sujet ne donne pas les libellés précis : P1 rare, P2 possible, P3 probable, P4 très probable. G1 mineure, G2 limitée, G3 majeure, G4 critique. En présence d’une légende dans le sujet, ses termes et ses seuils priment.</p><p>P et G vont de 1 à 4. Dans chaque justification, donnez un argument pour la probabilité et un pour l’impact.</p></div>
+<div class="tablewrap"><table class="t risks"><thead><tr><th scope="col">Risque (dans l’ordre du sujet)</th><th scope="col" class="num">P</th><th scope="col" class="num">G</th><th scope="col" class="num">C</th><th scope="col">Justification brève</th></tr></thead>
+<tbody>
+<tr data-answer><th scope="row"><span class="rn">R1</span> <span class="f">Télescopages avec d’autres projets</span><button class="reveal" type="button">Afficher la cotation</button></th>
+<td class="num" data-label="P"><span class="secret">3</span></td><td class="num" data-label="G"><span class="secret">3</span></td><td class="num" data-label="C"><span class="secret">9</span></td>
+<td class="why"><span class="secret"><span>Les mêmes spécialistes sont sollicités ailleurs. Leur indisponibilité peut retarder la démonstration.</span></span></td></tr>
+<tr data-answer><th scope="row"><span class="rn">R2</span> <span class="f">Évolutions techniques en informatique</span><button class="reveal" type="button">Afficher la cotation</button></th>
+<td class="num" data-label="P"><span class="secret">2</span></td><td class="num" data-label="G"><span class="secret">2</span></td><td class="num" data-label="C"><span class="secret">4</span></td>
+<td class="why"><span class="secret"><span>Une évolution reste possible sur cette période. Si les versions sont stabilisées, l’adaptation devrait rester locale.</span></span></td></tr>
+<tr data-answer><th scope="row"><span class="rn">R3</span> <span class="f">Changements stratégiques de la direction</span><button class="reveal" type="button">Afficher la cotation</button></th>
+<td class="num" data-label="P"><span class="secret">2</span></td><td class="num" data-label="G"><span class="secret">4</span></td><td class="num" data-label="C"><span class="secret">8</span></td>
+<td class="why"><span class="secret"><span>La direction a déjà engagé le lancement. Un changement reste possible et pourrait suspendre son financement.</span></span></td></tr>
+<tr data-answer><th scope="row"><span class="rn">R4</span> <span class="f">Absences</span><button class="reveal" type="button">Afficher la cotation</button></th>
+<td class="num" data-label="P"><span class="secret">3</span></td><td class="num" data-label="G"><span class="secret">2</span></td><td class="num" data-label="C"><span class="secret">6</span></td>
+<td class="why"><span class="secret"><span>Sur plusieurs mois, une absence est probable. Je suppose qu’un collègue peut assurer le relais pour les tâches courantes.</span></span></td></tr>
+<tr data-answer><th scope="row"><span class="rn">R5</span> <span class="f">Non-respect de la confidentialité</span><button class="reveal" type="button">Afficher la cotation</button></th>
+<td class="num" data-label="P"><span class="secret">2</span></td><td class="num" data-label="G"><span class="secret">4</span></td><td class="num" data-label="C"><span class="secret">8</span></td>
+<td class="why"><span class="secret"><span>Plusieurs équipes ont accès au dossier. Une divulgation avant le salon compromettrait l’effet d’annonce.</span></span></td></tr>
+<tr data-answer><th scope="row"><span class="rn">R6</span> <span class="f">Difficultés de collaboration entre informaticiens et commerciaux</span><button class="reveal" type="button">Afficher la cotation</button></th>
+<td class="num" data-label="P"><span class="secret">3</span></td><td class="num" data-label="G"><span class="secret">3</span></td><td class="num" data-label="C"><span class="secret">9</span></td>
+<td class="why"><span class="secret"><span>Les deux métiers ont des priorités différentes. Un désaccord tardif entraînerait des reprises avant le salon.</span></span></td></tr>
+<tr data-answer><th scope="row"><span class="rn">R7</span> <span class="f">Non-conformité aux besoins des commerciaux</span><button class="reveal" type="button">Afficher la cotation</button></th>
+<td class="num" data-label="P"><span class="secret">3</span></td><td class="num" data-label="G"><span class="secret">4</span></td><td class="num" data-label="C"><span class="secret">12</span></td>
+<td class="why"><span class="secret"><span>Sans essais en situation, un besoin peut facilement échapper à l’équipe. Les commerciaux risquent alors de ne pas pouvoir prendre les commandes.</span></span></td></tr>
+<tr data-answer><th scope="row"><span class="rn">R8</span> <span class="f">Temps de réponse trop longs</span><button class="reveal" type="button">Afficher la cotation</button></th>
+<td class="num" data-label="P"><span class="secret">2</span></td><td class="num" data-label="G"><span class="secret">3</span></td><td class="num" data-label="C"><span class="secret">6</span></td>
+<td class="why"><span class="secret"><span>Un pic de charge au salon est possible. Des attentes prolongées en face-à-face peuvent faire perdre des commandes.</span></span></td></tr>
+<tr data-answer><th scope="row"><span class="rn">R9</span> <span class="f">Ergonomie mal adaptée au dialogue avec les clients</span><button class="reveal" type="button">Afficher la cotation</button></th>
+<td class="num" data-label="P"><span class="secret">3</span></td><td class="num" data-label="G"><span class="secret">3</span></td><td class="num" data-label="C"><span class="secret">9</span></td>
+<td class="why"><span class="secret"><span>Une interface nouvelle demande des essais en situation. Trop de saisies peuvent interrompre l’entretien et réduire les ventes.</span></span></td></tr>
+</tbody></table></div>
+</section>
+<section class="sec" id="an-b2" data-anchor>
+<h3><span class="qn">B2</span> Remplir la matrice <span class="pts">2 points</span></h3>
+<p>Le sujet range les neuf risques en trois groupes : R1–R3 sont des événements externes, R4–R6 des incidents de travail, R7–R9 des défauts du produit livré.</p>
+<figure class="grid4" data-answer><button class="reveal" type="button">Afficher la réponse</button>
+<table><caption class="axis">P en ligne / G en colonne</caption><thead><tr><td></td><th scope="col">G1</th><th scope="col">G2</th><th scope="col">G3</th><th scope="col">G4</th></tr></thead>
+<tbody>
+<tr><th scope="row">P4</th><td><span class="none" aria-hidden="true">·</span></td><td><span class="none" aria-hidden="true">·</span></td><td><span class="none" aria-hidden="true">·</span></td><td><span class="none" aria-hidden="true">·</span></td></tr>
+<tr><th scope="row">P3</th><td><span class="none" aria-hidden="true">·</span></td><td><span class="secret"><span class="chip">R4</span></span></td><td><span class="secret"><span class="chip">R1</span><span class="chip">R6</span><span class="chip">R9</span></span></td><td><span class="secret"><span class="chip">R7</span></span></td></tr>
+<tr><th scope="row">P2</th><td><span class="none" aria-hidden="true">·</span></td><td><span class="secret"><span class="chip">R2</span></span></td><td><span class="secret"><span class="chip">R8</span></span></td><td><span class="secret"><span class="chip">R3</span><span class="chip">R5</span></span></td></tr>
+<tr><th scope="row">P1</th><td><span class="none" aria-hidden="true">·</span></td><td><span class="none" aria-hidden="true">·</span></td><td><span class="none" aria-hidden="true">·</span></td><td><span class="none" aria-hidden="true">·</span></td></tr>
+</tbody></table></figure>
+<p>Une même case peut contenir plusieurs risques. P2/G4 et P4/G2 donnent tous deux un produit de 8, mais n’occupent pas la même case. Placez d’abord les neuf risques selon les coordonnées du sujet, puis choisissez ceux à traiter d’après les zones ou les couleurs données par l’énoncé. Le deuxième schéma du CM3 p. 62–63 utilise une grille 5 × 5. Ce sujet utilise une grille 4 × 4.</p>
+<h4>Les quatre classes</h4>
+<div class="tablewrap" data-answer><button class="reveal" type="button">Afficher la réponse</button>
+<table class="t cols-3"><thead><tr><th scope="col">Classe de la copie</th><th scope="col">Sens et action à écrire</th><th scope="col">Application proposée dans cet exemple</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="fr"><span>Risques acceptables en l’état</span></th><td data-label="Sens et action à écrire">Les marges actuelles absorbent l’effet. On note le risque et on l’accepte.</td><td class="v" data-label="Application proposée dans cet exemple"><span class="secret">R2</span></td></tr>
+<tr><th scope="row" class="fr"><span>Risques à surveiller</span></th><td data-label="Sens et action à écrire">On met en place une alerte précoce, pour garder le temps de corriger.</td><td class="v" data-label="Application proposée dans cet exemple"><span class="secret">R4, R8</span></td></tr>
+<tr><th scope="row" class="fr"><span>Risques à anticiper</span></th><td data-label="Sens et action à écrire">Ils menacent la solution retenue. On prépare d’avance un plan de secours avec son signal déclencheur.</td><td class="v" data-label="Application proposée dans cet exemple"><span class="secret">R1, R3, R5, R6, R9</span></td></tr>
+<tr><th scope="row" class="fr"><span>Risques à écrêter</span></th><td data-label="Sens et action à écrire">Ils menacent la réussite du projet. On agit dès le début pour réduire la probabilité ou l’impact.</td><td class="v" data-label="Application proposée dans cet exemple"><span class="secret">R7</span></td></tr>
+</tbody></table></div>
+<p>Cet exemple suppose : C ≤ 4 acceptable, 4 &lt; C ≤ 6 à surveiller, 6 &lt; C ≤ 9 à anticiper, C &gt; 9 à écrêter dès le début. Ces seuils servent seulement à rendre lisible le jugement de la réponse proposée. Si le sujet du jour donne d’autres intervalles ou une légende, classez d’après ce sujet. Une conséquence majeure, peu probable mais très grave, mérite quand même une ligne à part : pour R5, une fuite avant le salon est irréversible.</p>
+</section>
+<section class="sec" id="an-b3" data-anchor>
+<h3><span class="qn">B3</span> Préparer les mesures pour les deux dernières classes <span class="pts">6 points</span></h3>
+<p>Pour chaque risque, écrivez « Qui fait quoi, avant quand ? À quel signe déclenche-t-on quelle réponse ? » Il faut donc le responsable, l’action préparée et sa date, le signal déclencheur et la suite donnée. Pour « à anticiper », précisez surtout le plan de secours. Pour « à écrêter », précisez surtout l’action qui commence aujourd’hui et son effet.</p>
+<div class="tablewrap" data-answer><button class="reveal" type="button">Afficher la réponse</button>
+<table class="t cols-3"><thead><tr><th scope="col">Risque</th><th scope="col">Réponse courte possible</th><th scope="col">Remarque</th></tr></thead>
+<tbody>
+<tr><th scope="row">R1 · À anticiper</th><td class="fr" data-label="Réponse courte possible"><span class="secret"><span>Avant de figer le planning, le chef de projet réserve les spécialistes pour les tâches critiques et identifie un remplaçant. Si leur disponibilité passe sous la charge prévue, il demande l’arbitrage du sponsor et active le relais.</span></span></td><td data-label="Remarque"><span class="secret"></span></td></tr>
+<tr><th scope="row">R3 · À anticiper</th><td class="fr" data-label="Réponse courte possible"><span class="secret"><span>Le chef de projet fait confirmer par la direction les priorités du lancement. Si le budget ou la stratégie change, il présente un scénario réduit, chiffré et centré sur les livrables indispensables, pour décision de la direction.</span></span></td><td data-label="Remarque"><span class="secret"></span></td></tr>
+<tr><th scope="row">R5 · À anticiper</th><td class="fr" data-label="Réponse courte possible"><span class="secret"><span>Avant le salon, le responsable du projet limite l’accès aux documents sensibles et prépare avec la communication une réponse en cas de fuite. Si une diffusion est confirmée, il retire les accès concernés, alerte le sponsor et déclenche la communication convenue.</span></span></td><td data-label="Remarque"><span class="secret">La limitation des accès réduit la probabilité. La réponse préparée avec la communication réduit l’impact. Après une fuite, chaque action a son responsable.</span></td></tr>
+<tr><th scope="row">R6 · À anticiper</th><td class="fr" data-label="Réponse courte possible"><span class="secret"><span>Le chef de projet réunit un référent commercial et un référent informatique pour valider les décisions. Si un désaccord bloque le prochain jalon, il organise un arbitrage avec la MOA sur deux options et consigne la décision.</span></span></td><td data-label="Remarque"><span class="secret"></span></td></tr>
+<tr><th scope="row">R9 · À anticiper</th><td class="fr" data-label="Réponse courte possible"><span class="secret"><span>Le responsable métier fait jouer une vente complète sur maquette. Si les vendeurs doivent interrompre l’échange pour saisir la commande, l’équipe simplifie le parcours et prépare un formulaire de secours pour le salon.</span></span></td><td data-label="Remarque"><span class="secret"></span></td></tr>
+<tr><th scope="row">R7 · À écrêter</th><td class="fr" data-label="Réponse courte possible"><span class="secret"><span>Dès le cadrage, la MOA associe des vendeurs représentatifs à la description des scénarios réels de commande. La MOE leur présente un prototype et traduit les retours en critères de recette. La MOA rejoue ces scénarios avant la démonstration.</span></span></td><td data-label="Remarque"><span class="secret">Prévention dès le départ, pour faire baisser la probabilité d’un produit non conforme au besoin.</span></td></tr>
+</tbody></table></div>
+<p><strong>Vérification après l’exercice</strong> Les neuf risques apparaissent-ils chacun une fois ? Les cases de la matrice correspondent-elles aux P/G de B1 ? B3 couvre-t-il chaque risque que vous avez rangé dans les deux dernières classes ? Chaque mesure a-t-elle un responsable et un signal déclencheur ? Savez-vous dire pourquoi « absences » et « temps de réponse trop longs », cotés 6 tous les deux, demandent des surveillances différentes ?</p>
+</section>
+<section class="sec" id="an-vague" data-anchor>
+<h3>Corriger trois réponses vagues courantes</h3>
+<ol class="fix"><li><p class="bad">« C’est grave car c’est important. »</p><p class="good">« Une fuite avant le salon compromettrait l’effet d’annonce. Je fixe G à 4. »</p><p class="memo">Expliquez la gravité par une conséquence observable.</p></li><li><p class="bad">« Il faut bien communiquer. »</p><p class="good">« Un vendeur et un développeur rejouent le parcours de commande ensemble. La MOA tranche si deux besoins restent incompatibles. »</p><p class="memo">Dites qui communique, sur quoi, et qui tranche en cas de blocage.</p></li><li><p class="bad">« Faire attention au planning. »</p><p class="good">« Si le spécialiste ne peut plus couvrir la tâche critique, le chef de projet demande l’arbitrage du sponsor et mobilise le remplaçant identifié. »</p><p class="memo">Ajoutez le signal déclencheur et la réponse.</p></li></ol>
+</section>
+</section>
+<section class="part" id="cm01" data-anchor>
+<h2>CM01 · Les fondamentaux</h2>
+<section class="sec" id="cm01-projet" data-anchor>
+<h3>Montrer en quatre éléments qu’un cas est un projet</h3>
+<p class="ref">CM01 p. 21–31</p>
+<p><strong>Démarche</strong> Écrivez d’abord le besoin auquel le projet répond, puis le résultat unique, les conditions de début et de fin et les ressources limitées. La frontière entre projet et exploitation courante compte beaucoup. Créer un système de commande utilisé dans plusieurs pays est un projet. Traiter les commandes chaque jour après la mise en production relève de l’exploitation. Une même entreprise peut très bien mener les deux en même temps.</p>
+<p><strong>À savoir écrire</strong> Un projet réunit des activités coordonnées pour produire un résultat unique, dans un délai donné et avec des ressources limitées. Ici, le livrable attendu est un système de commande validé par les métiers. Le projet se termine à son acceptation. Le traitement quotidien des commandes relève ensuite de l’exploitation.</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Terme</th><th scope="col">Sens</th><th scope="col">Ce qu’on écrit dans le cas</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="fr"><span>Besoin / objectif</span></th><td data-label="Sens">Ce que le métier attend / le résultat visé</td><td data-label="Ce qu’on écrit dans le cas">Besoin : voir le stock à temps. Objectif : mettre en service un système de stock que les commerciaux peuvent consulter.</td></tr>
+<tr><th scope="row" class="fr"><span>Exigence</span></th><td data-label="Sens">Demande que l’on peut vérifier</td><td data-label="Ce qu’on écrit dans le cas">Une recherche de produit doit aboutir en moins de deux secondes.</td></tr>
+<tr><th scope="row" class="fr"><span>Livrable</span></th><td data-label="Sens">Résultat du travail que l’on peut remettre et vérifier</td><td data-label="Ce qu’on écrit dans le cas">Un prototype validé, un dossier de tests, une application en production. Chacun des trois convient.</td></tr>
+<tr><th scope="row" class="fr"><span>Tâche / phase / jalon</span></th><td data-label="Sens">Action à faire / ensemble de travaux liés / moment clé de validation</td><td data-label="Ce qu’on écrit dans le cas">Exécuter les tests (tâche), phase de recette (phase), recette approuvée (jalon). Pour un jalon, dites qui approuve et sur quelle base.</td></tr>
+<tr><th scope="row" class="fr"><span>Moyens / délai</span></th><td data-label="Sens">Moyens humains, matériels, financiers / date limite</td><td data-label="Ce qu’on écrit dans le cas">Le temps que les personnes peuvent y consacrer, la date où l’interface externe sera disponible, le jour de livraison fixé par le client. Le projet est temporaire, son résultat peut servir longtemps.</td></tr>
+</tbody></table></div>
+</section>
+<section class="sec" id="cm01-triangle" data-anchor>
+<h3>Triangle projet et arbitrage</h3>
+<p class="ref">CM01 p. 31, 39–47, 49–53</p>
+<p>Les trois sommets du CM sont objectif/qualité, moyens et délai. Quand le sujet demande « Comment arbitrez-vous ? », écrivez la contrainte fixée, la variable encore modifiable, qui approuve et avec quelles conséquences. Avant d’écrire « ajouter des personnes », vérifiez quel goulot d’étranglement elles lèveraient. Si vous réduisez le périmètre, gardez un produit utilisable par le métier et la recette nécessaire.</p>
+<p><strong>Exemple</strong> Le client veut avancer la mise en production sans augmenter le budget. Sa priorité est que les acheteurs puissent contacter les commerciaux. Le paiement en ligne peut attendre. <strong>Réponse</strong> La date et le budget sont imposés. Je propose de livrer le catalogue et le formulaire de contact au premier jalon, puis le paiement en ligne dans un second lot. La MOA valide ce périmètre. Je conserve les tests de la prise de contact avant l’ouverture du site.</p>
+<p><strong>Pourquoi le CM insiste-t-il sur les décisions précoces ?</strong> Au démarrage, l’incertitude est la plus forte et la liberté d’ajuster la solution est la plus grande. Plus le projet avance, plus la conception, le développement et les tests dépendent des décisions déjà prises, et plus une correction coûte cher. <strong>À écrire</strong> Je fais valider tôt le besoin le plus incertain, par exemple au moyen d’un prototype. Une modification tardive imposerait de reprendre la conception, le développement et les tests.</p>
+<p><strong>Choisir la démarche selon la contrainte</strong> Le Design to cost consiste à concevoir une solution réalisable pour un coût fixé. Le time boxing fixe une fenêtre de temps et y range, par valeur, le travail livrable. Dans les deux cas, précisez ce qui reste ajustable. Le CM ajoute que le mode de livraison et l’organisation de l’équipe influencent aussi le cycle de vie.</p>
+</section>
+<section class="sec" id="cm01-exigences" data-anchor>
+<h3>Exigences et recette</h3>
+<p class="ref">CM01 p. 44–46, 74, 76–77, CM02 p. 34–35</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Catégorie</th><th scope="col">Phrase pour le cas</th><th scope="col">Ce qu’elle fixe</th></tr></thead>
+<tbody>
+<tr><th scope="row">Exigence fonctionnelle</th><td class="fr" data-label="Phrase pour le cas"><span>Le système permet au vendeur de rechercher un article par référence.</span></td><td data-label="Ce qu’elle fixe">Ce que le système doit permettre, et à qui.</td></tr>
+<tr><th scope="row">Exigence non fonctionnelle</th><td class="fr" data-label="Phrase pour le cas"><span>La recherche doit afficher le résultat en moins de deux secondes.</span></td><td data-label="Ce qu’elle fixe">Des conditions de performance, de sécurité, de disponibilité, de compatibilité, de préférence mesurables.</td></tr>
+<tr><th scope="row">Critère de recette (exemple d’entraînement)</th><td class="fr" data-label="Phrase pour le cas"><span>Pour une référence présente dans le catalogue, le vendeur retrouve le bon article en moins de deux secondes dans l’environnement convenu.</span></td><td data-label="Ce qu’elle fixe">La fonction, l’environnement, le résultat attendu et le seuil, réunis en un contrôle de recette exécutable.</td></tr>
+</tbody></table></div>
+<p><strong>Qui fait quoi ?</strong> La MOA exprime le besoin, prépare la recette et accepte la solution après vérification des critères convenus. La MOE traduit le besoin en solution, développe, teste et livre. Le cahier des charges fixe les objectifs, le périmètre et les exigences. La MOA et la MOE s’en servent pour discuter une modification et ses effets.</p>
+<p><strong>Pilotage et production</strong> Écrire le code et faire les tests d’intégration sont des activités de production. Établir le planning, analyser les écarts et demander un arbitrage au client sont des activités de pilotage. Pour dire qu’une fonction est techniquement correcte, écrivez « vérifier le fonctionnement ». Pour dire que le produit répond au besoin métier, écrivez « valider la réponse au besoin ». Après la mise en production, la maintenance peut être corrective (corriger les erreurs), perfective (améliorer les performances ou les fonctions) ou adaptative (suivre les changements de l’environnement).</p>
+</section>
+<section class="sec" id="cm01-cycle" data-anchor>
+<h3>Cycle de vie, phases et jalons</h3>
+<p class="ref">CM01 p. 55–74, 78–79</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Phase du projet</th><th scope="col">Ce qu’on remet en fin de phase</th><th scope="col">Phrase à écrire</th></tr></thead>
+<tbody>
+<tr><th scope="row">Démarrage</th><td data-label="Ce qu’on remet en fin de phase">La charte de projet, avec les objectifs, le périmètre et l’autorisation</td><td class="fr" data-label="Phrase à écrire"><span>La charte de projet formalise les objectifs et autorise le démarrage.</span></td></tr>
+<tr><th scope="row">Organisation et préparation</th><td data-label="Ce qu’on remet en fin de phase">Le plan de management du projet : planning, ressources, risques et responsabilités</td><td class="fr" data-label="Phrase à écrire"><span>Le plan de management précise qui réalise quoi, avec quels moyens et à quelle date.</span></td></tr>
+<tr><th scope="row">Exécution du travail</th><td data-label="Ce qu’on remet en fin de phase">Les livrables revus ou le produit final</td><td class="fr" data-label="Phrase à écrire"><span>L’équipe réalise les lots et la MOA valide les livrables selon les critères convenus.</span></td></tr>
+<tr><th scope="row">Clôture</th><td data-label="Ce qu’on remet en fin de phase">Le procès-verbal de recette, les archives et le retour d’expérience</td><td class="fr" data-label="Phrase à écrire"><span>Je fais constater l’acceptation, j’archive les décisions et je capitalise les enseignements.</span></td></tr>
+</tbody></table></div>
+<p><strong>Une confusion fréquente</strong> Un développement logiciel peut se découper en phases : analyse des besoins → conception → développement → tests → mise en production. Les processus de management forment cinq groupes (démarrage, planification, exécution, surveillance et maîtrise, clôture) qui reviennent d’une phase à l’autre. La phase de tests, par exemple, demande elle aussi un planning, un suivi des anomalies et une clôture. <strong>À écrire</strong> Une phase produit un ou plusieurs livrables. Les processus de management servent à la piloter. La surveillance et la maîtrise s’exercent pendant l’exécution des travaux.</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Cycle de vie</th><th scope="col">Le détail qui le distingue</th><th scope="col">Phrase courte</th></tr></thead>
+<tbody>
+<tr><th scope="row">Prédictif / cascade</th><td data-label="Le détail qui le distingue">Périmètre, délai et coût sont fixés tôt. Le résultat d’une phase sert d’entrée à la suivante. Si le client réagit trop tard, c’est l’effet tunnel.</td><td class="fr" data-label="Phrase courte"><span>Les phases s’enchaînent, avec un livrable validé à chaque passage.</span></td></tr>
+<tr><th scope="row">Cycle en V</th><td data-label="Le détail qui le distingue">Besoins ↔ recette métier, spécifications ↔ validation, conception générale ↔ tests d’intégration, conception détaillée ↔ tests unitaires. Les preuves de vérification peuvent se préparer à l’avance.</td><td class="fr" data-label="Phrase courte"><span>Je prépare les tests en regard des spécifications et j’organise la recette avec les utilisateurs.</span></td></tr>
+<tr><th scope="row">Itératif</th><td data-label="Le détail qui le distingue">On améliore plusieurs fois le même résultat, par exemple un prototype de recherche du front-office retouché à chaque tour. Dans le modèle en spirale, chaque tour fixe les objectifs, analyse les risques et prototype, développe et teste, puis planifie le tour suivant.</td><td class="fr" data-label="Phrase courte"><span>Chaque itération affine la solution à partir des résultats de la précédente.</span></td></tr>
+<tr><th scope="row">Incrémental</th><td data-label="Le détail qui le distingue">On ajoute à chaque fois une capacité utilisable qui complète les autres : le catalogue, puis la commande, puis le paiement.</td><td class="fr" data-label="Phrase courte"><span>Chaque incrément ajoute une partie utilisable du produit.</span></td></tr>
+<tr><th scope="row">Itératif et incrémental</th><td data-label="Le détail qui le distingue">On améliore les fonctions existantes d’après les retours et on ajoute des capacités à chaque fois. Les quatre valeurs agiles portent sur les personnes et leurs interactions, le produit qui fonctionne, la collaboration avec le client et la réponse au changement.</td><td class="fr" data-label="Phrase courte"><span>On livre une première version utilisable puis on ajuste et on enrichit le produit avec les utilisateurs.</span></td></tr>
+</tbody></table></div>
+<p><strong>Pour mieux retenir</strong> Les dix domaines de connaissance du PMBOK, cadre repris par le CM01, sont intégration, contenu, délais, coûts, qualité, ressources humaines, communication, risques, approvisionnements, parties prenantes. Si le temps manque, entraînez-vous d’abord à expliquer une décision avec deux ou trois d’entre eux, par exemple « ce changement touche le périmètre, le budget et la date de mise en production, il faut un arbitrage du client ».</p>
+</section>
+</section>
+<section class="part" id="cm02" data-anchor>
+<h2>CM02 · Acteurs, délais et coûts</h2>
+<section class="sec" id="cm02-acteurs" data-anchor>
+<h3>Recenser toutes les parties prenantes et savoir qui décide</h3>
+<p class="ref">CM02 p. 9–22</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Rôle</th><th scope="col">Responsabilité et risque</th><th scope="col">Phrase à reprendre</th></tr></thead>
+<tbody>
+<tr><th scope="row">Sponsor / direction</th><td data-label="Responsabilité et risque">Soutient l’objectif, donne le mandat et les moyens. Si personne ne tranche un désaccord entre services, le projet prend du retard.</td><td class="fr" data-label="Phrase à reprendre"><span>Le sponsor débloque les moyens et tranche les arbitrages qui dépassent le chef de projet.</span></td></tr>
+<tr><th scope="row">MOA / AMOA</th><td data-label="Responsabilité et risque">La MOA exprime et classe les besoins, puis organise la recette. L’AMOA peut aider le métier à clarifier sa demande, à rédiger les spécifications et à préparer la recette.</td><td class="fr" data-label="Phrase à reprendre"><span>La MOA fixe les priorités métier et prononce la recette. L’AMOA l’aide à formaliser les besoins.</span></td></tr>
+<tr><th scope="row">MOE / CP MOE</th><td data-label="Responsabilité et risque">Organise l’équipe, conçoit, développe, teste et livre. Ce peut être une équipe interne ou un prestataire.</td><td class="fr" data-label="Phrase à reprendre"><span>La MOE propose une solution réalisable. Son chef de projet planifie les travaux et signale les écarts.</span></td></tr>
+<tr><th scope="row">Métiers / utilisateurs</th><td data-label="Responsabilité et risque">Fournissent des cas d’usage réels, essaient le résultat et signalent les problèmes. Si on les oublie, l’outil risque de n’être adopté par personne après la mise en production.</td><td class="fr" data-label="Phrase à reprendre"><span>Je désigne des utilisateurs référents pour essayer le produit et valider les parcours métier.</span></td></tr>
+<tr><th scope="row">DSI / RSSI / exploitation</th><td data-label="Responsabilité et risque">L’intégration à l’architecture, la sécurité et l’exploitation après la mise en production ont chacune leur responsable.</td><td class="fr" data-label="Phrase à reprendre"><span>J’associe le RSSI avant la mise en production et l’exploitation dès la préparation du déploiement.</span></td></tr>
+<tr><th scope="row">Acteurs indirects</th><td data-label="Responsabilité et risque">Cherchez qui reçoit les sorties ou dépend d’une interface, par exemple la comptabilité, qui n’utilise pas le CRM mais se sert des données de vente.</td><td class="fr" data-label="Phrase à reprendre"><span>J’identifie aussi les services qui reçoivent les données en aval, puis je teste leurs interfaces.</span></td></tr>
+</tbody></table></div>
+<p><strong>Cas du cours</strong> Lors du remplacement du CRM commercial, les commerciaux jugent le logiciel utilisable, mais la comptabilité ne peut pas exploiter comme prévu le fichier exporté en fin de mois. La solution : identifier les dépendances, faire vérifier par la comptabilité les codes clients, le calcul des remises et le format d’export, et intégrer ce contrôle à la recette de bout en bout. <strong>À écrire</strong> La comptabilité reçoit l’export mensuel. Je l’intègre au recensement des parties prenantes et à la recette d’un export réel avant la bascule.</p>
+<p><strong>Deux comités</strong> Comité de projet : on y traite l’avancement courant, les obstacles, les responsables d’action et la coordination à court terme. Au comité de pilotage (COPIL), on examine les risques majeurs chaque mois ou à chaque jalon, et on arbitre le budget, le périmètre et les grandes échéances. <strong>À écrire</strong> L’équipe traite le blocage technique en comité de projet. Si le décalage menace la date contractuelle, je présente au COPIL deux options chiffrées pour décision.</p>
+<p><strong>Question de communication</strong> Qui reçoit quelle information, quand, par quel canal et pour quelle décision ? À la direction, parlez coûts, valeur, écarts et options à arbitrer. Aux métiers, parlez processus, recette et formation. À l’équipe technique, parlez dépendances, tâches et interfaces. Faites reformuler les engagements importants, gardez une trace écrite des décisions et remontez tôt les désaccords.</p>
+</section>
+<section class="sec" id="cm02-hypotheses" data-anchor>
+<h3>Transformer une « hypothèse raisonnable » en action de pilotage, avec les quatre étapes du CM</h3>
+<p class="ref">CM02 p. 25–31, 71–75</p>
+<p>Formuler → mesurer → suivre → ajuster. Écrivez l’hypothèse, son responsable et sa date. Donnez-lui un ou deux indicateurs avec un seuil et contrôlez-la à intervalles réguliers. Si les faits la contredisent, revoyez les durées, les ressources ou l’ordre des tâches. Si elle est confirmée, figez le plan. Une hypothèse est un point de départ du raisonnement, posé aujourd’hui et vérifiable. Un risque est un événement incertain qui peut se produire plus tard et toucher le projet.</p>
+<p><strong>Exemple du CM et réponse rédigée</strong> Je fais l’hypothèse que le client fournit les prérequis sous trois semaines. Le chef de projet suit chaque semaine le délai moyen de livraison et le pourcentage des livraisons à l’heure. Si deux livraisons prennent cinq semaines, je révise l’hypothèse, je mesure l’impact sur le chemin critique et je renégocie le jalon concerné.</p>
+<p><strong>Un autre exercice chiffré</strong> Un expert n’est disponible qu’à 50 % pendant deux semaines consécutives. À cinq jours ouvrés par semaine, la validation dispose de 5 jours-personnes. Si la charge est de 10 jours-personnes, il faut une durée calendaire plus longue ou une autre personne disponible et compétente. <strong>À écrire</strong> L’expert est disponible à mi-temps pendant dix jours ouvrés, soit cinq jours-personnes. Je vérifie que cette capacité couvre la charge de validation. Sinon j’ajuste la ressource ou l’échéance.</p>
+<p><strong>Suivi de l’avancement</strong> Relevez régulièrement « prévu / réalisé / reste à faire », comparez le plan et le réel, expliquez l’effet de l’écart et donnez la date de fin prévue après correction. Le Gantt montre la barre de chaque travail et son avancement. Le diagramme temps-temps note, à chaque point de contrôle, la date prévue de chaque jalon : on y voit si une même date recule de contrôle en contrôle. Chaque action corrective a un responsable et une échéance.</p>
+</section>
+<section class="sec" id="cm02-wbs" data-anchor>
+<h3>PBS, WBS, estimation</h3>
+<p class="ref">CM02 p. 34–50</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Outil</th><th scope="col">Fonctionnement</th><th scope="col">Exemple : commande de repas à la cantine, adapté des p. 40–41</th></tr></thead>
+<tbody>
+<tr><th scope="row">Cahier des charges</th><td data-label="Fonctionnement">Fourni en général par la MOA. Il fixe le périmètre, les objectifs, les fonctions et les exigences de gestion. Il sert aussi de base aux échanges et à l’appel d’offres.</td><td data-label="Exemple : commande de repas à la cantine, adapté des p. 40–41">L’étudiant choisit son repas sur son téléphone, paie et le retire au comptoir.</td></tr>
+<tr><th scope="row">PBS / arborescence produit</th><td data-label="Fonctionnement">La racine est le produit final, les branches sont des composants livrables. La question posée : « que livre-t-on ? »</td><td data-label="Exemple : commande de repas à la cantine, adapté des p. 40–41">Front-office : interface, module de paiement. Back-office : menus et stocks, tableau de suivi des commandes.</td></tr>
+<tr><th scope="row">WBS / OT / SDP</th><td data-label="Fonctionnement">La racine est le projet. L’arbre couvre 100 % du travail, sans recouvrement entre branches, pilotage, intégration, tests, recette et déploiement compris. Chaque feuille peut être attribuée, estimée et contrôlée.</td><td data-label="Exemple : commande de repas à la cantine, adapté des p. 40–41">Développer l’interface, intégrer le paiement, tester le parcours, planifier et suivre le projet, organiser la recette.</td></tr>
+</tbody></table></div>
+<p><strong>Réponse à écrire</strong> Le PBS décompose le produit en livrables. Pour construire le WBS, j’identifie les travaux nécessaires à chaque livrable, puis j’ajoute les travaux transverses de pilotage et de recette. Je vérifie que tout le travail est couvert une seule fois.</p>
+<p><strong>Estimer les durées</strong> Vous pouvez utiliser le jugement d’expert (repérez les biais individuels, la méthode Delphi aide à réunir les avis d’experts), l’estimation analogique (résultats réels de projets semblables), l’estimation paramétrique (un modèle, par exemple productivité unitaire × quantité), l’estimation à trois points ou le planning poker (l’équipe discute les écarts). Les ressources sont humaines, matérielles et financières. 10 jours-personnes sont une charge. Le nombre de jours ouvrés réellement occupés est une durée : elle dépend de la disponibilité, des dépendances et de ce qui peut se faire en parallèle.</p>
+<p><strong>Estimation à trois points</strong> DE = (DO + 4 × DPP + DP) / 6. DO = optimiste, DPP = la plus probable, DP = pessimiste. Exercice : 2 jours au mieux, 5 jours le plus probable, 14 jours au pire, soit (2 + 4 × 5 + 14) / 6 = 6 jours. <strong>À écrire</strong> La durée estimée est de six jours. Je retiens cette valeur pour le planning et je vérifie l’estimation lorsque les conditions techniques sont connues.</p>
+</section>
+<section class="sec" id="cm02-pert" data-anchor>
+<h3>PERT : construire et vérifier un chemin critique</h3>
+<p class="ref">CM02 p. 51–62</p>
+<p><strong>Le tracé du CM</strong> Chaque nœud représente un événement, l’étape. Chaque flèche pleine représente une tâche, qui a une durée. La flèche en pointillés, ou tâche fictive, dure 0 et n’exprime qu’une dépendance. Les dates au plus tôt se calculent de gauche à droite : quand plusieurs antécédents arrivent au même nœud, prenez le maximum. Les dates au plus tard se calculent depuis la fin vers la gauche : quand une tâche a plusieurs successeurs, prenez le minimum.</p>
+<p><strong>Exercice de la brochure (p. 54–59)</strong> Le départ est le jour 0. On suppose que les ressources ne limitent pas le travail en parallèle. D attend la fin de A et de C.</p>
+<div class="tablewrap scroll">
+<table class="t cols-5 keep"><thead><tr><th scope="col">Tâche</th><th scope="col">Antécédents / jours</th><th scope="col">Début → fin au plus tôt</th><th scope="col">Début → fin au plus tard</th><th scope="col">Marge totale / marge libre</th></tr></thead>
+<tbody>
+<tr><th scope="row">A Choisir l’imprimeur</th><td data-label="Antécédents / jours">aucun / 3</td><td class="v" data-label="Début → fin au plus tôt">0→3</td><td class="v" data-label="Début → fin au plus tard">4→7</td><td class="v" data-label="Marge totale / marge libre">4 / 4</td></tr>
+<tr><th scope="row">B Rédiger le contenu</th><td data-label="Antécédents / jours">aucun / 5</td><td class="v" data-label="Début → fin au plus tôt">0→5</td><td class="v" data-label="Début → fin au plus tard">0→5</td><td class="v" data-label="Marge totale / marge libre">0 / 0</td></tr>
+<tr><th scope="row">C Mettre en page</th><td data-label="Antécédents / jours">B / 2</td><td class="v" data-label="Début → fin au plus tôt">5→7</td><td class="v" data-label="Début → fin au plus tard">5→7</td><td class="v" data-label="Marge totale / marge libre">0 / 0</td></tr>
+<tr><th scope="row">D Imprimer</th><td data-label="Antécédents / jours">A, C / 1</td><td class="v" data-label="Début → fin au plus tôt">7→8</td><td class="v" data-label="Début → fin au plus tard">7→8</td><td class="v" data-label="Marge totale / marge libre">0 / 0</td></tr>
+</tbody></table></div>
+<figure class="pert"><svg viewBox="0 0 760 220" role="img" aria-label="Réseau PERT de l’exercice de la brochure">
+<defs><marker id="gp-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker><marker id="gp-arrow-c" class="critical" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>
+<line class="edge" x1="94" y1="98" x2="256" y2="52" marker-end="url(#gp-arrow)"/><text class="lab" x="160" y="58">A · 3 j</text>
+<line class="edge critical" x1="94" y1="122" x2="256" y2="168" marker-end="url(#gp-arrow-c)"/><text class="lab critical" x="160" y="170">B · 5 j</text>
+<line class="edge critical" x1="324" y1="168" x2="486" y2="122" marker-end="url(#gp-arrow-c)"/><text class="lab critical" x="420" y="170">C · 2 j</text>
+<line class="edge dummy" x1="324" y1="52" x2="486" y2="98" marker-end="url(#gp-arrow)"/><text class="lab" x="420" y="58">fictive · 0 j</text>
+<line class="edge critical" x1="554" y1="110" x2="646" y2="110" marker-end="url(#gp-arrow-c)"/><text class="lab critical" x="600" y="98">D · 1 j</text>
+<g class="node"><rect x="26" y="93" width="68" height="34" rx="6"/><text x="60" y="115">0 | 0</text></g><g class="node"><rect x="256" y="29" width="68" height="34" rx="6"/><text x="290" y="51">3 | 7</text></g><g class="node"><rect x="256" y="157" width="68" height="34" rx="6"/><text x="290" y="179">5 | 5</text></g><g class="node"><rect x="486" y="93" width="68" height="34" rx="6"/><text x="520" y="115">7 | 7</text></g><g class="node"><rect x="646" y="93" width="68" height="34" rx="6"/><text x="680" y="115">8 | 8</text></g>
+</svg><figcaption>Chaque nœud porte la date au plus tôt puis la date au plus tard. La tâche fictive dure zéro : elle montre seulement que D attend à la fois A et C.</figcaption></figure>
+<p><strong>Calcul à la main</strong> Calcul aller : B→C se termine au jour 7 et A au jour 3. Le début au plus tôt de D vaut max(3, 7) = 7, donc D se termine au jour 8. Calcul retour : D doit commencer au jour 7, donc A finit au plus tard au jour 7 et commence au plus tard au jour 4. Le chemin critique B→C→D dure 5 + 2 + 1 = 8 jours. Le texte de la p. 56 donne 10 pour B+C. Le tableau de l’énoncé et le schéma qui suit donnent 7.</p>
+<p><strong>Sens des marges</strong> La marge totale vaut début au plus tard − début au plus tôt (ou fin au plus tard − fin au plus tôt). La consommer ne retarde pas la fin du projet. La marge libre est le retard possible sans décaler le début au plus tôt d’aucun successeur. Pour les liaisons fin-début de ce cours, elle vaut « plus petit début au plus tôt des successeurs − fin au plus tôt de la tâche ». Le raccourci par les pointillés du CM p. 59 vaut pour l’exercice de la brochure qu’il illustre. Sur un autre graphe, la définition et les valeurs sont plus sûres.</p>
+<p><strong>Phrases qui rapportent des points</strong> Le chemin critique est B–C–D. Le projet dure huit jours. La tâche A dispose de quatre jours de marge. Si elle prend deux jours de plus, la date de fin reste inchangée. Si C prend deux jours de plus, la fin passe du jour 8 au jour 10, à ressources et dépendances identiques.</p>
+<p><strong>Deuxième exercice, la tarte aux pommes (p. 61–70)</strong> Le préchauffage du four E (15 min) et la préparation de la pâte A+B (12 min) se font en même temps. La précuisson F commence donc au plus tôt à la minute 15 et se termine 10 min plus tard. Éplucher et couper les pommes, C+D, prend 20 min. La pose des pommes G attend à la fois D et F : elle commence à la minute 25 et se termine 5 min plus tard. H et I durent 1 min chacune et peuvent se faire en parallèle. Viennent ensuite la cuisson J (25 min) et le refroidissement K (15 min), soit 71 min au total. Les deux chemins critiques commencent par E–F–G, passent par H ou par I et finissent par J–K. Le CM p. 62 donne 7 pour la marge totale de C. Le calcul retour d’après le tableau des tâches de la p. 61 place le début au plus tard de D à la minute 20 et celui de C à la minute 5 : la marge totale de C vaut 5 min et sa marge libre 0.</p>
+<p><strong>Pourquoi trouve-t-on parfois 83 minutes ?</strong> Les 71 minutes du PERT supposent que chaque tâche menée en parallèle a une ressource. Le Gantt place les tâches sur un calendrier réel : il peut montrer les jours non travaillés, l’occupation des personnes, les jalons et l’avancement réel. Dans le CM, une seule personne enchaîne les actions qui se chevauchaient et la durée totale passe à 83 minutes. Quand David en prend une partie, le planning du schéma revient à 71 minutes. <strong>À écrire</strong> Le PERT donne une durée théorique de 71 minutes. Le Gantt révèle un conflit d’affectation. En décalant les travaux d’une seule personne, on obtient 83 minutes. Une seconde ressource permet de retrouver les 71 minutes prévues.</p>
+</section>
+<section class="sec" id="cm02-couts" data-anchor>
+<h3>CJM, TJM, régie, forfait</h3>
+<p class="ref">CM02 p. 76–82</p>
+<p><strong>Notions</strong> Le CJM, coût journalier moyen, est le coût complet que l’entreprise supporte pour une journée de production. On peut le calculer en divisant le coût annuel total par le nombre de jours productifs. Il comprend le salaire et les charges, la part des périodes payées non travaillées et du temps non facturé, les frais de fonctionnement et de structure. Le TJM / prix de vente journalier est le prix de la journée payé par le client. Au CM p. 79, les coûts journaliers d’un profil junior, confirmé et senior sont de 460, 580 et 740 €. Ce sont des exemples du cours.</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Contrat</th><th scope="col">Revenu et marge</th><th scope="col">Qui supporte les jours en plus ?</th></tr></thead>
+<tbody>
+<tr><th scope="row">En régie / engagement de moyens</th><td data-label="Revenu et marge">Revenu = prix journalier × jours facturés. Pour une même personne au même coût, si tous les jours passés sont facturés, marge = (prix journalier − CJM) × jours.</td><td data-label="Qui supporte les jours en plus ?">Dans le modèle simplifié du CM, chaque jour facturable en plus augmente la dépense du client. Le client doit suivre la consommation et les résultats du travail.</td></tr>
+<tr><th scope="row">Au forfait / engagement de résultat</th><td data-label="Revenu et marge">Revenu = prix forfaitaire. Marge = prix convenu − coûts réels.</td><td data-label="Qui supporte les jours en plus ?">Pour le périmètre convenu, les jours en plus augmentent le coût de la MOE. Il faut préciser le périmètre, les critères de recette et la validation des changements.</td></tr>
+</tbody></table></div>
+<p><strong>Calcul de l’exemple du CM</strong> Forfait de 100 000 €, estimation de 100 jours-personnes à 400 € par jour-personne. Coût prévu : 40 000 €. Marge prévue : 60 000 €. Variante d’entraînement : si le même périmètre demande en réalité 120 jours-personnes, le coût passe à 48 000 € et la marge à 52 000 €, soit 8 000 € de moins. <strong>À écrire</strong> Au forfait, le chiffre d’affaires reste fixé à 100 000 €. Les vingt jours supplémentaires coûtent 8 000 € au prestataire et réduisent d’autant sa marge.</p>
+<p><strong>Le piège des pourcentages</strong> Si le sujet demande la marge en euros, soustrayez le coût du prix de vente. S’il demande un pourcentage, écrivez d’abord le dénominateur : part de la marge dans le prix de vente (marge / prix de vente) ou taux rapporté au coût (marge / coût). Exemple : CJM de 580 €, prix de vente de 700 €, marge de 120 € par jour, soit 17,1 % du prix de vente et 20,7 % du coût. Le texte de la p. 80 assimile, sans plus de précision, un prix de vente de 600–720 € à un taux de marge de 15–25 %. Recalculée à chaque borne avec un coût de 580 €, la marge représente environ 3,3 % et 19,4 % du prix de vente. Devant des chiffres donnés, montrez votre calcul.</p>
+</section>
+</section>
+<section class="part" id="cm03" data-anchor>
+<h2>CM03 · Le chef de projet et les risques</h2>
+<section class="sec" id="cm03-raci" data-anchor>
+<h3>OBS, RACI, RAPVIC</h3>
+<p class="ref">CM03 p. 22–26</p>
+<p><strong>Principe</strong> L’OBS (Organizational Breakdown Structure) représente les liens hiérarchiques ou fonctionnels de l’équipe. Le WBS/OT découpe le travail du projet. Avec les lots de travail du WBS en lignes et les rôles en colonnes, le RACI fixe la responsabilité de chaque travail. Le cours demande un seul A par travail et admet plusieurs R. Si deux développeurs réalisent ensemble, une seule personne répond quand même de l’acceptation.</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Lettre</th><th scope="col">Rôle</th><th scope="col">Question à se poser</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="v">R</th><td data-label="Rôle">Réalise</td><td data-label="Question à se poser">Qui fait le travail ?</td></tr>
+<tr><th scope="row" class="v">A</th><td data-label="Rôle">Approuve et répond du résultat</td><td data-label="Question à se poser">Qui répond du résultat ? Un seul A.</td></tr>
+<tr><th scope="row" class="v">C</th><td data-label="Rôle">Consulté avant la décision ou l’action</td><td data-label="Question à se poser">De qui faut-il recueillir l’avis ?</td></tr>
+<tr><th scope="row" class="v">I</th><td data-label="Rôle">Informé de la décision, de l’avancement ou du résultat</td><td data-label="Question à se poser">Qui doit recevoir l’information ?</td></tr>
+</tbody></table></div>
+<p><strong>Exemple construit</strong> Recette métier d’un nouveau système. Les représentants des utilisateurs sont R, le représentant habilité de la MOA est A, l’équipe technique est C, le responsable d’exploitation est I. « Les utilisateurs réalisent les tests. Le représentant de la MOA approuve la recette. L’équipe technique est consultée en cas d’anomalie. Le responsable d’exploitation est informé du résultat. »</p>
+<p><strong>Extension avec plusieurs prestataires</strong> Dans le RAPVIC, R = réalise, A = assiste, P = pilote, V = valide, I = informé, C = consulté. Attention, ici le A veut dire assister. Chaque ligne a un seul P qui coordonne et un seul V qui valide. « Je distingue la personne qui coordonne les travaux de celle qui les valide. »</p>
+<p>Voir aussi, dans les notes de cours, <a href="#n-raci">Lire une matrice RACI</a>.</p>
+</section>
+<section class="sec" id="cm03-spheres" data-anchor>
+<h3>Les quatre sphères</h3>
+<p class="ref">CM03 p. 16–23, 28–43</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Dimension</th><th scope="col">Faits de l’énoncé à citer</th><th scope="col">Phrase à écrire</th></tr></thead>
+<tbody>
+<tr><th scope="row">Objectifs et contraintes</th><td data-label="Faits de l’énoncé à citer">Un conflit sur le périmètre, le planning, la qualité, un changement ou les ressources</td><td class="fr" data-label="Phrase à écrire"><span>Je chiffre l’effet de la modification sur le délai, le coût et la qualité avant de demander un arbitrage.</span></td></tr>
+<tr><th scope="row">Parties prenantes</th><td data-label="Faits de l’énoncé à citer">Des attentes différentes entre le client, le métier, la technique, les utilisateurs ou les fournisseurs</td><td class="fr" data-label="Phrase à écrire"><span>Je clarifie les attentes avec la MOA et je formalise la décision.</span></td></tr>
+<tr><th scope="row">Équipe</th><td data-label="Faits de l’énoncé à citer">Une compétence manquante, la charge, un conflit, la disponibilité des personnes</td><td class="fr" data-label="Phrase à écrire"><span>Je vérifie les disponibilités, je répartis les tâches et je prévois une formation ciblée.</span></td></tr>
+<tr><th scope="row">Dimension personnelle</th><td data-label="Faits de l’énoncé à citer">Le stress, la communication, l’écoute, la délégation</td><td class="fr" data-label="Phrase à écrire"><span>J’écoute les deux personnes, puis je clarifie l’objectif commun et leurs responsabilités.</span></td></tr>
+</tbody></table></div>
+<p>Manager l’équipe, c’est vérifier que les personnes sont bien là (constituer), préciser les responsabilités, les compétences et les liens hiérarchiques (planifier), donner un retour sur les résultats et régler les problèmes (diriger), former et améliorer la coopération (développer). Le manager hiérarchique a une autorité directe : il peut s’appuyer sur sa position, la récompense ou la contrainte. Le manager transversal fait travailler plusieurs services vers un objectif commun, souvent sans autorité hiérarchique directe. Dans une organisation matricielle s’ajoute un double rattachement. Il s’appuie sur sa crédibilité professionnelle, la communication et la négociation des ressources. Le responsable d’un centre de compétences peut avoir l’autorité hiérarchique sur les personnes de sa spécialité, tout en répartissant ces expertises entre les projets.</p>
+<p><strong>Rédiger le cas</strong> Deux services ont besoin du même ingénieur au même moment. « Je vérifie sa disponibilité avec son responsable hiérarchique. Je compare les conséquences d’un décalage sur les deux projets. Si les priorités restent incompatibles, je demande un arbitrage à l’instance compétente. » La réponse doit montrer qui peut affecter la personne, ce qu’un retard toucherait et qui a le pouvoir de trancher.</p>
+</section>
+<section class="sec" id="cm03-conseil" data-anchor>
+<h3>Relation MOA–MOE et devoir de conseil</h3>
+<p class="ref">CM03 p. 28–37</p>
+<p>La MOA exprime le besoin métier et prononce la recette. La MOE organise la réalisation technique et garantit sa qualité. Le client dit seulement « l’interface doit être simple ». Après plusieurs reformulations, les développeurs peuvent livrer une interface compliquée. C’est le syndrome du balancier du cours. Organisez une démonstration aux utilisateurs, précisez le sens de « simple » sur des tâches types et confirmez les critères de jugement dans un compte rendu. Informer régulièrement le client de l’avancement et associer de vrais utilisateurs à la conception et à la recette les aide à adopter le système.</p>
+<p><strong>Cas du CM</strong> L’outil no-code imposé par le client ne supporte pas 500 utilisateurs simultanés et il lui manque deux fonctions essentielles. Répondez dans l’ordre. D’abord alerter par écrit. Ensuite, donnez les faits et des solutions de remplacement réalisables (argumenter, proposer des alternatives). Puis laissez le client décider en connaissance de cause et gardez-en une trace (faire décider et tracer). Si l’objectif est objectivement irréalisable, renégociez le périmètre ou retirez-vous de cet engagement. Si votre propre produit a aussi des défauts, indiquez ses limites dans la comparaison.</p>
+<p><strong>Réponse courte pour l’examen</strong> J’alerte la MOA par écrit. L’outil demandé ne supporte pas les 500 utilisateurs simultanés prévus et ne couvre pas deux exigences critiques. Je présente deux solutions avec leur coût et leurs limites. Je demande une décision écrite. Si l’objectif reste techniquement impossible, je renégocie le périmètre ou les moyens.</p>
+</section>
+<section class="sec" id="cm03-motivation" data-anchor>
+<h3>Motivation de l’équipe : Herzberg, Maslow, Goleman</h3>
+<p class="ref">CM03 p. 44–54</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Modèle</th><th scope="col">Ce qu’il dit</th><th scope="col">Phrase pour le cas</th></tr></thead>
+<tbody>
+<tr><th scope="row">Herzberg, deux facteurs</th><td data-label="Ce qu’il dit">Le salaire, le cadre de travail, la sécurité et la qualité de l’encadrement sont des facteurs d’hygiène : les améliorer réduit l’insatisfaction. Le sens du travail, l’autonomie, la reconnaissance et la progression sont des facteurs de motivation. Une personne peut aimer sa tâche et être très mécontente des heures supplémentaires.</td><td class="fr" data-label="Phrase pour le cas"><span>Je corrige d’abord la surcharge. Pour renforcer la motivation, je confie ensuite au développeur la responsabilité d’un module et je reconnais son travail.</span></td></tr>
+<tr><th scope="row">Maslow, hiérarchie des besoins</th><td data-label="Ce qu’il dit">Niveaux : besoins physiologiques, sécurité, appartenance, estime, accomplissement. Exemples, dans cet ordre : un revenu qui permet de vivre, un cadre stable, l’intégration au groupe, un travail reconnu, un problème difficile résolu seul.</td><td class="fr" data-label="Phrase pour le cas"><span>Un nouveau membre peut avoir besoin de s’intégrer. Je lui attribue un binôme et je l’associe aux réunions de l’équipe.</span></td></tr>
+<tr><th scope="row">Goleman, intelligence émotionnelle</th><td data-label="Ce qu’il dit">Composantes : conscience de soi, maîtrise de soi, motivation, empathie, aptitudes sociales. Savoir reconnaître et réguler les émotions, et traiter les conflits.</td><td class="fr" data-label="Phrase pour le cas"><span>J’écoute les difficultés de chacun avant de réagir. Je reformule le désaccord et je recherche une solution avec l’équipe.</span></td></tr>
+</tbody></table></div>
+<p>Pour les tâches mécaniques et répétitives, le CM cite les récompenses extrinsèques. Pour les tâches qui demandent de chercher, il insiste sur les récompenses intrinsèques. Le leadership consiste à partager une vision et à influencer l’équipe. Vous pouvez déléguer, reconnaître les résultats et fixer des objectifs SMART (spécifique, mesurable, atteignable, réaliste, temporellement défini). Dans un cas, dites à qui vous déléguez, ce que la personne doit accomplir et comment vous jugerez que c’est fait.</p>
+</section>
+<section class="sec" id="cm03-risques" data-anchor>
+<h3>Registre, criticité, plan de prévention</h3>
+<p class="ref">CM03 p. 55–67</p>
+<p>Les quatre étapes sont identifier → évaluer → définir les réponses → suivre et réévaluer. Écrivez d’abord le risque comme une phrase de cause à effet : « Comme [cause], il est possible que [événement futur]. Cela pourrait [conséquence sur le délai, le coût, la qualité ou les utilisateurs]. » Le fournisseur n’a pas encore remis la documentation de l’interface : c’est la situation actuelle. Si elle tarde encore, les tests d’intégration peuvent manquer leur créneau : voilà l’événement futur. Le report de la mise en production en est la conséquence. La technique, les personnes, l’organisation et l’environnement externe sont tous des sources de risque.</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Outil</th><th scope="col">Usage</th><th scope="col">Phrase à écrire</th></tr></thead>
+<tbody>
+<tr><th scope="row">SWOT / FFOM</th><td data-label="Usage">Vue d’ensemble du projet, selon deux axes : interne ou externe, positif ou négatif</td><td class="fr" data-label="Phrase à écrire"><span>Les forces et les faiblesses sont internes. Les opportunités et les menaces sont externes.</span></td></tr>
+<tr><th scope="row">Matrice des risques</th><td data-label="Usage">Classe les risques à traiter selon la probabilité et la gravité</td><td class="fr" data-label="Phrase à écrire"><span>La criticité est le produit de la probabilité et de la gravité.</span></td></tr>
+<tr><th scope="row">Registre et plan de prévention</th><td data-label="Usage">Pour chaque risque : lot de travail, événement, cause, probabilité, gravité, action de prévention, responsable. Dites aussi comment il sera réévalué.</td><td class="fr" data-label="Phrase à écrire"><span>J’associe chaque action à un responsable et je réévalue le risque au prochain jalon.</span></td></tr>
+</tbody></table></div>
+<p><strong>Échelles de cotation</strong> Le CM03 p. 63 donne un exemple 5 × 5. Le sujet BÉCAR de 2025 note la probabilité et la gravité de 1 à 4 chacune, ce qui donne un produit de 1 à 16. Par exemple P = 3 et G = 4 donnent 12. Un chiffre s’appuie sur un fait. Si c’est votre estimation, signalez vous-même l’hypothèse. Deux risques de même produit peuvent avoir des priorités différentes, par exemple si l’un des deux touche une date de mise en production impérative.</p>
+<p><strong>Réponse complète construite</strong> « Le fournisseur doit encore transmettre la documentation de l’interface. S’il la livre en retard, les tests d’intégration risquent de dépasser la date prévue. J’estime la probabilité à 3/4 et la gravité à 4/4, soit une criticité de 12/16. Le responsable intégration organise un essai avec le fournisseur avant la recette. En cas de retard, il utilise un simulateur pour poursuivre les tests internes. » L’essai anticipé aide à repérer les problèmes et réduit leur probabilité. Le simulateur de secours réduit l’effet de l’attente. Il faudra quand même valider l’interface réelle à la fin.</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Stratégie face à une menace</th><th scope="col">Action concrète</th><th scope="col">Phrase courte</th></tr></thead>
+<tbody>
+<tr><th scope="row">Éliminer / éviter</th><td data-label="Action concrète">Changer de solution pour supprimer la condition qui crée ce risque précis</td><td class="fr" data-label="Phrase courte"><span>Nous choisissons une solution qui supprime cette dépendance.</span></td></tr>
+<tr><th scope="row">Réduire la probabilité</th><td data-label="Action concrète">Essai anticipé, formation, fournisseur plus fiable</td><td class="fr" data-label="Phrase courte"><span>Nous réalisons un prototype avant de généraliser la solution.</span></td></tr>
+<tr><th scope="row">Réduire l’impact</th><td data-label="Action concrète">Système de secours, plan de retour arrière, mise en production sur un périmètre réduit</td><td class="fr" data-label="Phrase courte"><span>Nous prévoyons un retour arrière pour limiter la durée de l’interruption.</span></td></tr>
+<tr><th scope="row">Transférer la part de responsabilité convenue</th><td data-label="Action concrète">La confier explicitement à un prestataire capable de l’assumer, en gardant la surveillance des interfaces</td><td class="fr" data-label="Phrase courte"><span>Un prestataire spécialisé prend en charge cette prestation avec un engagement contractuel.</span></td></tr>
+<tr><th scope="row">Assumer / accepter</th><td data-label="Action concrète">Dire clairement que le risque est accepté et à quel signal on réagira. Une acceptation active réserve du temps, de l’argent ou des personnes.</td><td class="fr" data-label="Phrase courte"><span>Nous acceptons ce risque et nous constituons une réserve de temps.</span></td></tr>
+</tbody></table></div>
+<p>Les opportunités ont aussi quatre stratégies : exploiter (agir pour que l’opportunité se réalise, par exemple réserver un expert déjà disponible), améliorer (augmenter la probabilité de succès ou le bénéfice, par exemple ajouter des ressources pour finir plus tôt), partager (saisir l’opportunité avec un partenaire) et accepter (en profiter si elle se présente). Phrase à retenir : « Pour une menace, je cherche à réduire la probabilité ou les conséquences. Pour une opportunité, je cherche à augmenter les chances de succès ou le bénéfice attendu. »</p>
+<p>Voir aussi, dans les notes de cours, <a href="#n-registre">le registre des risques</a>, <a href="#n-criticite">la matrice 5 × 5</a> et <a href="#n-reponses">les réponses aux menaces et aux opportunités</a>.</p>
+</section>
+</section>
+<section class="part" id="cm04" data-anchor>
+<h2>CM04 · Choisir sa méthode projet</h2>
+<section class="sec" id="cm04-deux" data-anchor>
+<h3>Fabriquer et piloter</h3>
+<p class="ref">CM04 p. 6–7, 13–15, 27–31</p>
+<p><strong>Fabrication du SI</strong> Dites comment l’équipe transforme le besoin métier en logiciel prêt pour la recette : quel cycle, quelle partie d’abord, quand tester, quoi livrer, quand les utilisateurs donnent leur avis. <strong>Gestion / pilotage</strong> Dites comment le projet entier atteint son objectif : comment suivre l’avancement et le budget, qui arbitre, quand revoir les risques, quels jalons demandent une approbation. « Pour la fabrication, je choisis… car… Pour le pilotage, je prévois… Les deux se rejoignent lors de… »</p>
+<p>Jugez d’après le but de la tâche. Coder, rédiger les spécifications fonctionnelles et exécuter la recette fonctionnelle relèvent du cycle de vie du produit. Fixer les dépendances, examiner les écarts au planning, préparer la note de lancement et faire le bilan de clôture relèvent du pilotage. Analyser une faiblesse de l’architecture est une activité technique. L’inscrire au plan de gestion des risques est une activité de pilotage. Les deux peuvent avoir lieu au même jalon.</p>
+<p><strong>Gantt et agile peuvent-ils coexister ?</strong> Oui. Un Gantt de haut niveau situe le MVP, la recette métier, la formation et la fenêtre de mise en production. Le backlog ordonne les user stories et l’équipe ajuste sur des cycles courts. Figer six mois à l’avance le contenu et la date de chaque user story supprime toute possibilité de revoir leur ordre. « Le Gantt sert à coordonner les dates de recette et de déploiement. Le backlog permet d’ajuster le contenu selon les retours des utilisateurs. »</p>
+</section>
+<section class="sec" id="cm04-familles" data-anchor>
+<h3>Cinq familles de méthodes</h3>
+<p class="ref">CM04 p. 15–26</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Méthode</th><th scope="col">Faits qui la justifient et mode de livraison</th><th scope="col">Avantage, coût et argument à recopier</th></tr></thead>
+<tbody>
+<tr><th scope="row">Prédictif / cycle en V</th><td data-label="Faits qui la justifient et mode de livraison">Besoins complets et stables, traçabilité exigée par le contrat ou la réglementation. On enchaîne besoins, spécifications, conception et réalisation, puis on vérifie par les tests, la validation et la recette du niveau correspondant. Le client intervient surtout aux jalons.</td><td data-label="Avantage, coût et argument à recopier">« Je retiens le cycle en V car les règles sont stables et la recette doit être tracée. Un changement tardif coûterait cher. »</td></tr>
+<tr><th scope="row">Itératif</th><td data-label="Faits qui la justifient et mode de livraison">On affine plusieurs fois la même partie. Par exemple, trois prototypes du même écran de saisie : à chaque tour, on analyse, on réalise, on teste et on recueille les retours. Convient quand le début est incertain et que le métier peut évaluer chaque tour.</td><td data-label="Avantage, coût et argument à recopier">« Je prévois deux itérations sur le même parcours. Nous arrêterons le prototypage lorsque les utilisateurs auront validé les étapes de saisie. » Sans critère d’arrêt, les modifications peuvent ne jamais finir.</td></tr>
+<tr><th scope="row">Incrémental</th><td data-label="Faits qui la justifient et mode de livraison">Le périmètre d’ensemble et l’architecture sont cadrés. On livre par valeur ou par priorité des modules utilisables qui se complètent. Chaque incrément est testé et peut être mis en service. Par exemple le dépôt de la demande d’abord, sa validation ensuite.</td><td data-label="Avantage, coût et argument à recopier">« Le premier incrément permet déjà de déposer une demande. Le suivant ajoute sa validation. L’architecture commune facilite l’intégration. »</td></tr>
+<tr><th scope="row">Agile</th><td data-label="Faits qui la justifient et mode de livraison">Itérations courtes et livraison par incréments. Les besoins changent, le client ou le PO peut prioriser en continu, l’équipe a l’autonomie et les compétences nécessaires. Le backlog, les user stories, les tests continus, la revue et la rétrospective organisent les retours.</td><td data-label="Avantage, coût et argument à recopier">« La MOA peut arbitrer régulièrement et l’équipe est dédiée. À chaque sprint, nous présentons un incrément utilisable et nous adaptons les priorités. » Si personne ne décide, les priorités sont faussées.</td></tr>
+<tr><th scope="row">Hybride</th><td data-label="Faits qui la justifient et mode de livraison">Les parties ou les niveaux du projet n’ont pas les mêmes contraintes. On peut mener la migration en V et l’UX par itérations, ou suivre les jalons contractuels au niveau global et développer en sprints. Dites toujours comment les deux se raccordent.</td><td data-label="Avantage, coût et argument à recopier">« Je conserve les jalons contractuels et j’organise le développement en sprints. Au jalon de recette, la MOA valide les incréments livrés. » Les réunions en double et les conflits d’autorité alourdissent la coordination.</td></tr>
+</tbody></table></div>
+<p><strong>Ne pas confondre</strong> L’itératif pose la question « comment la même chose devient-elle plus juste à chaque tour ? » L’incrémental pose la question « quelle capacité utilisable a-t-on livrée en plus cette fois ? » Reprendre trois fois le même écran est itératif. Ouvrir le dépôt des demandes puis ajouter leur validation est incrémental. Les deux peuvent se trouver dans le même projet. Distinguez aussi le déploiement par lots (mettre en service dans quatre régions, l’une après l’autre, un même système dont la recette est déjà prononcée) de la livraison par fonctions : le premier s’appelle déploiement par vagues.</p>
+</section>
+<section class="sec" id="cm04-choix" data-anchor>
+<h3>Démarche, matrice, critères éliminatoires</h3>
+<p class="ref">CM04 p. 32–37</p>
+<p>Écrivez cinq étapes dans l’ordre : ① <strong>contexte</strong>, qui veut quoi, avec quel contrat ou quelle réglementation, ② <strong>exigences</strong>, sont-elles stables, complètes, coûteuses à modifier, ③ <strong>contraintes organisationnelles</strong>, combien de temps la MOA peut vraiment donner, l’équipe est-elle dédiée et expérimentée, ④ <strong>options</strong>, comparez séparément les choix de fabrication et de pilotage, ⑤ <strong>décision documentée et révisable</strong>, notez la décision, ses raisons et le point de réexamen. Autres indices : la gravité d’une erreur du produit, le délai avant que les utilisateurs aient besoin d’un résultat utilisable, la possibilité de négocier le budget et le délai.</p>
+<p><strong>Question à pondération</strong> Note totale = somme, pour chaque critère, de « poids × note d’adéquation au contexte ». Les poids font 100 % au total. S’il n’y a pas de Product Owner disponible dans la durée, une bonne note sur la maturité de l’équipe ne remplace pas cette condition préalable. La matrice sert à montrer l’arbitrage. « La faible disponibilité de la MOA empêche un arbitrage régulier du backlog. Je documente ce critère éliminatoire et je réévalue notre choix si un représentant disponible est nommé. »</p>
+<p><strong>Erratum du support</strong> Au CM04 p. 35, dans l’exemple du système d’information réglementé, le cycle en V obtient 4,05/5. La colonne Agile, recalculée ligne par ligne, donne 0,30 × 2 + 0,25 × 1 + 0,25 × 2 + 0,20 × 4 = <strong>2,15/5</strong>. La page imprime 1,15. La conclusion reste la même : les conditions de ce cas vont dans le sens du cycle en V. Le cas universitaire ci-dessous utilise d’autres poids. Ne mélangez pas les deux tableaux.</p>
+</section>
+<section class="sec" id="cm04-stages" data-anchor>
+<h3>Exercice du cours : application de gestion des stages</h3>
+<p class="ref">CM04 p. 39–42</p>
+<p><strong>Énoncé</strong> Une application de gestion des stages pour une université. La réglementation est fixée, la MOA n’a qu’une demi-journée par semaine, l’équipe compte quatre étudiants, la livraison est imposée à quatre mois et une recette formelle est obligatoire. Tirez d’abord une décision de chaque fait. Des règles stables et une recette forte plaident pour le V. Une demi-journée par semaine permet des revues groupées, mais pas de prioriser le backlog en continu. Les étudiants ont aussi leurs cours : il faut gérer leur disponibilité et le risque sur le planning. Le CM donne V <strong>3,55</strong>, hybride <strong>3,45</strong>, Agile <strong>2,40</strong>. Le V et un hybride léger sont proches : on peut défendre l’une ou l’autre solution.</p>
+<div class="ans" data-answer><h4>Réponse type</h4><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p class="fr">Je choisis un cycle en V pour la fabrication, car les règles sont stables et la recette est obligatoire. La MOA dispose d’une demi-journée par semaine. Je réserve ce créneau pour les validations. Pour piloter les quatre mois, je prépare un WBS, un Gantt et un RACI pour les quatre étudiants. Les jalons sont la validation des spécifications, la revue à mi-parcours et la recette. Un premier parcours de saisie au deuxième mois peut donner à la MOA un résultat à tester. Pour protéger la date de recette, je vérifie les disponibilités des étudiants et je priorise les exigences indispensables.</p></div></div>
+<p><strong>Même question avec une autre condition</strong> Si l’énoncé devient « besoins inconnus, mais un représentant métier à plein temps, et des fonctions utilisables à tester toutes les deux semaines », le choix de l’agile se justifie. « Les utilisateurs peuvent tester un incrément toutes les deux semaines. Le représentant métier est disponible pour prioriser le backlog. Je propose donc des sprints courts avec une revue régulière. »</p>
+</section>
+<section class="sec" id="cm04-cas" data-anchor>
+<h3>Cas du cours</h3>
+<p class="ref">CM04 p. 44–50</p>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Cas</th><th scope="col">Contradiction et choix</th><th scope="col">Conclusion à écrire</th></tr></thead>
+<tbody>
+<tr><th scope="row">Louvois, paie des militaires</th><td data-label="Contradiction et choix">Les règles diffèrent d’une armée à l’autre et changent, mais les spécifications ont été figées d’un bloc et l’intégration est venue très tard. Le CM s’en sert pour expliquer le risque d’échec d’un projet.</td><td class="fr" data-label="Conclusion à écrire"><span>Un déploiement progressif par armée, avec une qualification avant chaque bascule, aurait permis de détecter les écarts plus tôt.</span></td></tr>
+<tr><th scope="row">Chorus, système financier de l’État</th><td data-label="Contradiction et choix">Les règles budgétaires et comptables sont assez stables. Un progiciel est mis en place de façon prédictive et les ministères basculent par vagues. Le manque de formation crée quand même des difficultés.</td><td class="fr" data-label="Conclusion à écrire"><span>Les vagues de déploiement permettent d’adapter la formation avant la vague suivante.</span></td></tr>
+<tr><th scope="row">Back-office COBOL de paiements bancaires</th><td data-label="Contradiction et choix">Chaque évolution suit en parallèle son petit cycle en V, avec tests, recette formelle et traces d’audit. Au niveau du pilotage, un backlog et des livraisons cadencées absorbent les évolutions qui arrivent en continu.</td><td class="fr" data-label="Conclusion à écrire"><span>La recette du mini-cycle en V coïncide avec la revue et la livraison. La MOA priorise les évolutions et la conformité conserve son droit de veto.</span></td></tr>
+</tbody></table></div>
+<p><strong>Dernier entraînement</strong> Devant un cas inconnu, savez-vous donner « le mode de fabrication, le mode de pilotage, deux faits de l’énoncé, un coût, un point de raccord » ? Trame possible : « Cette solution présente un risque de… Pour le limiter, je prévois… Je réexaminerai ce choix lors de… »</p>
+</section>
+</section>
+<section class="part" id="notes" data-anchor>
+<h2>Notes de cours vérifiées</h2>
+<p class="ref">M1 MIAGE FI · Université Toulouse Capitole · notes de cours p. 1–7 et CM1–CM4</p>
+<section class="sec" id="n-debut" data-anchor>
+<h3>Par où commencer ?</h3>
+<div class="pair stack"><p>Commencez par justifier la répartition des responsabilités, le traitement d’un risque et l’arbitrage d’un désaccord. En agile, entraînez-vous à distinguer ce que l’équipe décide en revue et ce qu’elle améliore en rétrospective.</p><p>En pratique : qui a le droit d’approuver, quel risque traiter en premier, qui participe à la décision en cas de désaccord.</p></div>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Notes d’origine</th><th scope="col">Contenu</th><th scope="col">Sur cette page</th></tr></thead>
+<tbody>
+<tr><th scope="row">p. 1</th><td data-label="Contenu">Équipe, lots de travail et matrice RACI</td><td data-label="Sur cette page"><a href="#n-raci">Répartition des responsabilités</a></td></tr>
+<tr><th scope="row">p. 2–3</th><td data-label="Contenu">Registre, SWOT, criticité, menaces et opportunités</td><td data-label="Sur cette page"><a href="#n-registre">Registre</a>, <a href="#n-criticite">matrice</a>, <a href="#n-reponses">réponses</a></td></tr>
+<tr><th scope="row">p. 3–4</th><td data-label="Contenu">Réunions, estimation et rétrospective</td><td data-label="Sur cette page"><a href="#n-sprint">Réunions du sprint</a>, <a href="#n-retro">formats de rétrospective</a></td></tr>
+<tr><th scope="row">p. 4–6</th><td data-label="Contenu">Conflits, escalade et leadership</td><td data-label="Sur cette page"><a href="#n-conflit">Conflits</a>, <a href="#n-escalade">escalade et leadership</a></td></tr>
+<tr><th scope="row">p. 7</th><td data-label="Contenu">Suivi agile, vocabulaire, événements et lectures</td><td data-label="Sur cette page"><a href="#n-sprint">Réunions du sprint</a>, <a href="#n-suivi">indicateurs et vocabulaire</a>, <a href="#s-biblio">lectures</a></td></tr>
+<tr><th scope="row">Exercices</th><td data-label="Contenu">Trois cas corrigés</td><td data-label="Sur cette page"><a href="#n-cas">Les trois cas</a></td></tr>
+</tbody></table></div>
+<h4>Trois questions à savoir traiter</h4>
+<div class="tablewrap">
+<table class="t cols-1"><thead><tr><th scope="col">Questions à traiter de mémoire</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="fr"><span>Quatre personnes sont consultées. Qui approuve la décision ?</span></th></tr>
+<tr><th scope="row" class="fr"><span>Le fournisseur risque de livrer en retard. Votre action réduit-elle la probabilité ou la gravité ?</span></th></tr>
+<tr><th scope="row" class="fr"><span>Dans quel événement traite-t-on le besoin utilisateur ? Et les causes des reprises ?</span></th></tr>
+</tbody></table></div>
+<aside class="box"><p class="boxh">Une réponse en quelques lignes</p><div class="pair stack"><p>« Je pars de l’hypothèse que… Je propose de… parce que… Je vérifierai… lors de… »</p><p>Partez des faits de l’énoncé. S’il manque une information, écrivez votre hypothèse, puis donnez une décision justifiée et une action de suivi vérifiable.</p></div></aside>
+</section>
+<section class="sec" id="n-raci" data-anchor>
+<h3>Organiser l’équipe et répartir les responsabilités</h3>
+<p class="ref">Notes p. 1 · CM3 p. 16–26 · CM2 p. 38 · CM4 p. 23 · CM1 p. 72 · Guide Scrum 2020</p>
+<div class="pair stack"><p>Manager une équipe informatique suppose d’anticiper le travail, de réunir les compétences, de suivre les résultats et de donner du retour. Les notes y ajoutent le sentiment d’efficacité collective et les compétences managériales, humaines et comportementales.</p><p>Le sentiment d’efficacité collective est la confiance de l’équipe dans sa capacité à réussir la tâche ensemble.</p></div>
+<h4>Lire une matrice RACI</h4>
+<div class="pair stack"><p>Chaque ligne représente une activité ou un lot de travail issu de l’organigramme des tâches. Les colonnes représentent les rôles portés par des personnes ou des entités. La matrice peut évoluer d’un sprint à l’autre. Les rôles peuvent être ceux du client, de l’équipe, du Product Owner, du Scrum Master ou du coach agile.</p><p>Le RACI est une matrice d’affectation des responsabilités (Responsibility Assignment Matrix, RAM). Un lot de travail du WBS/OT peut occuper plusieurs lignes.</p></div>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">RACI</th><th scope="col">Précision</th><th scope="col">Formule à retenir</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="v">R · Responsible</th><td data-label="Précision">Plusieurs personnes peuvent tenir ce rôle.</td><td class="fr" data-label="Formule à retenir"><span>Réalise le travail.</span></td></tr>
+<tr><th scope="row" class="v">A · Accountable</th><td data-label="Précision">Un seul A par ligne.</td><td class="fr" data-label="Formule à retenir"><span>Approuve et répond du résultat.</span></td></tr>
+<tr><th scope="row" class="v">C · Consulted</th><td data-label="Précision">Son avis est demandé avant la décision.</td><td class="fr" data-label="Formule à retenir"><span>Donne un avis ou une expertise.</span></td></tr>
+<tr><th scope="row" class="v">I · Informed</th><td data-label="Précision">L’information porte sur une décision ou un avancement. N’oubliez aucune personne concernée.</td><td class="fr" data-label="Formule à retenir"><span>Reçoit l’information en temps utile.</span></td></tr>
+</tbody></table></div>
+<div class="pair stack"><p>Pour soumettre une demande de changement, Carlos et Dina réalisent le travail. Ben l’approuve, Ed est consulté et Ann est informée.</p><p>Exemple du CM. L’unicité vaut pour le A : une même ligne peut avoir deux R.</p></div>
+<aside class="box"><p class="boxh">Équipe auto-organisée</p><div class="pair stack"><p>L’équipe organise son travail. Le Scrum Master répond de la mise en place de Scrum et de l’efficacité de l’équipe. Il l’accompagne dans son autogestion et l’aide à lever les obstacles.</p><p>Le CM4 confirme que l’équipe s’organise elle-même. Les notes limitent le Scrum Master aux « cérémonies » : c’est trop étroit.</p></div></aside>
+</section>
+<section class="sec" id="n-registre" data-anchor>
+<h3>Identifier les menaces et les opportunités</h3>
+<p class="ref">Notes p. 2–3 · CM3 p. 56–61 · CM2 p. 43</p>
+<div class="pair stack"><p>Chaque membre de l’équipe peut signaler un événement incertain. Une menace peut affecter le coût, le délai, la qualité ou la satisfaction des parties prenantes. On cherche à réduire les menaces et à favoriser les opportunités tout au long du projet.</p><p>Une opportunité a un effet positif. Pour une menace, on réduit la probabilité ou l’impact. Pour une opportunité, on augmente la probabilité ou le bénéfice.</p></div>
+<h4>Que mettre dans le registre ?</h4>
+<div class="pair stack"><p>Le registre décrit la cause, l’événement possible et ses conséquences. On y ajoute la probabilité, l’impact et les réponses envisagées. Le retour d’expérience aide à repérer des risques. Identifier une opportunité permet de préparer une action pour la concrétiser.</p><p>Écrivez la chaîne « cause → événement possible → conséquence sur les objectifs ». Les notes disent que sans expérience tout est une surprise : c’est trop absolu, un débutant peut aussi repérer des risques avec l’équipe et l’historique. La « loi de l’attraction » citée dans les notes ne s’appuie sur aucun CM. Ce qui change la probabilité d’une opportunité, ce sont les actions qui suivent.</p></div>
+<h4>SWOT / FFOM (Strengths, Weaknesses, Opportunities, Threats)</h4>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Origine</th><th scope="col">Positif</th><th scope="col">Négatif</th></tr></thead>
+<tbody>
+<tr><th scope="row">Interne</th><td data-label="Positif">Forces · Ce peut être une compétence. L’équipe connaît le métier.</td><td data-label="Négatif">Faiblesses · Une seule personne sait déployer.</td></tr>
+<tr><th scope="row">Externe</th><td data-label="Positif">Opportunités · Le client pourrait proposer un site pilote.</td><td data-label="Négatif">Menaces · Le fournisseur pourrait livrer en retard.</td></tr>
+</tbody></table></div>
+<aside class="box"><p class="boxh">Temps du verbe : une correction des notes</p><div class="pair stack"><p>Le CM cite « J’ai pratiqué la gestion de projet en entreprise » parmi les forces. Une expérience passée peut donc justifier une compétence actuelle.</p><p>Les notes conseillent d’éviter le passé. Le CM3 p. 61 l’emploie pourtant dans la colonne des forces.</p></div></aside>
+<div class="pair stack"><p>Le SWOT éclaire la situation du projet. La matrice hiérarchise les événements identifiés. Le plan de prévention attribue les actions, puis le suivi permet de vérifier leur efficacité.</p><p>Le CM présente ces trois outils comme une seule suite de travail.</p></div>
+</section>
+<section class="sec" id="n-criticite" data-anchor>
+<h3>Évaluer la criticité et préparer une réponse</h3>
+<p class="ref">Notes p. 2 · CM3 p. 58–59, 62–63, 66</p>
+<p>L’analyse qualitative classe les risques selon leur probabilité d’occurrence et leur gravité. La criticité s’obtient en multipliant la probabilité par la gravité. La grille de l’organisation traduit cette combinaison en un niveau de priorité. Une grille symétrique peut servir pour les opportunités.</p>
+<h4>Matrice du CM3, p.63</h4>
+<figure class="grid5"><table><thead><tr><th scope="col" class="axis">Probabilité ↓ / gravité →</th><th scope="col"><span class="n">1</span> <span>Insignifiante</span></th><th scope="col"><span class="n">2</span> <span>Mineure</span></th><th scope="col"><span class="n">3</span> <span>Significative</span></th><th scope="col"><span class="n">4</span> <span>Majeure</span></th><th scope="col"><span class="n">5</span> <span>Sévère</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">5 · Très probable</th><td class="lv-M">M</td><td class="lv-M">M</td><td class="lv-E">É</td><td class="lv-E">É</td><td class="lv-E">É</td></tr>
+<tr><th scope="row">4 · Probable</th><td class="lv-M">M</td><td class="lv-M">M</td><td class="lv-M">M</td><td class="lv-E">É</td><td class="lv-E">É</td></tr>
+<tr><th scope="row">3 · Possible</th><td class="lv-F">F</td><td class="lv-M">M</td><td class="lv-M">M</td><td class="lv-M">M</td><td class="lv-E">É</td></tr>
+<tr><th scope="row">2 · Improbable</th><td class="lv-F">F</td><td class="lv-F">F</td><td class="lv-M">M</td><td class="lv-M">M</td><td class="lv-M">M</td></tr>
+<tr><th scope="row">1 · Rare</th><td class="lv-F">F</td><td class="lv-F">F</td><td class="lv-F">F</td><td class="lv-M">M</td><td class="lv-M">M</td></tr>
+</tbody></table><p class="gridkey" aria-hidden="true">1 Insignifiante · 2 Mineure · 3 Significative · 4 Majeure · 5 Sévère</p></figure>
+<div class="pair stack"><p>Un risque faible peut être accepté et rester sous surveillance. Dans cette grille, un événement rare aux conséquences sévères est classé moyen. Pour un incendie ou une chute de météorite, il faut préciser à quoi le projet est réellement exposé.</p><p>F = faible, M = moyen, É = élevé. Les notes appellent « risque zéro » une probabilité et un impact faibles. Le CM3 p. 62 parle de risque acceptable. La case rare et sévère est 1 × 5. L’incendie et la météorite sont les exemples des notes.</p></div>
+<h4>Du registre au plan de prévention</h4>
+<div class="pair stack"><p>Exemple construit. Pour le lot paiement, un retard de livraison de l’API externe décalerait les tests. Avec une probabilité de 3 et une gravité de 4, la criticité est moyenne. Le responsable technique prépare un simulateur et fait confirmer la date par le fournisseur.</p><p>Colonnes du plan de prévention du CM : lot de travail, description du risque, cause, probabilité, gravité, action de prévention, responsable. Ici, 3 × 4 = 12, soit un niveau moyen dans la matrice du CM.</p></div>
+</section>
+<section class="sec" id="n-reponses" data-anchor>
+<h3>Choisir une réponse aux menaces et aux opportunités</h3>
+<p class="ref">Notes p. 2–3 · CM3 p. 64–67 · CM2 p. 81–82</p>
+<h4>Menaces</h4>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Stratégie</th><th scope="col">Sens et exemple</th><th scope="col">Formulation</th></tr></thead>
+<tbody>
+<tr><th scope="row">Éviter / Éliminer</th><td data-label="Sens et exemple">Changer l’organisation pour faire disparaître la menace.</td><td class="fr" data-label="Formulation"><span>Déplacer le repas à l’intérieur supprime l’exposition à la pluie.</span></td></tr>
+<tr><th scope="row">Transférer</th><td data-label="Sens et exemple">Un accord explicite fixe ce que le tiers prend en charge. Exemple : confier une livraison à un prestataire spécialisé.</td><td class="fr" data-label="Formulation"><span>Un tiers informé accepte de prendre en charge une conséquence définie.</span></td></tr>
+<tr><th scope="row">Atténuer / Réduire</th><td data-label="Sens et exemple">Pour la probabilité, on peut aussi ajouter des tests ou choisir un fournisseur plus fiable.</td><td class="fr" data-label="Formulation"><span>Un prototype réduit la probabilité d’une mauvaise surprise. Un environnement isolé limite l’impact sur les utilisateurs.</span></td></tr>
+<tr><th scope="row">Accepter / Assumer</th><td data-label="Sens et exemple">On traite l’événement s’il se produit.</td><td class="fr" data-label="Formulation"><span>On assume le risque. Une acceptation active prévoit une réserve de délai, de budget ou de ressources.</span></td></tr>
+</tbody></table></div>
+<aside class="box"><p class="boxh">Régie ou forfait</p><div class="pair stack"><p>En régie, le client paie les jours supplémentaires. Au forfait, à périmètre convenu, le prestataire absorbe le surcoût.</p><p>C’est le modèle simplifié du CM2. Entre régie et forfait, précisez quel risque est transféré.</p></div></aside>
+<h4>Opportunités</h4>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Stratégie</th><th scope="col">Sens et exemple</th><th scope="col">Formulation</th></tr></thead>
+<tbody>
+<tr><th scope="row">Exploiter</th><td data-label="Sens et exemple">On agit pour que l’opportunité se réalise.</td><td class="fr" data-label="Formulation"><span>Obtenir une ressource expérimentée ou réaliser une mise à niveau technique.</span></td></tr>
+<tr><th scope="row">Améliorer</th><td data-label="Sens et exemple">On augmente la probabilité ou le bénéfice de l’opportunité. Le renfort va à une tâche qui peut se faire en parallèle.</td><td class="fr" data-label="Formulation"><span>Renforcer une activité pour augmenter les chances de finir plus tôt.</span></td></tr>
+<tr><th scope="row">Partager</th><td data-label="Sens et exemple">Le partenaire est mieux placé pour la réaliser. On partage la responsabilité et le bénéfice, par exemple dans un partenariat ou une équipe à risques partagés.</td><td class="fr" data-label="Formulation"><span>Confier tout ou partie de l’opportunité à un partenaire pour la concrétiser ensemble.</span></td></tr>
+<tr><th scope="row">Accepter</th><td data-label="Sens et exemple"></td><td class="fr" data-label="Formulation"><span>Saisir l’occasion si elle se présente, sans action particulière à ce stade.</span></td></tr>
+</tbody></table></div>
+</section>
+<section class="sec" id="n-sprint" data-anchor>
+<h3>Revue, rétrospective et planification du sprint</h3>
+<p class="ref">Notes p. 3–4, 7 · CM1 p. 72 · CM2 p. 47–48 · CM4 p. 22–23, 47 · Guide Scrum 2020</p>
+<h4>D’un sprint au suivant</h4>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Ordre et réunion</th><th scope="col">Question posée</th><th scope="col">Formulation</th></tr></thead>
+<tbody>
+<tr><th scope="row">① Revue de sprint</th><td data-label="Question posée">Où en est le produit ? La discussion tient compte des retours reçus.</td><td class="fr" data-label="Formulation"><span>L’équipe et les parties prenantes examinent l’incrément et discutent de la suite à donner au produit.</span></td></tr>
+<tr><th scope="row">② Rétrospective de sprint</th><td data-label="Question posée">Que faut-il changer dans notre façon de travailler ensemble ?</td><td class="fr" data-label="Formulation"><span>L’équipe examine sa façon de travailler et convient d’une amélioration à mettre en œuvre au prochain sprint.</span></td></tr>
+<tr><th scope="row">③ Planification du sprint suivant</th><td data-label="Question posée">Que veut-on atteindre au prochain sprint, quel travail faire et comment ?</td><td class="fr" data-label="Formulation"><span>L’équipe définit l’objectif du nouveau sprint, choisit le travail à réaliser et prépare un premier plan.</span></td></tr>
+</tbody></table></div>
+<h4>Le Planning Poker</h4>
+<p>Pour estimer l’effort relatif, chacun choisit une carte en silence, puis tous la révèlent ensemble. Si les estimations sont proches, l’équipe se met d’accord. Sinon, les membres expliquent leurs hypothèses et votent à nouveau. Cette procédure limite l’influence de la première personne qui parle.</p>
+<aside class="box"><p class="boxh">Appui des CM</p><div class="pair stack"><p>Le CM2 cite le Planning Poker parmi les techniques d’estimation collective. Dans le cas bancaire du CM4, la revue coïncide avec la recette de l’incrément. Le Scrum Master facilite la réflexion et l’amélioration continue. La qualité mobilise toute l’équipe.</p><p>À relire : CM2 p. 48 et CM4 p. 47.</p></div></aside>
+<p>Un écart entre deux cartes peut révéler des périmètres différents. L’un a compté le développement seul, l’autre inclut les tests et la migration. Clarifier le travail à couvrir avant de recommencer.</p>
+</section>
+<section class="sec" id="n-retro" data-anchor>
+<h3>Six façons d’animer une rétrospective</h3>
+<p class="ref">Notes p. 4 · CM4 p. 22 pour le but de la rétrospective, les six formats viennent des notes</p>
+<div class="pair stack"><p>Choisir le format en fonction de la difficulté rencontrée. Chacun peut d’abord écrire ses idées, puis le groupe les discute et choisit une action à essayer.</p><p>Chacun écrit de son côté sur des notes adhésives, puis on explique et on regroupe. L’amélioration retenue doit pouvoir se vérifier au sprint suivant.</p></div>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Format</th><th scope="col">Précision et usage</th><th scope="col">Application</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="v">Start, Stop, Continue</th><td data-label="Précision et usage">Exemple de pratique à commencer : la vérification en binôme.</td><td class="fr" data-label="Application"><span>Que veut-on commencer, arrêter ou poursuivre ? Par exemple, arrêter une double saisie et garder les démonstrations.</span></td></tr>
+<tr><th scope="row" class="v">Starfish Retrospective</th><td data-label="Précision et usage">Cinq colonnes : continuer, faire plus, commencer, faire moins, arrêter. Utile pour discuter de la fréquence d’une pratique.</td><td class="fr" data-label="Application"><span>Continue Doing, Do More, Start Doing, Do Less, Stop Doing. On peut proposer moins de réunions et davantage de tests en binôme.</span></td></tr>
+<tr><th scope="row" class="v">4L</th><td data-label="Précision et usage">Séparez ce qui a manqué pendant ce sprint de ce que l’équipe espère pour la suite.</td><td class="fr" data-label="Application"><span>Liked, Learned, Lacked, Longed for. Qu’avons-nous apprécié ou appris ? Qu’est-ce qui a manqué ? Qu’aurions-nous souhaité ?</span></td></tr>
+<tr><th scope="row" class="v">Sailboat</th><td data-label="Précision et usage"></td><td class="fr" data-label="Application"><span>Le bateau représente l’équipe, l’île son objectif, le vent les appuis, les ancres les freins actuels et les rochers les risques à venir.</span></td></tr>
+<tr><th scope="row" class="v">Timeline</th><td data-label="Précision et usage"></td><td class="fr" data-label="Application"><span>Placer les événements marquants sur une frise, puis discuter des moments réussis ou difficiles et de leurs causes.</span></td></tr>
+<tr><th scope="row" class="v">Les cinq pourquoi</th><td data-label="Précision et usage">Environ cinq fois, jusqu’à une cause sur laquelle on peut agir.</td><td class="fr" data-label="Application"><span>À partir d’un problème précis, enchaîner les « pourquoi ». Si la livraison a pris du retard, pourquoi la validation a-t-elle commencé si tard ?</span></td></tr>
+</tbody></table></div>
+<aside class="box"><p class="boxh">Exemple de décision</p><p>L’équipe identifie les retours tardifs comme un frein. Au prochain sprint, elle fera valider le premier formulaire avant de développer les suivants et vérifiera si les reprises diminuent.</p></aside>
+</section>
+<section class="sec" id="n-conflit" data-anchor>
+<h3>Distinguer le désaccord et la manière de le traiter</h3>
+<p class="ref">Notes p. 4–5 · CM3 p. 19–20, 51, 53 · DeChurch et Marks, notes p. 5, 7</p>
+<p>Le conflit commence lorsqu’une partie perçoit que l’autre contrarie ses intérêts. Un conflit de tâche porte sur les solutions envisagées et peut enrichir la décision. Un conflit relationnel résulte de tensions personnelles sans lien direct avec le travail à réaliser.</p>
+<h4>Deux dimensions complémentaires</h4>
+<div class="tablewrap">
+<table class="t cols-2"><thead><tr><th scope="col">Dimension</th><th scope="col">Formulation</th></tr></thead>
+<tbody>
+<tr><th scope="row">Gestion active</th><td class="fr" data-label="Formulation"><span>Aborder tôt le désaccord, échanger les informations et défendre son point de vue avec des arguments favorise la performance. S’accommoder en silence peut laisser le différend entier.</span></td></tr>
+<tr><th scope="row">Amabilité</th><td class="fr" data-label="Formulation"><span>Écouter les attentes et intégrer les idées de chacun favorise la satisfaction des membres. Imposer son avis par influence ou éluder le désaccord fragilise la discussion.</span></td></tr>
+</tbody></table></div>
+<div class="pair stack"><p>Collaboration, confrontation et évitement sont des stratégies possibles. Comme des pilotes qui restent amis après la course, on peut séparer désaccord professionnel et relation personnelle. Selon DeChurch et Marks, la façon de résoudre le désaccord compte pour les résultats du groupe.</p><p>L’exemple des pilotes vient des notes. Ne promettez pas que défendre son point de vue satisfera forcément tout le monde.</p></div>
+<aside class="box"><p class="boxh">Intelligence émotionnelle</p><div class="pair stack"><p>Je reconnais les émotions exprimées, je prends du recul et je ramène la discussion aux faits et à l’objectif commun.</p><p>Les notes disent de mettre les émotions de côté. D’après le CM3 p. 53, il faut d’abord les reconnaître, les comprendre et les réguler.</p></div></aside>
+</section>
+<section class="sec" id="n-escalade" data-anchor>
+<h3>L’escalade saine et le leadership au service de l’équipe</h3>
+<p class="ref">Notes p. 6 · CM2 p. 17, 22 · CM3 p. 19–20, 42–43, 51–54 · les pratiques de leadership et les six qualités viennent des notes</p>
+<h4>Les trois temps de l’escalade</h4>
+<div class="tablewrap">
+<table class="t cols-2"><thead><tr><th scope="col">Étape</th><th scope="col">Formulation</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="v">1</th><td class="fr" data-label="Formulation"><span>Traiter le désaccord rapidement et avec bienveillance. Écouter les personnes concernées et préciser les faits et leurs conséquences.</span></td></tr>
+<tr><th scope="row" class="v">2</th><td class="fr" data-label="Formulation"><span>Avant une décision lourde de conséquences, informer les intéressés des options possibles et expliquer pourquoi un arbitrage peut devenir nécessaire.</span></td></tr>
+<tr><th scope="row" class="v">3</th><td class="fr" data-label="Formulation"><span>Faire trancher au niveau compétent, consigner la décision et ses motifs, puis communiquer les suites aux personnes chargées d’agir.</span></td></tr>
+</tbody></table></div>
+<p>L’équipe cherche d’abord une solution dans son champ de décision. Si le budget, le périmètre ou un jalon dépasse son mandat, le chef de projet saisit le sponsor ou le comité de pilotage avant le blocage.</p>
+<h4>Le servant leadership</h4>
+<div class="pair stack"><p>Le servant leader choisit de partager le pouvoir et de placer les besoins des personnes au premier plan. Il aide les membres à se développer et veille au bien-être du collectif. Face à un conflit, il diagnostique la situation, facilite une solution à l’amiable et reste impartial. Cette posture relève d’un choix personnel et sincère.</p><p>Le modèle traditionnel concentre le pouvoir au sommet. Face à un conflit, le servant leader passe par la persuasion et la participation.</p></div>
+<aside class="box"><p class="boxh">Six qualités</p><p>Retenue, patience, sang-froid, humilité, amabilité et impartialité. Le Scrum Master peut adopter cette posture pour faciliter le dialogue. Les Developers intègrent la qualité au travail en respectant la Definition of Done.</p></aside>
+</section>
+<section class="sec" id="n-suivi" data-anchor>
+<h3>Suivre l’avancement et préciser le vocabulaire</h3>
+<p class="ref">Notes p. 7 · CM1 p. 39, 72, 78–81 · CM2 p. 10–17, 72–75 · CM4 p. 30–31 · le SWEBOK et le leader technique viennent des notes</p>
+<h4>Deux niveaux de suivi</h4>
+<div class="pair stack"><p>La vélocité mesure la quantité de travail estimé effectivement terminée pendant un sprint. Sur 24 points envisagés, si 18 correspondent à des éléments terminés, la vélocité observée vaut 18 points. Les sprints précédents aident l’équipe à préparer le suivant.</p><p>Dans la vélocité, seuls comptent les éléments qui respectent la Definition of Done.</p></div>
+<p>Le burndown représente le travail restant au fil du temps. Un palier invite à vérifier un blocage ou une évolution du périmètre. Un Gantt d’ensemble situe les jalons et les dépendances externes.</p>
+<h4>Repères de la dernière page</h4>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Terme</th><th scope="col">Précision</th><th scope="col">Formulation</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="v">PMBOK</th><td data-label="Précision">Project Management Body of Knowledge. Les notes écrivent « Book » : lisez « Body ». Le CM1 cite le guide du PMI.</td><td class="fr" data-label="Formulation"><span>Le guide du PMI présente le corpus des connaissances en management de projet. Les grandes entreprises de services du numérique (ESN) sont un exemple cité dans les notes.</span></td></tr>
+<tr><th scope="row" class="v">SWEBOK</th><td data-label="Précision">Software Engineering Body of Knowledge.</td><td class="fr" data-label="Formulation"><span>Le SWEBOK rassemble les connaissances en génie logiciel. Son guide est publié par l’IEEE Computer Society.</span></td></tr>
+<tr><th scope="row" class="v">Stakeholders</th><td data-label="Précision">Des personnes, des groupes ou des organisations.</td><td class="fr" data-label="Formulation"><span>Les parties prenantes influencent le projet, en subissent les effets ou se sentent concernées. Le service de facturation destinataire des exports du CRM en fait partie.</span></td></tr>
+<tr><th scope="row" class="v">Leader technique</th><td data-label="Précision"></td><td class="fr" data-label="Formulation"><span>Un référent technique peut émerger selon les besoins de l’équipe. Son mandat doit être précisé. Scrum définit trois responsabilités : Product Owner, Scrum Master et Developers.</span></td></tr>
+</tbody></table></div>
+<aside class="box"><p class="boxh">Comment lire la vélocité ?</p><p>La vélocité aide une équipe à prévoir sa capacité. Deux équipes pouvant utiliser des échelles différentes, leurs nombres de points ne permettent pas de comparer leur productivité.</p></aside>
+</section>
+<section class="sec" id="n-cas" data-anchor>
+<h3>Trois cas corrigés pour s’entraîner</h3>
+<p class="ref">Exercices construits · d’après CM2 p. 17, 22, 29, CM3 p. 24, 58, 62–66 et CM4 p. 22–23</p>
+<h4>1. Une interface risque d’arriver en retard</h4>
+<p>Le site doit ouvrir à date fixe, mais les commandes dépendent d’une interface externe. Sa date de mise à disposition reste incertaine. Comment traiter ce risque ?</p>
+<div class="ans" data-answer><h4>Réponse possible</h4><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p class="fr">Je suppose que le client accepte une livraison par étapes. J’inscris le retard possible de l’interface au registre, car il menace la prise de commandes. Je demande un test d’intégration anticipé. Si l’accès manque encore à la date convenue, je soumets au client l’ouverture du site avec le formulaire de contact en première version.</p></div></div>
+<h4>2. Qui valide la recette ?</h4>
+<p>Les tests sont terminés. Le prestataire et le client attendent chacun la signature de l’autre. Comment débloquer la recette ?</p>
+<div class="ans" data-answer><h4>Réponse possible</h4><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p class="fr">Je suppose que le client a désigné une responsable métier habilitée à valider. Dans le RACI, elle est l’unique A pour la validation de la recette. Le testeur est R pour l’exécution des essais. Je consulte l’expert sur les anomalies, puis j’informe l’exploitation de la décision et de la date de mise en service.</p></div></div>
+<h4>3. Produit ou fonctionnement ?</h4>
+<p>Les utilisateurs demandent de revoir la recherche. Les développeurs et les testeurs s’accusent mutuellement des reprises. Que traitez-vous dans chaque réunion ?</p>
+<div class="ans" data-answer><h4>Réponse possible</h4><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p class="fr">En revue, nous examinons la recherche avec les utilisateurs pour éclairer les priorités du produit. En rétrospective, chacun décrit un fait ayant entraîné une reprise. Nous convenons de relire ensemble les critères d’acceptation avant de développer, puis nous vérifions au sprint suivant si les reprises diminuent.</p></div></div>
+</section>
+</section>
+<section class="part" id="test" data-anchor>
+<h2>Épreuve d’entraînement de 30 minutes, sans documents</h2>
+<section class="sec" id="t-sujet" data-anchor>
+<h3>Sujet</h3>
+<p><strong>Sujet inventé, 30 minutes. Cachez d’abord le corrigé plus bas.</strong> Ce nouveau sujet reprend le site de carrelage que vous connaissez. Les quantités, les durées et les rôles sont tous fixés pour l’exercice. Le but est d’appliquer les méthodes du cours à un cas inconnu.</p>
+<p>Une entreprise de carrelage souhaite recevoir des demandes de devis avant un salon qui aura lieu dans quatre semaines. Le catalogue complet pourra être publié plus tard. La responsable commerciale est disponible chaque vendredi après-midi. Un prestataire gère le catalogue. Son format d’export n’a pas encore été confirmé. Le client exige une recette avant l’ouverture du site.</p>
+<div class="tablewrap">
+<table class="t cols-2"><thead><tr><th scope="col">Question</th><th scope="col">Ce que vous devez rendre sur la copie</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="fr"><span>1 · 6 min. Que livrez-vous en premier ? Comment pilotez-vous le projet ?</span></th><td data-label="Ce que vous devez rendre sur la copie">Quatre phrases qui séparent la façon de livrer le produit et la façon de piloter le projet. Citez une partie prenante et une condition de recette.</td></tr>
+<tr><th scope="row" class="fr"><span>2 · 8 min. Calculez la durée minimale, le chemin critique et la marge totale de B.</span></th><td data-label="Ce que vous devez rendre sur la copie">Les jours ouvrés se comptent à partir de 0. A, validation du besoin, 2 jours. B, mise en forme du formulaire, 3 jours, et C, configuration des courriels, 4 jours, dépendent toutes deux de A. D, recette de bout en bout, 2 jours, dépend à la fois de B et de C. Les ressources permettent le travail en parallèle.</td></tr>
+<tr><th scope="row" class="fr"><span>3 · 6 min. Évaluez le risque lié au catalogue. Proposez une prévention et un plan de secours.</span></th><td data-label="Ce que vous devez rendre sur la copie">Notez la probabilité et la gravité de 1 à 4, à votre choix, et justifiez. Écrivez la cause, l’événement, la conséquence, le responsable et le signal qui déclenche le plan de secours.</td></tr>
+<tr><th scope="row" class="fr"><span>4 · 5 min. Comparez la marge en régie et au forfait.</span></th><td data-label="Ce que vous devez rendre sur la copie">CJM de 400 €, prix de vente de 650 € par jour-personne, 8 jours-personnes estimés, 10 jours-personnes réels. Le forfait est de 5 200 €. En régie, on suppose que les 10 jours réels sont tous facturables.</td></tr>
+<tr><th scope="row" class="fr"><span>5 · 5 min. Distinguez le PBS, le WBS et le RACI à partir d’un même livrable.</span></th><td data-label="Ce que vous devez rendre sur la copie">Une phrase pour chacun, à partir du « formulaire de demande de devis ». Attribuez un A à la ligne « recette métier du formulaire ».</td></tr>
+</tbody></table></div>
+</section>
+<section class="sec" id="t-phrases" data-anchor>
+<h3>Avant le corrigé, dites ces cinq phrases</h3>
+<ol class="plain"><li>« Je livre d’abord … parce que … » Que livrez-vous en premier, et pourquoi ?</li><li>« La tâche D ne peut commencer qu’après … » Pourquoi ne peut-on pas additionner les durées des deux branches parallèles ?</li><li>« Si … n’est pas confirmé avant …, je … » Si le catalogue n’a toujours pas avancé, comment tenir l’objectif du salon ?</li><li>« Le risque de dépassement est supporté par … » Qui supporte la charge supplémentaire ?</li><li>« La MOA valide le résultat lorsque … » Quel résultat suffit pour que le client signe ?</li></ol>
+</section>
+<section class="sec" id="t-corrige" data-anchor>
+<h3>Corrigé indicatif</h3>
+<div class="ans" data-answer><h4>1. Le premier livrable et sa recette</h4><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><div class="pair stack"><p class="fr">Je choisis une fabrication incrémentale. Le premier lot permet au visiteur d’envoyer une demande de devis, car le salon impose une date fixe. Pour le pilotage, je prévois une revue avec la responsable commerciale chaque vendredi et un jalon de recette avant le salon. La MOA accepte le lot lorsqu’une demande test arrive dans la boîte prévue avec les coordonnées du prospect et la référence demandée.</p><p>La première version couvre un parcours métier complet et utilisable, de la saisie du visiteur au courriel reçu par les commerciaux. La deuxième étend le catalogue. Le chef de projet tient le délai de quatre semaines avec les revues et le jalon de recette. Si vous écrivez « hybride », dites aussi quelle partie est livrée par lots et quelle partie est tenue par des jalons.</p></div></div></div>
+<div class="ans" data-answer><h4>2. La durée et sa justification</h4><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p>A occupe 0–2, B 2–5, C 2–6. D attend les deux branches : elle commence au jour 6 et finit au jour 8. Au calcul retour, D commence au plus tard au jour 6 et B au plus tard au jour 3. Marge totale de B = 3 − 2 = 1 jour. La marge totale de A, C et D est nulle.</p>
+<p class="fr">La durée minimale est de huit jours ouvrés. Le chemin critique est A–C–D. B dispose d’une marge totale d’un jour. Si C prend un jour de retard sans action corrective, la fin du projet passe au jour 9.</p></div></div>
+<div class="ans" data-answer><h4>3. Une réponse au risque qui vise une conséquence précise</h4><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><div class="pair stack"><p class="fr">Le format d’export reste inconnu. J’estime la probabilité à 3/4. Comme le devis peut fonctionner sans catalogue complet, je retiens une gravité de 2/4 pour l’objectif du salon, soit une criticité de 6. Le chef de projet demande un échantillon au prestataire dès le lancement et fait tester l’import. Si l’échantillon manque à la fin de la première semaine, la MOA valide une sélection de références saisies manuellement pour le salon.</p><p>L’important est de dire par rapport à quoi vous mesurez la gravité. L’effet sur « le catalogue complet en ligne » peut être fort, mais l’objectif de la première étape est seulement de « recevoir des demandes de devis ». Demander un échantillon réduit la probabilité d’un format incompatible. Saisir à la main les premières références limite l’effet d’un retard. La semaine est le délai que cette réponse se fixe pour déclencher le plan de secours.</p></div></div></div>
+<div class="ans" data-answer><h4>4. Deux jours de plus : le résultat change selon le contrat</h4><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><div class="tablewrap">
+<table class="t cols-4"><thead><tr><th scope="col">Contrat</th><th scope="col">Marge prévue (8 jours-personnes)</th><th scope="col">Marge réelle (10 jours-personnes)</th><th scope="col">Explication</th></tr></thead>
+<tbody>
+<tr><th scope="row">Régie</th><td class="v" data-label="Marge prévue (8 jours-personnes)">(650 − 400) × 8 = 2 000 €</td><td class="v" data-label="Marge réelle (10 jours-personnes)">(650 − 400) × 10 = 2 500 €</td><td class="fr" data-label="Explication"><span>Le client paie les dix jours facturables.</span></td></tr>
+<tr><th scope="row">Forfait</th><td class="v" data-label="Marge prévue (8 jours-personnes)">5 200 − 400 × 8 = 2 000 €</td><td class="v" data-label="Marge réelle (10 jours-personnes)">5 200 − 400 × 10 = 1 200 €</td><td class="fr" data-label="Explication"><span>Le prix reste fixé à 5 200 €. Le prestataire absorbe 800 € de coût supplémentaire.</span></td></tr>
+</tbody></table></div></div></div>
+<div class="ans" data-answer><h4>5. Trois outils distingués sur un même livrable</h4><button class="reveal" type="button">Afficher la réponse</button><div class="secret"><p><strong>PBS</strong> « Le formulaire de demande de devis est un composant du site. » Le PBS dit de quoi le produit est fait. <strong>WBS</strong> « Concevoir le formulaire, le développer et tester son envoi sont des lots ou des tâches. » Le WBS dit quels travaux sont à faire. <strong>RACI</strong> « Pour la recette métier du formulaire, le commercial référent réalise le test (R) et la responsable commerciale approuve le résultat (A). » Le RACI attribue des rôles à une activité précise, avec un seul A par activité.</p></div></div>
+<aside class="ask"><p><strong>Vérification sans documents</strong> Refaites les questions 2 et 4 en remplaçant 4 jours par 5 jours et la charge réelle par 11 jours-personnes. Vous devez trouver une durée de 9 jours, une marge de 2 jours pour B, une marge réelle de 2 750 € en régie et de 800 € au forfait. Si les chiffres sont justes, expliquez ensuite pourquoi ils ont changé.</p></aside>
+</section>
+</section>
+<section class="part" id="french" data-anchor>
+<h2>Français d’examen</h2>
+<section class="sec" id="f-verbes" data-anchor>
+<h3>Les verbes de l’énoncé</h3>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Quand l’énoncé demande…</th><th scope="col">Ce qu’il faut faire</th><th scope="col">Pour commencer la réponse</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="fr"><span>Définissez / caractérisez</span></th><td data-label="Ce qu’il faut faire">Donner une définition et les traits qui permettent de reconnaître la notion</td><td class="fr" data-label="Pour commencer la réponse"><span>Un projet se caractérise par un objectif précis, une durée limitée et des moyens donnés.</span></td></tr>
+<tr><th scope="row" class="fr"><span>Distinguez / comparez</span></th><td data-label="Ce qu’il faut faire">Comparer sur les mêmes critères et écrire la différence</td><td class="fr" data-label="Pour commencer la réponse"><span>La charge s’exprime en jours-personnes. La durée dépend aussi de la disponibilité des ressources.</span></td></tr>
+<tr><th scope="row" class="fr"><span>Justifiez / argumentez</span></th><td data-label="Ce qu’il faut faire">Citer un fait de l’énoncé et expliquer pourquoi il appuie votre jugement</td><td class="fr" data-label="Pour commencer la réponse"><span>Le client n’est disponible que le vendredi. Je réserve donc ce créneau à la validation des livrables.</span></td></tr>
+<tr><th scope="row" class="fr"><span>Faites une hypothèse</span></th><td data-label="Ce qu’il faut faire">Ajouter une information qui changerait le jugement et dire comment la vérifier</td><td class="fr" data-label="Pour commencer la réponse"><span>Je suppose que les deux tâches peuvent être réalisées en parallèle. Je vérifie la disponibilité des deux personnes.</span></td></tr>
+<tr><th scope="row" class="fr"><span>Arbitrez / proposez</span></th><td data-label="Ce qu’il faut faire">Nommer la contrainte fixée, ce qui peut bouger et qui décide</td><td class="fr" data-label="Pour commencer la réponse"><span>Pour tenir la date, je propose de reporter ce lot. Je chiffre l’impact et je fais valider le choix par la MOA.</span></td></tr>
+<tr><th scope="row" class="fr"><span>Évaluez / hiérarchisez</span></th><td data-label="Ce qu’il faut faire">Écrire l’échelle, la cotation et sa justification, puis désigner ce qu’il faut traiter en premier</td><td class="fr" data-label="Pour commencer la réponse"><span>Je retiens une gravité de 4 car une panne empêcherait la prise de commande.</span></td></tr>
+<tr><th scope="row" class="fr"><span>Élaborez un plan</span></th><td data-label="Ce qu’il faut faire">Aller jusqu’à l’action, au responsable, à la date ou au signal déclencheur</td><td class="fr" data-label="Pour commencer la réponse"><span>Le responsable métier teste le parcours avant la recette. Si le test échoue, la MOE corrige l’anomalie et organise un nouvel essai.</span></td></tr>
+<tr><th scope="row" class="fr"><span>Calculez / interprétez</span></th><td data-label="Ce qu’il faut faire">Poser le calcul, l’unité et la valeur, puis expliquer l’effet sur le projet</td><td class="fr" data-label="Pour commencer la réponse"><span>Le retard dépasse la marge de deux jours. Sans action corrective, le jalon sera donc décalé de deux jours.</span></td></tr>
+</tbody></table></div>
+</section>
+<section class="sec" id="f-mots" data-anchor>
+<h3>Douze mots sur lesquels on bute</h3>
+<dl class="terms"><div><dt>la recette</dt><dd>vérification du produit par le métier, qui l’accepte ou le refuse</dd></div><div><dt>un arbitrage</dt><dd>choix tranché quand des contraintes s’opposent</dd></div><div><dt>un jalon</dt><dd>point clé du planning, souvent lié à une vérification ou à une approbation</dd></div><div><dt>une échéance</dt><dd>date limite</dd></div><div><dt>la charge</dt><dd>quantité de travail à fournir pour une tâche</dd></div><div><dt>la durée</dt><dd>temps que ce travail occupe sur le calendrier</dd></div><div><dt>le périmètre</dt><dd>ce que le projet couvre</dd></div><div><dt>un livrable</dt><dd>résultat que l’on peut remettre et vérifier</dd></div><div><dt>un écart</dt><dd>différence entre le réel ou le prévu et la référence</dd></div><div><dt>un aléa</dt><dd>élément incertain qui peut modifier le plan</dd></div><div><dt>une marge</dt><dd>selon le contexte, réserve de temps dans le planning ou différence entre prix de vente et coût</dd></div><div><dt>la bascule</dt><dd>passage au nouveau système ou à la nouvelle version</dd></div></dl>
+<p><strong>La dernière minute avant de rendre la copie</strong> Les conditions entourées dans l’énoncé sont-elles toutes dans la réponse ? Les formules ont-elles leurs unités ? Les cotations des risques correspondent-elles aux cases de la matrice ? Si vous avez écrit « on » sans que l’on sache qui agit, remplacez-le par la MOA, la MOE, le chef de projet ou par un rôle métier précis.</p>
+</section>
+</section>
+<section class="part" id="sources" data-anchor>
+<h2>Repères et sources</h2>
+<section class="sec" id="s-cm" data-anchor>
+<h3>Où relire le cours</h3>
+<div class="tablewrap">
+<table class="t cols-2"><thead><tr><th scope="col">CM</th><th scope="col">Passages utiles</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="fr"><span>CM1 · Fondamentaux</span></th><td data-label="Passages utiles">p. 39, 72, 78–81 · management de projet, schéma Scrum et référence PMBOK.</td></tr>
+<tr><th scope="row" class="fr"><span>CM2 · Gestion du temps</span></th><td data-label="Passages utiles">p. 10–17, 22, 38, 47–48, 72–75, 81–82 · parties prenantes, arbitrage, lots, estimation, suivi et facturation.</td></tr>
+<tr><th scope="row" class="fr"><span>CM3 · Chef de projet manager, gestion des risques</span></th><td data-label="Passages utiles">p. 19–26, 43, 51–54, 56–67 · responsabilités, intelligence émotionnelle, menaces et opportunités.</td></tr>
+<tr><th scope="row" class="fr"><span>CM4 · Choisir sa méthode projet</span></th><td data-label="Passages utiles">p. 2, 10–11, 22–25, 30–31, 47 · périmètre du CM, agile, niveaux de pilotage et exemple hybride.</td></tr>
+</tbody></table></div>
+<p>Les numéros de page suivent l’ordre des pages du PDF de chaque fichier.</p>
+</section>
+<section class="sec" id="s-materiel" data-anchor>
+<h3>Documents utilisés et limites</h3>
+<div class="tablewrap">
+<table class="t cols-3"><thead><tr><th scope="col">Sources</th><th scope="col">Étendue lue</th><th scope="col">Où trouver quoi</th></tr></thead>
+<tbody>
+<tr><th scope="row">CM01 · Fondamentaux de la gestion de projet</th><td data-label="Étendue lue">81 pages</td><td data-label="Où trouver quoi">Attendus de l’évaluation de cette année p. 15, projet et triangle p. 21–31 et 39–47, cycle de vie et organisation p. 48–81. Le nom du fichier commence par 2025–2026, le texte du PDF indique 2026–2027.</td></tr>
+<tr><th scope="row">CM02 · La gestion du temps</th><td data-label="Étendue lue">82 pages</td><td data-label="Où trouver quoi">Acteurs et communication p. 9–22, hypothèses p. 28–30, PBS/WBS et estimation p. 34–50, PERT/Gantt p. 51–75, budget et contrats p. 76–82.</td></tr>
+<tr><th scope="row">CM03 · Chef de projet manager et gestion des risques</th><td data-label="Étendue lue">67 pages</td><td data-label="Où trouver quoi">Les quatre sphères du chef de projet p. 16–20, matrices de responsabilités p. 23–26, relation client et équipe p. 28–54, risques p. 55–67.</td></tr>
+<tr><th scope="row">CM04 · Choisir sa méthode projet</th><td data-label="Étendue lue">51 pages</td><td data-label="Où trouver quoi">Cinq familles de méthodes p. 13–26, fabrication et pilotage p. 27–31, démarche de choix et matrice pondérée p. 32–37, cas du cours p. 39–48.</td></tr>
+<tr><th scope="row">Sujet du 25 février 2025 · Gestion de projet, M1 MIAGE FI</th><td data-label="Étendue lue">Transcription du sujet et notes de traduction déjà disponibles</td><td data-label="Où trouver quoi">Les questions et le barème viennent du sujet transmis auparavant. Ce guide résume l’énoncé avec ses propres mots. Les réponses, la cotation des risques et leur classement servent d’exemples d’argumentation.</td></tr>
+</tbody></table></div>
+<p>Les quatre PDF du cours font 281 pages. L’ordre de révision de ce guide s’appuie sur les annales et sur les consignes d’évaluation de cette année données dans le CM01. Pour les documents autorisés, la forme des réponses et le barème, seules comptent les dernières consignes de l’épreuve et celles de la première page du sujet.</p>
+</section>
+<section class="sec" id="s-biblio" data-anchor>
+<h3>Les cinq références des notes</h3>
+<p>La p. 7 des notes d’origine cite 5 références.</p>
+<ul class="bib"><li><span class="cite" lang="en">DeChurch, L. A. &amp; Marks, M. A. (2001). Maximizing the benefits of task conflict: The role of conflict management. <cite>International Journal of Conflict Management</cite>, 12(1), 4–22.</span><span class="about">Gestion des conflits liés aux tâches.</span></li><li><span class="cite" lang="en">Greenleaf, R. (2007). The Servant as Leader. In <cite>Corporate Ethics and Corporate Governance</cite>, 79–85. Springer.</span><span class="about">Leadership au service d’autrui.</span></li><li><span class="cite" lang="en">Jit, R., Sharma, C. S. &amp; Kawatra, M. (2016). Servant leadership and conflict resolution: A qualitative study. <cite>International Journal of Conflict Management</cite>, 27(4), 591–612.</span><span class="about">Médiation des conflits.</span></li><li><span class="cite" lang="en">Derby, E. &amp; Larsen, D. (2006). <cite>Agile Retrospectives: Making Good Teams Great</cite>. Pragmatic Bookshelf.</span><span class="about">Conception et animation des rétrospectives.</span></li><li><span class="cite" lang="en">Ohno, T. (1988). <cite>Toyota Production System: Beyond Large-Scale Production</cite>. Productivity Press.</span><span class="about">Amélioration continue et recherche des causes.</span></li></ul>
+<h4>Références terminologiques</h4>
+<p>Guide Scrum 2020 · version française / PMI · PMBOK® Guide / IEEE Computer Society · SWEBOK Guide</p>
+<p>Le nom du fichier CM1 porte 2025–2026, sa page de titre indique 2026–2027.</p>
+</section>
+<section class="sec" id="s-prompt" data-anchor>
+<h3>Consigne utilisée pour cette synthèse (traduite du chinois)</h3>
+<aside class="box"><p>Vous êtes un tuteur de révision bilingue pour le cours « Gestion de projet » du M1 MIAGE FI de l’université Toulouse 1. Lisez en entier les CM01, CM02, CM03 et CM04 que je vous fournis, et tenez compte du sujet du 25 février 2025 que je vous ai envoyé. Ma langue maternelle est le chinois, mon français est autour de B1–B2 et j’ai peu de temps. Mon premier objectif est de savoir répondre seul sur papier et d’obtenir la moyenne.</p>
+<p>Vérifiez d’abord l’année, le nombre de pages, le barème du sujet et les objectifs d’évaluation que les CM de cette année indiquent explicitement. Proposez des parcours de révision de 30 minutes, 90 minutes et 3 heures. Justifiez l’ordre de priorité par le barème des annales, tout en couvrant ce que cette année demande explicitement : choix de méthode, risques, planning et budget. Signalez séparément ce qui vient de l’ancien sujet, des exemples du cours, d’hypothèses personnelles et d’exercices inventés.</p>
+<p>Pour chaque notion, donnez une explication en chinois, les mots-clés en français, une réponse courte que l’on peut écrire à la main et un fait tiré d’un cas. Expliquez A.1–A.6 dans l’ordre du sujet. Pour BÉCAR, cotez les neuf risques en probabilité et en gravité de 1 à 4, remplissez la matrice 4 × 4 et rédigez le plan de prévention des deux dernières classes de risques. Pour chaque jugement, donnez la raison, le responsable et le signal déclencheur. Gardez les termes de l’enseignant et les échelles du sujet, et signalez les seuils qui ne sont pas fournis.</p>
+<p>Pour les quatre CM, indiquez les pages où vérifier. Faites à la main le calcul aller, le calcul retour et les marges d’un PERT, et distinguez le planning théorique des contraintes de personnes. Déroulez les calculs de CJM, de régie et de forfait. Avec les conditions données, justifiez séparément le mode de fabrication et le mode de pilotage. Quand un calcul diffère du CM, montrez le recalcul. Préparez une petite épreuve chronométrée en français sur un métier inconnu, avec le corrigé après le sujet, puis donnez-moi des critères pour vérifier moi-même ce que je maîtrise. Produisez directement l’ensemble du dossier.</p></aside>
+</section>
+</section>
+<footer class="foot"><p>Le format de l’épreuve, les documents autorisés et le barème sont ceux annoncés pour la session.</p><a href="/guides/fr/">Tous les guides</a></footer>
+</main>
+</div>
+</body>
+</html>
