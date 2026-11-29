@@ -52,9 +52,9 @@ export const newsItems: NewsItem[] = [
       fr: 'France · Toulouse · Université Toulouse Capitole',
     },
     summary: {
-      zh: '参与者',
-      en: 'Participant',
-      fr: 'Participant',
+      zh: '参与者 · 路演',
+      en: 'Participant · Pitched',
+      fr: 'Participant · Pitch',
     },
     image: {
       src: '/images/news/entrepreneurial-pathway-toulouse-2026.webp',
