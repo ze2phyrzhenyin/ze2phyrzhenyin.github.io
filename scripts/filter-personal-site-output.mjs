@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { rm } from 'node:fs/promises';
+import { readFile, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
 const personalOnly = process.env.SITEWEB_PERSONAL_ONLY === '1';
@@ -39,6 +39,19 @@ if (personalOnly) {
       force: true,
     })
   )));
+  // The regional gateway serves these links locally on the six listing pages.
+  // Write their public form into the artifact so byte-for-byte release checks work.
+  for (const prefix of ['', 'zh/', 'fr/']) {
+    for (const section of ['projects', 'life']) {
+      const file = new URL(`../dist/${prefix}${section}/index.html`, import.meta.url);
+      const source = await readFile(file, 'utf8');
+      const localized = source
+        .replace(/href="https:\/\/demos\.rex31\.com\/(en\/|fr\/)?"/g, 'href="/demos/$1"')
+        .replaceAll('href="https://films.rex31.com/', 'href="/films/')
+        .replaceAll('href="https://zhaoyang.fr/guides/', 'href="/guides/');
+      if (localized !== source) await writeFile(file, localized);
+    }
+  }
   console.log(`Excluded ${zhaoyangOnlyRoutes.length} zhaoyang.fr-only routes from the personal-site mirror.`);
 } else {
   await Promise.all(zhauyoungOnlyRoutes.map((route) => (
