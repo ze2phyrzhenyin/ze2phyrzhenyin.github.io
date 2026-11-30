@@ -1,6 +1,6 @@
 ---
 title: "EDT · UT Capitole"
-description: "Choose your programme and group to see when and where your classes meet."
+description: "Students can view class times and rooms for their programme and group, subscribe to the timetable or download it as a PDF."
 date: 2026-11-30
 status: active
 tags: ["Python", "Django", "PostgreSQL", "JavaScript", "iCalendar"]
@@ -11,7 +11,7 @@ i18n:
     cover: "/images/projects/edt-ut-capitole-en.jpg"
     demo: "https://edt.zhaoyang.fr/#en"
     title: "EDT · UT Capitole"
-    description: "Choose your programme and group to see when and where your classes meet."
+    description: "Students can view class times and rooms for their programme and group, subscribe to the timetable or download it as a PDF."
     sections:
       - paragraphs:
           - "Start with your faculty and year, then choose your programme and groups. The next class and its room appear at the top. You can also browse by day or week, or switch to a list. The interface is available in French, English and Simplified Chinese, in light and dark themes. Course titles and room names keep the university’s spelling. You can download your selection as an .ics file, subscribe to a programme in your calendar or save the page for offline use."
@@ -22,7 +22,7 @@ i18n:
     cover: "/images/projects/edt-ut-capitole-zh.jpg"
     demo: "https://edt.zhaoyang.fr/#zh"
     title: "EDT · UT Capitole 课表"
-    description: "选好专业和小组，就能查看上课时间和教室。"
+    description: "学生可按专业和小组查看上课时间与教室，也可订阅课表或下载 PDF。"
     sections:
       - paragraphs:
           - "先选学院和年级，再选专业和小组。课表顶部会显示下一节课和教室。想看后面的课，可以按天、按周翻看，也可以切换到列表。界面支持法语、英语和简体中文，可切换深浅色。课程和教室沿用校方名称。可以把所选课表下载为 .ics 文件，在日历应用中订阅整个专业，或保存页面供离线查看。"
@@ -33,7 +33,7 @@ i18n:
     cover: "/images/projects/edt-ut-capitole-fr.jpg"
     demo: "https://edt.zhaoyang.fr/#fr"
     title: "EDT · UT Capitole"
-    description: "Retrouvez les horaires et les salles de cours de votre groupe."
+    description: "Les étudiants peuvent consulter les horaires et les salles par formation et par groupe, s’abonner au calendrier ou le télécharger en PDF."
     sections:
       - paragraphs:
           - "Choisissez d’abord votre UFR et votre année, puis votre formation et vos groupes. Le prochain cours et sa salle figurent en haut de page. Vous pouvez aussi consulter la journée, la semaine ou la liste des cours. L’interface existe en français, en anglais et en chinois simplifié, en thème clair ou sombre. Les cours et les salles gardent les noms de l’université. Vous pouvez télécharger votre sélection au format .ics, ajouter une formation par abonnement à votre agenda ou enregistrer la page pour la consulter hors ligne."
