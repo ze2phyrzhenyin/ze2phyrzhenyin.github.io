@@ -493,7 +493,7 @@
     pick(4, 3, 'M', cells[7]);
   };
 
-  // ---------------------------------------------------------------- the nine risks of the 2025 paper on a 4 × 4 grid
+  // ---------------------------------------------------------------- risks of a paper on a 4 × 4 grid; the most critical is shown first
   FIG.becar = (body, o) => {
     const klass = c => (c <= 4 ? 'lv-F' : c <= 6 ? 'lv-M' : c <= 9 ? 'lv-E' : 'lv-X');
     const out = say(), chips = [];
@@ -508,7 +508,8 @@
     }
     const names = ['Acceptable en l\'état', 'À surveiller', 'À anticiper', 'À écrêter'], ks = ['lv-F', 'lv-M', 'lv-E', 'lv-X'];
     add(body, [H('p', {class: 'how', text: U.risksLeft}), H('table', {class: 'mx', lang: 'fr'}, tbody, foot), H('p', {class: 'legend', lang: 'fr', html: names.map((n, i) => `<span><i class="${ks[i]}"></i>${n}</span>`).join('')}), out]);
-    pick(o.risks[6], chips.find(c => c.textContent === o.risks[6].n));
+    const top = o.risks.reduce((a, r) => (r.P * r.G > a.P * a.G ? r : a));
+    pick(top, chips.find(c => c.textContent === top.n));
   };
 
   // ---------------------------------------------------------------- the five answers to a threat, with the picnic of CM3 p. 64

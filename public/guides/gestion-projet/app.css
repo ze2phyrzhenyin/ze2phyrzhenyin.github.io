@@ -123,6 +123,9 @@ li>.z,td>.z,th>.z{display:block;color:var(--muted);font-size:13.5px;line-height:
 .pairs .f,.enonce .f,.q-s .f{font-size:17px;line-height:1.6}
 .pairs .z,.enonce .z,.q-s .z{font-size:14px;color:var(--muted);line-height:1.6}
 .enonce{margin:12px 0;padding:6px 14px;border-left:3px solid var(--ink);background:var(--paper)}
+.enonce .hd{text-align:center;justify-items:center}.enonce .hd .f{font-weight:600}
+.enonce .sh{margin-top:18px!important}.enonce .sh .f{font-weight:600}
+.sl{margin:2px 0 10px;padding-left:20px}.sl li{margin:0}.sl li::marker{color:var(--muted)}.sl .pr{margin:5px 0!important}
 .selftest .copie .f{color:transparent;text-shadow:none;background:repeating-linear-gradient(90deg,var(--soft) 0 6px,transparent 6px 9px);cursor:pointer;border-radius:2px}
 .selftest .copie .f u{text-decoration-color:transparent}
 .selftest .copie .pr.seen .f{color:var(--pen);background:none}
