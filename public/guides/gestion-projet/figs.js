@@ -622,6 +622,43 @@
     add(body, [svg]);
   };
 
+  // ---------------------------------------------------------------- a Gantt drawn from any task list, in the order one draws it by hand
+  FIG.ganttp = (body, o) => {
+    const tasks = o.tasks.map(([id, name, d, p]) => ({id, name, d, p: p ? p.split(',') : []}));
+    const {t, end} = cpm(tasks);
+    const crit = tasks.filter(x => t[x.id].mt === 0).map(x => x.id);
+    const jal = (o.jalons || []).map(([id, name], i) => ({n: `J${i + 1}`, at: t[id].ef, row: tasks.findIndex(x => x.id === id), name}));
+    const lines = [
+      `Une ligne par tâche ; la barre va du début au plus tôt à la fin au plus tôt. Durée totale : ${end} ${o.unit || 'j'}.`,
+      `Chemin critique : ${crit.join(' – ')}.`,
+      (tasks.filter(x => t[x.id].mt > 0).map(x => `${x.id} : marge totale ${t[x.id].mt}`).join(' ; ') || 'Toutes les marges sont nulles') + '.',
+      jal.map(j => `${j.n} : ${j.name} (${j.at})`).join(' ; ') + '.',
+    ];
+    const wrap = H('div'), out = say();
+    let st = 0, wide = null;
+    function build() {
+      const L = wide ? 250 : 24, W = wide ? 760 : 340, rh = wide ? 28 : 25, top = 20;
+      const px = (W - L - 16) / end, hgt = top + tasks.length * rh + 6;
+      const svg = S('svg', {viewBox: `0 0 ${W} ${hgt}`, class: 'gantt', role: 'img', 'aria-label': 'Gantt'});
+      const every = end > 40 ? 10 : end > 20 ? 5 : 1;
+      for (let m = 0; m <= end; m += every) svg.append(S('line', {class: 'gl', x1: L + m * px, y1: top - 4, x2: L + m * px, y2: hgt - 4}), S('text', {x: L + m * px, y: 10, 'text-anchor': 'middle', text: m}));
+      tasks.forEach((x, r) => {
+        const y = top + r * rh, a = t[x.id];
+        svg.append(S('text', {class: 'lbl', x: 0, y: y + rh * 0.66, text: wide ? `${x.id}  ${x.name}` : x.id}));
+        if (st >= 2 && a.mt > 0) svg.append(S('rect', {class: 'mg', x: L + a.ef * px, y: y + 8, width: a.mt * px, height: rh - 16, fill: 'none', stroke: 'var(--ink2)', 'stroke-dasharray': '4 3', 'stroke-width': 1.3}));
+        svg.append(S('rect', {class: 'br' + (st >= 1 && a.mt === 0 ? ' crit' : ''), x: L + a.es * px, y: y + 4, width: a.d * px, height: rh - 8, rx: 2, fill: st >= 1 ? (a.mt === 0 ? 'var(--crit)' : 'var(--line)') : 'var(--four)'}));
+      });
+      if (st >= 3) for (const j of jal) {
+        const x = L + j.at * px, y = top + j.row * rh + rh / 2;
+        svg.append(S('polygon', {class: 'jl', points: `${x},${y - 8} ${x + 7},${y} ${x},${y + 8} ${x - 7},${y}`, fill: 'var(--ink)', stroke: 'var(--paper)', 'stroke-width': 1.2}), S('text', {x: x + 9, y: y - 5, 'font-weight': 700, text: j.n}));
+      }
+      wrap.replaceChildren(svg);
+      out.put(fr(lines[st]), o.caps_t[st]);
+    }
+    add(body, [seg(['Barres', 'Chemin critique', 'Marges', 'Jalons'], i => { st = i; build(); }, {lang: 'fr'}), wrap, out]);
+    new ResizeObserver(() => { const now = body.clientWidth >= 540; if (body.clientWidth && now !== wide) { wide = now; build(); } }).observe(body);
+  };
+
   document.querySelectorAll('[data-fig]').forEach(el => {
     const f = FIG[el.dataset.fig];
     if (!f) return;

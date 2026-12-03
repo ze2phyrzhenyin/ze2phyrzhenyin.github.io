@@ -332,3 +332,4 @@ details.more[open]>summary{border-bottom:1px dashed var(--line);margin-bottom:6p
   .q-a[hidden]{display:block}
   body{background:#fff}
 }
+.pts.tag{white-space:normal;text-align:right;max-width:100%}
