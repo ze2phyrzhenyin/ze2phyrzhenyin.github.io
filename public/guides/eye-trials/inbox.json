@@ -1,0 +1,527 @@
+{
+ "built": "2026-12-04T15:17:01.574Z",
+ "trials": {
+  "ebci": {
+   "head": "视网膜微电流刺激系统（人工视觉）（E-BCI）",
+   "lines": [
+    "医院：武汉大学人民医院、浙江省人民医院、温州医科大学附属眼视光医院杭州院区",
+    "状态：登记招募中，更新 2026-08-28",
+    "先问：正式项目名称、方案编号、伦理批件和最新版入排标准。 当前眼底出血、两只眼不同病因、白内障，能不能接受。 访视次数、住院和在当地停留多久，设备维护和退出后的安排。",
+    "联系：肖璇 · 主要研究者 · 武汉大学人民医院",
+    "联系：乐嘉敏 · 中心联系人 · 武汉大学人民医院 · 18872278306",
+    "联系：邹助理 · 申办方 · 暖芯迦（三个中心共用） · 18966167572",
+    "联系：沙助理 · 中心联系人 · 浙江省人民医院 · 19357652027",
+    "联系：谢助理 · 中心联系人 · 温州医科大学附属眼视光医院杭州院区 · 18094706681",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-ebci"
+   ]
+  },
+  "lx111": {
+   "head": "LX111 玻璃体内基因治疗（湿性黄斑变性）（LX111，NCT07053358）",
+   "lines": [
+    "医院：上海市第一人民医院",
+    "状态：登记招募中，更新 2026-03-10",
+    "先问：现在是否还接收新患者。 发 A 眼 OCT、视力、出血时间和注射记录，问出血和对侧眼的完整条款。",
+    "联系：Yuanyuan Gong · 中心联系人 · 上海市第一人民医院 · 021-36126254 · gyydr@126.com",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   上海 上海市第一人民医院：Yuanyuan Gong 021-36126254 gyydr@126.com",
+    "登记页：https://clinicaltrials.gov/study/NCT07053358",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-lx111"
+   ]
+  },
+  "hio630": {
+   "head": "HiO-630 人 iPSC 来源视网膜色素上皮细胞移植（HiO-630，NCT07418177）",
+   "lines": [
+    "医院：江苏省人民医院（南京医科大学第一附属医院）",
+    "状态：登记招募中，更新 2026-11-13",
+    "先问：出血现在是否活动，中心凹瘢痕在哪个位置。 “单眼盲”怎么定义。 移植物异常增殖、炎症、手术并发症怎么监测。",
+    "联系：Songtao Yuan · 主要研究者 · 江苏省人民医院眼科 · 15951088899 · songtaoyuan@njmu.edu.cn",
+    "联系：Yue Wang · 中心联系人 · 江苏省人民医院 · 13405818362",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   南京 江苏省人民医院（南京医科大学第一附属医院）：Yue Wang 13405818362",
+    "登记页：https://clinicaltrials.gov/study/NCT07418177",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-hio630"
+   ]
+  },
+  "g01": {
+   "head": "G01 滴眼液（青光眼视功能）（G01，NCT07777861）",
+   "lines": [
+    "医院：9 家中心，7 个城市",
+    "状态：登记招募中，更新 2026-08-24",
+    "先问：开口第一句就说明：B 眼有白内障，A 眼近盲。 就近中心是否还接收预筛。 “功能独眼”和白内障条款怎么执行。",
+    "联系：梁远波（Yuanbo Liang） · 牵头研究者 · 温州医科大学附属眼视光医院",
+    "联系：Shixiang Lu · 登记联系人 · 青岛万明赛伯（申办方） · 13573851355 · lushixiang@wmpharmaceutics.com",
+    "登记页：https://clinicaltrials.gov/study/NCT07777861",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-g01"
+   ]
+  },
+  "hku-nad": {
+   "head": "NAD 前体增强青光眼残存视功能（香港大学）（NAD，NCT06991712）",
+   "lines": [
+    "医院：香港大学眼科",
+    "状态：登记招募中，更新 2025-06-26",
+    "先问：是否仍在招募，是否接受大陆居民，能否先远程看资料。 可以和二甲双胍研究一起问，请团队建议哪一项更合适。",
+    "联系：梁啟信 · 主要研究者 · 香港大学眼科中心（黄竹坑香叶道 8 号 Marina 8 七楼） · +852 3910 2673 · cleung21@hku.hk · +852 3910 3898 · hkueye@hku.hk",
+    "   门诊：周三 13:00–17:00，周四 10:00–17:00（页面没写对应哪个地点；出诊地点有港怡医院、玛丽医院、葛量洪医院、港大眼科中心）。诊金参考 1,440–2,580 港元。",
+    "联系：Nate Chan · 登记联系人 · 香港大学眼科中心 · +852 3910 3906 · natechan@hku.hk",
+    "联系：麥嘉瑤 · 实验室成员 · 香港大学眼科 视神经保护及再生实验室",
+    "联系：何燕昭 · 实验室成员 · 香港大学眼科 视神经保护及再生实验室",
+    "联系：香港大学眼科学系 · 学系总机 · +852 3917 1384 · eyeinst@hku.hk",
+    "联系：梁启信（Christopher Kai-shun Leung） · 主要研究者 · 香港大学眼科 · +852 3910 2673 · cleung21@hku.hk",
+    "联系：Nate Chan · 登记联系人 · 香港大学眼科 · +852 3910 3906 · natechan@hku.hk",
+    "登记页：https://clinicaltrials.gov/study/NCT06991712",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-hku-nad"
+   ]
+  },
+  "lx102": {
+   "head": "LX102 视网膜下基因治疗 STELLAR（湿性黄斑变性）（LX102 STELLAR，NCT07317934）",
+   "lines": [
+    "医院：36 家中心，22 个城市",
+    "状态：登记招募中，更新 2026-11-30",
+    "先问：报 NCT07317934，请转研究协调员。 具体在哪个院区。",
+    "联系：华西医院临床研究管理部 · LX102 华西中心登记电话 · 028-85422654",
+    "联系：天津医科大学眼科医院 · LX102 天津中心登记联系 · 022-86428810 · ec_tmueh@126.com",
+    "联系：申办方医学部 · 申办方 · 朗信生物 Innostellar · med@innostellarbio.com",
+    "各中心（36 家，下面是登记里有电话的）：",
+    "   北京 北京爱尔英智眼科医院：010-67715558-432 med@innostellarbio.com",
+    "   北京 北京医院：010-85136109 med@innostellarbio.com",
+    "   北京 北京协和医院：010-69155180 med@innostellarbio.com",
+    "   长春 吉林大学第二医院：0431-88796522 med@innostellarbio.com",
+    "   长沙 中南大学湘雅二医院：0731-85292097 med@innostellarbio.com",
+    "   长沙 长沙爱尔眼科医院：0731-85223462 med@innostellarbio.com",
+    "   成都 四川大学华西医院：028-85422654 med@innostellarbio.com",
+    "   成都 四川省人民医院：028-87393401 med@innostellarbio.com",
+    "   重庆 重庆医科大学附属第二医院：023-62888436 med@innostellarbio.com",
+    "   重庆 陆军军医大学西南医院：023-68754035 med@innostellarbio.com",
+    "   广州 暨南大学附属第一医院：020-38688366 med@innostellarbio.com",
+    "   广州 中山大学中山眼科中心：020-66610720 zoccrc@mail.sysu.edu.cn",
+    "   杭州 浙江省人民医院：0571-85893643 med@innostellarbio.com",
+    "   哈尔滨 哈尔滨医科大学附属第二医院：0451-86664367 med@innostellarbio.com",
+    "   合肥 中国科学技术大学附属第一医院（安徽省立医院）：0551-62282931 med@innostellarbio.com",
+    "   济南 山东大学齐鲁医院：0531-82169347 med@innostellarbio.com",
+    "   济南 山东省眼科医院：0531-81276007 med@innostellarbio.com",
+    "   南京 南京医科大学附属眼科医院：025-86677709 med@innostellarbio.com",
+    "   青岛 山东第一医科大学附属青岛眼科医院：0532-85899231 med@innostellarbio.com",
+    "   上海 复旦大学附属眼耳鼻喉科医院：021-34232762 med@innostellarbio.com",
+    "   上海 上海市第一人民医院：021-36126255 shiyigcp@126.com",
+    "   上海 上海交通大学医学院附属新华医院：021-25078693 med@innostellarbio.com",
+    "   上海 上海交通大学医学院附属瑞金医院：021-64370045 med@innostellarbio.com",
+    "   汕头 汕头大学·香港中文大学联合汕头国际眼科中心：0754-88393516 med@innostellarbio.com",
+    "   沈阳 沈阳市第四人民医院：024-8620-3666 med@innostellarbio.com",
+    "   太原 山西省眼科医院：0351-8286926 med@innostellarbio.com",
+    "   太原 山西白求恩医院：0351-8379146 med@innostellarbio.com",
+    "   天津 天津市眼科医院：022-27313336-80162 med@innostellarbio.com",
+    "   天津 天津医科大学眼科医院：022-86428810 ec_tmueh@126.com",
+    "   温州 温州医科大学附属眼视光医院：0577-88075582 med@innostellarbio.com",
+    "   武汉 华中科技大学同济医学院附属同济医院：027-83691785 med@innostellarbio.com",
+    "   武汉 中部战区总医院：027-50772994 med@innostellarbio.com",
+    "   西安 西安市人民医院（西安市第四医院）：029-89623908 med@innostellarbio.com",
+    "   西安 空军军医大学第一附属医院（西京医院）：029-84771794 med@innostellarbio.com",
+    "   邢台 河北省眼科医院：0319-3237661 med@innostellarbio.com",
+    "   徐州 徐州市第一人民医院：0516-68380774 med@innostellarbio.com",
+    "登记页：https://clinicaltrials.gov/study/NCT07317934",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-lx102"
+   ]
+  },
+  "jwk001": {
+   "head": "JWK001 视网膜下基因治疗（湿性黄斑变性）（JWK001，NCT07776522）",
+   "lines": [
+    "医院：北京医院、四川大学华西医院",
+    "状态：登记招募中，更新 2026-08-20",
+    "先问：先发邮件核对电话，中央电话和中心电话的格式对不上。 B 眼矫正视力多少才算够。",
+    "联系：陆方 · 研究负责人，华西中心联系人 · 四川大学华西医院 · 028-85422538 · lufang@wchscu.cn",
+    "联系：Yu · 北京医院中心联系人（登记只写姓） · 北京医院 · 010-85132160 · genevector@jwksw.com",
+    "联系：Lu · 中心联系人 · 四川大学华西医院 · 028-85422538 · lufang@wchscu.cn",
+    "联系：Yu · 中心联系人 · 北京医院 · 010-85132160 · genevector@jwksw.com",
+    "各中心（16 家，下面是登记里有电话的）：",
+    "   北京 北京医院：Yu 010-85132160 genevector@jwksw.com",
+    "   成都 四川大学华西医院：Lu 028-85422538 lufang@wchscu.cn",
+    "   北京 北京大学人民医院（未开始）：Zhao 010-88326666 genevector@jwksw.com",
+    "   长春 吉林大学第二医院（未开始）：Xiao 0431-81136888 genevector@jwksw.com",
+    "   重庆 陆军军医大学西南医院（未开始）：Liu 023-68766241 genevector@jwksw.com",
+    "   杭州 浙江省人民医院（未开始）：Shen 0571-87666666 genevector@jwksw.com",
+    "   哈尔滨 哈尔滨医科大学附属第二医院（未开始）：Sun 0451-86605469 genevector@jwksw.com",
+    "   昆明 云南省第一人民医院（未开始）：Ni 0871-63662173 genevector@jwksw.com",
+    "   南京 江苏省人民医院（南京医科大学第一附属医院）（未开始）：Yuan 025-83714511 genevector@jwksw.com",
+    "   上海 上海交通大学医学院附属瑞金医院（未开始）：Shen 021-64370045 genevector@jwksw.com",
+    "   汕头 汕头大学·香港中文大学联合汕头国际眼科中心（未开始）：Chen 0754-88393527 genevector@jwksw.com",
+    "   太原 山西白求恩医院（未开始）：Duan 0351-8368114 genevector@jwksw.com",
+    "   太原 山西省眼科医院（未开始）：Zhang 0351-8823009 genevector@jwksw.com",
+    "   天津 天津市眼科医院（未开始）：Han 022-27313336 genevector@jwksw.com",
+    "   武汉 中部战区总医院（未开始）：Song 027-50773333 genevector@jwksw.com",
+    "   郑州 河南省人民医院（未开始）：Song 0371-87160551 genevector@jwksw.com",
+    "登记页：https://clinicaltrials.gov/study/NCT07776522",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-jwk001"
+   ]
+  },
+  "ft003": {
+   "head": "FT-003 玻璃体内 AAV 基因治疗（湿性黄斑变性）（FT-003，NCT06492863）",
+   "lines": [
+    "医院：天津医科大学眼科医院",
+    "状态：登记招募中，更新 2024-07-09",
+    "先问：先问当前正式编号、研究阶段、医院和名额，再谈病例。",
+    "联系：李筱荣 · 主要研究者 · 天津医科大学眼科医院 · 18622818042 · xiaorli@163.com",
+    "联系：Xiaorong Li · 主要研究者 · 天津医科大学眼科医院",
+    "联系：张助理 · 申办方 · 朗昇生物 Frontera（官网招募） · 15298358099",
+    "联系：崔助理 · 申办方 · 朗昇生物 Frontera（官网招募） · 13564146727",
+    "联系：Xinyan Li · 登记联系人 · Frontera · 021-58206061 · xinyan.li@fronteratherapeutics.com",
+    "联系：Minghui Xue · 登记联系人 · Frontera · 021-58206061 · minghui.xue@fronteratherapeutics.com",
+    "登记页：https://clinicaltrials.gov/study/NCT06492863",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-ft003"
+   ]
+  },
+  "skg0106": {
+   "head": "SKG0106 玻璃体内基因治疗（湿性黄斑变性）（SKG0106，NCT05986864）",
+   "lines": [
+    "医院：5 家中心，4 个城市",
+    "状态：登记招募中，更新 2026-08-28",
+    "先问：请申办方给大陆中心协调员的联系方式，或者报 NCT 号到下列医院眼科、GCP 机构查询。",
+    "联系：Eddy Anglade · 登记联系人 · Skyline / Focus Biosciences · +1-908-884-1246 · eanglade@focusbiosciences.com",
+    "登记页：https://clinicaltrials.gov/study/NCT05986864",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-skg0106"
+   ]
+  },
+  "istent": {
+   "head": "iStent inject W 联合白内障手术（浙大二院）（iStent，NCT07354009）",
+   "lines": [
+    "医院：浙江大学医学院附属第二医院眼科中心",
+    "状态：登记招募中，更新 2026-01-21",
+    "先问：是否还收新患者。 A 眼有黄斑病，B 眼做研究眼是否可以。 白内障手术、支架、住院分别由谁付费。",
+    "联系：Kaijun Wang · 主要研究者 · 浙江大学医学院附属第二医院眼科中心 · 0571-87783759 · wkj992@126.com",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   杭州 浙江大学医学院附属第二医院眼科中心：Kaijun Wang 0571 87783759 wkj992@126.com",
+    "登记页：https://clinicaltrials.gov/study/NCT07354009",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-istent"
+   ]
+  },
+  "gvb2001": {
+   "head": "GVB-2001 前房注射基因治疗（青光眼降眼压）（GVB-2001，NCT06921317）",
+   "lines": [
+    "医院：苏州大学附属第一医院",
+    "状态：登记招募中，更新 2026-05-04",
+    "先问：B 眼眼压和用药情况是否可能符合。 A 眼湿性 AMD 是否触发排除。",
+    "联系：陆培荣 · 主要研究者 · 苏州大学附属第一医院 · 0512-67972743 · lupeirong@suda.edu.cn",
+    "联系：苏大附一院眼科 · 科室电话 · 0512-67780254",
+    "联系：陆培荣（Peirong Lu） · 主要研究者 · 苏州大学附属第一医院眼科 · 0512-67972743 · lupeirong@suda.edu.cn",
+    "联系：Qiang Hu · 申办方 · IVIEW Therapeutics · qiang.hu@iviewinc.com",
+    "联系：Zuliang Yao · 登记联系人 · IVIEW Therapeutics · +1 609 773 8580 · zuliang.yao@iviewinc.com",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   苏州 苏州大学附属第一医院：Peirong Lu +86 512 67972743 lupeirong@suda.edu.cn；Qiang Hu qiang.hu@iviewinc.com",
+    "登记页：https://clinicaltrials.gov/study/NCT06921317",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-gvb2001"
+   ]
+  },
+  "hk-faricimab": {
+   "head": "法瑞西单抗按季度维持（基督教联合医院）（法瑞西单抗，NCT06742307）",
+   "lines": [
+    "医院：基督教联合医院眼科",
+    "状态：登记招募中，更新 2025-10-01",
+    "先问：当前余位、是否接受大陆居民。 全部费用和需要在香港停留多久。",
+    "联系：黃浩得 · 登记联系人 · 基督教联合医院眼科（观塘协和街 130 号） · +852 3949 3411 · WHT454@ha.org.hk",
+    "联系：Suzy Wong · 中心联系人 · 基督教联合医院眼科 · +852 3949 3411 · wnp391@ha.org.hk",
+    "联系：Daniel Ho Tak Wong · 主要研究者 · 基督教联合医院眼科 · +852 3949 3411 · WHT454@ha.org.hk",
+    "联系：Suzy Wong · 中心联系人 · 基督教联合医院眼科 · +852 3949 3411 · wnp391@ha.org.hk",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   香港 基督教联合医院眼科：Suzy Wong +852 3949 3411 wnp391@ha.org.hk",
+    "登记页：https://clinicaltrials.gov/study/NCT06742307",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-hk-faricimab"
+   ]
+  },
+  "hk-metformin": {
+   "head": "二甲双胍神经保护（香港大学）（二甲双胍，NCT05426044）",
+   "lines": [
+    "医院：港大眼科中心",
+    "状态：登记招募中，更新 2025-11-20",
+    "先问：能否和 NAD 研究一起问，请团队建议哪一项更合适；不默认可以同时参加。 部分检查能否在大陆做。",
+    "联系：梁啟信 · 主要研究者 · 香港大学眼科中心 · +852 3962 1405 · cleung21@hku.hk",
+    "   门诊：门诊和预约方式见「NAD 前体」一项。",
+    "联系：Nate Chan · 登记联系人 · 香港大学眼科中心 · +852 3910 3906 · natechan@hku.hk",
+    "联系：黎頴琪 · 港大眼科中心本地联系人 · 香港大学眼科学系 · +852 3910 2672",
+    "联系：梁启信（Christopher Kai-shun Leung） · 主要研究者 · 香港大学眼科 · +852 3962 1405 · cleung21@hku.hk",
+    "联系：Nate Chan · 登记联系人 · 香港大学眼科 · +852 3910 3906 · natechan@hku.hk",
+    "联系：Gilda Lai · 本地联系人 · 港大眼科中心 · +852 3910 2672",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   香港 港大眼科中心：Gilda LAI +852 3910-2672",
+    "登记页：https://clinicaltrials.gov/study/NCT05426044",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-hk-metformin"
+   ]
+  },
+  "hku-retina": {
+   "head": "香港大学视网膜疾病临床实验组（港大视网膜）",
+   "lines": [
+    "医院：香港大学眼科",
+    "联系：馮兆基 · 视网膜疾病临床实验组（排在首位） · 香港大学眼科（数码港 4 座 B 座 3 楼 301 室） · +852 3962 1405 · vitreoretinal@hku.hk",
+    "联系：视网膜临床试验组 · 咨询渠道 · 香港大学眼科 · vitreoretinal@hku.hk",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-hku-retina"
+   ]
+  },
+  "cuhk-cdtc": {
+   "head": "香港中文大学眼科临床药物试验中心（中大眼科）",
+   "lines": [
+    "联系：中大眼科及视觉科学学系 · 学系办公室（试验中心没有单独的电话） · 香港眼科医院（九龙亚皆老街 147K） · +852 3943 5855 · deptovs@cuhk.edu.hk",
+    "联系：中大眼科中心 · 门诊预约 · 香港眼科医院 3 楼 · +852 3943 5886 · eyecentre@cuhk.edu.hk · +852 9681 4010",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-cuhk-cdtc"
+   ]
+  },
+  "must-ctc": {
+   "head": "澳门科技大学临床试验中心（澳科大）",
+   "lines": [
+    "医院：澳门科技大学",
+    "联系：澳门科技大学临床试验中心 · 咨询渠道 · 氹仔伟龙马路 澳门科技大学 L 座 6 楼 621 室 · +853 8897 2117 · ctc@must.edu.mo",
+    "   门诊：周一至五 9:00–18:00",
+    "联系：临床试验中心 · 咨询渠道 · 澳门科技大学 · +853 8897 2117 · ctc@must.edu.mo",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-must-ctc"
+   ]
+  },
+  "tongren-ipsc": {
+   "head": "北京同仁自体 iPSC-RPE 移植（同仁 iPSC-RPE，NCT05445063）",
+   "lines": [
+    "医院：首都医科大学附属北京同仁医院",
+    "状态：登记招募中，更新 2022-07-06",
+    "先问：先问项目是否仍在进行、对侧眼有什么限制，不要直接去北京。",
+    "联系：金子兵 · 研究负责人、中心联系人 · 首都医科大学附属北京同仁医院 · 010-58265913 · jinzibing@foxmail.com",
+    "联系：张晓慧 · 登记联系人 · 首都医科大学附属北京同仁医院 · 010-58265915 · zhangxh711@126.com",
+    "联系：同仁医院临床药理基地 · 药物临床试验机构（含伦理办公室） · 010-58268486",
+    "联系：北京市眼科研究所 · 研究所电话 · 010-58269911",
+    "联系：Xiaohui Zhang · 登记联系人 · 北京同仁医院 · 010-58265915 · zhangxh711@126.com",
+    "联系：Zi-Bing Jin · 中心联系人 · 北京同仁医院 · 010-58265913 · jinzibing@foxmail.com",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   北京 首都医科大学附属北京同仁医院：Zi-Bing Jin 010-58265913 jinzibing@foxmail.com",
+    "登记页：https://clinicaltrials.gov/study/NCT05445063",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-tongren-ipsc"
+   ]
+  },
+  "te02102": {
+   "head": "TE02102 细胞研究（上海长海医院，干性 AMD）（TE02102）",
+   "lines": [
+    "医院：公司通用咨询，非医院入组邮箱",
+    "状态：登记招募中，更新 2026-07-24",
+    "联系：济视同光 · 申办方 · 公司通用咨询，非医院入组邮箱 · jstg@tongeye.com",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-te02102"
+   ]
+  },
+  "fwy003": {
+   "head": "FWY003 地图样萎缩（诺华）（FWY003，NCT07441642）",
+   "lines": [
+    "医院：诺华",
+    "状态：登记招募中，更新 2026-12-03",
+    "联系：Novartis · 登记联系人 · 诺华 · 1-888-669-6682 · novartis.email@novartis.com",
+    "登记页：https://clinicaltrials.gov/study/NCT07441642",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-fwy003"
+   ]
+  },
+  "pact-pcv": {
+   "head": "PACT-PCV 黄斑下出血（浙大二院）（PACT-PCV，NCT07941453）",
+   "lines": [
+    "医院：浙江大学医学院附属第二医院",
+    "状态：尚未招募，更新 2026-11-17",
+    "联系：Fang Zheng · 登记联系人 · 浙江大学医学院附属第二医院 · 18258499106 · tjmuzxf@163.com",
+    "登记页：https://clinicaltrials.gov/study/NCT07941453",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-pact-pcv"
+   ]
+  },
+  "zx1305": {
+   "head": "ZX1305（康缘药业）（ZX1305）",
+   "lines": [
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-zx1305"
+   ]
+  },
+  "primavera": {
+   "head": "PRIMAvera 人工视网膜（PRIMAvera，NCT04676854）",
+   "lines": [
+    "状态：不再招募，更新 2026-12-04",
+    "登记页：https://clinicaltrials.gov/study/NCT04676854",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-primavera"
+   ]
+  },
+  "imie": {
+   "head": "湘雅 IMIE 人工视网膜（IMIE）",
+   "lines": [
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-imie"
+   ]
+  },
+  "vbci": {
+   "head": "暖芯迦 V-BCI 视觉皮层脑机接口（V-BCI）",
+   "lines": [
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-vbci"
+   ]
+  },
+  "mindtrix": {
+   "head": "明视脑机 视觉皮层方向（明视脑机）",
+   "lines": [
+    "医院：官网联系邮箱",
+    "联系：明视脑机 · 申办方 · 官网联系邮箱 · contact@mindtrix.cn",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-mindtrix"
+   ]
+  },
+  "er100": {
+   "head": "ER-100（美国）（ER-100，NCT07290244）",
+   "lines": [
+    "状态：登记招募中，更新 2026-05-19",
+    "登记页：https://clinicaltrials.gov/study/NCT07290244",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-er100"
+   ]
+  },
+  "rrg001": {
+   "head": "RRG001（湿性黄斑变性）（RRG001，NCT06141460）",
+   "lines": [
+    "医院：天津医科大学眼科医院",
+    "状态：登记招募中，更新 2024-11-14",
+    "联系：李筱荣 · 天津中心联系人 · 天津医科大学眼科医院 · 022-23346434 · 18622818042 · xiaorli@163.com",
+    "联系：Xiaorong Li · 中心联系人 · 天津医科大学眼科医院 · 022-23346434 · xiaorli@163.com",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   天津 天津医科大学眼科医院：Li Xiaorong 022-23346434 xiaorli@163.com",
+    "登记页：https://clinicaltrials.gov/study/NCT06141460",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-rrg001"
+   ]
+  },
+  "hg202": {
+   "head": "HG202（湿性黄斑变性）（HG202，NCT06031727）",
+   "lines": [
+    "医院：复旦大学附属眼耳鼻喉科医院、天津医科大学眼科医院",
+    "状态：登记招募中，更新 2025-03-17",
+    "联系：李筱荣 · 天津中心联系人 · 天津医科大学眼科医院 · 18622818042 · xiaorli@163.com",
+    "联系：Gezhi Xu · 复旦眼耳鼻喉科医院中心联系人 · 复旦大学附属眼耳鼻喉科医院 · 18017316316 · drxugezhi@163.com",
+    "联系：Study Director · 登记联系人 · 辉大基因 · 021-25076143 · HG20201@huidagene.com",
+    "联系：Gezhi Xu · 中心联系人 · 复旦大学附属眼耳鼻喉科医院 · 18017316316 · drxugezhi@163.com",
+    "联系：Xiaorong Li · 中心联系人 · 天津医科大学眼科医院 · 18622818042 · Xiaorli@163.com",
+    "各中心（2 家，下面是登记里有电话的）：",
+    "   上海 复旦大学附属眼耳鼻喉科医院：Gezhi Xu 18017316316 drxugezhi@163.com",
+    "   天津 天津医科大学眼科医院：Xiaorong Li 18622818042 Xiaorli@163.com",
+    "登记页：https://clinicaltrials.gov/study/NCT06031727",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-hg202"
+   ]
+  },
+  "ivb103": {
+   "head": "IVB103（湿性黄斑变性）（IVB103，NCT06737354）",
+   "lines": [
+    "医院：四川大学华西医院",
+    "状态：登记招募中，更新 2026-11-04",
+    "联系：张美霞 · 华西中心联系人 · 四川大学华西医院 · 18980602236 · meixiazhang@foxmail.com",
+    "联系：Cheng Wang · 登记联系人 · 方拓生物 InnoVec · 13611238062 · clinicaltrial@innovecbio.com",
+    "联系：MeiXia Zhang · 中心联系人 · 四川大学华西医院 · 18980602236 · meixiazhang@foxmail.com",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   成都 四川大学华西医院：MeiXia Zhang 18980602236 meixiazhang@foxmail.com",
+    "登记页：https://clinicaltrials.gov/study/NCT06737354",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-ivb103"
+   ]
+  },
+  "hx9428": {
+   "head": "HX9428（湿性黄斑变性）（HX9428，NCT07185841）",
+   "lines": [
+    "医院：北京医院",
+    "状态：登记招募中，更新 2026-10-28",
+    "联系：Hong Dai · 主要研究者、中心联系人 · 北京医院 · 13910280398 · Dai-hong@x263.net",
+    "联系：Hong Dai · 主要研究者 · 北京医院 · 13910280398 · Dai-hong@x263.net",
+    "联系：Junqing Li · 登记联系人 · 海西新药 · 0591-87519936 · junqing.li@hxpharma.com",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   北京 北京医院：Hong Dai 13910280398 Dai-hong@x263.net",
+    "登记页：https://clinicaltrials.gov/study/NCT07185841",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-hx9428"
+   ]
+  },
+  "kh631": {
+   "head": "KH631（湿性黄斑变性）（KH631，NCT05672121）",
+   "lines": [
+    "状态：不再招募，更新 2026-12-02",
+    "登记页：https://clinicaltrials.gov/study/NCT05672121",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-kh631"
+   ]
+  },
+  "kh658": {
+   "head": "KH658 湿性黄斑变性研究（KH658，NCT06458595）",
+   "lines": [
+    "状态：不再招募，更新 2026-12-02",
+    "登记页：https://clinicaltrials.gov/study/NCT06458595",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-kh658"
+   ]
+  },
+  "zoc-eco": {
+   "head": "中山眼科中心 ECO 青白联合手术（中山 ECO，NCT06201455）",
+   "lines": [
+    "医院：中山大学中山眼科中心",
+    "状态：登记招募中，更新 2024-12-11",
+    "联系：Xiulan Zhang · 主要研究者 · 中山大学中山眼科中心 · 13570166308 · zhangxl2@mail.sysu.edu.cn",
+    "联系：Yunhe Song · 中心联系人 · 中山大学中山眼科中心 · 13059106657 · songyh33@mail.sysu.edu.cn",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   广州 中山大学中山眼科中心：Xiulan Zhang 13059106657 zhangxl2@mail.sysu.edu.cn；Yunhe Song 13059106657 songyh33@mail.sysu.edu.cn",
+    "登记页：https://clinicaltrials.gov/study/NCT06201455",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-zoc-eco"
+   ]
+  },
+  "pei-gt": {
+   "head": "南方医院 PEI-GT（PEI-GT，NCT07700498）",
+   "lines": [
+    "医院：南方医科大学南方医院",
+    "状态：登记招募中，更新 2026-07-14",
+    "联系：Hongyang Zhang · 中心联系人 · 南方医科大学南方医院 · 020-62787325 · hy3005716@163.com",
+    "联系：Yuqiao Zhang · 登记联系人 · 南方医科大学南方医院 · yqzhang@link.cuhk.edu.hk",
+    "各中心（5 家，下面是登记里有电话的）：",
+    "   广州 南方医科大学南方医院：Hongyang Zhang +86-20-62787325 hy3005716@163.com",
+    "登记页：https://clinicaltrials.gov/study/NCT07700498",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-pei-gt"
+   ]
+  },
+  "pkuph-kdb": {
+   "head": "北大人民医院 KDB 青白联合（北大人民 KDB，NCT07517302）",
+   "lines": [
+    "医院：北京大学人民医院",
+    "状态：登记招募中，更新 2026-04-08",
+    "联系：Zhiqiao Liang · 中心联系人 · 北京大学人民医院 · 13621338839 · lzqliangzhiqiao@163.com",
+    "各中心（1 家，下面是登记里有电话的）：",
+    "   北京 北京大学人民医院：Zhiqiao Liang 13621338839 lzqliangzhiqiao@163.com",
+    "登记页：https://clinicaltrials.gov/study/NCT07517302",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-pkuph-kdb"
+   ]
+  },
+  "polyu-great": {
+   "head": "港理大 GREAT 知觉训练加脑刺激（GREAT，NCT05874258）",
+   "lines": [
+    "医院：香港理工大学",
+    "状态：登记招募中，更新 2024-10-29",
+    "联系：Allen Cheong · 主要研究者 · 香港理工大学 · +852 2766 6108 · allen.my.cheong@polyu.edu.hk",
+    "联系：Melinna Mei · 中心联系人 · 香港理工大学 · +852 3400 2309 · melinna.mei@polyu.edu.hk",
+    "登记页：https://clinicaltrials.gov/study/NCT05874258",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-polyu-great"
+   ]
+  },
+  "polyu-reading": {
+   "head": "港理大 黄斑病阅读训练加脑刺激（阅读训练，NCT04762368）",
+   "lines": [
+    "医院：香港理工大学",
+    "状态：登记招募中，更新 2026-01-22",
+    "联系：Allen Cheong · 中心联系人 · 香港理工大学 · allen.my.cheong@polyu.edu.hk",
+    "登记页：https://clinicaltrials.gov/study/NCT04762368",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-polyu-reading"
+   ]
+  },
+  "polyu-redlight": {
+   "head": "港理大 干性 AMD 红光（红光，NCT07409389）",
+   "lines": [
+    "医院：香港理工大学",
+    "状态：尚未招募，更新 2026-02-13",
+    "联系：何明光（Mingguang He） · 登记联系人 · 香港理工大学 · +852 3400 2795 · mingguang.he@polyu.edu.hk",
+    "联系：Yanxian Chen · 登记联系人 · 香港理工大学 · +852 2766 6111 · yan-xian.chen@polyu.edu.hk",
+    "登记页：https://clinicaltrials.gov/study/NCT07409389",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-polyu-redlight"
+   ]
+  },
+  "polyu-grade": {
+   "head": "港理大 GRADE 及联合脑刺激（GRADE，NCT06000865）",
+   "lines": [
+    "医院：香港理工大学",
+    "状态：登记招募中，更新 2025-07-28",
+    "联系：Allen Cheong · 主要研究者 · 香港理工大学 · +852 2766 6108 · allen.my.cheong@polyu.edu.hk",
+    "联系：Mable Tong · 中心联系人 · 香港理工大学 · +852 9252 3992 · mable.mp.tong@polyu.edu.hk",
+    "联系：Lok Hin Chan · 中心联系人 · 香港理工大学（NCT07486323） · +852 3400 2309 · lhinchan@polyu.edu.hk",
+    "登记页：https://clinicaltrials.gov/study/NCT06000865",
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-polyu-grade"
+   ]
+  },
+  "hk-old": {
+   "head": "香港官网 ongoing 栏目里的旧项目（香港旧记录）",
+   "lines": [
+    "网页：https://zhaoyang.fr/guides/eye-trials/zh/?tab=all#t-hk-old"
+   ]
+  }
+ }
+}
