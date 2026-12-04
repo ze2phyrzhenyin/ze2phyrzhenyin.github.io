@@ -148,7 +148,7 @@
       const opts = Object.entries(ET.states).map(([k, v]) => `<option value="${k}"${it.state === k ? ' selected' : ''}>${esc(v)}</option>`).join('');
       return `<li data-item="${it.id}"><div class="ph-h"><h3>${esc(t.title)}</h3><button type="button" class="link rm" data-rm="${it.id}">${esc(ET.remove)}</button></div>
 <p class="meta">${esc([t.hosp, t.nct].filter(Boolean).join(' · '))} · <a href="#t-${it.id}" data-goto="${it.id}">${esc(ET.registry === '登记页' ? '详情' : 'Details')}</a></p>
-${t.him ? `<p class="ask"><b>对姥爷：</b>${esc(t.him)}</p>` : ''}
+${t.him ? `<p class="ask"><b>对患者：</b>${esc(t.him)}</p>` : ''}
 ${t.ask.length ? `<p class="ask">${esc(ET.hAsk)}：${esc(t.ask.join(' '))}</p>` : ''}
 ${contacts ? `<ul class="contacts" style="list-style:none;padding:0;margin:.3rem 0">${contacts}</ul>` : ''}
 <div class="track"><div><label for="st-${it.id}">${esc(ET.stateLabel)}</label><select id="st-${it.id}" data-state="${it.id}">${opts}</select></div><div><label for="nt-${it.id}">${esc(ET.itemNote)}</label><input id="nt-${it.id}" data-inote="${it.id}" maxlength="500" value="${esc(it.note || '')}"></div></div></li>`;
