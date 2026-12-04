@@ -166,3 +166,5 @@ body.has-tray .foot{padding-bottom:4.5rem}
   .js .pane{display:none}.js .pane.on{display:block}
   body{background:#fff}.trial,.picked>li{break-inside:avoid}
 }
+.link.rm,[data-act=clear]{min-height:2.2rem;padding:.3rem .2rem}
+@media (max-width:640px){.cv a{min-height:2.4rem}.cp{min-height:2.4rem;padding:.4rem .6rem}.tabs a{padding:.65rem .7rem}}
