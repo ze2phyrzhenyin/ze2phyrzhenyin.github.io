@@ -71,23 +71,29 @@
   const q = $('#q');
   const sels = $$('[data-f]');
   const cards = $$('[data-all] .trial');
+  const miniBox = $('[data-mini]');
+  const minis = miniBox ? $$('li', miniBox) : [];
+  const miniN = $('[data-mini-n]');
   function applyFilters() {
     const term = (q.value || '').trim().toLowerCase();
     const f = Object.fromEntries(sels.map(s => [s.dataset.f, s.value]));
-    let n = 0;
-    for (const c of cards) {
+    const hit = c => {
       const d = c.dataset;
-      const ok = (!f.eye || d.eye === f.eye || d.eye === 'AB')
+      return (!f.eye || d.eye === f.eye || d.eye === 'AB')
         && (!f.region || d.region === f.region)
+        && (!f.cat || d.cat === f.cat)
         && (!f.city || d.cities.split('|').includes(f.city))
         && (!f.tier || d.tier === f.tier)
         && (!term || term.split(/\s+/).every(w => (c._s ||= (c.textContent + ' ' + (d.s || '')).toLowerCase()).includes(w)));
-      c.hidden = !ok;
-      if (ok) n++;
-    }
+    };
+    let n = 0, m = 0;
+    for (const c of cards) { const ok = hit(c); c.hidden = !ok; if (ok) n++; }
+    for (const c of minis) { const ok = hit(c); c.hidden = !ok; if (ok) m++; }
     $('[data-shown]').textContent = ET.count.replace('{n}', n);
-    $('[data-none]').hidden = n > 0;
+    $('[data-none]').hidden = n > 0 || m > 0;
     const any = term || Object.values(f).some(Boolean);
+    if (miniN) miniN.textContent = any ? ET.miniShown.replace('{n}', m) : '';
+    if (miniBox && any && n === 0 && m > 0) miniBox.open = true;
     $('[data-reset]').hidden = !any;
     setParam('q', term);
     for (const [k, v] of Object.entries(f)) setParam(k, v);
