@@ -178,3 +178,7 @@ body.has-tray .foot{padding-bottom:4.5rem}
 .him b{display:block;font-size:.82rem;color:var(--acc);margin-bottom:.1rem}
 .him p{margin:0;font-size:.95rem}
 .tier-barrier .him,.tier-closed .him,.tier-watch .him{background:var(--bg)}
+.state{border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;padding:.7rem .9rem;margin:.8rem 0 1.2rem;background:var(--card)}
+.state b{display:block;margin-bottom:.3rem}
+.state ul{margin:0;padding-left:1.1rem}
+.state li{margin:.25rem 0}
