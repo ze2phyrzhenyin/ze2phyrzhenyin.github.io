@@ -81,7 +81,7 @@
         && (!f.region || d.region === f.region)
         && (!f.city || d.cities.split('|').includes(f.city))
         && (!f.tier || d.tier === f.tier)
-        && (!term || term.split(/\s+/).every(w => d.s.includes(w)));
+        && (!term || term.split(/\s+/).every(w => (c._s ||= (c.textContent + ' ' + (d.s || '')).toLowerCase()).includes(w)));
       c.hidden = !ok;
       if (ok) n++;
     }
@@ -144,7 +144,7 @@
     $('#note').value = S.note || '';
     box.innerHTML = S.items.map(it => {
       const t = ET.trials[it.id];
-      const contacts = t.contacts.filter(c => c.phone || c.email).map(c => `<li class="ct"><div class="who"><b>${esc(c.name)}</b>${c.role ? `<span class="role">${esc(c.role)}</span>` : ''}${c.org ? `<span class="org">${esc(c.org)}</span>` : ''}</div><div class="vals">${String(c.phone).split(' / ').filter(Boolean).map(p => `<span class="cv"><a class="ph" href="${telHref(p)}"><span>${esc(p)}</span></a><button type="button" class="cp" data-copy="${esc(p)}" aria-label="${esc(ET.copy)}">${esc(ET.copy)}</button></span>`).join('')}${String(c.email).split(' / ').filter(Boolean).map(m => `<span class="cv"><a class="em" href="mailto:${esc(m)}"><span>${esc(m)}</span></a><button type="button" class="cp" data-copy="${esc(m)}" aria-label="${esc(ET.copy)}">${esc(ET.copy)}</button></span>`).join('')}</div></li>`).join('');
+      const contacts = t.contacts.filter(c => c.phone || c.email).map(c => `<li class="ct"><div class="who"><b>${esc(c.name)}</b>${c.role ? `<span class="role">${esc(c.role)}</span>` : ''}${c.org ? `<span class="org">${esc(c.org)}</span>` : ''}</div><div class="vals">${String(c.phone).split(' / ').filter(Boolean).map(p => `<span class="cv"><a class="ph" href="${telHref(p)}"><span>${esc(p)}</span></a><button type="button" class="cp" data-copy="${esc(p)}" aria-label="${esc(ET.copy)}"></button></span>`).join('')}${String(c.email).split(' / ').filter(Boolean).map(m => `<span class="cv"><a class="em" href="mailto:${esc(m)}"><span>${esc(m)}</span></a><button type="button" class="cp" data-copy="${esc(m)}" aria-label="${esc(ET.copy)}"></button></span>`).join('')}</div></li>`).join('');
       const opts = Object.entries(ET.states).map(([k, v]) => `<option value="${k}"${it.state === k ? ' selected' : ''}>${esc(v)}</option>`).join('');
       return `<li data-item="${it.id}"><div class="ph-h"><h3>${esc(t.title)}</h3><button type="button" class="link rm" data-rm="${it.id}">${esc(ET.remove)}</button></div>
 <p class="meta">${esc([t.hosp, t.nct].filter(Boolean).join(' · '))} · <a href="#t-${it.id}" data-goto="${it.id}">${esc(ET.registry === '登记页' ? '详情' : 'Details')}</a></p>
