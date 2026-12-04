@@ -38,6 +38,16 @@ export const newsItems: NewsItem[] = [
       en: 'Pitch presenter',
       fr: 'Intervenant (pitch)',
     },
+    image: {
+      src: '/images/news/la-place-creative-2026.webp',
+      width: 1200,
+      height: 900,
+      alt: {
+        zh: '佩罗尔的黑色公牛雕塑，基座上写着“Pérols”。',
+        en: 'A black bull sculpture in Pérols stands on a plinth marked “Pérols”.',
+        fr: 'Une sculpture de taureau noir sur un socle portant le nom de Pérols.',
+      },
+    },
   },
   {
     id: 'entrepreneurial-pathway-toulouse-2026',
