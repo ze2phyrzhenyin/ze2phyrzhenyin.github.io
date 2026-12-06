@@ -66,7 +66,8 @@
     const targets = [...byId.keys()].map(id => document.getElementById(id)).filter(Boolean);
     let current = null;
     const mark = () => {
-      const y = 90;
+      const bar = document.querySelector('.bar');
+      const y = (bar ? bar.getBoundingClientRect().bottom : 44) + 24;
       let hit = targets[0];
       for (const t of targets) { if (t.getBoundingClientRect().top <= y) hit = t; else break; }
       if (hit && hit.id !== current) {
