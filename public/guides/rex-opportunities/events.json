@@ -1,628 +1,67 @@
 {
-  "reportDate": "2026-11-16",
+  "reportDate": "2026-12-07",
   "period": [
-    "2026-11-16",
-    "2027-05-16"
+    "2026-12-07",
+    "2027-06-07"
   ],
   "timezone": "Europe/Paris",
   "events": [
     {
-      "id": "transfo",
-      "name": "Transfo Digitale Day",
-      "date": "2026-11-17",
-      "when": "2026/11/17",
+      "id": "cci-pitch",
+      "name": "Club Jeunes Entreprises · Elevator Pitch",
+      "date": "2026-12-07",
+      "when": "2026/12/07 · 18:00–21:00",
       "city": "图卢兹",
-      "venue": "La Cité",
-      "priority": "A",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "status": "活动日期已过",
-      "value": "企业数字化、数据和 AI 问题，与 REX 的软件服务直接相关；本地参会成本低。",
-      "who": "本人以软件与 AI 服务商、REX 企业代表身份参加；合伙人可参加业务交流。",
-      "entry": "本场活动日期为 11 月 17 日。",
-      "fee": "免费参会（首轮资料）；其他权益按报名确认。",
-      "action": "如需会后资料，可查看主办方活动页。",
-      "contacts": "中小企业负责人、业务负责人、数字化服务商。",
-      "demo": "订单、库存和单据相连的完整流程。",
-      "question": "你们每周在哪个环节重复录入或核对最多？",
-      "pilot": "选择一种单据或一个业务环节，记录现有耗时后验证自动化方案。",
-      "checked": "11 月 15 日首轮资料；本期保留，未对全部字段重新核验。",
-      "sources": [
-        [
-          "主办方与议程",
-          "https://www.agence-adocc.com/-evenements-/transfo-digitale-day-2026/"
-        ],
-        [
-          "Digital 113 参会入口",
-          "https://www.digital113.fr/event/transfo-digitale-day-2026-154/register"
-        ]
-      ],
-      "country": "法国",
-      "sectors": [
-        "软件与 AI"
-      ],
-      "update": "首轮保留",
-      "deadline": ""
-    },
-    {
-      "id": "salon-entreprise",
-      "name": "Salon de l’Entreprise & de la Franchise Occitanie",
-      "date": "2026-11-17",
-      "when": "2026/11/17",
-      "city": "图卢兹",
-      "venue": "MEETT",
-      "priority": "A",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "status": "活动日期已过",
-      "value": "接触创业者、中小企业经营者、商会和融资支持机构，适合网站与业务软件服务。",
-      "who": "合伙人以企业代表参加；两人分工时，本人可去 Transfo Digitale Day。",
-      "entry": "本场活动日期为 11 月 17 日。",
-      "fee": "免费入场；展位费用另询。",
-      "action": "如需会后资料，可查看主办方活动页。",
-      "checked": "11 月 15 日首轮资料；本期保留，未对全部字段重新核验。",
-      "sources": [
-        [
-          "报名表",
-          "https://www.salon-entreprise-occitanie.fr/inscription"
-        ],
-        [
-          "参会信息",
-          "https://www.salon-entreprise-occitanie.fr/infos"
-        ]
-      ],
-      "country": "法国",
-      "sectors": [
-        "企业与创业"
-      ],
-      "update": "首轮保留",
-      "deadline": ""
-    },
-    {
-      "id": "matinale-ia",
-      "name": "Matinale IA générative",
-      "date": "2026-11-19",
-      "when": "2026/11/19 · 09:30–11:00",
-      "country": "法国",
-      "city": "图卢兹",
-      "venue": "55 avenue Louis Breguet",
+      "venue": "Palais Consulaire",
       "priority": "B",
       "goals": [
         "获客",
         "合作"
       ],
+      "country": "法国",
       "sectors": [
-        "软件与 AI"
-      ],
-      "status": "活动日期已过",
-      "value": "本地中小企业使用 AI 创建小应用与交流实践。",
-      "who": "本人以软件与 AI 供应商身份参加。",
-      "entry": "本场活动日期为 11 月 19 日。",
-      "fee": "费用与会员限制尚未核实。",
-      "eligibility": "按实际企业身份确认参与条件。",
-      "action": "如需会后资料，可查看主办方活动页。",
-      "sources": [
-        [
-          "活动与报名",
-          "https://www.cpme31.fr/agenda/matinale-lia-generative-en-pratique-creer-sa-mini-app-usages-et-prompts/"
-        ]
+        "企业与创业"
       ],
       "update": "本期新增",
-      "checked": "11 月 16 日打开主办方活动页，复核时间、地点及报名入口。",
-      "deadline": ""
+      "deadline": "2026-12-02",
+      "sources": [
+        [
+          "CCI Toulouse",
+          "https://www.toulouse.cci.fr/evenement/club-des-jeunes-entreprises-elevator-pitch-2"
+        ]
+      ],
+      "status": "报名已于 12 月 2 日截止",
+      "value": "一人一分钟介绍公司，限创办或接手企业未满三年的负责人。仅供已报名者安排行程。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。"
     },
     {
-      "id": "eic-info",
-      "name": "EIC 2027 融资机会线上说明会",
-      "date": "2026-11-19",
-      "when": "2026/11/19",
-      "country": "线上",
-      "city": "线上",
+      "id": "ai-sprint",
+      "name": "AI Product Sprint",
+      "date": "2026-12-08",
+      "when": "2026/12/08",
+      "city": "图卢兹",
       "venue": "",
-      "priority": "B",
-      "goals": [
-        "融资"
-      ],
-      "sectors": [
-        "企业与创业"
-      ],
-      "status": "活动日期已过",
-      "value": "了解欧洲创新委员会 2027 资助要求，无需远行。",
-      "who": "本人先了解可融资产品与资格边界。",
-      "entry": "本场活动日期为 11 月 19 日。报名于 11 月 18 日 09:30 CET 截止。",
-      "fee": "本期资料未单列费用。",
-      "eligibility": "常规定制开发业务不自动符合 EIC 资助条件。",
-      "action": "如需会后资料，可查看主办方活动页。",
-      "sources": [
-        [
-          "欧盟官方活动",
-          "https://eic.ec.europa.eu/events/online-information-day-eic-funding-opportunities-2027-2026-11-19_en"
-        ]
-      ],
-      "update": "本期新增",
-      "checked": "来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。",
-      "deadline": "2026-11-18"
-    },
-    {
-      "id": "convergences",
-      "name": "Convergences Touristiques",
-      "date": "2026-11-23",
-      "when": "2026/11/23–24",
-      "country": "法国",
-      "city": "图卢兹",
-      "venue": "La Cité",
-      "priority": "B",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "sectors": [
-        "旅游与餐饮"
-      ],
-      "status": "已开放",
-      "value": "旅游目的地、旅行服务的预订、营销数据与业务自动化。",
-      "who": "本人接触目的地管理者及旅游企业。",
-      "entry": "优先面向全行业的 11/24；11/23 有 OGD 专门安排。",
-      "fee": "11/24 公开票价 50€，税别尚未核实。",
-      "eligibility": "不同日期与套餐的适用人群分别核对。",
-      "action": "选择 11/24，筛选预订、客户数据和营销流程相关对象。",
-      "sources": [
-        [
-          "官方票务与日程",
-          "https://qualite-tourisme-occitanie.fr/convergences/"
-        ]
-      ],
-      "update": "本期新增",
-      "checked": "来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。",
-      "deadline": ""
-    },
-    {
-      "id": "cbc",
-      "name": "CBC 网络安全展",
-      "date": "2026-11-25",
-      "when": "2026/11/25–26",
-      "country": "法国",
-      "city": "图卢兹",
-      "venue": "MEETT",
-      "priority": "B",
-      "goals": [
-        "合作"
-      ],
-      "sectors": [
-        "软件与 AI"
-      ],
-      "status": "免费预约",
-      "value": "接触 IT 服务商、集成商与企业伙伴。",
-      "who": "本人以开发与系统集成经验交流。",
-      "entry": "专业观众和学生采用不同报名渠道。",
-      "fee": "免费观众预约。",
-      "eligibility": "不将自己表述为具备未取得的安全认证或专业资质。",
-      "action": "先筛选能共同交付的软件与 IT 合作方。",
-      "sources": [
-        [
-          "官网与预约",
-          "https://cbc-convention.com/"
-        ],
-        [
-          "官方合作活动页",
-          "https://www.cpme31.fr/agenda/salon-cbc-le-salon-pro-de-la-securite-numerique-2026/"
-        ]
-      ],
-      "update": "本期新增",
-      "checked": "11 月 16 日复核官方合作页的日期、地点与免费访客入口。",
-      "deadline": ""
-    },
-    {
-      "id": "proteinees",
-      "name": "Rencontres Protéinées d’Occitanie",
-      "date": "2026-11-26",
-      "when": "2026/11/26 · 09:00–19:00",
-      "country": "法国",
-      "city": "图卢兹",
-      "venue": "Hôtel Palladia",
-      "priority": "A",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "sectors": [
-        "企业与创业"
-      ],
-      "status": "已开放",
-      "value": "本地企业负责人交流，14:30 安排 Speed Business；适合需求访谈与转介绍。",
-      "who": "两人均适合；分别介绍软件能力与业务场景。",
-      "entry": "已有票务入口，活动交流不代表企业已有采购预算。",
-      "fee": "普通票资料为 55€ HT；合作方会员价 60€ TTC，按真实身份与结算页核对。",
-      "eligibility": "会员优惠需核实；不默认 REX 已有会员资格。",
-      "action": "准备三分钟法语介绍和一个实际系统，目标是预约后续需求访谈。",
-      "sources": [
-        [
-          "合作活动页与票务",
-          "https://www.cpme31.fr/agenda/evenement-partenaire-rencontres-proteinees-doccitanie/"
-        ]
-      ],
-      "update": "本期新增",
-      "checked": "11 月 16 日打开合作方页面确认 11/26、Hôtel Palladia；票价保留周报中的差异。",
-      "deadline": ""
-    },
-    {
-      "id": "tech-retail",
-      "name": "Tech for Retail",
-      "date": "2026-11-30",
-      "when": "2026/11/30–12/01",
-      "country": "法国",
-      "city": "巴黎",
-      "venue": "Porte de Versailles · Hall 7.2",
-      "priority": "B",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "sectors": [
-        "零售与电商",
-        "软件与 AI"
-      ],
-      "status": "已开放",
-      "value": "零售、电商、客户管理、库存和 AI 应用。",
-      "who": "本人主导，按软件供应商身份参加。",
-      "entry": "零售企业可申请免费证。面向零售业的软件和服务供应商凭付费证入场。",
-      "fee": "11 月 24 日的供应商预登记价为 330 € TTC，票务页标示原价 440 € TTC。",
-      "eligibility": "票务页注明不接待以学生身份参观者。REX 以软件供应商身份购票。",
-      "action": "先约零售企业，再决定是否按供应商价购票。若同去 Supply Chain Event，两场分别取证。",
-      "sources": [
-        [
-          "购票入口",
-          "https://www.techforretail.com/fr/registration/purchase"
-        ],
-        [
-          "本届票务条款",
-          "https://event.techforretail.com/e/techforretail2026/fr/content/cgs"
-        ]
-      ],
-      "update": "本期新增",
-      "checked": "11 月 24 日核对票务页的供应商票价、学生限制及参观条款第 3 条。",
-      "deadline": ""
-    },
-    {
-      "id": "vinitech",
-      "name": "Vinitech-Sifel",
-      "date": "2026-12-01",
-      "when": "2026/12/01–03",
-      "city": "波尔多",
-      "venue": "Parc des Expositions",
-      "priority": "A",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "status": "已开放",
-      "value": "农业获客重点。葡萄酒、果树、蔬菜产业覆盖生产、设备、包装和销售，适合两人结合农业经验与软件案例交流。",
-      "who": "建议两人一起；合伙人交流经营问题，本人演示库存、订单、批次追踪和单据流程。",
-      "entry": "专业观众可在线取票。12 月 1 至 3 日每日 08:30 至 18:00 开放，从波尔多展览中心 B 门或 K 门入场。",
-      "fee": "25€ TTC，覆盖三天；个人学生没有单独优惠。",
-      "action": "两人共同演示批次、库存、加工与发货。12 月初与巴黎零售／供应链展、图卢兹 FRAMES、马赛 SOFT 等撞期，按已确认会谈取舍。",
-      "contacts": "农业经营者、合作社运营负责人、仓储负责人、农业设备与软件服务商。",
-      "demo": "订单进入、库存变化、出库、单据生成及批次查询。",
-      "question": "从客户订单到出库单，现在需要在哪几处重复录入？",
-      "pilot": "先覆盖一个产品批次或一条订单流程，不同时改造全部系统。",
-      "checked": "11 月 24 日核对主办方 FAQ 的开放时间、入口和票价。",
-      "sources": [
-        [
-          "活动官网",
-          "https://www.vinitech-sifel.com/"
-        ],
-        [
-          "购买观众票",
-          "https://billetterie.vinitech-sifel.com/Boutique-Billetterie?trk=WEB"
-        ],
-        [
-          "观众常见问题",
-          "https://www.vinitech-sifel.com/visiter/faq-visiteurs"
-        ]
-      ],
-      "country": "法国",
-      "sectors": [
-        "农业与食品",
-        "仓储与物流"
-      ],
-      "update": "首轮保留",
-      "deadline": ""
-    },
-    {
-      "id": "nuit-reseaux",
-      "name": "La Nuit des Réseaux",
-      "date": "2026-12-01",
-      "when": "2026/12/01",
-      "city": "图卢兹",
-      "priority": "B",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "status": "待确认",
-      "value": "本地企业网络和商务快速交流，适合建立合作、转介绍关系。",
-      "who": "本人或合伙人以企业代表参加。",
-      "entry": "有预报名入口；页面偏向俱乐部、集体和会员参与，个人路线需先确认。",
-      "fee": "90€ HT／人（首轮资料）。",
-      "action": "确认个人参加方式和可接触的企业类型，再与 Vinitech 行程比较。",
-      "sources": [
-        [
-          "图卢兹活动页",
-          "https://nuit-des-reseaux.com/toulouse/"
-        ],
-        [
-          "La Mêlée",
-          "https://lamelee.com/evenement/nuit-des-reseaux-2026/"
-        ]
-      ],
-      "country": "法国",
-      "sectors": [
-        "企业与创业"
-      ],
-      "update": "首轮保留",
-      "checked": "来自 11 月 15 日首轮资料。",
-      "deadline": ""
-    },
-    {
-      "id": "soft",
-      "name": "SOFT",
-      "date": "2026-12-01",
-      "when": "2026/12/01",
-      "city": "马赛",
-      "priority": "B",
-      "goals": [
-        "合作",
-        "融资"
-      ],
-      "status": "已开放",
-      "value": "企业发展、融资和合作交流，可提前申请商务会谈；有约见对象才值得专程前往。",
-      "who": "有明确合作或融资目标的一名企业代表。",
-      "entry": "B2B 配对报名开放，截止 2026/11/30。",
-      "fee": "活动免费；差旅自理。",
-      "action": "先在配对平台确认相关对象和会面，再决定出行。",
-      "sources": [
-        [
-          "商务配对入口",
-          "https://www.b2match.com/e/soft2026"
-        ],
-        [
-          "主办活动页",
-          "https://soft.risingsud.fr/"
-        ]
-      ],
-      "country": "法国",
-      "sectors": [
-        "企业与创业"
-      ],
-      "update": "首轮保留",
-      "checked": "来自 11 月 15 日首轮资料。",
-      "deadline": "2026-11-30"
-    },
-    {
-      "id": "frames",
-      "name": "FRAMES 法西企业 B2B",
-      "date": "2026-12-01",
-      "when": "2026/12/01 · 14:30–17:30",
-      "country": "法国",
-      "city": "图卢兹",
-      "venue": "MEETT",
-      "priority": "A",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "sectors": [
-        "工业与制造"
-      ],
-      "status": "报名已截止",
-      "value": "航空、航天和国防产业跨境合作，寻找法国与西班牙工业软件伙伴。",
-      "who": "本人代表 REX，以软件与自动化方案供应商身份申请。",
-      "entry": "CCI 公布的报名截止日为 11 月 17 日。已报名的团队按邀请确认 12 月 1 日下午场次。",
-      "fee": "费用及 Aeromart 现场通行权益待确认。",
-      "eligibility": "表单涵盖电子、航电与软件、自动化、工业 4.0。如实说明已有检测、库存经验，不声称航空业绩。",
-      "action": "已获确认的团队再核对入场证。尚未报名的团队可评估同期波尔多或巴黎的行业展。",
-      "sources": [
-        [
-          "官方申请表",
-          "https://docs.google.com/forms/d/e/1FAIpQLSd0Oy2nUbg0joI9oWWY-qrlI4dNWrctCQfS1CtR6eDndYur0Q/viewform"
-        ],
-        [
-          "CCI 公告",
-          "https://www.occitanie.cci.fr/actualite/frames-vous-propose-deux-rendez-vous-dedies-la-filiere-aeronautique"
-        ]
-      ],
-      "update": "本期新增",
-      "checked": "11 月 24 日核对 CCI Occitanie 公告的截止日与会谈时间。",
-      "demo": "电子产品检测记录与库存、出入库连接的实际系统。",
-      "deadline": "2026-11-17"
-    },
-    {
-      "id": "btobuild",
-      "name": "BtoBuild",
-      "date": "2026-12-01",
-      "when": "2026/12/01 · 08:30–17:00",
-      "country": "法国",
-      "city": "图卢兹",
-      "venue": "La Cité",
-      "priority": "B",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "sectors": [
-        "建筑与能源"
-      ],
-      "status": "配对开放",
-      "value": "可持续建筑合作，本届聚焦洪水与黏土胀缩风险。",
-      "who": "有建筑巡检、现场数据、设施管理方案时，由本人寻找合作。",
-      "entry": "预安排 B2B 平台开放；周报所列登记截止 12/1 17:00，行动前确认。",
-      "fee": "费用未明确。",
-      "eligibility": "具体方案须回应本届建筑主题，普通开发介绍不足以判断匹配。",
-      "action": "先看议程与技术需求，再决定是否值得安排会谈。",
-      "sources": [
-        [
-          "主办方与报名",
-          "https://www.agence-adocc.com/-evenements-/btobuild-2026-rendez-vous-business-innovation-du-batiment-durable/"
-        ]
-      ],
-      "update": "本期新增",
-      "checked": "11 月 16 日复核主办方主题与议程；报名平台未完整展开。",
-      "deadline": "2026-12-01"
-    },
-    {
-      "id": "supply-chain",
-      "name": "Supply Chain Event",
-      "date": "2026-12-01",
-      "when": "2026/12/01–02",
-      "country": "法国",
-      "city": "巴黎",
-      "venue": "Porte de Versailles · Pavillon 1",
-      "priority": "B",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "sectors": [
-        "仓储与物流"
-      ],
-      "status": "资格待确认",
-      "value": "供应链项目、软件集成商与业务合作。",
-      "who": "两人均适合，合伙人的仓储经验有用。",
-      "entry": "12 月 1 日 09:00 至 19:00、2 日 09:00 至 17:00 开放。MySCE 会谈另有准入条件。",
-      "fee": "普通访客 105€ HT；学生／教师 17€ HT，需审核。",
-      "eligibility": "普通票面向货主和项目方；软件服务商是否适用须先确认。",
-      "action": "先确认可用身份和商务对接权益，再安排巴黎行程。",
-      "sources": [
-        [
-          "官方参会与价格",
-          "https://www.supplychain-event.com/fr-fr/Participer0.html"
-        ],
-        [
-          "票价与开放时间",
-          "https://www.supplychain-event.com/fr-fr/infos-pratiques/faq.html"
-        ]
-      ],
-      "update": "本期新增",
-      "checked": "11 月 24 日核对主办方 FAQ 中的两类票价、审核要求和开放时间。REX 作为供应商的可用权益仍待确认。",
-      "deadline": ""
-    },
-    {
-      "id": "place-creative",
-      "name": "La Place Créative / La Place aux Pitchs",
-      "date": "2026-12-02",
-      "when": "2026/12/02",
-      "city": "蒙彼利埃",
-      "venue": "Parc des expositions，Hall B1",
-      "priority": "B",
+      "priority": "C",
       "goals": [
         "展示",
         "合作"
       ],
-      "status": "需审核",
-      "value": "创业网络、专家预约与三分钟 pitch；近期可准备的项目展示机会。",
-      "who": "本人带一个具体产品申请；既有 SAS 下的新产品是否适用需确认。",
-      "entry": "主展报名开放。Pitch 申请要求 12 月 1 日前提交，建议 11 月 30 日前完成；12 月 2 日 14:00–16:00 初选，前五名进入决赛。",
-      "fee": "主展免费；pitch 费用原资料未单独确认。",
-      "action": "核对既有企业参赛资格，准备三分钟产品介绍，并留出 12 月 2 日下午。",
-      "eligibility": "申请表阶段覆盖创意、市场调研、法律形式、商业计划、融资和注册，没有既有运营企业的独立选项；不能据此直接认定符合或被排除。",
-      "checked": "11 月 15 日首轮资料；本期保留，未对全部字段重新核验。",
-      "sources": [
-        [
-          "比赛说明",
-          "https://www.laplacecreative.com/visiter/la-place-aux-pitchs"
-        ],
-        [
-          "正式申请表",
-          "https://placeauxpitchs2026.questionnaireweb.com/f/467768/4qpfRXy36JkLhMQwnWpgi8"
-        ],
-        [
-          "展会官网",
-          "https://www.laplacecreative.com/"
-        ]
-      ],
       "country": "法国",
-      "sectors": [
-        "企业与创业"
-      ],
-      "update": "首轮保留",
-      "deadline": "2026-12-01"
-    },
-    {
-      "id": "tech-spirit",
-      "name": "Tech Spirit Barcelona",
-      "date": "2026-12-02",
-      "when": "2026/12/02–03",
-      "city": "巴塞罗那",
-      "venue": "Casa Llotja de Mar",
-      "priority": "B",
-      "goals": [
-        "展示",
-        "合作",
-        "融资"
-      ],
-      "status": "已开放",
-      "value": "AI、创业、硬件和投资交流；有产品化与国际合作目标时值得出行。",
-      "who": "本人以产品团队或企业代表参加。",
-      "entry": "免费参会登记开放；首轮资料记录投资人十分钟会谈于 11 月 18 日开放预约，需对方接受，法国企业条件待核对。",
-      "fee": "免费入场，须注册；差旅另计。",
-      "action": "查看投资人会谈的预约状态和资格。收到对方确认后再安排差旅。",
-      "checked": "11 月 15 日首轮资料；本期保留，未对全部字段重新核验。",
-      "sources": [
-        [
-          "正式参会登记",
-          "https://luma.com/techspirit26"
-        ],
-        [
-          "ACCIÓ 投资交流",
-          "https://www.accio.gencat.cat/ca/activitats/grans-actes/forum-inversio/index.html"
-        ]
-      ],
-      "country": "西班牙",
       "sectors": [
         "软件与 AI",
         "企业与创业"
       ],
-      "update": "首轮保留",
-      "deadline": ""
-    },
-    {
-      "id": "aeromart",
-      "name": "Aeromart Student Day",
-      "date": "2026-12-03",
-      "when": "2026/12/03 · 09:00–16:00",
-      "city": "图卢兹",
-      "venue": "MEETT",
-      "priority": "A",
-      "goals": [
-        "合作"
-      ],
-      "status": "需审核",
-      "value": "用学生入口了解航空产业、参加企业交流和展会参观，本地投入低。",
-      "who": "本人以 UT Capitole MIAGE M1 学生身份申请；合伙人不能套用学生资格。",
-      "entry": "学生须提前联系 psouques@advbe.com 报名；不接受现场报名。",
-      "fee": "学生日免费。普通商务观众单日票为 750€ HT，且不含预安排 B2B 会谈（首轮资料）。",
-      "action": "按官方学生日流程申请，确认学生证明与参观安排；不将学生票当成完整商务配对票。",
+      "update": "往期跟进",
+      "deadline": "",
       "sources": [
         [
-          "学生日说明",
-          "https://aeromart-toulouse.com/fr/emploi-etudiants/student-day"
-        ],
-        [
-          "商务观众权益",
-          "https://aeromart-toulouse.com/fr/visiter/inscription-visiteurs"
+          "La Mêlée",
+          "https://lamelee.com/evenement/masterclass-entrepreneuriale-ai-product-sprint-toulouse/"
         ]
       ],
-      "country": "法国",
-      "sectors": [
-        "工业与制造"
-      ],
-      "update": "首轮保留",
-      "checked": "来自 11 月 15 日首轮资料。",
-      "deadline": ""
+      "status": "工作坊",
+      "value": "La Mêlée 的 Softr 与 AI 产品工作坊，适合学生创业者练习原型。",
+      "checked": "依据 11 月 30 日第三期周报。"
     },
     {
       "id": "energaia",
@@ -630,15 +69,15 @@
       "date": "2026-12-09",
       "when": "2026/12/09–10",
       "city": "蒙彼利埃",
-      "priority": "B",
+      "priority": "A",
       "goals": [
         "获客",
         "合作"
       ],
       "status": "已开放",
       "value": "可再生能源、工业、建筑与农业能源场景，适合工单、运维和设备数据看板。",
-      "who": "本人以软件服务商或学生入口参加，合伙人可按农业业务身份核对。",
-      "entry": "免费观众报名开放，有专业人士和学生入口；晚间 networking 另行订票。",
+      "who": "两人按客户名单分工；若确认 Vinackathon 供应商席位，可留一人去 Lattes。",
+      "entry": "专业观众免费注册。12 月 9 日 18:00 的周年晚会另购票。",
       "fee": "观众免费；晚会费用尚未核实。",
       "action": "优先接触有运维流程、设备台账和工单管理需求的企业。",
       "contacts": "能源设备运营、维护负责人及农业能源项目经营者。",
@@ -659,9 +98,207 @@
       "sectors": [
         "建筑与能源"
       ],
-      "update": "首轮保留",
-      "checked": "来自 11 月 15 日首轮资料。",
+      "update": "优先级更新",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。",
       "deadline": ""
+    },
+    {
+      "id": "vinackathon",
+      "name": "Vinackathon",
+      "date": "2026-12-09",
+      "when": "2026/12/09 · 08:30–18:00",
+      "city": "Lattes",
+      "venue": "Mas de Saporta",
+      "priority": "A",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "农业与食品",
+        "零售与电商"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "La Mêlée",
+          "https://lamelee.com/evenement/vinackathon-2026-3e-edition/"
+        ],
+        [
+          "AD’OCC",
+          "https://www.agence-adocc.com/-evenements-/vinackathon-2026/"
+        ],
+        [
+          "Vinackathon",
+          "https://lamelee.com/vinackathon/"
+        ],
+        [
+          "Vinackathon 2026 · Inscription Startups",
+          "https://lamelee.fillout.com/t/huMgPmYkWKus"
+        ]
+      ],
+      "status": "供应商席位待确认",
+      "value": "酒庄围绕实际经营问题组队，13:00 安排技术供应商路演，16:30 展示方案。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。",
+      "entry": "专题页的合作伙伴入口已链接到创业企业报名表。13:00 路演席位、费用和表单受理情况仍需向 elodie.ledrean@agence-adocc.com 确认。",
+      "pilot": "用已有经销商目录及订单演示，询问酒庄库存与网店销售如何核对。从一个酒庄的产品目录开始。"
+    },
+    {
+      "id": "js-auto",
+      "name": "JS&Co · Défier les GAFAM dans l’automobile",
+      "date": "2026-12-10",
+      "when": "2026/12/10 · 19:00–22:00",
+      "city": "图卢兹",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "工业与制造",
+        "软件与 AI"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "La Mêlée",
+          "https://lamelee.com/evenement/meetup-jsco-defier-les-gafam-dans-lautomobile/"
+        ]
+      ],
+      "status": "技术交流",
+      "value": "在 La Cantine 交流汽车行业的软件技术与平台依赖。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。"
+    },
+    {
+      "id": "itopp-robotics",
+      "name": "工业机器人与功率电子交流会",
+      "date": "2026-12-15",
+      "when": "2026/12/15 · 13:30–17:30",
+      "city": "Thégra",
+      "venue": "ITOPP, 1160 route de Miers",
+      "priority": "A",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "工业与制造",
+        "软件与 AI"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "AD’OCC",
+          "https://www.agence-adocc.com/-evenements-/rdv-de-leco-osez-lautoconsommation-collective-796/"
+        ],
+        [
+          "AD’OCC · Microsoft Forms",
+          "https://forms.cloud.microsoft/pages/responsepage.aspx?id=5hE9daj35UiPieK-rk0yUgrXV1BR_clMp79DfXMlv0RUMDhUSjZCMVpIMTkwMUpJQjlKSDNKRExQMy4u&route=shorturl"
+        ]
+      ],
+      "status": "须报名，名额有限",
+      "value": "AD’OCC、Cauvaldex 和 Mecanic Vallée 组织。议程含 Power’Occ、CEA 演示、Captronic、地区机器人产业交流及 16:00 参观 ITOPP。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。",
+      "entry": "活动页提供报名表和拼车入口。费用及剩余名额待确认。",
+      "pilot": "向集成商演示仓储检测与工单记录，讨论检测结果采集、生成报告和回写数据库。机械臂控制、电气和安全认证需要专业伙伴。"
+    },
+    {
+      "id": "food-ai-vergeze",
+      "name": "食品加工中小企业 AI 交流会",
+      "date": "2026-12-16",
+      "when": "2026/12/16 · 08:45–13:00",
+      "city": "Vergèze",
+      "venue": "Caveau d’Héraclès",
+      "priority": "A",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "农业与食品",
+        "软件与 AI"
+      ],
+      "update": "往期跟进",
+      "deadline": "",
+      "sources": [
+        [
+          "AD’OCC",
+          "https://www.agence-adocc.com/-evenements-/rdv-de-leco-ia-et-performance-des-pme-agroalimentaires-des-solutions-concretes-pour-vos-metiers/"
+        ],
+        [
+          "AD’OCC · Microsoft Forms",
+          "https://forms.cloud.microsoft/pages/responsepage.aspx?id=5hE9daj35UiPieK-rk0yUgrXV1BR_clMp79DfXMlv0RUREUzVk1HQTlRMFRHUktQRkdNU0VFUTNHNy4u&route=shorturl"
+        ]
+      ],
+      "status": "供应商资格待确认",
+      "value": "AD’OCC 与 AREA Occitanie 安排企业经验分享、EDIH OccitanIA 介绍、11:00 企业讨论希望试验的项目，12:00 参观酒庄。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。",
+      "entry": "已有报名表，费用与服务商资格待确认。联系人为 elodie.ledrean@agence-adocc.com 和 anne.chassang@areaoccitanie.com。",
+      "pilot": "两人分别负责技术与行业访谈，演示库存、质检与异常记录。选择一个车间的一项人工记录试点。"
+    },
+    {
+      "id": "js-seo",
+      "name": "JS&Co · Optimiser son SEO",
+      "date": "2026-12-16",
+      "when": "2026/12/16 · 19:00–22:00",
+      "city": "图卢兹",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "零售与电商"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "La Mêlée",
+          "https://lamelee.com/evenement/meetup-jsco-optimiser-son-seo-par-sami-touihri/"
+        ]
+      ],
+      "status": "免费交流",
+      "value": "在 La Cantine 讨论企业网站的搜索优化。蒙彼利埃地区活动结束后按交通决定是否参加。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。"
+    },
+    {
+      "id": "cci-first-clients",
+      "name": "Masterclass · Trouver ses premiers clients",
+      "date": "2026-12-17",
+      "when": "2026/12/17",
+      "city": "图卢兹",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "企业与创业"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "CCI Toulouse",
+          "https://www.toulouse.cci.fr/produit/masterclass-trouver-ses-premiers-clients"
+        ]
+      ],
+      "status": "付费课程",
+      "value": "初创企业制定获客计划的培训。费用 90 € HT，即 108 € TTC。",
+      "checked": "依据 12 月 7 日第四期周报。"
     },
     {
       "id": "sival",
@@ -696,8 +333,49 @@
           "https://www.sival-angers.com/demandez-votre-badge-pour-le-sival/"
         ]
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "checked": "11 月 24 日核对 SIVAL 的免费专业观众证和 1 月 12 至 14 日展期。身份选项沿用 11 月 16 日表单记录。",
+      "deadline": ""
+    },
+    {
+      "id": "agriflanders",
+      "name": "Agriflanders",
+      "date": "2027-01-14",
+      "when": "2027/01/14–17",
+      "country": "比利时",
+      "city": "根特",
+      "venue": "Flanders Expo",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "sectors": [
+        "农业与食品"
+      ],
+      "status": "票价已公布",
+      "value": "畜牧、家禽、养殖与设备方向。",
+      "who": "合伙人主导，本人负责数字化方案。",
+      "entry": "官网已公布观众票价，学生优惠由学校提前办理。",
+      "fee": "成人票 19 €，学生票 10 €，限学校提前办理。",
+      "eligibility": "适合养殖软件成为明确业务线后参加。",
+      "action": "以种植和流通为主时优先 SIVAL，不为覆盖国家重复出行。",
+      "sources": [
+        [
+          "官网",
+          "https://www.agriflanders.be/en/"
+        ],
+        [
+          "展商申请",
+          "https://www.agriflanders.be/en/inschrijvingsformulier/"
+        ],
+        [
+          "Agriflanders · Bezoekers",
+          "https://www.agriflanders.be/en/bezoekers-praktisch/"
+        ]
+      ],
+      "update": "往期跟进",
+      "checked": "依据 11 月 30 日第三期周报。",
       "deadline": ""
     },
     {
@@ -727,46 +405,37 @@
       "sectors": [
         "企业与创业"
       ],
-      "update": "首轮保留",
+      "update": "往期跟进",
       "checked": "来自 11 月 15 日首轮资料。",
       "deadline": ""
     },
     {
-      "id": "agriflanders",
-      "name": "Agriflanders",
-      "date": "2027-01-14",
-      "when": "2027/01/14–17",
-      "country": "比利时",
-      "city": "根特",
-      "venue": "Flanders Expo",
+      "id": "rolling-stock",
+      "name": "Rolling Stock Days",
+      "date": "2027-01-19",
+      "when": "2027/01/19–20",
+      "city": "斯特拉斯堡",
+      "venue": "",
       "priority": "B",
       "goals": [
         "获客",
         "合作"
       ],
+      "country": "法国",
       "sectors": [
-        "农业与食品"
+        "工业与制造"
       ],
-      "status": "展商申请",
-      "value": "畜牧、家禽、养殖与设备方向。",
-      "who": "合伙人主导，本人负责数字化方案。",
-      "entry": "2027 展商申请表存在；普通观众开票与票价尚未核实。",
-      "fee": "观众票价与展商报价待确认。",
-      "eligibility": "适合养殖软件成为明确业务线后参加。",
-      "action": "以种植和流通为主时优先 SIVAL，不为覆盖国家重复出行。",
+      "update": "往期跟进",
+      "deadline": "",
       "sources": [
         [
-          "官网",
-          "https://www.agriflanders.be/en/"
-        ],
-        [
-          "展商申请",
-          "https://www.agriflanders.be/en/inschrijvingsformulier/"
+          "Rolling Stock Days",
+          "https://www.rollingstockdays.com/"
         ]
       ],
-      "update": "本期新增",
-      "checked": "来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。",
-      "deadline": ""
+      "status": "观众资格待核实",
+      "value": "铁路制造业商务配对，先确认服务商入口和费用。",
+      "checked": "依据 11 月 30 日第三期周报。"
     },
     {
       "id": "sirha",
@@ -804,9 +473,37 @@
         "旅游与餐饮",
         "农业与食品"
       ],
-      "update": "首轮保留",
+      "update": "往期跟进",
       "checked": "来自 11 月 15 日首轮资料。",
       "deadline": ""
+    },
+    {
+      "id": "sepem",
+      "name": "SEPEM Rouen",
+      "date": "2027-01-26",
+      "when": "2027/01/26–28",
+      "city": "鲁昂",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "工业与制造"
+      ],
+      "update": "往期跟进",
+      "deadline": "",
+      "sources": [
+        [
+          "SEPEM Rouen",
+          "https://www.sepem-industries.com/"
+        ]
+      ],
+      "status": "观众资格待核实",
+      "value": "面向工业维护、生产和自动化。先核对当届观众入口。",
+      "checked": "依据 11 月 30 日第三期周报。"
     },
     {
       "id": "fosdem",
@@ -830,7 +527,7 @@
       "entry": "主会场征集 2026/11/16 截止；各 devroom 独立期限，以投稿系统为准。",
       "fee": "普通参会免费，无需报名。",
       "eligibility": "技术分享，不适合 REX 公司销售路演。",
-      "action": "主会场 11 月 16 日截稿。准备公开技术分享的团队可查看各开发者分会场各自的征集期限。",
+      "action": "此前关注的专题已截稿，保留普通参会信息。",
       "sources": [
         [
           "官方日历",
@@ -841,8 +538,8 @@
           "https://pretalx.fosdem.org/fosdem-2027/cfp"
         ]
       ],
-      "update": "本期新增",
-      "checked": "11 月 24 日核对 FOSDEM 日历和投稿系统。",
+      "update": "往期跟进",
+      "checked": "依据 11 月 30 日第三期周报。",
       "deadline": "2026-11-16"
     },
     {
@@ -851,7 +548,7 @@
       "date": "2027-02-02",
       "when": "2027/02/02–04 线下；02/09–11 线上",
       "city": "巴塞罗那",
-      "priority": "B",
+      "priority": "A",
       "goals": [
         "获客",
         "合作"
@@ -861,11 +558,11 @@
       "who": "本人以技术供应商身份筛选并提交解决方案。",
       "entry": "技术供应商报名已开放，截止 2027 年 2 月 2 日。线下会谈为 2 月 2 至 4 日，线上为 2 月 9 至 11 日。",
       "fee": "B2B 对接免费，可全程线上参加。安排到至少一次线下面谈的企业可获得 ISE 通行证。",
-      "action": "查看已发布的 19 项挑战，选能用现有产品回应的一项。企业资料获审后可请求会谈，由需求方决定是否接受。",
+      "action": "11 月 30 日周报列 19 项挑战，14 项涉及 AI，15 项涉及概念验证或试点。用可运行产品回应具体挑战，优先预约线上会议。",
       "contacts": "公开挑战的业务负责人和技术负责人；以实际发布的需求为准。",
       "question": "这是采购试点、联合研发还是探索交流？由谁验收结果？",
       "pilot": "选一项可用现有技术实现的问题，约定数据、交付物与验收范围；硬件、现场安装和设备集成单独核算。",
-      "checked": "11 月 24 日核对主办方的挑战目录、技术供应商截止日及对接规则。",
+      "checked": "依据 11 月 30 日第三期周报。",
       "sources": [
         [
           "报名与参与规则",
@@ -878,13 +575,17 @@
         [
           "已发布的技术挑战",
           "https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72120"
+        ],
+        [
+          "ISE · Challenges",
+          "https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72120"
         ]
       ],
       "country": "西班牙",
       "sectors": [
         "软件与 AI"
       ],
-      "update": "资格更新",
+      "update": "往期跟进",
       "eligibility": "企业须有 VAT 税号，具备回应挑战的具体技术方案、产品或研发成果；仅提供咨询或一般受托软件开发不适用。每组织一次注册，会谈最多两人。",
       "deadline": "2027-02-02"
     },
@@ -909,7 +610,7 @@
       "value": "果蔬、农业技术与物流同场，适合验证农业、海外仓储和软件的组合。",
       "who": "建议两人共同参加，先选定农业流通或仓储流程方向。",
       "entry": "专业展会，仅在线售票。",
-      "fee": "常规票价含 19% VAT。单日 49 €，全展期 89 €，学生全展期 19 €。11 月 23 至 29 日，专业观众可从官网优惠入口输入 FRESHWEEK 享八折。学生票是否适用以结算页为准。",
+      "fee": "含税票价为单日 49 €、三日 89 €、学生三日 19 €。11 月优惠已结束。",
       "eligibility": "学生与专业身份按本人实际情况；没有完成的农业模块注明原型。",
       "action": "先列目标企业与会谈，展示可追溯的收货、加工、库存和发货流程。",
       "sources": [
@@ -918,8 +619,8 @@
           "https://www.fruitlogistica.com/en/trade-visitors/tickets"
         ]
       ],
-      "update": "本期新增",
-      "checked": "11 月 24 日核对官网专业观众票价、优惠码及有效期。",
+      "update": "往期跟进",
+      "checked": "依据 11 月 30 日第三期周报。",
       "question": "农产品从供应商到仓储、加工及发货，哪些批次和数量信息还要重复录入？",
       "pilot": "限定一个品类、一个仓点、一条流程，记录数量与质量争议的处理方式。",
       "deadline": ""
@@ -958,7 +659,7 @@
           "https://www.fruitlogistica.com/en/exhibitors/registration"
         ]
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "checked": "来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。",
       "deadline": ""
     },
@@ -989,7 +690,7 @@
       "sectors": [
         "旅游与餐饮"
       ],
-      "update": "资格更新",
+      "update": "往期跟进",
       "checked": "按 11 月 16 日周报补充资格信息；其余字段保留首轮资料，未逐项重新核验。",
       "eligibility": "免费观众 badge 主要面向酒店餐饮行业从业者与项目经营者；软件供应商须核验服务商或展商渠道，学生身份不自动满足资格。",
       "deadline": ""
@@ -1010,22 +711,106 @@
       "sectors": [
         "软件与 AI"
       ],
-      "status": "演讲征集中",
+      "status": "展览通行证及青年计划",
       "value": "有可衡量结果的 AI 实际案例分享。",
       "who": "本人以文档提取、工单分类、查询或辅助录入的实际案例申请。",
-      "entry": "演讲滚动审核，无统一最后截止日；普通参会主要为 2027 意向登记。",
-      "fee": "入选提供会议通行证；差旅住宿自理，无演讲报酬。",
-      "eligibility": "非商业推销，需解释错误、人工复核和实际效果。",
+      "entry": "展览票优惠至 1 月 3 日，Future AI Leaders 申请至 1 月 4 日。两个入口分别办理。",
+      "fee": "Expo Pass 优惠期免费，随后标价 50 €。青年计划提供少量 Delegate Pass。",
+      "eligibility": "MIAGE M1 学生不能按硕士最后一年申报。具备 1 至 4 年相关 AI 岗位经验者可核对青年专业人士条件与推荐信。",
       "action": "先准备一个具体业务案例；演讲获选或约到明确企业后再考虑远行。",
       "sources": [
         [
           "官方演讲申请",
           "https://waicf.com/conference-speakers/submit-speaker/"
+        ],
+        [
+          "Expo Pass",
+          "https://waicf.com/explore-passes/expo-pass/"
+        ],
+        [
+          "Future AI Leaders",
+          "https://waicf.com/future-ai-leaders/"
         ]
       ],
+      "update": "往期跟进",
+      "checked": "依据 12 月 7 日第四期周报。",
+      "deadline": "2027-01-03"
+    },
+    {
+      "id": "ecommerce-berlin",
+      "name": "E-commerce Berlin Expo",
+      "date": "2027-02-17",
+      "when": "2027/02/17–18",
+      "city": "柏林",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "德国",
+      "sectors": [
+        "零售与电商"
+      ],
+      "update": "往期跟进",
+      "deadline": "2027-01-03",
+      "sources": [
+        [
+          "E-commerce Berlin Expo",
+          "https://ecommerceberlin.com/visit"
+        ]
+      ],
+      "status": "服务商早鸟票",
+      "value": "目录和电商案例适合寻找经销商。服务商早鸟票 49 € HT，1 月 3 日或本档售罄即结束。",
+      "checked": "依据 11 月 30 日第三期周报。"
+    },
+    {
+      "id": "anuga-foodtec",
+      "name": "Anuga FoodTec · Match & Innovate",
+      "date": "2027-02-23",
+      "when": "2027/02/23–26",
+      "city": "科隆",
+      "venue": "Kölnmesse",
+      "priority": "A",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "德国",
+      "sectors": [
+        "农业与食品",
+        "仓储与物流",
+        "工业与制造"
+      ],
       "update": "本期新增",
-      "checked": "11 月 24 日核对官方演讲申请页的滚动审核、差旅和报酬条款。",
-      "deadline": ""
+      "deadline": "2027-02-22",
+      "sources": [
+        [
+          "b2match",
+          "https://www.b2match.com/e/anuga-foodtec-2027/components/76052/info"
+        ],
+        [
+          "EEN",
+          "https://een.ec.europa.eu/events/match-innovate-anuga-foodtec-2027"
+        ],
+        [
+          "Koelnmesse",
+          "https://www.anugafoodtec.com/trade-fair/tickets/"
+        ],
+        [
+          "KUKA",
+          "https://www.kuka.com/fr-fr/notre-entreprise/evenements-et-webinaires/%C3%A9v%C3%A8nements/2026/11/anuga-foodtec-2027/anuga-foodtec-2027-registration/anuga-foodtec-2027-new-customer-registration"
+        ],
+        [
+          "b2match · Meetings",
+          "https://www.b2match.com/e/anuga-foodtec-2027/components/76052/how-it-works"
+        ]
+      ],
+      "status": "商务配对已开放",
+      "value": "展商和专业观众可用英文企业资料预约 20 分钟会谈。优先找食品包装、自动化与设备集成伙伴，约到对口企业后再订行程。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。",
+      "fee": "配对免费。展会另需入场证。积极参与配对者可向 NRW.Europa 申请免费观展票，KUKA 另有新客户申请表。获票须经确认。",
+      "entry": "EEN 显示 2 月 22 日截止，b2match 显示 2 月 26 日。按较早日期准备。"
     },
     {
       "id": "engage",
@@ -1042,11 +827,11 @@
       "status": "需审核",
       "value": "大学创业资源、国际合作与路演，当前首先要确认校内孵化资格。",
       "who": "本人以 UT Capitole MIAGE M1 学生和 REX 开发参与者的实际身份咨询资格；是否满足活跃共同创始人定义由学校／主办方确认。",
-      "entry": "ENGAGE 申请截止 2026/12/03 23:59 CET。入选项目一名创业者代表；pitch 可能再次筛选，展位另选一家。",
+      "entry": "官网列 12 月 8 日 23:59 CET 截止，阶段表仍写 12 月 3 日结束。向学校核实 eJourney 是否仍接受申请。",
       "fee": "入选项目获四日票，差旅支持仅为可能。原报告记录普通自费票 399€ 含税，购买前需复核现价。",
       "eligibility": "活跃共同创始人须具有大学关联，团队须有相应校内孵化／加速经历、可用 MVP、实际验证和流利英语。本人目前不是 REX 股东，参与开发及 UT Capitole 学籍不自动满足 active co-founder；请 Léa／学校确认申报团队与角色。",
-      "action": "先向学校确认申报角色和孵化经历。用英文准备产品网站、试点或用户证据、动机信及 4YFN 参会目标，12 月 3 日 23:59 CET 前提交。",
-      "checked": "11 月 24 日核对 ENGAGE.EU 的申请要求、材料清单和截止时间。",
+      "action": "以真实团队身份向学校核实活跃共同创始人和校内孵化要求，提交前备妥英文 MVP 及市场验证材料。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。",
       "sources": [
         [
           "ENGAGE 规则与申请入口",
@@ -1062,7 +847,7 @@
         "企业与创业"
       ],
       "update": "资格更新",
-      "deadline": "2026-12-03"
+      "deadline": "2026-12-08"
     },
     {
       "id": "talent-arena",
@@ -1094,9 +879,42 @@
       "sectors": [
         "软件与 AI"
       ],
-      "update": "首轮保留",
+      "update": "往期跟进",
       "checked": "来自 11 月 15 日首轮资料。",
       "deadline": ""
+    },
+    {
+      "id": "contact-leipzig",
+      "name": "CONTACT · Business Meetings",
+      "date": "2027-03-03",
+      "when": "2027/03/03 · 10:00–17:00",
+      "city": "莱比锡",
+      "venue": "Congress Center Leipzig",
+      "priority": "A",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "德国",
+      "sectors": [
+        "工业与制造",
+        "仓储与物流"
+      ],
+      "update": "往期跟进",
+      "deadline": "2027-02-25",
+      "sources": [
+        [
+          "b2match",
+          "https://www.b2match.com/e/contact2027"
+        ],
+        [
+          "EEN",
+          "https://een.ec.europa.eu/events/contact-business-meetings-2027"
+        ]
+      ],
+      "status": "免费商务配对",
+      "value": "工业服务商可预约 30 分钟会谈，涉及机械制造、检测、自动化及物流。建议以五场对口预约作内部出行参考。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。"
     },
     {
       "id": "cfia",
@@ -1132,9 +950,38 @@
           "https://www.rennes.cfiaexpo.com/en"
         ]
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "checked": "11 月 24 日在 CFIA 官网确认免费观众证入口。报名表中的身份选项仍待核对。",
       "deadline": ""
+    },
+    {
+      "id": "nexus",
+      "name": "Nexus Luxembourg · GO International Business Meetings",
+      "date": "2027-03-09",
+      "when": "2027/03/09–10",
+      "city": "卢森堡市",
+      "venue": "Luxexpo The Box",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "卢森堡",
+      "sectors": [
+        "软件与 AI",
+        "企业与创业"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "EEN",
+          "https://een.ec.europa.eu/events/go-international-business-meetings-nexus-2027"
+        ]
+      ],
+      "status": "配对计划已公布",
+      "value": "工商会公布两天商务配对，参与者可获大会入场票。与雷恩 CFIA 撞期，有合适的跨境会面再去。报名细则待确认。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。"
     },
     {
       "id": "tarbes-agriculture",
@@ -1165,7 +1012,7 @@
           "https://salon-agricole.com/"
         ]
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "checked": "来自 11 月 16 日周报；本次官网读取失败，票价与入口未另行复核。",
       "deadline": ""
     },
@@ -1181,12 +1028,12 @@
         "合作",
         "展示"
       ],
-      "status": "观众待开放",
+      "status": "免费观众入口已公布",
       "value": "制造业获客重点，覆盖工业软件、AI、生产维护、物流和设备集成；提前约到目标企业再决定远途投入。",
       "who": "两人以软件供应商与仓储业务参与者身份参观或评估联合展示。",
-      "entry": "展商申请开放；普通观众开票未核实，Pré-inscription 实际为订阅通知。创业比赛已于 2026/11/10 截止。",
-      "fee": "观众票价尚未核实；展位询价。",
-      "action": "优先拓展法国制造业客户；观众正式票务待确认，创业比赛已于 11/10 截止。与 3/16–18 LogiMAT 按制造业或仓储目标取舍。",
+      "entry": "第三期记录了免费观众证和展位申请两个入口。",
+      "fee": "普通观众免费。展位另询价。",
+      "action": "按会谈对象在里昂制造业和斯图加特仓储物流之间选择，合伙人可去 FIGAN。",
       "contacts": "工厂生产、质量、维护、物流和 IT 负责人，以及设备商、系统集成商。",
       "demo": "检测记录、库存状态与维修工单相互追踪。",
       "question": "质量异常发生后，能否从批次直接找到检测、库存和处理记录？",
@@ -1205,9 +1052,38 @@
       "sectors": [
         "工业与制造"
       ],
-      "update": "优先级更新",
-      "checked": "来自 11 月 15 日首轮资料。",
+      "update": "往期跟进",
+      "checked": "依据 11 月 30 日第三期周报。",
       "deadline": ""
+    },
+    {
+      "id": "figan",
+      "name": "FIGAN",
+      "date": "2027-03-16",
+      "when": "2027/03/16–19",
+      "city": "萨拉戈萨",
+      "venue": "",
+      "priority": "A",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "西班牙",
+      "sectors": [
+        "农业与食品",
+        "工业与制造"
+      ],
+      "update": "往期跟进",
+      "deadline": "",
+      "sources": [
+        [
+          "Feria de Zaragoza",
+          "https://www.feriazaragoza.es/figan"
+        ]
+      ],
+      "status": "观众与展商入口已公布",
+      "value": "合伙人优先约养殖场和设备商，带只读监控原型，询问控制器接口、报警和数据采集。远程控制仍需现场合作。",
+      "checked": "依据 11 月 30 日第三期周报。"
     },
     {
       "id": "logimat",
@@ -1228,7 +1104,7 @@
       ],
       "status": "观众待核实",
       "value": "仓储内部物流、库存、流程管理与自动化，寻找设备商和软件集成伙伴。",
-      "who": "两人共同参加，合伙人讲运营，本人讲系统与接口。",
+      "who": "技术负责人面向 WMS 厂商和集成商演示仓储检测流程，合伙人同期可去 FIGAN。",
       "entry": "3 月 18 日可从斯图加特展览中心 ICS 入口参加 CareerDay，在场内换票后可参观当天的 LogiMAT。CareerDay 将于 2027 年 2 月开放注册。",
       "fee": "普通票价尚未核实。",
       "eligibility": "CareerDay 接受学生与求职者，免费入场需提前注册，通行权益限 3 月 18 日。",
@@ -1243,9 +1119,37 @@
           "https://www.logimat-messe.de/en/fair/accompanying-programme/logimat-careerday"
         ]
       ],
-      "update": "本期新增",
-      "checked": "11 月 24 日核对 CareerDay 注册月份和换票规则。普通专业观众票价待确认。",
+      "update": "往期跟进",
+      "checked": "依据 11 月 30 日第三期周报。",
       "deadline": ""
+    },
+    {
+      "id": "maintenance",
+      "name": "Maintenance Antwerp",
+      "date": "2027-03-17",
+      "when": "2027/03/17–18",
+      "city": "安特卫普",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "比利时",
+      "sectors": [
+        "工业与制造"
+      ],
+      "update": "往期跟进",
+      "deadline": "",
+      "sources": [
+        [
+          "Maintenance Antwerp",
+          "https://www.maintenance-expo.be/fr/"
+        ]
+      ],
+      "status": "观众资格待核实",
+      "value": "展商可询价，普通观众票待核实。与里昂、斯图加特及萨拉戈萨撞期。",
+      "checked": "依据 11 月 30 日第三期周报。"
     },
     {
       "id": "occitanie-invest",
@@ -1261,7 +1165,7 @@
       "status": "需审核",
       "value": "本地融资准备、pitch 和投资人会谈；仅在有明确融资产品和用途时推进。",
       "who": "REX 的有权企业代表，基于 REX 自身营收和财务资料申请。",
-      "entry": "申请截止 2026/12/10；需要差异化产品或服务、营收、健康财务和明确融资计划。",
+      "entry": "企业遴选页列 12 月 10 日截止，商务会谈登记为另一阶段。以申请主体自身财务资料判断是否融资。",
       "fee": "费用尚未核实。",
       "eligibility": "须有差异化产品或服务、营收、健康财务与明确融资计划；startup 现金覆盖至少六个月。官方本期关注融资 50 万至 1,500 万欧元，不能以其他实体收入替代 REX 证明。",
       "action": "12/10 前判断产品、收入和融资用途；若主要目标是定制开发订单，先参加行业获客活动。",
@@ -1280,7 +1184,7 @@
         "企业与创业"
       ],
       "update": "融资条件更新",
-      "checked": "按 11 月 16 日周报补充资格信息；其余字段保留首轮资料，未逐项重新核验。",
+      "checked": "依据 12 月 7 日第四期周报。",
       "deadline": "2026-12-10"
     },
     {
@@ -1303,7 +1207,7 @@
       "value": "法国仓储与物流获客，库存、订单、接口和单据自动化。",
       "who": "两人共同参加，展示实际运营与软件流程。",
       "entry": "观众票务未开放，有通知订阅；展商咨询可进行。",
-      "fee": "本届票价与商务预约规则未公布。",
+      "fee": "预售 100 € HT，现场 200 € HT。第三期记录时尚未开售。",
       "eligibility": "订阅通知不等于取得 badge。",
       "action": "先整理目标企业，规则公布后再选观众或展示方式。",
       "sources": [
@@ -1314,10 +1218,14 @@
         [
           "参会信息",
           "https://www.sitl.eu/fr-fr/participer/decouvrir-le-salon.html"
+        ],
+        [
+          "SITL · Visite",
+          "https://www.sitl.eu/fr-fr/infos-pratiques/preparer-votre-visite.html"
         ]
       ],
-      "update": "本期新增",
-      "checked": "11 月 24 日核对官方 FAQ。普通观众可订阅开票通知，票价待公布。",
+      "update": "往期跟进",
+      "checked": "依据 11 月 30 日第三期周报。",
       "deadline": ""
     },
     {
@@ -1362,8 +1270,37 @@
         "工业与制造",
         "软件与 AI"
       ],
-      "update": "首轮保留",
+      "update": "往期跟进",
       "deadline": "2027-02-07"
+    },
+    {
+      "id": "food-hotel-tech",
+      "name": "Food Hotel Tech",
+      "date": "2027-03-31",
+      "when": "2027/03/31–04/01",
+      "city": "巴黎",
+      "venue": "Paris Expo, Hall 7.1",
+      "priority": "C",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "旅游与餐饮",
+        "软件与 AI"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "Food Hotel Tech",
+          "https://www.foodhoteltech.com/en/badge/"
+        ]
+      ],
+      "status": "观众意向登记",
+      "value": "酒店餐饮订单、AI 和运营软件。观众留资入口及创业竞赛须分开看，竞赛规则待公布。",
+      "checked": "依据 12 月 7 日第四期周报。"
     },
     {
       "id": "midi-mat",
@@ -1399,9 +1336,38 @@
           "https://midi-mat.com/inscription.html"
         ]
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "checked": "11 月 16 日打开官网、观众页和展商方案；费用细项行动前以结算为准。",
       "deadline": "2026-12-15"
+    },
+    {
+      "id": "printemps-numerique",
+      "name": "Printemps du Numérique",
+      "date": "2027-04-01",
+      "when": "2027/04/01–02",
+      "city": "图卢兹",
+      "venue": "Palais Consulaire",
+      "priority": "A",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "软件与 AI",
+        "企业与创业"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "CCI Toulouse",
+          "https://www.toulouse.cci.fr/produit/printemps_du_numerique"
+        ]
+      ],
+      "status": "免费，报名待开放",
+      "value": "CCI 面向中小企业经营者和员工举办，设 60 余场工作坊。可向商会提出基于真实客户案例的 PME 业务自动化分享，公开 CFP 待确认。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。"
     },
     {
       "id": "hannover",
@@ -1433,9 +1399,40 @@
           "https://www.hannovermesse.de/en/for-visitors/tickets/index-2"
         ]
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "checked": "来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。",
       "deadline": ""
+    },
+    {
+      "id": "devoxx",
+      "name": "Devoxx France",
+      "date": "2027-04-07",
+      "when": "2027/04/07–09",
+      "city": "巴黎",
+      "venue": "Palais des Congrès",
+      "priority": "A",
+      "goals": [
+        "展示"
+      ],
+      "country": "法国",
+      "sectors": [
+        "软件与 AI"
+      ],
+      "update": "往期跟进",
+      "deadline": "2027-01-10",
+      "sources": [
+        [
+          "Devoxx France",
+          "https://www.devoxx.fr/presenter"
+        ],
+        [
+          "CFP",
+          "https://devoxxfr2027.cfp.dev"
+        ]
+      ],
+      "status": "演讲征集开放",
+      "value": "建议投稿 30 分钟 Tools-in-Action，展示如何把 8000 页供应商 PDF 转成可核验的产品库。解释多模态抽取、复核、重试、成本和人工验收。对外使用客户数据须先获授权。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。"
     },
     {
       "id": "webwinkel",
@@ -1467,9 +1464,38 @@
           "https://www.webwinkelvakdagen.nl/bezoekers/gratis-tickets"
         ]
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "checked": "来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。",
       "deadline": ""
+    },
+    {
+      "id": "empack",
+      "name": "Empack",
+      "date": "2027-04-14",
+      "when": "2027/04/14–15",
+      "city": "登博斯",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "荷兰",
+      "sectors": [
+        "仓储与物流",
+        "工业与制造"
+      ],
+      "update": "往期跟进",
+      "deadline": "",
+      "sources": [
+        [
+          "Empack",
+          "https://www.empack.nl/en/home-visitors/register/"
+        ]
+      ],
+      "status": "观众资格待核实",
+      "value": "包装、仓储和 AI，免费观众登记预计 3 月初开放。",
+      "checked": "依据 11 月 30 日第三期周报。"
     },
     {
       "id": "mixit",
@@ -1499,7 +1525,7 @@
       "sectors": [
         "软件与 AI"
       ],
-      "update": "首轮保留",
+      "update": "往期跟进",
       "checked": "来自 11 月 15 日首轮资料。",
       "deadline": ""
     },
@@ -1532,7 +1558,7 @@
           "https://transportlogistic.de/en/trade-fair/tickets/"
         ]
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "checked": "来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。",
       "deadline": ""
     },
@@ -1542,7 +1568,7 @@
       "date": "2027-04-28",
       "when": "2027/04/28–29",
       "city": "佩皮尼昂",
-      "priority": "A/B",
+      "priority": "A",
       "goals": [
         "获客",
         "合作",
@@ -1553,7 +1579,7 @@
       "who": "建议两人一起，以农业业务与软件供应商身份核对参与方式。",
       "entry": "免费观众 badge 尚未开放，官网预计年底开放；AD’OCC 区域展团申请截止 2027/01/31。",
       "fee": "普通观众免费。原资料记录展团 9㎡ 为 3,591€ HT，加每展商必付 380€ HT；共享展位另询。",
-      "action": "农业软件和果蔬流通是本期业务重点时列 A，两人可共同参观。若同期主攻国际运输，则列 B，优先评估慕尼黑已约到的会谈。",
+      "action": "合伙人优先筛选果蔬批发商、合作社和包装企业，准备批次与出货记录演示。",
       "contacts": "果蔬生产和批发经营者、运输与仓储负责人、包装设备及技术服务商。",
       "demo": "批次、订单、出入库与交付记录关联查询。",
       "question": "跨仓库或运输交接时，哪部分批次信息最容易断开？",
@@ -1573,9 +1599,38 @@
         "农业与食品",
         "仓储与物流"
       ],
-      "update": "首轮保留",
-      "checked": "11 月 16 日周报按业务方向评为 A/B。11 月 24 日核对 medFEL 官网，观众证预计年底开放。展团报价沿用首轮资料。",
+      "update": "往期跟进",
+      "checked": "依据 11 月 30 日第三期周报。",
       "deadline": "2027-01-31"
+    },
+    {
+      "id": "circular-valley",
+      "name": "Circular Valley Match",
+      "date": "2027-05-04",
+      "when": "2027/05/04–05",
+      "city": "杜塞尔多夫",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "德国",
+      "sectors": [
+        "工业与制造",
+        "软件与 AI"
+      ],
+      "update": "往期跟进",
+      "deadline": "2027-05-04",
+      "sources": [
+        [
+          "b2match",
+          "https://www.b2match.com/e/circular-valley-match-2027"
+        ]
+      ],
+      "status": "商务配对开放",
+      "value": "翻新电子产品检测报告、库存追踪和回收管理适合演示。B2B 无额外费用，大会票另购。与 Hispack 撞期，有更合适的预约时才选杜塞尔多夫。",
+      "checked": "依据 11 月 30 日第三期周报。"
     },
     {
       "id": "hispack",
@@ -1583,7 +1638,7 @@
       "date": "2027-05-04",
       "when": "2027/05/04–07",
       "city": "巴塞罗那",
-      "priority": "B",
+      "priority": "A",
       "goals": [
         "获客",
         "合作",
@@ -1614,8 +1669,8 @@
         "仓储与物流",
         "工业与制造"
       ],
-      "update": "首轮保留",
-      "checked": "来自 11 月 15 日首轮资料。",
+      "update": "往期跟进",
+      "checked": "依据 11 月 30 日第三期周报。",
       "deadline": ""
     },
     {
@@ -1647,10 +1702,286 @@
           "https://www.eu-startups.com/summit/"
         ]
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "checked": "来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。",
       "watch": true,
       "deadline": ""
+    },
+    {
+      "id": "industry-show",
+      "name": "Tech for Industry Show",
+      "date": "2027-05-19",
+      "when": "2027/05/19–20",
+      "city": "巴黎",
+      "venue": "Paris Expo, Hall 7.1",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "工业与制造",
+        "软件与 AI"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "Tech for Industry Show",
+          "https://www.techforindustryshow.com/e/2027/fr/content/ticketing"
+        ],
+        [
+          "Viparis",
+          "https://www.viparis.com/en/news-events/events/tech-for-industry-show-2"
+        ]
+      ],
+      "status": "票务已公布",
+      "value": "工业 AI、机器人、MES、ERP 与供应链。以软件供应商身份预约制造企业，再决定是否购票。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。",
+      "fee": "标准票 352 € TTC。免费行业决策者票按实际职务审核，活动仅限专业人士。"
+    },
+    {
+      "id": "food4future",
+      "name": "Expo FoodTech / Food 4 Future World Summit",
+      "date": "2027-05-26",
+      "when": "2027/05/26–27",
+      "city": "毕尔巴鄂",
+      "venue": "Bilbao Exhibition Centre, Hall 2",
+      "priority": "A",
+      "goals": [
+        "展示",
+        "合作"
+      ],
+      "country": "西班牙",
+      "sectors": [
+        "农业与食品",
+        "工业与制造"
+      ],
+      "update": "往期跟进",
+      "deadline": "",
+      "sources": [
+        [
+          "Expo FoodTech",
+          "https://www.expofoodtech.com/congress/call-for-speakers-application/"
+        ],
+        [
+          "Bilbao Exhibition Centre",
+          "https://bilbaoexhibitioncentre.com/en/eventos/food-4-future-2027/"
+        ]
+      ],
+      "status": "演讲征集开放",
+      "value": "可用已实际运行的库存、质检与供应商目录讲解食品行业中小企业数字化。准备案例及可测量指标。演讲资格、费用与截止日待确认。",
+      "checked": "依据 11 月 30 日第三期周报。"
+    },
+    {
+      "id": "emaf",
+      "name": "EMAF",
+      "date": "2027-06-01",
+      "when": "2027/06/01–04",
+      "city": "马托西纽什",
+      "venue": "Exponor",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "country": "葡萄牙",
+      "sectors": [
+        "工业与制造",
+        "仓储与物流"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "Exponor",
+          "https://exponor.pt/en/emaf/exhibitor-list/"
+        ],
+        [
+          "Exponor · Bilhetes",
+          "https://exponor.pt/en/emaf/ticket-office/"
+        ]
+      ],
+      "status": "参展商名单已公布",
+      "value": "展商含 AMMA AUTOMATION、Albipack、Cachapuz、4Lean、Bresimar Automação 和 Atlas Copco。可分别讨论自动化、包装、称重、流程改进、系统集成和维护。采购意向待访谈。",
+      "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。",
+      "fee": "专业观众页注明 5 月 31 日前免费，页底仍有旧日期。核对表单届次和确认邮件后再订行程。"
+    },
+    {
+      "id": "een-de-platform",
+      "name": "德国工业 B2B 平台",
+      "date": "",
+      "when": "企业合作征集",
+      "city": "线上",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "合作"
+      ],
+      "country": "德国",
+      "sectors": [
+        "软件与 AI"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "EEN",
+          "https://een.ec.europa.eu/partnering-opportunities/german-company-developing-international-industrial-b2b-cooperation"
+        ]
+      ],
+      "status": "企业合作征集",
+      "value": "寻求多语言平台及 AI 工作流伙伴。目标国家未列法国，先确认地区资格。",
+      "checked": "依据 12 月 7 日第四期周报。",
+      "type": "partnership"
+    },
+    {
+      "id": "een-fr-workflow",
+      "name": "法国工作流与数据追踪平台",
+      "date": "",
+      "when": "企业合作征集",
+      "city": "线上",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "合作"
+      ],
+      "country": "法国",
+      "sectors": [
+        "软件与 AI"
+      ],
+      "update": "往期跟进",
+      "deadline": "",
+      "sources": [
+        [
+          "EEN",
+          "https://een.ec.europa.eu/partnering-opportunities/french-tech-company-looking-partner-co-develop-proof-impact-infrastructure"
+        ]
+      ],
+      "status": "企业合作征集",
+      "value": "TRFR20260410008。联合开发数据追踪、证据管理和 AI 分析，涉及区块链。先确认分工、知识产权和经费。公告至 2027 年 4 月 10 日。",
+      "checked": "依据 11 月 30 日第三期周报。",
+      "type": "partnership"
+    },
+    {
+      "id": "een-industrial-cyber",
+      "name": "德国工业 AI 网络安全试点",
+      "date": "",
+      "when": "企业合作征集",
+      "city": "线上",
+      "venue": "",
+      "priority": "C",
+      "goals": [
+        "合作"
+      ],
+      "country": "德国",
+      "sectors": [
+        "软件与 AI"
+      ],
+      "update": "本期新增",
+      "deadline": "2026-12-18",
+      "sources": [
+        [
+          "EEN",
+          "https://een.ec.europa.eu/partnering-opportunities/german-sme-seeks-industrial-smes-france-and-germany-pilot-users"
+        ]
+      ],
+      "status": "企业合作征集",
+      "value": "法国和德国工业中小企业可参与试点。技术供应商须有成熟组件，参与主体需满足欧盟或欧洲经济区设立和控制条件。意向截止 12 月 18 日。",
+      "checked": "依据 12 月 7 日第四期周报。",
+      "type": "partnership"
+    },
+    {
+      "id": "een-it-software",
+      "name": "意大利软件联合开发",
+      "date": "",
+      "when": "企业合作征集",
+      "city": "线上",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "合作"
+      ],
+      "country": "意大利",
+      "sectors": [
+        "软件与 AI"
+      ],
+      "update": "本期新增",
+      "deadline": "",
+      "sources": [
+        [
+          "EEN",
+          "https://een.ec.europa.eu/partnering-opportunities/software-development-company-seeks-international-partners-co-develop-test"
+        ]
+      ],
+      "status": "企业合作征集",
+      "value": "法国在目标国家中。可探讨物流、旅游及工业服务的软件联合开发、测试和交付，预算待协商。",
+      "checked": "依据 12 月 7 日第四期周报。",
+      "type": "partnership"
+    },
+    {
+      "id": "een-maintenance",
+      "name": "德国机械维护企业征集知识管理方案",
+      "date": "",
+      "when": "持续征集，公告至 2027/07/23",
+      "city": "线上",
+      "venue": "",
+      "priority": "A",
+      "goals": [
+        "合作"
+      ],
+      "country": "德国",
+      "sectors": [
+        "工业与制造",
+        "软件与 AI"
+      ],
+      "update": "往期跟进",
+      "deadline": "",
+      "sources": [
+        [
+          "EEN",
+          "https://een.ec.europa.eu/partnering-opportunities/northern-german-company-machinery-maintenance-sector-seeking-digital"
+        ],
+        [
+          "EEN GalacteaPlus",
+          "https://www.galacteaplus.es/servicios/detalle.php?ceneo=TRDE20260723020"
+        ]
+      ],
+      "status": "企业合作征集",
+      "value": "TRDE20260723020。退休员工的维修经验需要留存，企业愿意试点，成功后有机会推广到另外三家企业。",
+      "checked": "12 月 7 日核对 EEN 合作网络所载完整技术说明。",
+      "eligibility": "现场免手持录制、德语转写与步骤检索、办公系统集成、可替换的欧洲模型。员工审核后发布，避免持续录制。",
+      "pilot": "制作一条经授权的维修样例，演示录制、转写、员工校对和检索，另找可穿戴硬件伙伴。金额与采购承诺待确认。",
+      "type": "partnership"
+    },
+    {
+      "id": "een-malta",
+      "name": "马耳他 AI 工程联合开发",
+      "date": "",
+      "when": "企业合作征集",
+      "city": "线上",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "合作"
+      ],
+      "country": "马耳他",
+      "sectors": [
+        "软件与 AI"
+      ],
+      "update": "往期跟进",
+      "deadline": "",
+      "sources": [
+        [
+          "EEN",
+          "https://een.ec.europa.eu/partnering-opportunities/maltese-company-seeks-technology-partners-rd-institutions-or-domain"
+        ]
+      ],
+      "status": "企业合作征集",
+      "value": "TRMT20260804002。寻找工业视觉、实时视频或教育 AI 研发伙伴，法国在目标范围内。公告至 2027 年 8 月 4 日。",
+      "checked": "依据 11 月 30 日第三期周报。",
+      "type": "partnership"
     },
     {
       "id": "world-fira",
@@ -1681,51 +2012,22 @@
       "sectors": [
         "农业与食品"
       ],
-      "update": "首轮保留",
+      "update": "往期跟进",
       "checked": "来自 11 月 15 日首轮资料。",
       "deadline": ""
     }
   ],
-  "nextReport": "2026-11-30",
+  "nextReport": "2026-12-14",
   "updatePlan": "每周一约 08:00（法国时间）",
-  "scope": "法国全境、西班牙、德国、比利时；按价值加入荷兰等欧洲目的地，不设图卢兹距离限制。",
+  "scope": "法国、西班牙、德国、比利时、荷兰、卢森堡与葡萄牙的行业活动，以及欧洲企业发布的合作需求。",
   "notices": [
     {
-      "event": "fruit-logistica",
-      "date": "2026-11-29",
-      "kind": "优惠截止",
-      "label": "柏林果蔬展专业观众票",
-      "note": "官方专业观众票八折至 11 月 29 日，使用 FRESHWEEK。"
-    },
-    {
-      "event": "soft",
-      "date": "2026-11-30",
-      "kind": "截止",
-      "label": "SOFT 商务配对",
-      "note": "约到相关对象再安排马赛行程。"
-    },
-    {
-      "event": "place-creative",
-      "date": "2026-12-01",
-      "kind": "截止",
-      "label": "La Place aux Pitchs",
-      "note": "规则为 12/1 前提交，建议最迟 11/30；既有 SAS 产品资格待确认。"
-    },
-    {
-      "event": "btobuild",
-      "date": "2026-12-01",
-      "time": "17:00",
-      "kind": "截止",
-      "label": "BtoBuild 登记",
-      "note": "登记页时间不保证临时仍能约到会谈。"
-    },
-    {
       "event": "engage",
-      "date": "2026-12-03",
-      "time": "23:59 CET",
+      "date": "2026-12-08",
       "kind": "截止",
       "label": "ENGAGE.EU / 4YFN",
-      "note": "确认共同创始人、孵化与 MVP 验证条件。"
+      "note": "向学校确认联合创始人角色及孵化经历。",
+      "time": "23:59 CET"
     },
     {
       "event": "occitanie-invest",
@@ -1740,6 +2042,41 @@
       "kind": "优惠截止",
       "label": "MIDI MAT 参展优惠",
       "note": "先验证行业方向，不必急于付费。"
+    },
+    {
+      "event": "een-industrial-cyber",
+      "date": "2026-12-18",
+      "kind": "截止",
+      "label": "EEN · RDRDE20261118013",
+      "note": "工业网络安全试点征集。"
+    },
+    {
+      "event": "waicf",
+      "date": "2027-01-03",
+      "kind": "优惠截止",
+      "label": "WAICF · Expo Pass",
+      "note": "展览票免费期结束。"
+    },
+    {
+      "event": "ecommerce-berlin",
+      "date": "2027-01-03",
+      "kind": "优惠截止",
+      "label": "E-commerce Berlin Expo",
+      "note": "服务商早鸟票，可能提前售罄。"
+    },
+    {
+      "event": "waicf",
+      "date": "2027-01-04",
+      "kind": "截止",
+      "label": "WAICF · Future AI Leaders",
+      "note": "核对青年专业人士资格及推荐信。"
+    },
+    {
+      "event": "devoxx",
+      "date": "2027-01-10",
+      "kind": "截止",
+      "label": "Devoxx France · CFP",
+      "note": "准备技术演示摘要和可公开的案例。"
     },
     {
       "event": "medfel",
@@ -1762,7 +2099,35 @@
       "kind": "截止",
       "label": "Advanced Factories 演讲",
       "note": "准备实际流程、使用结果和限制。"
+    },
+    {
+      "event": "anuga-foodtec",
+      "date": "2027-02-22",
+      "kind": "建议办理",
+      "label": "Anuga FoodTec · B2B",
+      "note": "按 EEN 较早日期准备，平台显示 2 月 26 日。"
+    },
+    {
+      "event": "contact-leipzig",
+      "date": "2027-02-25",
+      "kind": "截止",
+      "label": "CONTACT Leipzig",
+      "note": "免费工业会谈，可提前预约。",
+      "time": "23:59 CET"
+    },
+    {
+      "event": "circular-valley",
+      "date": "2027-05-04",
+      "kind": "截止",
+      "label": "Circular Valley Match",
+      "note": "会谈需另持大会入场票。"
+    },
+    {
+      "event": "emaf",
+      "date": "2027-05-31",
+      "kind": "优惠截止",
+      "label": "EMAF",
+      "note": "复核专业观众免费登记表的届次。"
     }
-  ],
-  "revisedDate": "2026-11-24"
+  ]
 }

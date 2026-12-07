@@ -3,6 +3,7 @@ Please act as my research assistant for startup events and business opportunitie
 1. Our background
 
 I am a first-year MIAGE master’s student at Université Toulouse Capitole. I currently work on REX as a startup project and am not a REX shareholder; do not automatically describe development work or student status as being an active co-founder.
+SNEE student entrepreneur status is confirmed for 2026/2027. A French tile client has signed for a catalogue and e-commerce project. Warehouse inspection software is in internal use. Farm digitalisation is at the discovery stage and robotic arms are an R&D focus for the next six months. Prioritise published needs, bookable meetings and technical demos. Exclude the Angers agricultural hackathon. Check university incubation separately.
 Our company is a French SAS; its website is https://rex31.com/. My business partner is French and actually works in agriculture and overseas warehousing.
 Our digital business covers custom software, websites, web and mobile applications, business systems, warehouse and stock management, device inspection, work orders, document automation, systems integration and the use of AI in company processes. We have real projects and use cases.
 Use both the company website and the background I have explicitly added. Do not overlook my partner’s agriculture and overseas warehousing experience because the website mainly presents the digital business.
@@ -121,6 +122,6 @@ In the end I should be able to decide directly where we go, in which capacity, w
 
 Every Monday at about 08:00 (Europe/Paris), reuse the existing update task; do not create a second one. For each issue, read the report date, revision date and period covered in events.json, then work out the next six months and the next Monday from the day of the run.
 Current list on the website: https://zhaoyang.fr/guides/rex-opportunities/ . Compare with events.json and the past reports; report additions, eligibility changes and deadlines within the next 7, 14 and 30 days, and keep the original sources.
-Locally, keep watching FRAMES, Transfo Digitale Day and Rencontres Protéinées; the key trade events include Vinitech, SIVAL, CFIA, FRUIT LOGISTICA, Global Industrie, LogiMAT, SITL, medFEL and Hispack. For talks, watch Advanced Factories and WAICF; for university resources, ENGAGE.EU/4YFN.
+Use the latest edition as the baseline. Track Vinackathon, EnerGaïa, ITOPP, Vergèze, Anuga FoodTec, CONTACT, FIGAN and EMAF. Follow speaking calls at Devoxx, Advanced Factories and Food 4 Future. Record EEN requests with separate expression-of-interest deadlines and profile validity dates. Keep past events in the archive.
 ISE requires a VAT number and a specific proposal, and ordinary software outsourcing does not automatically qualify; the SIPRHO visitor category, the ENGAGE co-founder and incubation conditions, and the remaining places and tax treatment for Startup World must each be verified separately.
 Keep finding new events; do not simply repeat the list above. Buying tickets, submitting applications and contacting organisers are done only on later explicit instruction.

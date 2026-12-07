@@ -1,42 +1,59 @@
-# REX 创业活动与客户机会周报
+# REX 创业活动与客户机会周报 · 第 4 期
 
-周报日期为 2026-11-16，部分报名信息于 2026-11-24 补订。覆盖 2026-11-16 至 2027-05-16，时间按 Europe/Paris。
+资料日期：2026-12-07（Europe/Paris）。覆盖：2026-12-07 至 2027-06-07。
 
-范围：法国全境、西班牙、德国、比利时；按价值加入荷兰等欧洲目的地，不设图卢兹距离限制。
+范围：法国、西班牙、德国、比利时、荷兰、卢森堡与葡萄牙的行业活动，以及欧洲企业发布的合作需求。
 
-按既有周一更新计划，下期预计 11 月 30 日法国时间 08:00 左右。
+第四期，12 月 7 日。对照 11 月 30 日第三期更新，沿用旧资料的条目注明来源日期。已结束活动可在历史报告查阅。
 
-各条目注明最近核对的字段及日期。[下载 11 月 16 日原版](https://zhaoyang.fr/guides/rex-opportunities/archive/2026-11-16/report.md)。
+法国客户已签约，仓储检测已有内部使用案例。未来半年跟踪机械臂研发、集成商与食品加工企业试点。评级反映参与建议；报名、差旅及席位均须逐项确认。
+
+按既有周一更新计划，下期预计 12 月 14 日法国时间 08:00 左右。
+
+各条目注明最近核对的字段及日期。[下载 11 月 30 日周报](https://zhaoyang.fr/guides/rex-opportunities/archive/2026-11-30/report.md)。
 
 A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含税。演示、访谈与试点为建议，不是公开采购需求。
 
 ## 近期行动
 
-- 11/24–29 · 柏林专业观众票。先确认柏林之行是否符合农业与仓储客户开发计划。专业观众票八折至 11 月 29 日，优惠码为 FRESHWEEK。
-- 11/30–12/03 · 巴黎或波尔多。农业业务优先 Vinitech。若已约到零售或供应链企业，可合并巴黎两展行程，并分别核对票种。
-- 12/03 前 · 大学创业申请与商务对接。请学校确认 ENGAGE.EU 的共同创始人与孵化资格。ISE 已开放技术挑战，可选一项与产品匹配的需求申请会谈。
+- 12 月 9 日 · [Vinackathon 或 EnerGaïa](https://zhaoyang.fr/guides/rex-opportunities/zh/#vinackathon)。若获得酒庄技术供应商路演席位，一人去 Lattes，一人走访能源展。否则优先蒙彼利埃能源展。
+- 12 月 15 日 · [在 ITOPP 见机器人与电子技术企业](https://zhaoyang.fr/guides/rex-opportunities/zh/#itopp-robotics)。带一份检测工单，和集成商讨论如何把设备测量值写回仓储系统。12 月 16 日在 Vergèze 听食品企业提出想试验的流程。
+- 提前约谈 · [Anuga FoodTec 食品工业配对](https://zhaoyang.fr/guides/rex-opportunities/zh/#anuga-foodtec)。用英文填写设备集成需求，预约食品加工、包装和仓储企业。没有合适的预约时，保留雷恩 CFIA 的行程。
+
+- 12/07 · 核实两项资格。请学校核对 4YFN 联合创始人与孵化要求，向 Vinackathon 主办方确认供应商席位。
+- 12/08 · 准备客户案例。准备法语目录及订单演示，按酒庄或能源企业整理目标客户。
+- 12/09–10 · 蒙彼利埃与 Lattes。技术负责人记录系统接口与重复录入问题，合伙人确认企业联系人和后续会谈。
+- 12/11–14 · 德国维修知识库原型。用一条维修记录演示德语转写、员工校对与检索，列出欧洲模型和免手持硬件待验证项。
+- 12/15 · ITOPP · Thégra。带检测报告样例，询问集成商能提供的接口和现场试点条件。
+- 12/16 · AD’OCC · Vergèze。参加前确认服务商资格，11:00 听食品企业说明希望试验的项目。
+- 12/17–20 · 跟进试点与演讲。按联系人整理试点范围与下一次会谈。为 Devoxx 撰写演示摘要，确认客户允许公开的资料。
 
 ## 截止与开放提醒
 
-- 2026-11-29 · 优惠截止 · 柏林果蔬展专业观众票。官方专业观众票八折至 11 月 29 日，使用 FRESHWEEK。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#fruit-logistica)
-- 2026-11-30 · 截止 · SOFT 商务配对。约到相关对象再安排马赛行程。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#soft)
-- 2026-12-01 · 截止 · La Place aux Pitchs。规则为 12/1 前提交，建议最迟 11/30；既有 SAS 产品资格待确认。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#place-creative)
-- 2026-12-01 17:00 · 截止 · BtoBuild 登记。登记页时间不保证临时仍能约到会谈。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#btobuild)
-- 2026-12-03 23:59 CET · 截止 · ENGAGE.EU / 4YFN。确认共同创始人、孵化与 MVP 验证条件。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#engage)
+- 2026-12-08 23:59 CET · 截止 · ENGAGE.EU / 4YFN。向学校确认联合创始人角色及孵化经历。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#engage)
 - 2026-12-10 · 截止 · Occitanie Invest。有明确产品、收入与融资计划后推进。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#occitanie-invest)
 - 2026-12-15 · 优惠截止 · MIDI MAT 参展优惠。先验证行业方向，不必急于付费。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#midi-mat)
+- 2026-12-18 · 截止 · EEN · RDRDE20261118013。工业网络安全试点征集。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#een-industrial-cyber)
+- 2027-01-03 · 优惠截止 · WAICF · Expo Pass。展览票免费期结束。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#waicf)
+- 2027-01-03 · 优惠截止 · E-commerce Berlin Expo。服务商早鸟票，可能提前售罄。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#ecommerce-berlin)
+- 2027-01-04 · 截止 · WAICF · Future AI Leaders。核对青年专业人士资格及推荐信。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#waicf)
+- 2027-01-10 · 截止 · Devoxx France · CFP。准备技术演示摘要和可公开的案例。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#devoxx)
 - 2027-01-31 · 截止 · medFEL 区域展团。与免费专业观众报名分开。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#medfel)
 - 2027-02-02 · 截止 · ISE 技术供应商。采用供应商专门截止，非通用页头日期。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#ise)
 - 2027-02-07 23:59:59 CET · 截止 · Advanced Factories 演讲。准备实际流程、使用结果和限制。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#advanced-factories)
+- 2027-02-22 · 建议办理 · Anuga FoodTec · B2B。按 EEN 较早日期准备，平台显示 2 月 26 日。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#anuga-foodtec)
+- 2027-02-25 23:59 CET · 截止 · CONTACT Leipzig。免费工业会谈，可提前预约。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#contact-leipzig)
+- 2027-05-04 · 截止 · Circular Valley Match。会谈需另持大会入场票。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#circular-valley)
+- 2027-05-31 · 优惠截止 · EMAF。复核专业观众免费登记表的届次。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#emaf)
 
 ## 行程取舍
 
-- 11/17（已结束）· 图卢兹两场本地活动：Transfo Digitale Day 在 La Cité，企业展在 MEETT。软件需求交流优先前者；两人可分工。
-- 11/30–12/03 · 巴黎、波尔多与本地对接：Tech for Retail / Supply Chain Event 可同程但分别取票；与 Vinitech、FRAMES、BtoBuild、SOFT、La Place、Tech Spirit 和 Aeromart 取舍。
-- 03/01–04 · 巴塞罗那同程：ENGAGE／4YFN 与 Talent Arena 可组合；若入选 ENGAGE，先满足四日参与要求。
-- 03/15–18 · 里昂或斯图加特：法国制造业客户选 Global Industrie；仓储系统与设备集成选 LogiMAT。若入选 3/18 Occitanie Invest，还需保留图卢兹当天。
-- 03/31–04/02 · 巴塞罗那或 Labège：Advanced Factories 与 MIDI MAT 重叠。演讲获选优先履行演讲安排；本地设备需求调研可由合伙人负责。
-- 04/26–29 · 慕尼黑或佩皮尼昂：国际仓储与运输合作选 transport logistic；农业软件和果蔬流通选 medFEL。
+- 12/09 · Vinackathon · EnerGaïa：获得供应商席位后分工，能源展可在 10 日继续拜访。
+- 03/09–11 · CFIA · Nexus Luxembourg：默认两人去雷恩。卢森堡已有明确会面时再分工。
+- 03/15–19 · Global Industrie · LogiMAT · FIGAN：技术负责人在里昂制造业和斯图加特仓储物流之间按预约取舍，农业合伙人去 FIGAN。若融资入选，保留 18 日图卢兹会谈。
+- 03/31–04/02 · Advanced Factories · Printemps du Numérique：入选演讲时技术负责人去巴塞罗那，合伙人可在图卢兹拜访中小企业。
+- 05/04–07 · Hispack · Circular Valley Match：包装客户优先巴塞罗那，翻新检测伙伴已确认会面时考虑杜塞尔多夫。
+- 05/19–06/04 · Tech for Industry Show · EMAF：巴黎供应商门票和葡萄牙差旅分别按客户预约决定，无须两人默认同行。
 
 ## 准备材料
 
@@ -44,7 +61,7 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 ### 农业与食品
 
-适用：Vinitech · SIVAL · CFIA · FRUIT LOGISTICA · medFEL
+适用：Anuga FoodTec · SIVAL · CFIA · FRUIT LOGISTICA · medFEL
 
 演示：供应商／农户来料、批次、收货重量、库存、筛选或加工、发货及单据。
 
@@ -54,7 +71,7 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 ### 仓储与物流
 
-适用：Supply Chain Event · SITL · LogiMAT · transport logistic
+适用：CONTACT · SITL · LogiMAT · transport logistic
 
 演示：收货、产品识别、检测结果、库位与库存、订单、出库、发货记录。
 
@@ -64,7 +81,7 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 ### 演讲与创业申请
 
-适用：Advanced Factories · WAICF · ENGAGE.EU
+适用：Devoxx France · Advanced Factories · Food 4 Future · ENGAGE.EU
 
 演示：业务问题、原流程、已实现功能、实际使用范围、测量结果与限制。
 
@@ -74,285 +91,114 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 ## 活动与机会
 
-### Transfo Digitale Day
+### Club Jeunes Entreprises · Elevator Pitch
 
-2026/11/17 · 法国 · 图卢兹 · La Cité · A 优先行动
-目标：获客、合作。状态：活动日期已过。本期：首轮保留。
+2026/12/07 · 18:00–21:00 · 法国 · 图卢兹 · Palais Consulaire · B 有条件参加
+目标：获客、合作。状态：报名已于 12 月 2 日截止。本期：本期新增。
 
-- 参与价值：企业数字化、数据和 AI 问题，与 REX 的软件服务直接相关；本地参会成本低。
-- 身份与分工：本人以软件与 AI 服务商、REX 企业代表身份参加；合伙人可参加业务交流。
-- 入口与截止：本场活动日期为 11 月 17 日。
-- 费用：免费参会（首轮资料）；其他权益按报名确认。
-- 下一步：如需会后资料，可查看主办方活动页。
-- 建议接触：中小企业负责人、业务负责人、数字化服务商。
-- 演示案例：订单、库存和单据相连的完整流程。
-- 交流问题：你们每周在哪个环节重复录入或核对最多？
-- 试点方向：选择一种单据或一个业务环节，记录现有耗时后验证自动化方案。
-- 资料来源与复核：11 月 15 日首轮资料；本期保留，未对全部字段重新核验。
+- 参与价值：一人一分钟介绍公司，限创办或接手企业未满三年的负责人。仅供已报名者安排行程。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
 
-[主办方与议程](https://www.agence-adocc.com/-evenements-/transfo-digitale-day-2026/) · [Digital 113 参会入口](https://www.digital113.fr/event/transfo-digitale-day-2026-154/register)
+[CCI Toulouse](https://www.toulouse.cci.fr/evenement/club-des-jeunes-entreprises-elevator-pitch-2)
 
-### Salon de l’Entreprise & de la Franchise Occitanie
+### AI Product Sprint
 
-2026/11/17 · 法国 · 图卢兹 · MEETT · A 优先行动
-目标：获客、合作。状态：活动日期已过。本期：首轮保留。
+2026/12/08 · 法国 · 图卢兹 · C 持续观察
+目标：展示、合作。状态：工作坊。本期：往期跟进。
 
-- 参与价值：接触创业者、中小企业经营者、商会和融资支持机构，适合网站与业务软件服务。
-- 身份与分工：合伙人以企业代表参加；两人分工时，本人可去 Transfo Digitale Day。
-- 入口与截止：本场活动日期为 11 月 17 日。
-- 费用：免费入场；展位费用另询。
-- 下一步：如需会后资料，可查看主办方活动页。
-- 资料来源与复核：11 月 15 日首轮资料；本期保留，未对全部字段重新核验。
+- 参与价值：La Mêlée 的 Softr 与 AI 产品工作坊，适合学生创业者练习原型。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
 
-[报名表](https://www.salon-entreprise-occitanie.fr/inscription) · [参会信息](https://www.salon-entreprise-occitanie.fr/infos)
-
-### Matinale IA générative
-
-2026/11/19 · 09:30–11:00 · 法国 · 图卢兹 · 55 avenue Louis Breguet · B 有条件参加
-目标：获客、合作。状态：活动日期已过。本期：本期新增。
-
-- 参与价值：本地中小企业使用 AI 创建小应用与交流实践。
-- 身份与分工：本人以软件与 AI 供应商身份参加。
-- 入口与截止：本场活动日期为 11 月 19 日。
-- 费用：费用与会员限制尚未核实。
-- 资格条件：按实际企业身份确认参与条件。
-- 下一步：如需会后资料，可查看主办方活动页。
-- 资料来源与复核：11 月 16 日打开主办方活动页，复核时间、地点及报名入口。
-
-[活动与报名](https://www.cpme31.fr/agenda/matinale-lia-generative-en-pratique-creer-sa-mini-app-usages-et-prompts/)
-
-### EIC 2027 融资机会线上说明会
-
-2026/11/19 · 线上 · 线上 · B 有条件参加
-目标：融资。状态：活动日期已过。本期：本期新增。
-
-- 参与价值：了解欧洲创新委员会 2027 资助要求，无需远行。
-- 身份与分工：本人先了解可融资产品与资格边界。
-- 入口与截止：本场活动日期为 11 月 19 日。报名于 11 月 18 日 09:30 CET 截止。
-- 费用：本期资料未单列费用。
-- 资格条件：常规定制开发业务不自动符合 EIC 资助条件。
-- 下一步：如需会后资料，可查看主办方活动页。
-- 资料来源与复核：来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。
-
-[欧盟官方活动](https://eic.ec.europa.eu/events/online-information-day-eic-funding-opportunities-2027-2026-11-19_en)
-
-### Convergences Touristiques
-
-2026/11/23–24 · 法国 · 图卢兹 · La Cité · B 有条件参加
-目标：获客、合作。状态：已开放。本期：本期新增。
-
-- 参与价值：旅游目的地、旅行服务的预订、营销数据与业务自动化。
-- 身份与分工：本人接触目的地管理者及旅游企业。
-- 入口与截止：优先面向全行业的 11/24；11/23 有 OGD 专门安排。
-- 费用：11/24 公开票价 50€，税别尚未核实。
-- 资格条件：不同日期与套餐的适用人群分别核对。
-- 下一步：选择 11/24，筛选预订、客户数据和营销流程相关对象。
-- 资料来源与复核：来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。
-
-[官方票务与日程](https://qualite-tourisme-occitanie.fr/convergences/)
-
-### CBC 网络安全展
-
-2026/11/25–26 · 法国 · 图卢兹 · MEETT · B 有条件参加
-目标：合作。状态：免费预约。本期：本期新增。
-
-- 参与价值：接触 IT 服务商、集成商与企业伙伴。
-- 身份与分工：本人以开发与系统集成经验交流。
-- 入口与截止：专业观众和学生采用不同报名渠道。
-- 费用：免费观众预约。
-- 资格条件：不将自己表述为具备未取得的安全认证或专业资质。
-- 下一步：先筛选能共同交付的软件与 IT 合作方。
-- 资料来源与复核：11 月 16 日复核官方合作页的日期、地点与免费访客入口。
-
-[官网与预约](https://cbc-convention.com/) · [官方合作活动页](https://www.cpme31.fr/agenda/salon-cbc-le-salon-pro-de-la-securite-numerique-2026/)
-
-### Rencontres Protéinées d’Occitanie
-
-2026/11/26 · 09:00–19:00 · 法国 · 图卢兹 · Hôtel Palladia · A 优先行动
-目标：获客、合作。状态：已开放。本期：本期新增。
-
-- 参与价值：本地企业负责人交流，14:30 安排 Speed Business；适合需求访谈与转介绍。
-- 身份与分工：两人均适合；分别介绍软件能力与业务场景。
-- 入口与截止：已有票务入口，活动交流不代表企业已有采购预算。
-- 费用：普通票资料为 55€ HT；合作方会员价 60€ TTC，按真实身份与结算页核对。
-- 资格条件：会员优惠需核实；不默认 REX 已有会员资格。
-- 下一步：准备三分钟法语介绍和一个实际系统，目标是预约后续需求访谈。
-- 资料来源与复核：11 月 16 日打开合作方页面确认 11/26、Hôtel Palladia；票价保留周报中的差异。
-
-[合作活动页与票务](https://www.cpme31.fr/agenda/evenement-partenaire-rencontres-proteinees-doccitanie/)
-
-### Tech for Retail
-
-2026/11/30–12/01 · 法国 · 巴黎 · Porte de Versailles · Hall 7.2 · B 有条件参加
-目标：获客、合作。状态：已开放。本期：本期新增。
-
-- 参与价值：零售、电商、客户管理、库存和 AI 应用。
-- 身份与分工：本人主导，按软件供应商身份参加。
-- 入口与截止：零售企业可申请免费证。面向零售业的软件和服务供应商凭付费证入场。
-- 费用：11 月 24 日的供应商预登记价为 330 € TTC，票务页标示原价 440 € TTC。
-- 资格条件：票务页注明不接待以学生身份参观者。REX 以软件供应商身份购票。
-- 下一步：先约零售企业，再决定是否按供应商价购票。若同去 Supply Chain Event，两场分别取证。
-- 资料来源与复核：11 月 24 日核对票务页的供应商票价、学生限制及参观条款第 3 条。
-
-[购票入口](https://www.techforretail.com/fr/registration/purchase) · [本届票务条款](https://event.techforretail.com/e/techforretail2026/fr/content/cgs)
-
-### Vinitech-Sifel
-
-2026/12/01–03 · 法国 · 波尔多 · Parc des Expositions · A 优先行动
-目标：获客、合作。状态：已开放。本期：首轮保留。
-
-- 参与价值：农业获客重点。葡萄酒、果树、蔬菜产业覆盖生产、设备、包装和销售，适合两人结合农业经验与软件案例交流。
-- 身份与分工：建议两人一起；合伙人交流经营问题，本人演示库存、订单、批次追踪和单据流程。
-- 入口与截止：专业观众可在线取票。12 月 1 至 3 日每日 08:30 至 18:00 开放，从波尔多展览中心 B 门或 K 门入场。
-- 费用：25€ TTC，覆盖三天；个人学生没有单独优惠。
-- 下一步：两人共同演示批次、库存、加工与发货。12 月初与巴黎零售／供应链展、图卢兹 FRAMES、马赛 SOFT 等撞期，按已确认会谈取舍。
-- 建议接触：农业经营者、合作社运营负责人、仓储负责人、农业设备与软件服务商。
-- 演示案例：订单进入、库存变化、出库、单据生成及批次查询。
-- 交流问题：从客户订单到出库单，现在需要在哪几处重复录入？
-- 试点方向：先覆盖一个产品批次或一条订单流程，不同时改造全部系统。
-- 资料来源与复核：11 月 24 日核对主办方 FAQ 的开放时间、入口和票价。
-
-[活动官网](https://www.vinitech-sifel.com/) · [购买观众票](https://billetterie.vinitech-sifel.com/Boutique-Billetterie?trk=WEB) · [观众常见问题](https://www.vinitech-sifel.com/visiter/faq-visiteurs)
-
-### La Nuit des Réseaux
-
-2026/12/01 · 法国 · 图卢兹 · B 有条件参加
-目标：获客、合作。状态：待确认。本期：首轮保留。
-
-- 参与价值：本地企业网络和商务快速交流，适合建立合作、转介绍关系。
-- 身份与分工：本人或合伙人以企业代表参加。
-- 入口与截止：有预报名入口；页面偏向俱乐部、集体和会员参与，个人路线需先确认。
-- 费用：90€ HT／人（首轮资料）。
-- 下一步：确认个人参加方式和可接触的企业类型，再与 Vinitech 行程比较。
-- 资料来源与复核：来自 11 月 15 日首轮资料。
-
-[图卢兹活动页](https://nuit-des-reseaux.com/toulouse/) · [La Mêlée](https://lamelee.com/evenement/nuit-des-reseaux-2026/)
-
-### SOFT
-
-2026/12/01 · 法国 · 马赛 · B 有条件参加
-目标：合作、融资。状态：已开放。本期：首轮保留。
-
-- 参与价值：企业发展、融资和合作交流，可提前申请商务会谈；有约见对象才值得专程前往。
-- 身份与分工：有明确合作或融资目标的一名企业代表。
-- 入口与截止：B2B 配对报名开放，截止 2026/11/30。
-- 费用：活动免费；差旅自理。
-- 下一步：先在配对平台确认相关对象和会面，再决定出行。
-- 资料来源与复核：来自 11 月 15 日首轮资料。
-
-[商务配对入口](https://www.b2match.com/e/soft2026) · [主办活动页](https://soft.risingsud.fr/)
-
-### FRAMES 法西企业 B2B
-
-2026/12/01 · 14:30–17:30 · 法国 · 图卢兹 · MEETT · A 优先行动
-目标：获客、合作。状态：报名已截止。本期：本期新增。
-
-- 参与价值：航空、航天和国防产业跨境合作，寻找法国与西班牙工业软件伙伴。
-- 身份与分工：本人代表 REX，以软件与自动化方案供应商身份申请。
-- 入口与截止：CCI 公布的报名截止日为 11 月 17 日。已报名的团队按邀请确认 12 月 1 日下午场次。
-- 费用：费用及 Aeromart 现场通行权益待确认。
-- 资格条件：表单涵盖电子、航电与软件、自动化、工业 4.0。如实说明已有检测、库存经验，不声称航空业绩。
-- 下一步：已获确认的团队再核对入场证。尚未报名的团队可评估同期波尔多或巴黎的行业展。
-- 演示案例：电子产品检测记录与库存、出入库连接的实际系统。
-- 资料来源与复核：11 月 24 日核对 CCI Occitanie 公告的截止日与会谈时间。
-
-[官方申请表](https://docs.google.com/forms/d/e/1FAIpQLSd0Oy2nUbg0joI9oWWY-qrlI4dNWrctCQfS1CtR6eDndYur0Q/viewform) · [CCI 公告](https://www.occitanie.cci.fr/actualite/frames-vous-propose-deux-rendez-vous-dedies-la-filiere-aeronautique)
-
-### BtoBuild
-
-2026/12/01 · 08:30–17:00 · 法国 · 图卢兹 · La Cité · B 有条件参加
-目标：获客、合作。状态：配对开放。本期：本期新增。
-
-- 参与价值：可持续建筑合作，本届聚焦洪水与黏土胀缩风险。
-- 身份与分工：有建筑巡检、现场数据、设施管理方案时，由本人寻找合作。
-- 入口与截止：预安排 B2B 平台开放；周报所列登记截止 12/1 17:00，行动前确认。
-- 费用：费用未明确。
-- 资格条件：具体方案须回应本届建筑主题，普通开发介绍不足以判断匹配。
-- 下一步：先看议程与技术需求，再决定是否值得安排会谈。
-- 资料来源与复核：11 月 16 日复核主办方主题与议程；报名平台未完整展开。
-
-[主办方与报名](https://www.agence-adocc.com/-evenements-/btobuild-2026-rendez-vous-business-innovation-du-batiment-durable/)
-
-### Supply Chain Event
-
-2026/12/01–02 · 法国 · 巴黎 · Porte de Versailles · Pavillon 1 · B 有条件参加
-目标：获客、合作。状态：资格待确认。本期：本期新增。
-
-- 参与价值：供应链项目、软件集成商与业务合作。
-- 身份与分工：两人均适合，合伙人的仓储经验有用。
-- 入口与截止：12 月 1 日 09:00 至 19:00、2 日 09:00 至 17:00 开放。MySCE 会谈另有准入条件。
-- 费用：普通访客 105€ HT；学生／教师 17€ HT，需审核。
-- 资格条件：普通票面向货主和项目方；软件服务商是否适用须先确认。
-- 下一步：先确认可用身份和商务对接权益，再安排巴黎行程。
-- 资料来源与复核：11 月 24 日核对主办方 FAQ 中的两类票价、审核要求和开放时间。REX 作为供应商的可用权益仍待确认。
-
-[官方参会与价格](https://www.supplychain-event.com/fr-fr/Participer0.html) · [票价与开放时间](https://www.supplychain-event.com/fr-fr/infos-pratiques/faq.html)
-
-### La Place Créative / La Place aux Pitchs
-
-2026/12/02 · 法国 · 蒙彼利埃 · Parc des expositions，Hall B1 · B 有条件参加
-目标：展示、合作。状态：需审核。本期：首轮保留。
-
-- 参与价值：创业网络、专家预约与三分钟 pitch；近期可准备的项目展示机会。
-- 身份与分工：本人带一个具体产品申请；既有 SAS 下的新产品是否适用需确认。
-- 入口与截止：主展报名开放。Pitch 申请要求 12 月 1 日前提交，建议 11 月 30 日前完成；12 月 2 日 14:00–16:00 初选，前五名进入决赛。
-- 费用：主展免费；pitch 费用原资料未单独确认。
-- 资格条件：申请表阶段覆盖创意、市场调研、法律形式、商业计划、融资和注册，没有既有运营企业的独立选项；不能据此直接认定符合或被排除。
-- 下一步：核对既有企业参赛资格，准备三分钟产品介绍，并留出 12 月 2 日下午。
-- 资料来源与复核：11 月 15 日首轮资料；本期保留，未对全部字段重新核验。
-
-[比赛说明](https://www.laplacecreative.com/visiter/la-place-aux-pitchs) · [正式申请表](https://placeauxpitchs2026.questionnaireweb.com/f/467768/4qpfRXy36JkLhMQwnWpgi8) · [展会官网](https://www.laplacecreative.com/)
-
-### Tech Spirit Barcelona
-
-2026/12/02–03 · 西班牙 · 巴塞罗那 · Casa Llotja de Mar · B 有条件参加
-目标：展示、合作、融资。状态：已开放。本期：首轮保留。
-
-- 参与价值：AI、创业、硬件和投资交流；有产品化与国际合作目标时值得出行。
-- 身份与分工：本人以产品团队或企业代表参加。
-- 入口与截止：免费参会登记开放；首轮资料记录投资人十分钟会谈于 11 月 18 日开放预约，需对方接受，法国企业条件待核对。
-- 费用：免费入场，须注册；差旅另计。
-- 下一步：查看投资人会谈的预约状态和资格。收到对方确认后再安排差旅。
-- 资料来源与复核：11 月 15 日首轮资料；本期保留，未对全部字段重新核验。
-
-[正式参会登记](https://luma.com/techspirit26) · [ACCIÓ 投资交流](https://www.accio.gencat.cat/ca/activitats/grans-actes/forum-inversio/index.html)
-
-### Aeromart Student Day
-
-2026/12/03 · 09:00–16:00 · 法国 · 图卢兹 · MEETT · A 优先行动
-目标：合作。状态：需审核。本期：首轮保留。
-
-- 参与价值：用学生入口了解航空产业、参加企业交流和展会参观，本地投入低。
-- 身份与分工：本人以 UT Capitole MIAGE M1 学生身份申请；合伙人不能套用学生资格。
-- 入口与截止：学生须提前联系 psouques@advbe.com 报名；不接受现场报名。
-- 费用：学生日免费。普通商务观众单日票为 750€ HT，且不含预安排 B2B 会谈（首轮资料）。
-- 下一步：按官方学生日流程申请，确认学生证明与参观安排；不将学生票当成完整商务配对票。
-- 资料来源与复核：来自 11 月 15 日首轮资料。
-
-[学生日说明](https://aeromart-toulouse.com/fr/emploi-etudiants/student-day) · [商务观众权益](https://aeromart-toulouse.com/fr/visiter/inscription-visiteurs)
+[La Mêlée](https://lamelee.com/evenement/masterclass-entrepreneuriale-ai-product-sprint-toulouse/)
 
 ### EnerGaïa
 
-2026/12/09–10 · 法国 · 蒙彼利埃 · B 有条件参加
-目标：获客、合作。状态：已开放。本期：首轮保留。
+2026/12/09–10 · 法国 · 蒙彼利埃 · A 优先行动
+目标：获客、合作。状态：已开放。本期：优先级更新。
 
 - 参与价值：可再生能源、工业、建筑与农业能源场景，适合工单、运维和设备数据看板。
-- 身份与分工：本人以软件服务商或学生入口参加，合伙人可按农业业务身份核对。
-- 入口与截止：免费观众报名开放，有专业人士和学生入口；晚间 networking 另行订票。
+- 身份与分工：两人按客户名单分工；若确认 Vinackathon 供应商席位，可留一人去 Lattes。
+- 入口与截止：专业观众免费注册。12 月 9 日 18:00 的周年晚会另购票。
 - 费用：观众免费；晚会费用尚未核实。
 - 下一步：优先接触有运维流程、设备台账和工单管理需求的企业。
 - 建议接触：能源设备运营、维护负责人及农业能源项目经营者。
 - 演示案例：设备台账、巡检、维修工单和处理记录。
 - 交流问题：一次故障的报修、派工和验收记录现在存在哪里？
 - 试点方向：以一类设备的工单为范围，硬件采集和现场部署另行评估。
-- 资料来源与复核：来自 11 月 15 日首轮资料。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
 
 [观众入口](https://www.energaia.fr/fr/content/votre-profil-visiteur) · [论坛介绍](https://www.energaia.fr/fr/content/decouvrez-le-forum)
+
+### Vinackathon
+
+2026/12/09 · 08:30–18:00 · 法国 · Lattes · Mas de Saporta · A 优先行动
+目标：获客、合作。状态：供应商席位待确认。本期：本期新增。
+
+- 参与价值：酒庄围绕实际经营问题组队，13:00 安排技术供应商路演，16:30 展示方案。
+- 入口与截止：专题页的合作伙伴入口已链接到创业企业报名表。13:00 路演席位、费用和表单受理情况仍需向 elodie.ledrean@agence-adocc.com 确认。
+- 试点方向：用已有经销商目录及订单演示，询问酒庄库存与网店销售如何核对。从一个酒庄的产品目录开始。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[La Mêlée](https://lamelee.com/evenement/vinackathon-2026-3e-edition/) · [AD’OCC](https://www.agence-adocc.com/-evenements-/vinackathon-2026/) · [Vinackathon](https://lamelee.com/vinackathon/) · [Vinackathon 2026 · Inscription Startups](https://lamelee.fillout.com/t/huMgPmYkWKus)
+
+### JS&Co · Défier les GAFAM dans l’automobile
+
+2026/12/10 · 19:00–22:00 · 法国 · 图卢兹 · B 有条件参加
+目标：获客、合作。状态：技术交流。本期：本期新增。
+
+- 参与价值：在 La Cantine 交流汽车行业的软件技术与平台依赖。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[La Mêlée](https://lamelee.com/evenement/meetup-jsco-defier-les-gafam-dans-lautomobile/)
+
+### 工业机器人与功率电子交流会
+
+2026/12/15 · 13:30–17:30 · 法国 · Thégra · ITOPP, 1160 route de Miers · A 优先行动
+目标：获客、合作。状态：须报名，名额有限。本期：本期新增。
+
+- 参与价值：AD’OCC、Cauvaldex 和 Mecanic Vallée 组织。议程含 Power’Occ、CEA 演示、Captronic、地区机器人产业交流及 16:00 参观 ITOPP。
+- 入口与截止：活动页提供报名表和拼车入口。费用及剩余名额待确认。
+- 试点方向：向集成商演示仓储检测与工单记录，讨论检测结果采集、生成报告和回写数据库。机械臂控制、电气和安全认证需要专业伙伴。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[AD’OCC](https://www.agence-adocc.com/-evenements-/rdv-de-leco-osez-lautoconsommation-collective-796/) · [AD’OCC · Microsoft Forms](https://forms.cloud.microsoft/pages/responsepage.aspx?id=5hE9daj35UiPieK-rk0yUgrXV1BR_clMp79DfXMlv0RUMDhUSjZCMVpIMTkwMUpJQjlKSDNKRExQMy4u&route=shorturl)
+
+### 食品加工中小企业 AI 交流会
+
+2026/12/16 · 08:45–13:00 · 法国 · Vergèze · Caveau d’Héraclès · A 优先行动
+目标：获客、合作。状态：供应商资格待确认。本期：往期跟进。
+
+- 参与价值：AD’OCC 与 AREA Occitanie 安排企业经验分享、EDIH OccitanIA 介绍、11:00 企业讨论希望试验的项目，12:00 参观酒庄。
+- 入口与截止：已有报名表，费用与服务商资格待确认。联系人为 elodie.ledrean@agence-adocc.com 和 anne.chassang@areaoccitanie.com。
+- 试点方向：两人分别负责技术与行业访谈，演示库存、质检与异常记录。选择一个车间的一项人工记录试点。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[AD’OCC](https://www.agence-adocc.com/-evenements-/rdv-de-leco-ia-et-performance-des-pme-agroalimentaires-des-solutions-concretes-pour-vos-metiers/) · [AD’OCC · Microsoft Forms](https://forms.cloud.microsoft/pages/responsepage.aspx?id=5hE9daj35UiPieK-rk0yUgrXV1BR_clMp79DfXMlv0RUREUzVk1HQTlRMFRHUktQRkdNU0VFUTNHNy4u&route=shorturl)
+
+### JS&Co · Optimiser son SEO
+
+2026/12/16 · 19:00–22:00 · 法国 · 图卢兹 · B 有条件参加
+目标：获客、合作。状态：免费交流。本期：本期新增。
+
+- 参与价值：在 La Cantine 讨论企业网站的搜索优化。蒙彼利埃地区活动结束后按交通决定是否参加。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[La Mêlée](https://lamelee.com/evenement/meetup-jsco-optimiser-son-seo-par-sami-touihri/)
+
+### Masterclass · Trouver ses premiers clients
+
+2026/12/17 · 法国 · 图卢兹 · B 有条件参加
+目标：获客、合作。状态：付费课程。本期：本期新增。
+
+- 参与价值：初创企业制定获客计划的培训。费用 90 € HT，即 108 € TTC。
+- 资料来源与复核：依据 12 月 7 日第四期周报。
+
+[CCI Toulouse](https://www.toulouse.cci.fr/produit/masterclass-trouver-ses-premiers-clients)
 
 ### SIVAL
 
 2027/01/12–14 · 法国 · 昂热 · Parc des Expositions · A 优先行动
-目标：获客、合作。状态：免费报名。本期：本期新增。
+目标：获客、合作。状态：免费报名。本期：往期跟进。
 
 - 参与价值：种植企业、合作社、生产者组织与农业供应商，验证管理软件需求。
 - 身份与分工：两人共同参加，以农业经营与软件供应商真实角色介绍。
@@ -364,10 +210,25 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 [2027 正式报名](https://angers.a-p-c-t.net/SIVAL/2027/preenregistrement?lang=fr) · [主办方说明](https://www.sival-angers.com/demandez-votre-badge-pour-le-sival/)
 
+### Agriflanders
+
+2027/01/14–17 · 比利时 · 根特 · Flanders Expo · B 有条件参加
+目标：获客、合作。状态：票价已公布。本期：往期跟进。
+
+- 参与价值：畜牧、家禽、养殖与设备方向。
+- 身份与分工：合伙人主导，本人负责数字化方案。
+- 入口与截止：官网已公布观众票价，学生优惠由学校提前办理。
+- 费用：成人票 19 €，学生票 10 €，限学校提前办理。
+- 资格条件：适合养殖软件成为明确业务线后参加。
+- 下一步：以种植和流通为主时优先 SIVAL，不为覆盖国家重复出行。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
+
+[官网](https://www.agriflanders.be/en/) · [展商申请](https://www.agriflanders.be/en/inschrijvingsformulier/) · [Agriflanders · Bezoekers](https://www.agriflanders.be/en/bezoekers-praktisch/)
+
 ### Club LR Afterwork Pitch
 
 2027/01/14 · 19:00 · 法国 · 蒙彼利埃 · B 有条件参加
-目标：获客、合作。状态：需审核。本期：首轮保留。
+目标：获客、合作。状态：需审核。本期：往期跟进。
 
 - 参与价值：每人约一分钟介绍业务，适合练习 REX 介绍、建立中小企业联系。
 - 身份与分工：本人或合伙人，以会员或会员邀请的企业代表身份参加。
@@ -378,25 +239,20 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 [活动与报名条件](https://www.clublr.pro/evenements/afterwork-pitch-elevator-entrepreneur-janvier-2027)
 
-### Agriflanders
+### Rolling Stock Days
 
-2027/01/14–17 · 比利时 · 根特 · Flanders Expo · B 有条件参加
-目标：获客、合作。状态：展商申请。本期：本期新增。
+2027/01/19–20 · 法国 · 斯特拉斯堡 · B 有条件参加
+目标：获客、合作。状态：观众资格待核实。本期：往期跟进。
 
-- 参与价值：畜牧、家禽、养殖与设备方向。
-- 身份与分工：合伙人主导，本人负责数字化方案。
-- 入口与截止：2027 展商申请表存在；普通观众开票与票价尚未核实。
-- 费用：观众票价与展商报价待确认。
-- 资格条件：适合养殖软件成为明确业务线后参加。
-- 下一步：以种植和流通为主时优先 SIVAL，不为覆盖国家重复出行。
-- 资料来源与复核：来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。
+- 参与价值：铁路制造业商务配对，先确认服务商入口和费用。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
 
-[官网](https://www.agriflanders.be/en/) · [展商申请](https://www.agriflanders.be/en/inschrijvingsformulier/)
+[Rolling Stock Days](https://www.rollingstockdays.com/)
 
 ### SIRHA Lyon
 
 2027/01/21–25 · 法国 · 里昂 · B 有条件参加
-目标：获客、合作。状态：需审核。本期：首轮保留。
+目标：获客、合作。状态：需审核。本期：往期跟进。
 
 - 参与价值：酒店、餐饮、食品供应链，适合订货、库存、客户管理系统；需明确目标企业才值得远途参加。
 - 身份与分工：本人或合伙人以相关行业服务商身份核对资格。
@@ -407,60 +263,70 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 [活动官网](https://www.sirha-lyon.com/fr) · [正式票务](https://pass.sirha-lyon.com/) · [FAQ](https://www.sirha-lyon.com/fr/content/faq)
 
+### SEPEM Rouen
+
+2027/01/26–28 · 法国 · 鲁昂 · B 有条件参加
+目标：获客、合作。状态：观众资格待核实。本期：往期跟进。
+
+- 参与价值：面向工业维护、生产和自动化。先核对当届观众入口。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
+
+[SEPEM Rouen](https://www.sepem-industries.com/)
+
 ### FOSDEM 2027
 
 2027/01/30–31 · 比利时 · 布鲁塞尔 · B 有条件参加
-目标：展示、合作。状态：主会场投稿已截止。本期：本期新增。
+目标：展示、合作。状态：主会场投稿已截止。本期：往期跟进。
 
 - 参与价值：开源、系统实现与工程分享，寻找技术伙伴。
 - 身份与分工：本人以可公开的开源工程内容申请。
 - 入口与截止：主会场征集 2026/11/16 截止；各 devroom 独立期限，以投稿系统为准。
 - 费用：普通参会免费，无需报名。
 - 资格条件：技术分享，不适合 REX 公司销售路演。
-- 下一步：主会场 11 月 16 日截稿。准备公开技术分享的团队可查看各开发者分会场各自的征集期限。
-- 资料来源与复核：11 月 24 日核对 FOSDEM 日历和投稿系统。
+- 下一步：此前关注的专题已截稿，保留普通参会信息。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
 
 [官方日历](https://fosdem.org/2027/calendar/) · [主会场投稿](https://pretalx.fosdem.org/fosdem-2027/cfp)
 
 ### ISE Open Innovation Challenge
 
-2027/02/02–04 线下；02/09–11 线上 · 西班牙 · 巴塞罗那 · B 有条件参加
-目标：获客、合作。状态：供应商报名开放。本期：资格更新。
+2027/02/02–04 线下；02/09–11 线上 · 西班牙 · 巴塞罗那 · A 优先行动
+目标：获客、合作。状态：供应商报名开放。本期：往期跟进。
 
 - 参与价值：ACCIÓ 与 EEN 组织的企业技术挑战和三十分钟会谈，可从明确问题判断试点机会。
 - 身份与分工：本人以技术供应商身份筛选并提交解决方案。
 - 入口与截止：技术供应商报名已开放，截止 2027 年 2 月 2 日。线下会谈为 2 月 2 至 4 日，线上为 2 月 9 至 11 日。
 - 费用：B2B 对接免费，可全程线上参加。安排到至少一次线下面谈的企业可获得 ISE 通行证。
 - 资格条件：企业须有 VAT 税号，具备回应挑战的具体技术方案、产品或研发成果；仅提供咨询或一般受托软件开发不适用。每组织一次注册，会谈最多两人。
-- 下一步：查看已发布的 19 项挑战，选能用现有产品回应的一项。企业资料获审后可请求会谈，由需求方决定是否接受。
+- 下一步：11 月 30 日周报列 19 项挑战，14 项涉及 AI，15 项涉及概念验证或试点。用可运行产品回应具体挑战，优先预约线上会议。
 - 建议接触：公开挑战的业务负责人和技术负责人；以实际发布的需求为准。
 - 交流问题：这是采购试点、联合研发还是探索交流？由谁验收结果？
 - 试点方向：选一项可用现有技术实现的问题，约定数据、交付物与验收范围；硬件、现场安装和设备集成单独核算。
-- 资料来源与复核：11 月 24 日核对主办方的挑战目录、技术供应商截止日及对接规则。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
 
-[报名与参与规则](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72118) · [技术供应商规则](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72118/how-it-works) · [已发布的技术挑战](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72120)
+[报名与参与规则](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72118) · [技术供应商规则](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72118/how-it-works) · [已发布的技术挑战](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72120) · [ISE · Challenges](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72120)
 
 ### FRUIT LOGISTICA
 
 2027/02/03–05 · 德国 · 柏林 · Messe Berlin · A 优先行动
-目标：获客、合作。状态：已开票。本期：本期新增。
+目标：获客、合作。状态：已开票。本期：往期跟进。
 
 - 参与价值：果蔬、农业技术与物流同场，适合验证农业、海外仓储和软件的组合。
 - 身份与分工：建议两人共同参加，先选定农业流通或仓储流程方向。
 - 入口与截止：专业展会，仅在线售票。
-- 费用：常规票价含 19% VAT。单日 49 €，全展期 89 €，学生全展期 19 €。11 月 23 至 29 日，专业观众可从官网优惠入口输入 FRESHWEEK 享八折。学生票是否适用以结算页为准。
+- 费用：含税票价为单日 49 €、三日 89 €、学生三日 19 €。11 月优惠已结束。
 - 资格条件：学生与专业身份按本人实际情况；没有完成的农业模块注明原型。
 - 下一步：先列目标企业与会谈，展示可追溯的收货、加工、库存和发货流程。
 - 交流问题：农产品从供应商到仓储、加工及发货，哪些批次和数量信息还要重复录入？
 - 试点方向：限定一个品类、一个仓点、一条流程，记录数量与质量争议的处理方式。
-- 资料来源与复核：11 月 24 日核对官网专业观众票价、优惠码及有效期。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
 
 [官方门票](https://www.fruitlogistica.com/en/trade-visitors/tickets)
 
 ### FRUIT LOGISTICA Startup World
 
 2027/02/03–05 · 德国 · 柏林 · Messe Berlin · B 有条件参加
-目标：展示、合作。状态：名额待确认。本期：本期新增。
+目标：展示、合作。状态：名额待确认。本期：往期跟进。
 
 - 参与价值：农业科技、采后技术、物流与供应链产品的付费展示。
 - 身份与分工：有清晰农业／仓储产品与演示后，由两人评估。
@@ -475,7 +341,7 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 ### SIPRHO
 
 2027/02/08–10 · 法国 · 蒙彼利埃 · B 有条件参加
-目标：获客、合作。状态：身份待确认。本期：资格更新。
+目标：获客、合作。状态：身份待确认。本期：往期跟进。
 
 - 参与价值：酒店、餐厅、酒吧和露营地经营者集中；展出范围包括业务软件、应用和追溯工具。
 - 身份与分工：本人或合伙人以软件供应商身份核对观众或展商路线。
@@ -490,17 +356,39 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 ### World AI Cannes Festival
 
 2027/02/10–11 · 法国 · 戛纳 · Palais des Festivals · B 有条件参加
-目标：展示、合作。状态：演讲征集中。本期：本期新增。
+目标：展示、合作。状态：展览通行证及青年计划。本期：往期跟进。
 
 - 参与价值：有可衡量结果的 AI 实际案例分享。
 - 身份与分工：本人以文档提取、工单分类、查询或辅助录入的实际案例申请。
-- 入口与截止：演讲滚动审核，无统一最后截止日；普通参会主要为 2027 意向登记。
-- 费用：入选提供会议通行证；差旅住宿自理，无演讲报酬。
-- 资格条件：非商业推销，需解释错误、人工复核和实际效果。
+- 入口与截止：展览票优惠至 1 月 3 日，Future AI Leaders 申请至 1 月 4 日。两个入口分别办理。
+- 费用：Expo Pass 优惠期免费，随后标价 50 €。青年计划提供少量 Delegate Pass。
+- 资格条件：MIAGE M1 学生不能按硕士最后一年申报。具备 1 至 4 年相关 AI 岗位经验者可核对青年专业人士条件与推荐信。
 - 下一步：先准备一个具体业务案例；演讲获选或约到明确企业后再考虑远行。
-- 资料来源与复核：11 月 24 日核对官方演讲申请页的滚动审核、差旅和报酬条款。
+- 资料来源与复核：依据 12 月 7 日第四期周报。
 
-[官方演讲申请](https://waicf.com/conference-speakers/submit-speaker/)
+[官方演讲申请](https://waicf.com/conference-speakers/submit-speaker/) · [Expo Pass](https://waicf.com/explore-passes/expo-pass/) · [Future AI Leaders](https://waicf.com/future-ai-leaders/)
+
+### E-commerce Berlin Expo
+
+2027/02/17–18 · 德国 · 柏林 · B 有条件参加
+目标：获客、合作。状态：服务商早鸟票。本期：往期跟进。
+
+- 参与价值：目录和电商案例适合寻找经销商。服务商早鸟票 49 € HT，1 月 3 日或本档售罄即结束。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
+
+[E-commerce Berlin Expo](https://ecommerceberlin.com/visit)
+
+### Anuga FoodTec · Match & Innovate
+
+2027/02/23–26 · 德国 · 科隆 · Kölnmesse · A 优先行动
+目标：获客、合作。状态：商务配对已开放。本期：本期新增。
+
+- 参与价值：展商和专业观众可用英文企业资料预约 20 分钟会谈。优先找食品包装、自动化与设备集成伙伴，约到对口企业后再订行程。
+- 入口与截止：EEN 显示 2 月 22 日截止，b2match 显示 2 月 26 日。按较早日期准备。
+- 费用：配对免费。展会另需入场证。积极参与配对者可向 NRW.Europa 申请免费观展票，KUKA 另有新客户申请表。获票须经确认。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[b2match](https://www.b2match.com/e/anuga-foodtec-2027/components/76052/info) · [EEN](https://een.ec.europa.eu/events/match-innovate-anuga-foodtec-2027) · [Koelnmesse](https://www.anugafoodtec.com/trade-fair/tickets/) · [KUKA](https://www.kuka.com/fr-fr/notre-entreprise/evenements-et-webinaires/%C3%A9v%C3%A8nements/2026/11/anuga-foodtec-2027/anuga-foodtec-2027-registration/anuga-foodtec-2027-new-customer-registration) · [b2match · Meetings](https://www.b2match.com/e/anuga-foodtec-2027/components/76052/how-it-works)
 
 ### ENGAGE.EU / 4YFN
 
@@ -509,18 +397,18 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 - 参与价值：大学创业资源、国际合作与路演，当前首先要确认校内孵化资格。
 - 身份与分工：本人以 UT Capitole MIAGE M1 学生和 REX 开发参与者的实际身份咨询资格；是否满足活跃共同创始人定义由学校／主办方确认。
-- 入口与截止：ENGAGE 申请截止 2026/12/03 23:59 CET。入选项目一名创业者代表；pitch 可能再次筛选，展位另选一家。
+- 入口与截止：官网列 12 月 8 日 23:59 CET 截止，阶段表仍写 12 月 3 日结束。向学校核实 eJourney 是否仍接受申请。
 - 费用：入选项目获四日票，差旅支持仅为可能。原报告记录普通自费票 399€ 含税，购买前需复核现价。
 - 资格条件：活跃共同创始人须具有大学关联，团队须有相应校内孵化／加速经历、可用 MVP、实际验证和流利英语。本人目前不是 REX 股东，参与开发及 UT Capitole 学籍不自动满足 active co-founder；请 Léa／学校确认申报团队与角色。
-- 下一步：先向学校确认申报角色和孵化经历。用英文准备产品网站、试点或用户证据、动机信及 4YFN 参会目标，12 月 3 日 23:59 CET 前提交。
-- 资料来源与复核：11 月 24 日核对 ENGAGE.EU 的申请要求、材料清单和截止时间。
+- 下一步：以真实团队身份向学校核实活跃共同创始人和校内孵化要求，提交前备妥英文 MVP 及市场验证材料。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
 
 [ENGAGE 规则与申请入口](https://www.engageuniversity.eu/engage-eu-startup-growth-pathway-4yfn-barcelona-2027/) · [4YFN 官网](https://www.4yfn.com/)
 
 ### Talent Arena
 
 2027/03/01–03 · 西班牙 · 巴塞罗那 · B 有条件参加
-目标：合作。状态：已开放。本期：首轮保留。
+目标：合作。状态：已开放。本期：往期跟进。
 
 - 参与价值：技术交流、企业接触、比赛和开发伙伴，可与 4YFN 同程安排。
 - 身份与分工：本人以技术参与者身份参加。
@@ -531,10 +419,20 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 [2027 报名表](https://event.talentarena.tech/TalentArena27General/en/registration) · [票种说明](https://talentarena.tech/tickets-talent-arena/)
 
+### CONTACT · Business Meetings
+
+2027/03/03 · 10:00–17:00 · 德国 · 莱比锡 · Congress Center Leipzig · A 优先行动
+目标：获客、合作。状态：免费商务配对。本期：往期跟进。
+
+- 参与价值：工业服务商可预约 30 分钟会谈，涉及机械制造、检测、自动化及物流。建议以五场对口预约作内部出行参考。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[b2match](https://www.b2match.com/e/contact2027) · [EEN](https://een.ec.europa.eu/events/contact-business-meetings-2027)
+
 ### CFIA Rennes
 
 2027/03/09–11 · 法国 · 雷恩 · Parc Expo · A 优先行动
-目标：获客、合作。状态：免费 badge。本期：本期新增。
+目标：获客、合作。状态：免费 badge。本期：往期跟进。
 
 - 参与价值：食品加工与工业生产，批次追踪、质检、生产记录、包装、库存和维护。
 - 身份与分工：两人共同接触食品企业和设备集成伙伴。
@@ -546,10 +444,20 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 [正式取票入口](https://pass.rennes.cfiaexpo.com/form/accueil) · [展会官网](https://www.rennes.cfiaexpo.com/en)
 
+### Nexus Luxembourg · GO International Business Meetings
+
+2027/03/09–10 · 卢森堡 · 卢森堡市 · Luxexpo The Box · B 有条件参加
+目标：获客、合作。状态：配对计划已公布。本期：本期新增。
+
+- 参与价值：工商会公布两天商务配对，参与者可获大会入场票。与雷恩 CFIA 撞期，有合适的跨境会面再去。报名细则待确认。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[EEN](https://een.ec.europa.eu/events/go-international-business-meetings-nexus-2027)
+
 ### Salon Régional de l’Agriculture
 
 2027/03/11–14 · 法国 · 塔布 · Tarbes · B 有条件参加
-目标：获客、合作。状态：票价已公布。本期：本期新增。
+目标：获客、合作。状态：票价已公布。本期：往期跟进。
 
 - 参与价值：农业经营交流，兼有面向公众的活动。
 - 身份与分工：合伙人主导；本人展示批次、库存、订单或养殖记录。
@@ -564,35 +472,55 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 ### Global Industrie / Industrial Futures
 
 2027/03/15–18 · 法国 · 里昂 · A 优先行动
-目标：获客、合作、展示。状态：观众待开放。本期：优先级更新。
+目标：获客、合作、展示。状态：免费观众入口已公布。本期：往期跟进。
 
 - 参与价值：制造业获客重点，覆盖工业软件、AI、生产维护、物流和设备集成；提前约到目标企业再决定远途投入。
 - 身份与分工：两人以软件供应商与仓储业务参与者身份参观或评估联合展示。
-- 入口与截止：展商申请开放；普通观众开票未核实，Pré-inscription 实际为订阅通知。创业比赛已于 2026/11/10 截止。
-- 费用：观众票价尚未核实；展位询价。
-- 下一步：优先拓展法国制造业客户；观众正式票务待确认，创业比赛已于 11/10 截止。与 3/16–18 LogiMAT 按制造业或仓储目标取舍。
+- 入口与截止：第三期记录了免费观众证和展位申请两个入口。
+- 费用：普通观众免费。展位另询价。
+- 下一步：按会谈对象在里昂制造业和斯图加特仓储物流之间选择，合伙人可去 FIGAN。
 - 建议接触：工厂生产、质量、维护、物流和 IT 负责人，以及设备商、系统集成商。
 - 演示案例：检测记录、库存状态与维修工单相互追踪。
 - 交流问题：质量异常发生后，能否从批次直接找到检测、库存和处理记录？
 - 试点方向：以一类设备或一条产线的记录为试点，明确设备接口与现场交付责任。
-- 资料来源与复核：来自 11 月 15 日首轮资料。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
 
 [官网与展商入口](https://www.global-industrie.com/) · [已截止创业比赛](https://www.global-industrie.com/concours-des-startups)
+
+### FIGAN
+
+2027/03/16–19 · 西班牙 · 萨拉戈萨 · A 优先行动
+目标：获客、合作。状态：观众与展商入口已公布。本期：往期跟进。
+
+- 参与价值：合伙人优先约养殖场和设备商，带只读监控原型，询问控制器接口、报警和数据采集。远程控制仍需现场合作。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
+
+[Feria de Zaragoza](https://www.feriazaragoza.es/figan)
 
 ### LogiMAT
 
 2027/03/16–18 · 德国 · 斯图加特 · Messe Stuttgart · A 优先行动
-目标：获客、合作。状态：观众待核实。本期：本期新增。
+目标：获客、合作。状态：观众待核实。本期：往期跟进。
 
 - 参与价值：仓储内部物流、库存、流程管理与自动化，寻找设备商和软件集成伙伴。
-- 身份与分工：两人共同参加，合伙人讲运营，本人讲系统与接口。
+- 身份与分工：技术负责人面向 WMS 厂商和集成商演示仓储检测流程，合伙人同期可去 FIGAN。
 - 入口与截止：3 月 18 日可从斯图加特展览中心 ICS 入口参加 CareerDay，在场内换票后可参观当天的 LogiMAT。CareerDay 将于 2027 年 2 月开放注册。
 - 费用：普通票价尚未核实。
 - 资格条件：CareerDay 接受学生与求职者，免费入场需提前注册，通行权益限 3 月 18 日。
 - 下一步：有仓储系统与设备集成目标时优先；与里昂 Global Industrie 按业务方向取舍。
-- 资料来源与复核：11 月 24 日核对 CareerDay 注册月份和换票规则。普通专业观众票价待确认。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
 
 [展会官网](https://www.logimat-messe.de/en) · [CareerDay 注册规则](https://www.logimat-messe.de/en/fair/accompanying-programme/logimat-careerday)
+
+### Maintenance Antwerp
+
+2027/03/17–18 · 比利时 · 安特卫普 · B 有条件参加
+目标：获客、合作。状态：观众资格待核实。本期：往期跟进。
+
+- 参与价值：展商可询价，普通观众票待核实。与里昂、斯图加特及萨拉戈萨撞期。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
+
+[Maintenance Antwerp](https://www.maintenance-expo.be/fr/)
 
 ### Occitanie Invest
 
@@ -601,33 +529,33 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 - 参与价值：本地融资准备、pitch 和投资人会谈；仅在有明确融资产品和用途时推进。
 - 身份与分工：REX 的有权企业代表，基于 REX 自身营收和财务资料申请。
-- 入口与截止：申请截止 2026/12/10；需要差异化产品或服务、营收、健康财务和明确融资计划。
+- 入口与截止：企业遴选页列 12 月 10 日截止，商务会谈登记为另一阶段。以申请主体自身财务资料判断是否融资。
 - 费用：费用尚未核实。
 - 资格条件：须有差异化产品或服务、营收、健康财务与明确融资计划；startup 现金覆盖至少六个月。官方本期关注融资 50 万至 1,500 万欧元，不能以其他实体收入替代 REX 证明。
 - 下一步：12/10 前判断产品、收入和融资用途；若主要目标是定制开发订单，先参加行业获客活动。
-- 资料来源与复核：按 11 月 16 日周报补充资格信息；其余字段保留首轮资料，未逐项重新核验。
+- 资料来源与复核：依据 12 月 7 日第四期周报。
 
 [企业申请说明](https://www.occitanie-invest.com/entreprises/) · [AD’OCC 征集公告](https://www.agence-adocc.com/presse/communique-de-presse-occitanie-invest-ouverture-de-lappel-a-candidatures/)
 
 ### SITL
 
 2027/03/23–25 · 法国 · 巴黎 · Porte de Versailles · A 优先行动
-目标：获客、合作。状态：观众待开放。本期：本期新增。
+目标：获客、合作。状态：观众待开放。本期：往期跟进。
 
 - 参与价值：法国仓储与物流获客，库存、订单、接口和单据自动化。
 - 身份与分工：两人共同参加，展示实际运营与软件流程。
 - 入口与截止：观众票务未开放，有通知订阅；展商咨询可进行。
-- 费用：本届票价与商务预约规则未公布。
+- 费用：预售 100 € HT，现场 200 € HT。第三期记录时尚未开售。
 - 资格条件：订阅通知不等于取得 badge。
 - 下一步：先整理目标企业，规则公布后再选观众或展示方式。
-- 资料来源与复核：11 月 24 日核对官方 FAQ。普通观众可订阅开票通知，票价待公布。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
 
-[官方 FAQ](https://www.sitl.eu/fr-fr/infos-pratiques/faq.html) · [参会信息](https://www.sitl.eu/fr-fr/participer/decouvrir-le-salon.html)
+[官方 FAQ](https://www.sitl.eu/fr-fr/infos-pratiques/faq.html) · [参会信息](https://www.sitl.eu/fr-fr/participer/decouvrir-le-salon.html) · [SITL · Visite](https://www.sitl.eu/fr-fr/infos-pratiques/preparer-votre-visite.html)
 
 ### Advanced Factories
 
 2027/03/31–04/02 · 西班牙 · 巴塞罗那 · Fira Barcelona Gran Via · A 优先行动
-目标：展示、获客、合作。状态：需审核。本期：首轮保留。
+目标：展示、获客、合作。状态：需审核。本期：往期跟进。
 
 - 参与价值：优先准备的正式案例演讲渠道，面向工业 AI、自动化、机器视觉、物流和工业数字化。
 - 身份与分工：本人以实际项目开发者、技术专业人士或创业者身份投稿。
@@ -641,10 +569,20 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 [演讲征集](https://www.advancedfactories.com/en/congress/call-speakers-advancedfactories/) · [投稿入口](https://www.advancedfactories.com/en/congress/call-speakers-application-advancedfactories/) · [本届规则 PDF](https://www.advancedfactories.com/app/uploads/sites/3/2026/10/cfs_af27_en.pdf)
 
+### Food Hotel Tech
+
+2027/03/31–04/01 · 法国 · 巴黎 · Paris Expo, Hall 7.1 · C 持续观察
+目标：获客、合作。状态：观众意向登记。本期：本期新增。
+
+- 参与价值：酒店餐饮订单、AI 和运营软件。观众留资入口及创业竞赛须分开看，竞赛规则待公布。
+- 资料来源与复核：依据 12 月 7 日第四期周报。
+
+[Food Hotel Tech](https://www.foodhoteltech.com/en/badge/)
+
 ### MIDI MAT Occitanie + Salon de l’Artisan
 
 2027/03/31–04/01 · 法国 · Labège · 图卢兹近郊 · B 有条件参加
-目标：获客、合作。状态：免费 badge。本期：本期新增。
+目标：获客、合作。状态：免费 badge。本期：往期跟进。
 
 - 参与价值：施工设备、运输、租赁、工匠企业的维护、工单和库存需求访谈。
 - 身份与分工：两人可从设备使用与软件记录两侧交流。
@@ -656,10 +594,20 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 [免费参观](https://midi-mat.com/visiter.html) · [展商方案](https://midi-mat.com/inscription.html)
 
+### Printemps du Numérique
+
+2027/04/01–02 · 法国 · 图卢兹 · Palais Consulaire · A 优先行动
+目标：获客、合作。状态：免费，报名待开放。本期：本期新增。
+
+- 参与价值：CCI 面向中小企业经营者和员工举办，设 60 余场工作坊。可向商会提出基于真实客户案例的 PME 业务自动化分享，公开 CFP 待确认。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[CCI Toulouse](https://www.toulouse.cci.fr/produit/printemps_du_numerique)
+
 ### HANNOVER MESSE
 
 2027/04/05–08 · 德国 · 汉诺威 · B 有条件参加
-目标：获客、合作。状态：票务待确认。本期：本期新增。
+目标：获客、合作。状态：票务待确认。本期：往期跟进。
 
 - 参与价值：工业 AI、自动化与数字化合作。
 - 身份与分工：本人准备工业案例，两人按会谈名单决定出席。
@@ -671,10 +619,20 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 [官方票务](https://www.hannovermesse.de/en/for-visitors/tickets/index-2)
 
+### Devoxx France
+
+2027/04/07–09 · 法国 · 巴黎 · Palais des Congrès · A 优先行动
+目标：展示。状态：演讲征集开放。本期：往期跟进。
+
+- 参与价值：建议投稿 30 分钟 Tools-in-Action，展示如何把 8000 页供应商 PDF 转成可核验的产品库。解释多模态抽取、复核、重试、成本和人工验收。对外使用客户数据须先获授权。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[Devoxx France](https://www.devoxx.fr/presenter) · [CFP](https://devoxxfr2027.cfp.dev)
+
 ### Webwinkel Vakdagen
 
 2027/04/07–08 · 荷兰 · 乌得勒支 · Jaarbeurs · B 有条件参加
-目标：获客、合作。状态：观众待开放。本期：本期新增。
+目标：获客、合作。状态：观众待开放。本期：往期跟进。
 
 - 参与价值：电商、履约、跨境仓储与数字商务合作。
 - 身份与分工：以真实企业身份寻找仓储客户与软件渠道。
@@ -686,10 +644,20 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 [官方观众入口](https://www.webwinkelvakdagen.nl/bezoekers/gratis-tickets)
 
+### Empack
+
+2027/04/14–15 · 荷兰 · 登博斯 · B 有条件参加
+目标：获客、合作。状态：观众资格待核实。本期：往期跟进。
+
+- 参与价值：包装、仓储和 AI，免费观众登记预计 3 月初开放。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
+
+[Empack](https://www.empack.nl/en/home-visitors/register/)
+
 ### MiXiT
 
 2027/04/22–23 · 法国 · 里昂 · C 持续观察
-目标：展示、合作。状态：仅日期确定。本期：首轮保留。
+目标：展示、合作。状态：仅日期确定。本期：往期跟进。
 
 - 参与价值：技术社区与经验分享；取得本届演讲机会后再评估远途参加。
 - 身份与分工：本人以技术分享者身份关注。
@@ -703,7 +671,7 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 ### transport logistic
 
 2027/04/26–29 · 德国 · 慕尼黑 · B 有条件参加
-目标：获客、合作。状态：2027/1 开票。本期：本期新增。
+目标：获客、合作。状态：2027/1 开票。本期：往期跟进。
 
 - 参与价值：海外仓、运输、货代与国际物流合作。
 - 身份与分工：合伙人主导，本人寻找系统集成需求。
@@ -717,26 +685,36 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 ### medFEL
 
-2027/04/28–29 · 法国 · 佩皮尼昂 · A/B 按业务方向选择
-目标：获客、合作、展示。状态：观众待开放。本期：首轮保留。
+2027/04/28–29 · 法国 · 佩皮尼昂 · A 优先行动
+目标：获客、合作、展示。状态：观众待开放。本期：往期跟进。
 
 - 参与价值：农业、物流与软件的交叉机会，覆盖果蔬生产、批发、运输、包装和技术工程。
 - 身份与分工：建议两人一起，以农业业务与软件供应商身份核对参与方式。
 - 入口与截止：免费观众 badge 尚未开放，官网预计年底开放；AD’OCC 区域展团申请截止 2027/01/31。
 - 费用：普通观众免费。原资料记录展团 9㎡ 为 3,591€ HT，加每展商必付 380€ HT；共享展位另询。
-- 下一步：农业软件和果蔬流通是本期业务重点时列 A，两人可共同参观。若同期主攻国际运输，则列 B，优先评估慕尼黑已约到的会谈。
+- 下一步：合伙人优先筛选果蔬批发商、合作社和包装企业，准备批次与出货记录演示。
 - 建议接触：果蔬生产和批发经营者、运输与仓储负责人、包装设备及技术服务商。
 - 演示案例：批次、订单、出入库与交付记录关联查询。
 - 交流问题：跨仓库或运输交接时，哪部分批次信息最容易断开？
 - 试点方向：在一个仓库与一类果蔬业务验证追踪流程，冷链硬件和接口另行评估。
-- 资料来源与复核：11 月 16 日周报按业务方向评为 A/B。11 月 24 日核对 medFEL 官网，观众证预计年底开放。展团报价沿用首轮资料。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
 
 [观众 badge](https://medfel.com/entree-gratuite/) · [AD’OCC 展团](https://www.agence-adocc.com/-evenements-/medfel-2027/)
 
+### Circular Valley Match
+
+2027/05/04–05 · 德国 · 杜塞尔多夫 · B 有条件参加
+目标：获客、合作。状态：商务配对开放。本期：往期跟进。
+
+- 参与价值：翻新电子产品检测报告、库存追踪和回收管理适合演示。B2B 无额外费用，大会票另购。与 Hispack 撞期，有更合适的预约时才选杜塞尔多夫。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
+
+[b2match](https://www.b2match.com/e/circular-valley-match-2027)
+
 ### Hispack
 
-2027/05/04–07 · 西班牙 · 巴塞罗那 · B 有条件参加
-目标：获客、合作、展示。状态：待确认。本期：首轮保留。
+2027/05/04–07 · 西班牙 · 巴塞罗那 · A 优先行动
+目标：获客、合作、展示。状态：待确认。本期：往期跟进。
 
 - 参与价值：仓储与物流获客重点，包装、标签、物流、自动化和机器人，可寻找设备商及集成伙伴。
 - 身份与分工：两人以仓储业务参与者和软件供应商身份参观或评估联合展示。
@@ -747,14 +725,14 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 - 演示案例：标签、检测、入库、拣货与出库记录衔接。
 - 交流问题：设备产出的数据现在怎样进入库存和订单系统？
 - 试点方向：先对接一种标签或一台设备的数据；评估接口文档、现场调试和维护边界。
-- 资料来源与复核：来自 11 月 15 日首轮资料。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
 
 [活动官网](https://www.hispack.com/en/) · [展商联系入口](https://www.hispack.com/en/participation-form/)
 
 ### EU-Startups Summit
 
 2027/05/13–14 · 马耳他 · 瓦莱塔 · C 持续观察
-目标：融资、展示。状态：12 月启动申请。本期：本期新增。
+目标：融资、展示。状态：12 月启动申请。本期：往期跟进。
 
 - 参与价值：创业路演、投资交流；作为更远的融资观察机会。
 - 身份与分工：有可独立融资产品后，本人按团队角色申请。
@@ -766,10 +744,104 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 [官方 Summit](https://www.eu-startups.com/summit/)
 
+### Tech for Industry Show
+
+2027/05/19–20 · 法国 · 巴黎 · Paris Expo, Hall 7.1 · B 有条件参加
+目标：获客、合作。状态：票务已公布。本期：本期新增。
+
+- 参与价值：工业 AI、机器人、MES、ERP 与供应链。以软件供应商身份预约制造企业，再决定是否购票。
+- 费用：标准票 352 € TTC。免费行业决策者票按实际职务审核，活动仅限专业人士。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[Tech for Industry Show](https://www.techforindustryshow.com/e/2027/fr/content/ticketing) · [Viparis](https://www.viparis.com/en/news-events/events/tech-for-industry-show-2)
+
+### Expo FoodTech / Food 4 Future World Summit
+
+2027/05/26–27 · 西班牙 · 毕尔巴鄂 · Bilbao Exhibition Centre, Hall 2 · A 优先行动
+目标：展示、合作。状态：演讲征集开放。本期：往期跟进。
+
+- 参与价值：可用已实际运行的库存、质检与供应商目录讲解食品行业中小企业数字化。准备案例及可测量指标。演讲资格、费用与截止日待确认。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
+
+[Expo FoodTech](https://www.expofoodtech.com/congress/call-for-speakers-application/) · [Bilbao Exhibition Centre](https://bilbaoexhibitioncentre.com/en/eventos/food-4-future-2027/)
+
+### EMAF
+
+2027/06/01–04 · 葡萄牙 · 马托西纽什 · Exponor · B 有条件参加
+目标：获客、合作。状态：参展商名单已公布。本期：本期新增。
+
+- 参与价值：展商含 AMMA AUTOMATION、Albipack、Cachapuz、4Lean、Bresimar Automação 和 Atlas Copco。可分别讨论自动化、包装、称重、流程改进、系统集成和维护。采购意向待访谈。
+- 费用：专业观众页注明 5 月 31 日前免费，页底仍有旧日期。核对表单届次和确认邮件后再订行程。
+- 资料来源与复核：12 月 7 日核对主办方页面。余位以主办方回复为准。
+
+[Exponor](https://exponor.pt/en/emaf/exhibitor-list/) · [Exponor · Bilhetes](https://exponor.pt/en/emaf/ticket-office/)
+
+### 德国工业 B2B 平台
+
+企业合作征集 · 德国 · 线上 · B 有条件参加
+目标：合作。状态：企业合作征集。本期：本期新增。
+
+- 参与价值：寻求多语言平台及 AI 工作流伙伴。目标国家未列法国，先确认地区资格。
+- 资料来源与复核：依据 12 月 7 日第四期周报。
+
+[EEN](https://een.ec.europa.eu/partnering-opportunities/german-company-developing-international-industrial-b2b-cooperation)
+
+### 法国工作流与数据追踪平台
+
+企业合作征集 · 法国 · 线上 · B 有条件参加
+目标：合作。状态：企业合作征集。本期：往期跟进。
+
+- 参与价值：TRFR20260410008。联合开发数据追踪、证据管理和 AI 分析，涉及区块链。先确认分工、知识产权和经费。公告至 2027 年 4 月 10 日。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
+
+[EEN](https://een.ec.europa.eu/partnering-opportunities/french-tech-company-looking-partner-co-develop-proof-impact-infrastructure)
+
+### 德国工业 AI 网络安全试点
+
+企业合作征集 · 德国 · 线上 · C 持续观察
+目标：合作。状态：企业合作征集。本期：本期新增。
+
+- 参与价值：法国和德国工业中小企业可参与试点。技术供应商须有成熟组件，参与主体需满足欧盟或欧洲经济区设立和控制条件。意向截止 12 月 18 日。
+- 资料来源与复核：依据 12 月 7 日第四期周报。
+
+[EEN](https://een.ec.europa.eu/partnering-opportunities/german-sme-seeks-industrial-smes-france-and-germany-pilot-users)
+
+### 意大利软件联合开发
+
+企业合作征集 · 意大利 · 线上 · B 有条件参加
+目标：合作。状态：企业合作征集。本期：本期新增。
+
+- 参与价值：法国在目标国家中。可探讨物流、旅游及工业服务的软件联合开发、测试和交付，预算待协商。
+- 资料来源与复核：依据 12 月 7 日第四期周报。
+
+[EEN](https://een.ec.europa.eu/partnering-opportunities/software-development-company-seeks-international-partners-co-develop-test)
+
+### 德国机械维护企业征集知识管理方案
+
+持续征集，公告至 2027/07/23 · 德国 · 线上 · A 优先行动
+目标：合作。状态：企业合作征集。本期：往期跟进。
+
+- 参与价值：TRDE20260723020。退休员工的维修经验需要留存，企业愿意试点，成功后有机会推广到另外三家企业。
+- 资格条件：现场免手持录制、德语转写与步骤检索、办公系统集成、可替换的欧洲模型。员工审核后发布，避免持续录制。
+- 试点方向：制作一条经授权的维修样例，演示录制、转写、员工校对和检索，另找可穿戴硬件伙伴。金额与采购承诺待确认。
+- 资料来源与复核：12 月 7 日核对 EEN 合作网络所载完整技术说明。
+
+[EEN](https://een.ec.europa.eu/partnering-opportunities/northern-german-company-machinery-maintenance-sector-seeking-digital) · [EEN GalacteaPlus](https://www.galacteaplus.es/servicios/detalle.php?ceneo=TRDE20260723020)
+
+### 马耳他 AI 工程联合开发
+
+企业合作征集 · 马耳他 · 线上 · B 有条件参加
+目标：合作。状态：企业合作征集。本期：往期跟进。
+
+- 参与价值：TRMT20260804002。寻找工业视觉、实时视频或教育 AI 研发伙伴，法国在目标范围内。公告至 2027 年 8 月 4 日。
+- 资料来源与复核：依据 11 月 30 日第三期周报。
+
+[EEN](https://een.ec.europa.eu/partnering-opportunities/maltese-company-seeks-technology-partners-rd-institutions-or-domain)
+
 ### World FIRA
 
 2027 · 日期待公布 · 法国 · 图卢兹周边 · C 持续观察
-目标：获客、合作、展示。状态：待确认。本期：首轮保留。
+目标：获客、合作、展示。状态：待确认。本期：往期跟进。
 
 - 参与价值：农业机器人、农业数字化与 AI，行业匹配高。
 - 身份与分工：合伙人主导农业交流，本人评估软件合作。
@@ -787,6 +859,7 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 一、我们的背景
 
 我是 Université Toulouse Capitole（图卢兹第一大学）的 MIAGE M1 学生，目前参与 REX 创业，目前不是 REX 股东；不要把参与开发或学生身份自动写成 active co-founder。
+2026/2027 学年已获 SNEE。已有法国瓷砖客户的目录与电商项目、内部使用的仓储检测系统。养殖场数字化仍在需求阶段，机械臂为未来半年的研发方向。优先记录企业公开需求、配对预约和技术演示，继续排除昂热农业黑客松。向学校核实校内孵化资格。
 我们的公司为法国 SAS，官网为 https://rex31.com/。我的合伙人是法国人，实际从事农业和海外仓储业务。
 我们的数字业务包括定制软件、网站、Web 和移动应用、业务系统、仓储与库存管理、设备检测、工单、文档自动化、系统集成，以及 AI 在企业流程中的应用。已有实际项目和应用场景。
 请同时利用公司官网与我明确补充的背景，不要因为官网主要展示数字业务，就忽略合伙人的农业和海外仓储经验。
@@ -905,6 +978,6 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 每周一约 08:00（Europe/Paris）沿用既有更新任务，不重复创建。每期读取 events.json 的周报日期、补订日期和覆盖区间，再按执行当日滚动计算未来六个月及下一期周一日期。
 当前网站清单：https://zhaoyang.fr/guides/rex-opportunities/ 。以 events.json 和历史报告比较，报告新增、资格变化、未来 7／14／30 天截止，并保留原来源。
-本地继续关注 FRAMES、Transfo Digitale Day、Rencontres Protéinées；行业重点包括 Vinitech、SIVAL、CFIA、FRUIT LOGISTICA、Global Industrie、LogiMAT、SITL、medFEL 与 Hispack。演讲关注 Advanced Factories 与 WAICF，大学资源关注 ENGAGE.EU／4YFN。
+以最近一期为基准，追踪 Vinackathon、EnerGaïa、ITOPP、Vergèze、Anuga FoodTec、CONTACT、FIGAN 和 EMAF。演讲跟进 Devoxx、Advanced Factories、Food 4 Future。单列 EEN 合作征集，分别记录意向截止和公告有效期。已结束活动只保留在历史报告。
 ISE 需 VAT 号码与具体方案，普通软件外包不自动符合资格；SIPRHO 访客身份、ENGAGE 共同创始人与孵化条件、Startup World 余位及税别须单独核实。
 持续发现新活动，不能只重复上述名单。实际购票、提交申请和联系主办方只按后续明确指示执行。

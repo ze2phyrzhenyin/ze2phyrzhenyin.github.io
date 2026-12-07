@@ -147,9 +147,9 @@ export async function render() {
     const external = ([label, href]) => `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)}<span class="sr-only">${t.newWindow}</span></a>`;
     const eventHTML = e => {
       const { event, date } = e, grade = event.priority;
-      return `<details class="event" id="${esc(event.id)}" data-priority="${grade}" data-city="${esc(e.city.key)}" data-country="${esc(e.country.key)}" data-sectors="${esc(e.sectors.map(row => row.key).join('|'))}" data-goals="${esc(e.goals.map(row => row.key).join('|'))}" data-date="${date}" data-deadline="${esc(event.deadline)}" data-update="${esc(e.update.key)}" data-search="${esc(e.keywords)}">
-<summary><span class="event-date">${date ? `<span>${locale.date.eventMonth(+date.slice(5, 7))}</span><strong>${date.slice(8)}</strong><small>${date.slice(0, 4)}</small>` : `<span>${t.dateUnknownLabel}</span><strong>${t.dateUnknown}</strong>`}</span>
-<span class="event-description"><span class="event-title">${esc(e.name)}<span class="saved-mark" hidden aria-label="${t.savedMark}">${bookmark}</span></span><span class="event-meta">${esc(e.country[lang])} · ${esc(e.city[lang])}${e.venue ? ` · ${esc(e.venue)}` : ''}</span><span class="event-context">${esc(e.sectors.map(row => row[lang]).join(' / '))}<span class="update-label">${e.update.key === 'kept' ? '' : esc(e.update[lang])}</span></span></span>
+      return `<details class="event" id="${esc(event.id)}" data-priority="${grade}" data-city="${esc(e.city.key)}" data-country="${esc(e.country.key)}" data-sectors="${esc(e.sectors.map(row => row.key).join('|'))}" data-goals="${esc(e.goals.map(row => row.key).join('|'))}" data-date="${date}" data-deadline="${esc(event.deadline)}" data-type="${event.type || 'event'}" data-update="${esc(e.update.key)}" data-search="${esc(e.keywords)}">
+<summary><span class="event-date">${date ? `<span>${locale.date.eventMonth(+date.slice(5, 7))}</span><strong>${date.slice(8)}</strong><small>${date.slice(0, 4)}</small>` : event.type === 'partnership' ? '<strong>EEN</strong>' : `<span>${t.dateUnknownLabel}</span><strong>${t.dateUnknown}</strong>`}</span>
+<span class="event-description"><span class="event-title">${esc(e.name)}<span class="saved-mark" hidden aria-label="${t.savedMark}">${bookmark}</span></span><span class="event-meta">${esc(e.country[lang])} · ${esc(e.city[lang])}${e.venue ? ` · ${esc(e.venue)}` : ''}</span><span class="event-context">${esc(e.sectors.map(row => row[lang]).join(' / '))}<span class="update-label">${['kept', 'retained'].includes(e.update.key) ? '' : esc(e.update[lang])}</span></span></span>
 <span class="event-availability"><span>${esc(e.status)}</span><small>${esc(e.when)}</small></span><span class="priority priority-${grade.split('/')[0]}" title="${t.priorities[grade]}">${grade}<span class="sr-only"> ${t.priorities[grade]}</span></span><span class="disclosure">${chevron}</span></summary>
 <div class="event-body"><p class="event-value">${esc(e.text.value)}</p><div class="event-actions">${external(e.sources[0])}<button type="button" class="save-event" data-id="${esc(event.id)}" aria-pressed="false" hidden>${bookmark}<span>${t.saveEvent}</span></button><a class="permalink" href="#${event.id}">${t.permalink}</a></div><dl>${fieldOrder.filter(field => field !== 'value' && e.text[field]).map(field => `<div><dt>${t.labels[field]}</dt><dd>${esc(e.text[field])}</dd></div>`).join('')}</dl><div class="sources">${e.sources.slice(1).map(external).join('')}</div></div></details>`;
     };
@@ -158,7 +158,7 @@ export async function render() {
     const switcher = languages.map(other => `<a href="../${other}/" lang="${other}" hreflang="${locales[other].hreflang}" data-language="${other}"${other === lang ? ' aria-current="page"' : ''}>${locales[other].languageName}</a>`).join('');
     const script = JSON.stringify({
       expand: t.expand, collapse: t.collapse, resultCountOf: t.resultCountOf, filterSummary: t.filterSummary,
-      views: { new: t.viewNew, priority: t.viewPriority, saved: t.viewSaved }, quoteOpen: t.quoteOpen, quoteClose: t.quoteClose,
+      views: { partners: t.viewPartners, new: t.viewNew, priority: t.viewPriority, saved: t.viewSaved }, quoteOpen: t.quoteOpen, quoteClose: t.quoteClose,
       saveEvent: t.saveEvent, savedEvent: t.savedEvent, toastSaved: t.toastSaved, toastRemoved: t.toastRemoved, toastNoStorage: t.toastNoStorage,
       themeDark: t.themeDark, themeLight: t.themeLight, themeToDark: t.themeToDark, themeToLight: t.themeToLight,
       promptSelected: t.promptSelected, promptCopied: t.promptCopied, toastPromptCopied: t.toastPromptCopied, promptCopyBlocked: t.promptCopyBlocked,
@@ -180,12 +180,12 @@ export async function render() {
 <body><a class="skip" href="#main">${t.skip}</a>
 <div class="topbar"><a class="back-link" href="/guides/${lang}/">${chevron} <span>${t.back}</span></a><a class="top-brand" href="#main">REX <span>${esc(t.brand)}</span></a><div class="top-tools"><a class="report-download" href="../${v.reportPath}" download="${esc(t.reportFile(v.report, v.revised))}">${downloadIcon}<span>${t.downloadReport}</span></a><div class="languages" aria-label="${t.languages}">${switcher}</div><button id="theme-toggle" type="button" aria-label="${t.themeToggle}" hidden>${t.themeDark}</button></div></div>
 <div class="layout"><aside class="sidebar"><nav aria-label="${t.toc}">${navItems.map(([id, name], index) => `<a href="#${id}"${index === 0 ? ' aria-current="location"' : ''}>${name}</a>`).join('')}</nav><div class="sidebar-note"><span>${t.schedulePlan}</span><strong>${t.scheduleSlot}</strong><span>${t.scheduleZone}</span><p>${t.nextIssue(v.next)}</p></div></aside>
-<main id="main"><header class="masthead"><div><h1>${esc(t.heading)}</h1><p class="report-date">${v.revised ? `<time datetime="${v.report.iso}">${t.reportOf(v.report)}</time><time datetime="${v.revised.iso}">${t.revisedOn(v.revised)}</time>` : `<time datetime="${v.report.iso}">${v.report.full}</time><span>${esc(data.timezone)}</span>`}</p></div><div class="period"><span>${t.periodLabel}</span><strong>${v.period[0].compact} <span>${t.periodTo}</span> ${v.period[1].compact}</strong><span>${t.periodScope}</span></div></header>
+<main id="main"><header class="masthead"><div><h1>${esc(t.heading)}</h1><p class="report-date">${v.revised ? `<time datetime="${v.report.iso}">${t.reportOf(v.report)}</time><time datetime="${v.revised.iso}">${t.revisedOn(v.revised)}</time>` : `<time datetime="${v.report.iso}">${v.report.full}</time><span>${t.issueLabel(issue.number)} · ${esc(data.timezone)}</span>`}</p></div><div class="period"><span>${t.periodLabel}</span><strong>${v.period[0].compact} <span>${t.periodTo}</span> ${v.period[1].compact}</strong><span>${t.periodScope}</span></div></header>
 <nav class="mobile-nav" aria-label="${t.shortcuts}">${Object.entries(t.mobileNav).map(([id, name]) => `<a href="#${id}">${name}</a>`).join('')}</nav>
 <section id="priorities" class="overview"><div class="section-heading"><h2>${t.prioritiesHeading}</h2><span>${t.asOf(v.base)}</span></div><div class="overview-grid"><div class="action-list">${v.actions.map(({ id, text: [date, title, text] }) => `<article><span class="action-date">${date}</span><h3>${link(id, esc(title))}</h3><p>${esc(text)}</p></article>`).join('')}</div><div class="focus-panel"><h3>${t.calendarHeading}</h3><ul>${v.calendar.map(item => `<li><time>${locale.date.month(item.month)}</time><span>${item.links.map(([id, name]) => link(id, name)).join(' / ')}<small>${esc(item.place)}</small></span></li>`).join('')}</ul><p>${t.talks(...issue.talks.map(([id, name]) => link(id, name)))}</p></div></div>
 <details class="source-note"><summary>${t.sourceNoteSummary} ${chevron}</summary>${v.sourceNotes.map(text => `<p>${esc(text)}</p>`).join('')}</details></section>
 <section id="events"><div class="section-heading"><h2>${t.eventsHeading}</h2><span>${t.eventsCount(v.events.length)}</span></div><p class="legend">${['A', 'B', 'C'].map(grade => `<span><b>${grade}</b> ${t.priorities[grade]}</span>`).join('')}</p>
-<form id="filters" role="search" aria-label="${t.filterForm}" hidden><div class="quick-filters" aria-label="${t.quickFilters}"><button type="button" data-view="all" aria-pressed="true">${t.viewAll}</button><button type="button" data-view="new" aria-pressed="false">${t.viewNew}</button><button type="button" data-view="priority" aria-pressed="false">${t.viewPriority}</button><button type="button" data-view="saved" aria-pressed="false">${t.viewSaved} <span id="saved-count">0</span></button></div>
+<form id="filters" role="search" aria-label="${t.filterForm}" hidden><div class="quick-filters" aria-label="${t.quickFilters}"><button type="button" data-view="all" aria-pressed="true">${t.viewAll}</button><button type="button" data-view="new" aria-pressed="false">${t.viewNew}</button><button type="button" data-view="partners" aria-pressed="false">${t.viewPartners}</button><button type="button" data-view="priority" aria-pressed="false">${t.viewPriority}</button><button type="button" data-view="saved" aria-pressed="false">${t.viewSaved} <span id="saved-count">0</span></button></div>
 <div class="filter-primary"><label class="search-label">${t.search}<input id="search" type="search" placeholder="${esc(t.searchPlaceholder)}" autocomplete="off"></label><label>${t.country}<select id="country"><option value="">${t.allCountries}</option>${termOptions(v.events.map(e => e.country))}</select></label><label>${t.sector}<select id="sector"><option value="">${t.allSectors}</option>${termOptions(v.events.flatMap(e => e.sectors))}</select></label><button id="more-filters" class="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-extra">${t.moreFilters} ${chevron}</button></div>
 <div class="filter-extra" id="filter-extra" hidden><label>${t.goal}<select id="goal"><option value="">${t.allGoals}</option>${termOptions(memory.terms.goal)}</select></label><label>${t.city}<select id="city"><option value="">${t.allCities}</option>${termOptions(v.events.map(e => e.city))}</select></label><label>${t.priority}<select id="priority"><option value="">${t.allPriorities}</option>${options(['A', 'B', 'C'].map(grade => [grade, grade]))}</select></label><label>${t.month}<select id="month"><option value="">${t.allMonths}</option>${options(months.map(month => [month, locale.date.monthOption(month)]))}</select></label></div>
 <div class="filter-footer"><span id="filter-summary">${t.filterSummary}</span><button type="reset">${t.clearFilters}</button></div></form>
@@ -204,12 +204,14 @@ export async function render() {
     const { lang, locale, t } = v, r = t.report;
     const sentence = text => lang === 'zh' ? text : lowerFirst(text);
     const list = rows => rows.map(row => sentence(row[lang])).join(locale.listSeparator);
-    const previous = v.revised ? r.previous({ monthDay: locale.date.monthDay(issue.previous.date) }, `${site}${base}${issue.previous.path}`) : '';
-    return `# ${r.title}
+    const previous = issue.previous ? r.previous({ monthDay: locale.date.monthDay(issue.previous.date) }, `${site}${base}${issue.previous.path}`) : '';
+    return `# ${r.title} · ${t.issueLabel(issue.number)}
 
 ${r.dated(v.report, v.revised, data.period, data.timezone)}
 
 ${r.scope(v.scope)}
+
+${v.sourceNotes.join('\n\n')}
 
 ${r.next(v.next)}
 
@@ -218,6 +220,8 @@ ${r.checks}${previous && lang !== 'zh' ? ' ' : ''}${previous}
 ${r.legend}
 
 ## ${r.actions}
+
+${v.actions.map(({ id, text: [when, title, action] }) => r.plan(when, `[${title}](${site}${base}${lang}/#${id})`, action)).join('\n')}
 
 ${v.plans.map(row => r.plan(...row)).join('\n')}
 

@@ -1,6 +1,6 @@
 {
  "sources": {
-  "prompt.txt": "264f5642d7955093069b771cb3baa96718362c0370ce4574a07cc19ec067366f"
+  "prompt.txt": "4fa0b2903943332baa9d52d4b42c4f73a4d7d3bd66decc94bccf59c768cdea59"
  },
  "terms": {
   "country": [
@@ -45,6 +45,24 @@
     "zh": "马耳他",
     "en": "Malta",
     "fr": "Malte"
+   },
+   {
+    "key": "PT",
+    "zh": "葡萄牙",
+    "en": "Portugal",
+    "fr": "Portugal"
+   },
+   {
+    "key": "LU",
+    "zh": "卢森堡",
+    "en": "Luxembourg",
+    "fr": "Luxembourg"
+   },
+   {
+    "key": "IT",
+    "zh": "意大利",
+    "en": "Italy",
+    "fr": "Italie"
    }
   ],
   "city": [
@@ -185,6 +203,90 @@
     "zh": "图卢兹周边",
     "en": "Toulouse area",
     "fr": "Région toulousaine"
+   },
+   {
+    "key": "lattes",
+    "zh": "Lattes",
+    "en": "Lattes",
+    "fr": "Lattes"
+   },
+   {
+    "key": "thegra",
+    "zh": "Thégra",
+    "en": "Thégra",
+    "fr": "Thégra"
+   },
+   {
+    "key": "vergeze",
+    "zh": "Vergèze",
+    "en": "Vergèze",
+    "fr": "Vergèze"
+   },
+   {
+    "key": "cologne",
+    "zh": "科隆",
+    "en": "Cologne",
+    "fr": "Cologne"
+   },
+   {
+    "key": "leipzig",
+    "zh": "莱比锡",
+    "en": "Leipzig",
+    "fr": "Leipzig"
+   },
+   {
+    "key": "bilbao",
+    "zh": "毕尔巴鄂",
+    "en": "Bilbao",
+    "fr": "Bilbao"
+   },
+   {
+    "key": "dusseldorf",
+    "zh": "杜塞尔多夫",
+    "en": "Düsseldorf",
+    "fr": "Düsseldorf"
+   },
+   {
+    "key": "luxembourg",
+    "zh": "卢森堡市",
+    "en": "Luxembourg City",
+    "fr": "Luxembourg-ville"
+   },
+   {
+    "key": "matosinhos",
+    "zh": "马托西纽什",
+    "en": "Matosinhos",
+    "fr": "Matosinhos"
+   },
+   {
+    "key": "zaragoza",
+    "zh": "萨拉戈萨",
+    "en": "Zaragoza",
+    "fr": "Saragosse"
+   },
+   {
+    "key": "antwerp",
+    "zh": "安特卫普",
+    "en": "Antwerp",
+    "fr": "Anvers"
+   },
+   {
+    "key": "strasbourg",
+    "zh": "斯特拉斯堡",
+    "en": "Strasbourg",
+    "fr": "Strasbourg"
+   },
+   {
+    "key": "rouen",
+    "zh": "鲁昂",
+    "en": "Rouen",
+    "fr": "Rouen"
+   },
+   {
+    "key": "den-bosch",
+    "zh": "登博斯",
+    "en": "Den Bosch",
+    "fr": "Bois-le-Duc"
    }
   ],
   "sector": [
@@ -293,6 +395,12 @@
     "zh": "融资条件更新",
     "en": "Funding criteria updated",
     "fr": "Critères de financement mis à jour"
+   },
+   {
+    "key": "retained",
+    "zh": "往期跟进",
+    "en": "Carried forward",
+    "fr": "Suivi des éditions précédentes"
    }
   ],
   "kind": [
@@ -307,195 +415,21 @@
     "zh": "优惠截止",
     "en": "Offer ends",
     "fr": "Fin de l’offre"
+   },
+   {
+    "key": "planning",
+    "zh": "建议办理",
+    "en": "Planning target",
+    "fr": "Échéance conseillée"
    }
   ]
  },
  "strings": [
   {
-   "at": "transfo.status",
-   "zh": "活动日期已过",
-   "en": "Event over",
-   "fr": "Événement passé"
-  },
-  {
-   "at": "transfo.value",
-   "zh": "企业数字化、数据和 AI 问题，与 REX 的软件服务直接相关；本地参会成本低。",
-   "en": "Company digitalisation, data and AI questions, directly related to REX’s software services; a local event that costs little to attend.",
-   "fr": "Transformation numérique, données et IA en entreprise : des sujets directement liés aux services logiciels de REX ; déplacement local, peu coûteux."
-  },
-  {
-   "at": "transfo.who",
-   "zh": "本人以软件与 AI 服务商、REX 企业代表身份参加；合伙人可参加业务交流。",
-   "en": "I attend as a software and AI service provider representing REX; my business partner can join the business discussions.",
-   "fr": "J’y vais comme prestataire logiciel et IA, au nom de REX ; mon associé peut participer aux échanges d’affaires."
-  },
-  {
-   "at": "transfo.entry",
-   "zh": "本场活动日期为 11 月 17 日。",
-   "en": "The event was held on 17 November.",
-   "fr": "L’événement a eu lieu le 17 novembre."
-  },
-  {
-   "at": "transfo.fee",
-   "zh": "免费参会（首轮资料）；其他权益按报名确认。",
-   "en": "Free to attend (first-survey data); other entitlements as confirmed at registration.",
-   "fr": "Participation gratuite (premier relevé) ; les autres prestations sont confirmées à l’inscription."
-  },
-  {
-   "at": "transfo.action",
-   "zh": "如需会后资料，可查看主办方活动页。",
-   "en": "For material published after the event, see the organiser’s event page.",
-   "fr": "Pour les documents publiés après l’événement, consulter la page de l’organisateur."
-  },
-  {
-   "at": "transfo.contacts",
-   "zh": "中小企业负责人、业务负责人、数字化服务商。",
-   "en": "SME owners, business managers and digital service providers.",
-   "fr": "Dirigeants de PME, responsables métier, prestataires du numérique."
-  },
-  {
-   "at": "transfo.demo",
-   "zh": "订单、库存和单据相连的完整流程。",
-   "en": "A complete flow linking orders, stock and documents.",
-   "fr": "Un flux complet reliant commandes, stocks et documents."
-  },
-  {
-   "at": "transfo.question",
-   "zh": "你们每周在哪个环节重复录入或核对最多？",
-   "en": "Which step makes you re-enter or cross-check the most data each week?",
-   "fr": "À quelle étape ressaisissez-vous ou recoupez-vous le plus de données chaque semaine ?"
-  },
-  {
-   "at": "transfo.pilot",
-   "zh": "选择一种单据或一个业务环节，记录现有耗时后验证自动化方案。",
-   "en": "Pick one document type or one process step, record the time it takes today, then test the automation against it.",
-   "fr": "Choisir un type de document ou une étape du processus, mesurer le temps passé aujourd’hui, puis tester l’automatisation."
-  },
-  {
-   "at": "transfo.checked",
-   "zh": "11 月 15 日首轮资料；本期保留，未对全部字段重新核验。",
-   "en": "From the first survey of 15 November; kept in this issue without rechecking every field.",
-   "fr": "Données du premier relevé du 15 novembre, reprises dans ce numéro sans nouvelle vérification de tous les champs."
-  },
-  {
-   "at": "transfo.sources.0",
-   "zh": "主办方与议程",
-   "en": "Organiser and programme",
-   "fr": "Organisateur et programme"
-  },
-  {
-   "at": "transfo.sources.1",
-   "zh": "Digital 113 参会入口",
-   "en": "Digital 113 registration",
-   "fr": "Inscription Digital 113"
-  },
-  {
-   "at": "salon-entreprise.value",
-   "zh": "接触创业者、中小企业经营者、商会和融资支持机构，适合网站与业务软件服务。",
-   "en": "A place to meet founders, SME owners, chambers of commerce and funding support bodies; suits our website and business software services.",
-   "fr": "On y rencontre des créateurs d’entreprise, des dirigeants de PME, les chambres consulaires et les organismes d’aide au financement ; adapté à nos offres de sites web et de logiciels métier."
-  },
-  {
-   "at": "salon-entreprise.who",
-   "zh": "合伙人以企业代表参加；两人分工时，本人可去 Transfo Digitale Day。",
-   "en": "My partner attends as company representative; if we split up, I can go to Transfo Digitale Day.",
-   "fr": "Mon associé y va comme représentant de l’entreprise ; si nous nous répartissons, je peux aller au Transfo Digitale Day."
-  },
-  {
-   "at": "salon-entreprise.fee",
-   "zh": "免费入场；展位费用另询。",
-   "en": "Free entry; stand prices on request.",
-   "fr": "Entrée gratuite ; tarif des stands sur demande."
-  },
-  {
-   "at": "salon-entreprise.sources.0",
-   "zh": "报名表",
-   "en": "Registration form",
-   "fr": "Formulaire d’inscription"
-  },
-  {
    "at": "salon-entreprise.sources.1",
    "zh": "参会信息",
    "en": "Visitor information",
    "fr": "Informations visiteurs"
-  },
-  {
-   "at": "matinale-ia.value",
-   "zh": "本地中小企业使用 AI 创建小应用与交流实践。",
-   "en": "Local SMEs building small applications with AI and comparing practice.",
-   "fr": "Des PME locales créent de petites applications avec l’IA et partagent leurs pratiques."
-  },
-  {
-   "at": "matinale-ia.who",
-   "zh": "本人以软件与 AI 供应商身份参加。",
-   "en": "I attend as a software and AI supplier.",
-   "fr": "J’y vais comme fournisseur de logiciels et d’IA."
-  },
-  {
-   "at": "matinale-ia.entry",
-   "zh": "本场活动日期为 11 月 19 日。",
-   "en": "The event was held on 19 November.",
-   "fr": "L’événement a eu lieu le 19 novembre."
-  },
-  {
-   "at": "matinale-ia.fee",
-   "zh": "费用与会员限制尚未核实。",
-   "en": "Cost and any members-only restriction not yet checked.",
-   "fr": "Tarif et éventuelle réserve aux adhérents non vérifiés."
-  },
-  {
-   "at": "matinale-ia.eligibility",
-   "zh": "按实际企业身份确认参与条件。",
-   "en": "Check the conditions of attendance against our actual company status.",
-   "fr": "Vérifier les conditions de participation selon le statut réel de l’entreprise."
-  },
-  {
-   "at": "matinale-ia.checked",
-   "zh": "11 月 16 日打开主办方活动页，复核时间、地点及报名入口。",
-   "en": "Organiser’s event page opened on 16 November; time, place and registration link rechecked.",
-   "fr": "Page de l’organisateur consultée le 16 novembre ; horaire, lieu et lien d’inscription revérifiés."
-  },
-  {
-   "at": "matinale-ia.sources.0",
-   "zh": "活动与报名",
-   "en": "Event and registration",
-   "fr": "Événement et inscription"
-  },
-  {
-   "at": "eic-info.name",
-   "zh": "EIC 2027 融资机会线上说明会",
-   "en": "EIC online information day: 2027 funding opportunities",
-   "fr": "Journée d’information en ligne de l’EIC : financements 2027"
-  },
-  {
-   "at": "eic-info.value",
-   "zh": "了解欧洲创新委员会 2027 资助要求，无需远行。",
-   "en": "A way to learn the European Innovation Council’s 2027 funding requirements without travelling.",
-   "fr": "Pour connaître les exigences de financement 2027 du Conseil européen de l’innovation sans se déplacer."
-  },
-  {
-   "at": "eic-info.who",
-   "zh": "本人先了解可融资产品与资格边界。",
-   "en": "I attend first, to understand which products can be funded and where eligibility stops.",
-   "fr": "J’y assiste d’abord pour comprendre quels produits sont finançables et où s’arrête l’éligibilité."
-  },
-  {
-   "at": "eic-info.entry",
-   "zh": "本场活动日期为 11 月 19 日。报名于 11 月 18 日 09:30 CET 截止。",
-   "en": "The event was held on 19 November. Registration closed on 18 November at 09:30 CET.",
-   "fr": "L’événement a eu lieu le 19 novembre. Les inscriptions ont été closes le 18 novembre à 09:30 CET."
-  },
-  {
-   "at": "eic-info.fee",
-   "zh": "本期资料未单列费用。",
-   "en": "No fee is listed in this issue’s data.",
-   "fr": "Aucun tarif relevé dans ce numéro."
-  },
-  {
-   "at": "eic-info.eligibility",
-   "zh": "常规定制开发业务不自动符合 EIC 资助条件。",
-   "en": "Ordinary custom development work does not automatically meet EIC funding criteria.",
-   "fr": "Une activité classique de développement sur mesure ne remplit pas d’office les critères de financement de l’EIC."
   },
   {
    "at": "eic-info.checked",
@@ -504,286 +438,10 @@
    "fr": "Repris du rapport hebdomadaire du 16 novembre fourni par l’utilisateur ; statut et tarifs sont ceux relevés à cette date."
   },
   {
-   "at": "eic-info.sources.0",
-   "zh": "欧盟官方活动",
-   "en": "Official EU event page",
-   "fr": "Page officielle de l’UE"
-  },
-  {
    "at": "convergences.status",
    "zh": "已开放",
    "en": "Open",
    "fr": "Ouvert"
-  },
-  {
-   "at": "convergences.value",
-   "zh": "旅游目的地、旅行服务的预订、营销数据与业务自动化。",
-   "en": "Bookings, marketing data and process automation for tourist destinations and travel services.",
-   "fr": "Réservation, données marketing et automatisation des processus pour les destinations et les services de voyage."
-  },
-  {
-   "at": "convergences.who",
-   "zh": "本人接触目的地管理者及旅游企业。",
-   "en": "I go to meet destination managers and tourism businesses.",
-   "fr": "J’y vais pour rencontrer les gestionnaires de destination et les entreprises du tourisme."
-  },
-  {
-   "at": "convergences.entry",
-   "zh": "优先面向全行业的 11/24；11/23 有 OGD 专门安排。",
-   "en": "Prefer 24 November, which is open to the whole sector; 23 November has a programme reserved for destination management organisations (OGD).",
-   "fr": "Privilégier le 24 novembre, ouvert à toute la filière ; le 23 novembre comporte un programme réservé aux OGD."
-  },
-  {
-   "at": "convergences.fee",
-   "zh": "11/24 公开票价 50€，税别尚未核实。",
-   "en": "Public ticket price for 24 November: €50; whether that includes VAT is not yet checked.",
-   "fr": "Tarif public du 24 novembre : 50 € ; HT ou TTC non vérifié."
-  },
-  {
-   "at": "convergences.eligibility",
-   "zh": "不同日期与套餐的适用人群分别核对。",
-   "en": "Check separately who each date and package is meant for.",
-   "fr": "Vérifier séparément le public visé par chaque date et chaque formule."
-  },
-  {
-   "at": "convergences.action",
-   "zh": "选择 11/24，筛选预订、客户数据和营销流程相关对象。",
-   "en": "Choose 24 November and shortlist contacts involved in bookings, customer data and marketing processes.",
-   "fr": "Retenir le 24 novembre et cibler les interlocuteurs concernés par la réservation, les données clients et les processus marketing."
-  },
-  {
-   "at": "convergences.sources.0",
-   "zh": "官方票务与日程",
-   "en": "Official ticketing and programme",
-   "fr": "Billetterie et programme officiels"
-  },
-  {
-   "at": "cbc.name",
-   "zh": "CBC 网络安全展",
-   "en": "CBC cybersecurity trade show",
-   "fr": "Salon CBC de la sécurité numérique"
-  },
-  {
-   "at": "cbc.status",
-   "zh": "免费预约",
-   "en": "Free booking",
-   "fr": "Réservation gratuite"
-  },
-  {
-   "at": "cbc.value",
-   "zh": "接触 IT 服务商、集成商与企业伙伴。",
-   "en": "A place to meet IT service providers, integrators and corporate partners.",
-   "fr": "On y rencontre des prestataires informatiques, des intégrateurs et des entreprises partenaires."
-  },
-  {
-   "at": "cbc.who",
-   "zh": "本人以开发与系统集成经验交流。",
-   "en": "I go, drawing on my development and systems integration experience.",
-   "fr": "J’y vais en m’appuyant sur mon expérience du développement et de l’intégration de systèmes."
-  },
-  {
-   "at": "cbc.entry",
-   "zh": "专业观众和学生采用不同报名渠道。",
-   "en": "Trade visitors and students register through different channels.",
-   "fr": "Visiteurs professionnels et étudiants s’inscrivent par des voies distinctes."
-  },
-  {
-   "at": "cbc.fee",
-   "zh": "免费观众预约。",
-   "en": "Free visitor booking.",
-   "fr": "Réservation visiteur gratuite."
-  },
-  {
-   "at": "cbc.eligibility",
-   "zh": "不将自己表述为具备未取得的安全认证或专业资质。",
-   "en": "Do not present ourselves as holding security certifications or professional qualifications we do not have.",
-   "fr": "Ne pas se présenter comme titulaire de certifications de sécurité ou de qualifications professionnelles que nous n’avons pas."
-  },
-  {
-   "at": "cbc.action",
-   "zh": "先筛选能共同交付的软件与 IT 合作方。",
-   "en": "First shortlist software and IT partners we could deliver projects with.",
-   "fr": "Repérer d’abord les partenaires logiciels et informatiques avec qui livrer des projets en commun."
-  },
-  {
-   "at": "cbc.checked",
-   "zh": "11 月 16 日复核官方合作页的日期、地点与免费访客入口。",
-   "en": "Date, venue and free visitor registration rechecked on the official partner page on 16 November.",
-   "fr": "Date, lieu et inscription visiteur gratuite revérifiés le 16 novembre sur la page du partenaire officiel."
-  },
-  {
-   "at": "cbc.sources.0",
-   "zh": "官网与预约",
-   "en": "Website and booking",
-   "fr": "Site officiel et réservation"
-  },
-  {
-   "at": "cbc.sources.1",
-   "zh": "官方合作活动页",
-   "en": "Official partner’s event page",
-   "fr": "Page du partenaire officiel"
-  },
-  {
-   "at": "proteinees.value",
-   "zh": "本地企业负责人交流，14:30 安排 Speed Business；适合需求访谈与转介绍。",
-   "en": "Local business owners networking, with a Speed Business session at 14:30; good for needs interviews and referrals.",
-   "fr": "Rencontres entre dirigeants locaux, avec un Speed Business à 14:30 ; adapté aux entretiens de besoin et aux recommandations."
-  },
-  {
-   "at": "proteinees.who",
-   "zh": "两人均适合；分别介绍软件能力与业务场景。",
-   "en": "Suits both of us: one presents the software, the other the business use cases.",
-   "fr": "Convient à nous deux : l’un présente le logiciel, l’autre les cas d’usage métier."
-  },
-  {
-   "at": "proteinees.entry",
-   "zh": "已有票务入口，活动交流不代表企业已有采购预算。",
-   "en": "Ticketing is open. Meeting companies there does not mean they have a purchasing budget.",
-   "fr": "La billetterie est ouverte. Rencontrer des entreprises sur place ne signifie pas qu’elles disposent d’un budget d’achat."
-  },
-  {
-   "at": "proteinees.fee",
-   "zh": "普通票资料为 55€ HT；合作方会员价 60€ TTC，按真实身份与结算页核对。",
-   "en": "Standard ticket listed at €55 excl. VAT; partner-member price €60 incl. VAT. Check against our actual status and the checkout page.",
-   "fr": "Billet standard relevé à 55 € HT ; tarif adhérent partenaire à 60 € TTC, à vérifier selon notre statut réel et la page de paiement."
-  },
-  {
-   "at": "proteinees.eligibility",
-   "zh": "会员优惠需核实；不默认 REX 已有会员资格。",
-   "en": "The member discount needs checking; do not assume REX is a member.",
-   "fr": "La remise adhérent reste à vérifier ; ne pas supposer que REX est adhérent."
-  },
-  {
-   "at": "proteinees.action",
-   "zh": "准备三分钟法语介绍和一个实际系统，目标是预约后续需求访谈。",
-   "en": "Prepare a three-minute pitch in French and one working system; the aim is to book follow-up needs interviews.",
-   "fr": "Préparer une présentation de trois minutes en français et un système en fonctionnement ; l’objectif est de décrocher des entretiens de besoin."
-  },
-  {
-   "at": "proteinees.checked",
-   "zh": "11 月 16 日打开合作方页面确认 11/26、Hôtel Palladia；票价保留周报中的差异。",
-   "en": "Partner page opened on 16 November, confirming 26 November at Hôtel Palladia; the price discrepancy noted in the weekly report is kept as is.",
-   "fr": "Page du partenaire consultée le 16 novembre : 26 novembre et Hôtel Palladia confirmés ; l’écart de tarif signalé dans le rapport hebdomadaire est conservé."
-  },
-  {
-   "at": "proteinees.sources.0",
-   "zh": "合作活动页与票务",
-   "en": "Partner event page and ticketing",
-   "fr": "Page partenaire et billetterie"
-  },
-  {
-   "at": "tech-retail.value",
-   "zh": "零售、电商、客户管理、库存和 AI 应用。",
-   "en": "Retail, e-commerce, customer management, stock and applied AI.",
-   "fr": "Commerce de détail, e-commerce, gestion client, stocks et usages de l’IA."
-  },
-  {
-   "at": "tech-retail.who",
-   "zh": "本人主导，按软件供应商身份参加。",
-   "en": "I lead, attending as a software supplier.",
-   "fr": "Je pilote et j’y vais comme fournisseur de logiciels."
-  },
-  {
-   "at": "tech-retail.entry",
-   "zh": "零售企业可申请免费证。面向零售业的软件和服务供应商凭付费证入场。",
-   "en": "Retailers can apply for a free badge. Software and service suppliers to the retail trade enter with a paid badge.",
-   "fr": "Les enseignes peuvent demander un badge gratuit. Les fournisseurs de logiciels et de services pour le commerce entrent avec un badge payant."
-  },
-  {
-   "at": "tech-retail.fee",
-   "zh": "11 月 24 日的供应商预登记价为 330 € TTC，票务页标示原价 440 € TTC。",
-   "en": "On 24 November the supplier pre-registration price was €330 incl. VAT; the ticketing page shows a full price of €440 incl. VAT.",
-   "fr": "Au 24 novembre, le tarif fournisseur en préinscription est de 330 € TTC ; la billetterie affiche un plein tarif de 440 € TTC."
-  },
-  {
-   "at": "tech-retail.eligibility",
-   "zh": "票务页注明不接待以学生身份参观者。REX 以软件供应商身份购票。",
-   "en": "The ticketing page states that visitors attending as students are not admitted. REX buys its ticket as a software supplier.",
-   "fr": "La billetterie précise que les visiteurs venant en tant qu’étudiants ne sont pas admis. REX achète son billet comme fournisseur de logiciels."
-  },
-  {
-   "at": "tech-retail.action",
-   "zh": "先约零售企业，再决定是否按供应商价购票。若同去 Supply Chain Event，两场分别取证。",
-   "en": "Book meetings with retailers first, then decide whether to buy at the supplier price. If we also go to Supply Chain Event, each show needs its own badge.",
-   "fr": "Prendre d’abord rendez-vous avec des enseignes, puis décider d’acheter ou non au tarif fournisseur. Si nous allons aussi au Supply Chain Event, chaque salon demande son propre badge."
-  },
-  {
-   "at": "tech-retail.checked",
-   "zh": "11 月 24 日核对票务页的供应商票价、学生限制及参观条款第 3 条。",
-   "en": "Supplier price, student restriction and article 3 of the visitor terms checked on the ticketing page on 24 November.",
-   "fr": "Tarif fournisseur, restriction étudiants et article 3 des conditions de visite vérifiés sur la billetterie le 24 novembre."
-  },
-  {
-   "at": "tech-retail.sources.0",
-   "zh": "购票入口",
-   "en": "Ticket purchase",
-   "fr": "Achat des billets"
-  },
-  {
-   "at": "tech-retail.sources.1",
-   "zh": "本届票务条款",
-   "en": "This edition’s ticketing terms",
-   "fr": "Conditions de billetterie de l’édition"
-  },
-  {
-   "at": "vinitech.value",
-   "zh": "农业获客重点。葡萄酒、果树、蔬菜产业覆盖生产、设备、包装和销售，适合两人结合农业经验与软件案例交流。",
-   "en": "Our main event for winning agricultural clients. The wine, fruit and vegetable sectors are covered from production through equipment and packaging to sales, so the two of us can combine farming experience with software case studies.",
-   "fr": "Notre principal rendez-vous pour la prospection agricole. Les filières vin, fruits et légumes y sont représentées de la production à la vente, en passant par les équipements et l’emballage ; à deux, nous pouvons associer expérience agricole et cas logiciels."
-  },
-  {
-   "at": "vinitech.who",
-   "zh": "建议两人一起；合伙人交流经营问题，本人演示库存、订单、批次追踪和单据流程。",
-   "en": "Best attended together: my partner discusses operational problems, I demo stock, orders, batch tracking and document flows.",
-   "fr": "À faire à deux de préférence : mon associé échange sur les problèmes d’exploitation, je présente les stocks, les commandes, le suivi des lots et les flux de documents."
-  },
-  {
-   "at": "vinitech.entry",
-   "zh": "专业观众可在线取票。12 月 1 至 3 日每日 08:30 至 18:00 开放，从波尔多展览中心 B 门或 K 门入场。",
-   "en": "Trade visitors can get tickets online. Open 08:30 to 18:00 daily from 1 to 3 December; entry through gate B or gate K of the Bordeaux exhibition centre.",
-   "fr": "Les visiteurs professionnels obtiennent leur billet en ligne. Ouvert de 08:30 à 18:00 du 1er au 3 décembre ; entrée par la porte B ou la porte K du Parc des Expositions de Bordeaux."
-  },
-  {
-   "at": "vinitech.fee",
-   "zh": "25€ TTC，覆盖三天；个人学生没有单独优惠。",
-   "en": "€25 incl. VAT for all three days; no separate discount for individual students.",
-   "fr": "25 € TTC pour les trois jours ; pas de tarif réduit pour un étudiant venant seul."
-  },
-  {
-   "at": "vinitech.action",
-   "zh": "两人共同演示批次、库存、加工与发货。12 月初与巴黎零售／供应链展、图卢兹 FRAMES、马赛 SOFT 等撞期，按已确认会谈取舍。",
-   "en": "Demo batches, stock, processing and dispatch together. Early December clashes with the Paris retail and supply chain shows, FRAMES in Toulouse and SOFT in Marseille; choose according to the meetings already confirmed.",
-   "fr": "Présenter à deux les lots, les stocks, la transformation et l’expédition. Début décembre, le salon se chevauche avec les salons parisiens du commerce et de la supply chain, FRAMES à Toulouse et SOFT à Marseille ; arbitrer selon les rendez-vous déjà confirmés."
-  },
-  {
-   "at": "vinitech.contacts",
-   "zh": "农业经营者、合作社运营负责人、仓储负责人、农业设备与软件服务商。",
-   "en": "Farm operators, cooperative operations managers, warehouse managers, farm equipment and software suppliers.",
-   "fr": "Exploitants agricoles, responsables d’exploitation de coopératives, responsables d’entrepôt, fournisseurs d’équipements et de logiciels agricoles."
-  },
-  {
-   "at": "vinitech.demo",
-   "zh": "订单进入、库存变化、出库、单据生成及批次查询。",
-   "en": "Order entry, stock movements, goods out, document generation and batch look-up.",
-   "fr": "Saisie d’une commande, mouvements de stock, sortie, édition des documents et recherche d’un lot."
-  },
-  {
-   "at": "vinitech.question",
-   "zh": "从客户订单到出库单，现在需要在哪几处重复录入？",
-   "en": "Between the customer order and the delivery note, in how many places do you re-enter the same data today?",
-   "fr": "Entre la commande client et le bon de sortie, à combien d’endroits ressaisissez-vous les mêmes données aujourd’hui ?"
-  },
-  {
-   "at": "vinitech.pilot",
-   "zh": "先覆盖一个产品批次或一条订单流程，不同时改造全部系统。",
-   "en": "Start with one product batch or one order flow, without reworking every system at once.",
-   "fr": "Commencer par un lot de produits ou un flux de commande, sans refondre tous les systèmes à la fois."
-  },
-  {
-   "at": "vinitech.checked",
-   "zh": "11 月 24 日核对主办方 FAQ 的开放时间、入口和票价。",
-   "en": "Opening hours, entrances and ticket price checked in the organiser’s FAQ on 24 November.",
-   "fr": "Horaires, entrées et tarif vérifiés dans la FAQ de l’organisateur le 24 novembre."
   },
   {
    "at": "vinitech.sources.0",
@@ -792,52 +450,10 @@
    "fr": "Site de l’événement"
   },
   {
-   "at": "vinitech.sources.1",
-   "zh": "购买观众票",
-   "en": "Buy visitor tickets",
-   "fr": "Billets visiteurs"
-  },
-  {
-   "at": "vinitech.sources.2",
-   "zh": "观众常见问题",
-   "en": "Visitor FAQ",
-   "fr": "FAQ visiteurs"
-  },
-  {
    "at": "nuit-reseaux.status",
    "zh": "待确认",
    "en": "To be confirmed",
    "fr": "À confirmer"
-  },
-  {
-   "at": "nuit-reseaux.value",
-   "zh": "本地企业网络和商务快速交流，适合建立合作、转介绍关系。",
-   "en": "Local business networks and speed networking; good for building partnerships and referral contacts.",
-   "fr": "Réseaux d’entreprises locaux et rencontres d’affaires express ; adapté pour nouer des partenariats et obtenir des recommandations."
-  },
-  {
-   "at": "nuit-reseaux.who",
-   "zh": "本人或合伙人以企业代表参加。",
-   "en": "Either of us attends as company representative.",
-   "fr": "L’un de nous deux y va comme représentant de l’entreprise."
-  },
-  {
-   "at": "nuit-reseaux.entry",
-   "zh": "有预报名入口；页面偏向俱乐部、集体和会员参与，个人路线需先确认。",
-   "en": "Pre-registration exists, but the page is aimed at clubs, groups and members; confirm first how an individual can attend.",
-   "fr": "Une préinscription existe, mais la page s’adresse surtout aux clubs, aux collectifs et aux adhérents ; confirmer d’abord les modalités pour une personne seule."
-  },
-  {
-   "at": "nuit-reseaux.fee",
-   "zh": "90€ HT／人（首轮资料）。",
-   "en": "€90 excl. VAT per person (first-survey data).",
-   "fr": "90 € HT par personne (premier relevé)."
-  },
-  {
-   "at": "nuit-reseaux.action",
-   "zh": "确认个人参加方式和可接触的企业类型，再与 Vinitech 行程比较。",
-   "en": "Confirm how an individual can attend and what kinds of companies will be there, then weigh it against the Vinitech trip.",
-   "fr": "Confirmer les modalités de participation individuelle et le type d’entreprises présentes, puis comparer avec le déplacement à Vinitech."
   },
   {
    "at": "nuit-reseaux.checked",
@@ -846,298 +462,10 @@
    "fr": "Données du premier relevé du 15 novembre."
   },
   {
-   "at": "nuit-reseaux.sources.0",
-   "zh": "图卢兹活动页",
-   "en": "Toulouse event page",
-   "fr": "Page de l’événement à Toulouse"
-  },
-  {
-   "at": "soft.value",
-   "zh": "企业发展、融资和合作交流，可提前申请商务会谈；有约见对象才值得专程前往。",
-   "en": "Business growth, funding and partnerships, with business meetings bookable in advance; only worth the trip once meetings are arranged.",
-   "fr": "Développement d’entreprise, financement et partenariats, avec des rendez-vous d’affaires à demander à l’avance ; le déplacement ne vaut que si des rendez-vous sont pris."
-  },
-  {
-   "at": "soft.who",
-   "zh": "有明确合作或融资目标的一名企业代表。",
-   "en": "One company representative with a clear partnership or funding goal.",
-   "fr": "Un représentant de l’entreprise ayant un objectif précis de partenariat ou de financement."
-  },
-  {
-   "at": "soft.entry",
-   "zh": "B2B 配对报名开放，截止 2026/11/30。",
-   "en": "B2B matchmaking registration is open until 30 November 2026.",
-   "fr": "Inscriptions aux rendez-vous B2B ouvertes jusqu’au 30 novembre 2026."
-  },
-  {
-   "at": "soft.fee",
-   "zh": "活动免费；差旅自理。",
-   "en": "The event is free; travel at our own expense.",
-   "fr": "Événement gratuit ; déplacement à notre charge."
-  },
-  {
-   "at": "soft.action",
-   "zh": "先在配对平台确认相关对象和会面，再决定出行。",
-   "en": "Confirm relevant contacts and meetings on the matchmaking platform before deciding to travel.",
-   "fr": "Confirmer d’abord sur la plateforme les interlocuteurs utiles et les rendez-vous, puis décider du déplacement."
-  },
-  {
-   "at": "soft.sources.0",
-   "zh": "商务配对入口",
-   "en": "Matchmaking platform",
-   "fr": "Plateforme de rendez-vous d’affaires"
-  },
-  {
-   "at": "soft.sources.1",
-   "zh": "主办活动页",
-   "en": "Organiser’s event page",
-   "fr": "Page de l’organisateur"
-  },
-  {
-   "at": "frames.name",
-   "zh": "FRAMES 法西企业 B2B",
-   "en": "FRAMES France–Spain B2B meetings",
-   "fr": "FRAMES : rendez-vous B2B France-Espagne"
-  },
-  {
-   "at": "frames.status",
-   "zh": "报名已截止",
-   "en": "Registration closed",
-   "fr": "Inscriptions closes"
-  },
-  {
-   "at": "frames.value",
-   "zh": "航空、航天和国防产业跨境合作，寻找法国与西班牙工业软件伙伴。",
-   "en": "Cross-border cooperation in aeronautics, space and defence; a place to find French and Spanish industrial software partners.",
-   "fr": "Coopération transfrontalière dans l’aéronautique, le spatial et la défense ; on y cherche des partenaires français et espagnols du logiciel industriel."
-  },
-  {
-   "at": "frames.who",
-   "zh": "本人代表 REX，以软件与自动化方案供应商身份申请。",
-   "en": "I apply on behalf of REX as a supplier of software and automation.",
-   "fr": "Je candidate au nom de REX comme fournisseur de logiciels et d’automatisation."
-  },
-  {
-   "at": "frames.entry",
-   "zh": "CCI 公布的报名截止日为 11 月 17 日。已报名的团队按邀请确认 12 月 1 日下午场次。",
-   "en": "The registration deadline announced by the CCI was 17 November. Registered teams confirm their slot on the afternoon of 1 December according to their invitation.",
-   "fr": "La date limite d’inscription annoncée par la CCI était le 17 novembre. Les équipes inscrites confirment leur créneau de l’après-midi du 1er décembre d’après leur invitation."
-  },
-  {
-   "at": "frames.fee",
-   "zh": "费用及 Aeromart 现场通行权益待确认。",
-   "en": "Cost and on-site access rights to Aeromart to be confirmed.",
-   "fr": "Tarif et droits d’accès à Aeromart sur place à confirmer."
-  },
-  {
-   "at": "frames.eligibility",
-   "zh": "表单涵盖电子、航电与软件、自动化、工业 4.0。如实说明已有检测、库存经验，不声称航空业绩。",
-   "en": "The form covers electronics, avionics and software, automation and Industry 4.0. State our inspection and stock experience as it is, and claim no aerospace track record.",
-   "fr": "Le formulaire couvre l’électronique, l’avionique et le logiciel, l’automatisation et l’industrie 4.0. Décrire notre expérience du contrôle et des stocks telle qu’elle est, sans revendiquer de références aéronautiques."
-  },
-  {
-   "at": "frames.action",
-   "zh": "已获确认的团队再核对入场证。尚未报名的团队可评估同期波尔多或巴黎的行业展。",
-   "en": "Teams with a confirmed slot should then check their entry badge. Teams that did not register can look at the trade shows in Bordeaux or Paris on the same dates.",
-   "fr": "Les équipes confirmées vérifient ensuite leur badge d’entrée. Celles qui ne se sont pas inscrites peuvent étudier les salons de Bordeaux ou de Paris aux mêmes dates."
-  },
-  {
-   "at": "frames.demo",
-   "zh": "电子产品检测记录与库存、出入库连接的实际系统。",
-   "en": "A working system that links inspection records for electronic products to stock and to goods in and out.",
-   "fr": "Un système en service qui relie les contrôles de produits électroniques aux stocks et aux entrées-sorties."
-  },
-  {
-   "at": "frames.checked",
-   "zh": "11 月 24 日核对 CCI Occitanie 公告的截止日与会谈时间。",
-   "en": "Deadline and meeting times checked against the CCI Occitanie announcement on 24 November.",
-   "fr": "Date limite et horaires des rendez-vous vérifiés le 24 novembre dans l’annonce de la CCI Occitanie."
-  },
-  {
-   "at": "frames.sources.0",
-   "zh": "官方申请表",
-   "en": "Official application form",
-   "fr": "Formulaire de candidature officiel"
-  },
-  {
-   "at": "frames.sources.1",
-   "zh": "CCI 公告",
-   "en": "CCI announcement",
-   "fr": "Annonce de la CCI"
-  },
-  {
-   "at": "btobuild.status",
-   "zh": "配对开放",
-   "en": "Matchmaking open",
-   "fr": "Rendez-vous B2B ouverts"
-  },
-  {
-   "at": "btobuild.value",
-   "zh": "可持续建筑合作，本届聚焦洪水与黏土胀缩风险。",
-   "en": "Partnerships in sustainable building; this edition focuses on flood risk and clay shrink-swell.",
-   "fr": "Partenariats dans le bâtiment durable ; cette édition porte sur le risque d’inondation et le retrait-gonflement des argiles."
-  },
-  {
-   "at": "btobuild.who",
-   "zh": "有建筑巡检、现场数据、设施管理方案时，由本人寻找合作。",
-   "en": "If we have something to offer on building inspections, site data or facilities management, I go to look for partners.",
-   "fr": "Si nous avons une offre en inspection de bâtiments, données de chantier ou gestion d’équipements, j’y vais pour chercher des partenaires."
-  },
-  {
-   "at": "btobuild.entry",
-   "zh": "预安排 B2B 平台开放；周报所列登记截止 12/1 17:00，行动前确认。",
-   "en": "The platform for pre-arranged B2B meetings is open; the weekly report lists registration as closing on 1 December at 17:00. Confirm before acting.",
-   "fr": "La plateforme de rendez-vous B2B préprogrammés est ouverte ; le rapport hebdomadaire indique une clôture des inscriptions le 1er décembre à 17:00, à confirmer avant d’agir."
-  },
-  {
-   "at": "btobuild.fee",
-   "zh": "费用未明确。",
-   "en": "Cost not stated.",
-   "fr": "Tarif non précisé."
-  },
-  {
-   "at": "btobuild.eligibility",
-   "zh": "具体方案须回应本届建筑主题，普通开发介绍不足以判断匹配。",
-   "en": "A concrete proposal has to address this edition’s building themes; a general presentation of development services is not enough to judge the fit.",
-   "fr": "Une offre concrète doit répondre aux thèmes de cette édition ; une présentation générale de nos services de développement ne suffit pas pour juger de l’adéquation."
-  },
-  {
-   "at": "btobuild.action",
-   "zh": "先看议程与技术需求，再决定是否值得安排会谈。",
-   "en": "Read the programme and the technical needs first, then decide whether meetings are worth arranging.",
-   "fr": "Lire d’abord le programme et les besoins techniques, puis décider si des rendez-vous valent la peine."
-  },
-  {
-   "at": "btobuild.checked",
-   "zh": "11 月 16 日复核主办方主题与议程；报名平台未完整展开。",
-   "en": "Organiser’s themes and programme rechecked on 16 November; the registration platform was not opened in full.",
-   "fr": "Thèmes et programme de l’organisateur revérifiés le 16 novembre ; la plateforme d’inscription n’a pas été parcourue en entier."
-  },
-  {
-   "at": "btobuild.sources.0",
-   "zh": "主办方与报名",
-   "en": "Organiser and registration",
-   "fr": "Organisateur et inscription"
-  },
-  {
-   "at": "supply-chain.status",
-   "zh": "资格待确认",
-   "en": "Eligibility to confirm",
-   "fr": "Éligibilité à confirmer"
-  },
-  {
-   "at": "supply-chain.value",
-   "zh": "供应链项目、软件集成商与业务合作。",
-   "en": "Supply chain projects, software integrators and business partnerships.",
-   "fr": "Projets supply chain, intégrateurs de logiciels et partenariats commerciaux."
-  },
-  {
-   "at": "supply-chain.who",
-   "zh": "两人均适合，合伙人的仓储经验有用。",
-   "en": "Suits both of us; my partner’s warehousing experience is useful here.",
-   "fr": "Convient à nous deux ; l’expérience de mon associé dans l’entreposage y est utile."
-  },
-  {
-   "at": "supply-chain.entry",
-   "zh": "12 月 1 日 09:00 至 19:00、2 日 09:00 至 17:00 开放。MySCE 会谈另有准入条件。",
-   "en": "Open 1 December 09:00 to 19:00 and 2 December 09:00 to 17:00. MySCE meetings have their own admission conditions.",
-   "fr": "Ouvert le 1er décembre de 09:00 à 19:00 et le 2 décembre de 09:00 à 17:00. Les rendez-vous MySCE ont leurs propres conditions d’accès."
-  },
-  {
-   "at": "supply-chain.fee",
-   "zh": "普通访客 105€ HT；学生／教师 17€ HT，需审核。",
-   "en": "Standard visitor €105 excl. VAT; student or teacher €17 excl. VAT, subject to approval.",
-   "fr": "Visiteur standard : 105 € HT ; étudiant ou enseignant : 17 € HT, sur validation."
-  },
-  {
-   "at": "supply-chain.eligibility",
-   "zh": "普通票面向货主和项目方；软件服务商是否适用须先确认。",
-   "en": "The standard ticket is for shippers and project owners; confirm first whether a software provider qualifies.",
-   "fr": "Le billet standard s’adresse aux chargeurs et aux porteurs de projet ; confirmer d’abord qu’un prestataire logiciel y a droit."
-  },
-  {
-   "at": "supply-chain.action",
-   "zh": "先确认可用身份和商务对接权益，再安排巴黎行程。",
-   "en": "Confirm which visitor category we can use and what matchmaking rights come with it, then plan the Paris trip.",
-   "fr": "Confirmer la catégorie de visiteur possible et les droits aux rendez-vous d’affaires, puis organiser le déplacement à Paris."
-  },
-  {
-   "at": "supply-chain.checked",
-   "zh": "11 月 24 日核对主办方 FAQ 中的两类票价、审核要求和开放时间。REX 作为供应商的可用权益仍待确认。",
-   "en": "Both ticket prices, the approval requirement and opening hours checked in the organiser’s FAQ on 24 November. What REX is entitled to as a supplier remains to be confirmed.",
-   "fr": "Les deux tarifs, l’obligation de validation et les horaires ont été vérifiés dans la FAQ de l’organisateur le 24 novembre. Les droits de REX en tant que fournisseur restent à confirmer."
-  },
-  {
-   "at": "supply-chain.sources.0",
-   "zh": "官方参会与价格",
-   "en": "Official visitor information and prices",
-   "fr": "Informations visiteurs et tarifs officiels"
-  },
-  {
-   "at": "supply-chain.sources.1",
-   "zh": "票价与开放时间",
-   "en": "Prices and opening hours",
-   "fr": "Tarifs et horaires"
-  },
-  {
-   "at": "place-creative.venue",
-   "zh": "Parc des expositions，Hall B1",
-   "en": "Parc des expositions, Hall B1",
-   "fr": "Parc des expositions, Hall B1"
-  },
-  {
    "at": "place-creative.status",
    "zh": "需审核",
    "en": "Subject to approval",
    "fr": "Sur validation"
-  },
-  {
-   "at": "place-creative.value",
-   "zh": "创业网络、专家预约与三分钟 pitch；近期可准备的项目展示机会。",
-   "en": "Startup networking, bookable expert sessions and a three-minute pitch; a chance to present a project that we can prepare for soon.",
-   "fr": "Réseau de créateurs, rendez-vous d’experts et pitch de trois minutes ; une occasion proche de présenter un projet."
-  },
-  {
-   "at": "place-creative.who",
-   "zh": "本人带一个具体产品申请；既有 SAS 下的新产品是否适用需确认。",
-   "en": "I apply with one specific product; confirm whether a new product from an existing SAS qualifies.",
-   "fr": "Je candidate avec un produit précis ; confirmer qu’un nouveau produit porté par une SAS existante est admis."
-  },
-  {
-   "at": "place-creative.entry",
-   "zh": "主展报名开放。Pitch 申请要求 12 月 1 日前提交，建议 11 月 30 日前完成；12 月 2 日 14:00–16:00 初选，前五名进入决赛。",
-   "en": "Registration for the main show is open. Pitch applications must be submitted before 1 December, and are best completed by 30 November; first round on 2 December, 14:00–16:00, with the top five going through to the final.",
-   "fr": "Les inscriptions au salon sont ouvertes. Les candidatures au pitch doivent être déposées avant le 1er décembre, de préférence au plus tard le 30 novembre ; présélection le 2 décembre de 14:00 à 16:00, les cinq premiers vont en finale."
-  },
-  {
-   "at": "place-creative.fee",
-   "zh": "主展免费；pitch 费用原资料未单独确认。",
-   "en": "The main show is free; the source data does not separately confirm any pitch fee.",
-   "fr": "Salon gratuit ; les données d’origine ne confirment pas séparément d’éventuels frais de pitch."
-  },
-  {
-   "at": "place-creative.eligibility",
-   "zh": "申请表阶段覆盖创意、市场调研、法律形式、商业计划、融资和注册，没有既有运营企业的独立选项；不能据此直接认定符合或被排除。",
-   "en": "The stages offered on the application form run from idea, market research, legal form, business plan and funding to registration, with no separate option for a company already trading; that alone does not settle whether we qualify or are excluded.",
-   "fr": "Les stades proposés dans le formulaire vont de l’idée à l’immatriculation, en passant par l’étude de marché, la forme juridique, le business plan et le financement, sans option propre aux entreprises déjà en activité ; cela ne permet de conclure ni à l’admission ni à l’exclusion."
-  },
-  {
-   "at": "place-creative.action",
-   "zh": "核对既有企业参赛资格，准备三分钟产品介绍，并留出 12 月 2 日下午。",
-   "en": "Check whether an existing company may enter, prepare a three-minute product presentation and keep the afternoon of 2 December free.",
-   "fr": "Vérifier qu’une entreprise existante peut concourir, préparer une présentation produit de trois minutes et réserver l’après-midi du 2 décembre."
-  },
-  {
-   "at": "place-creative.sources.0",
-   "zh": "比赛说明",
-   "en": "Competition details",
-   "fr": "Présentation du concours"
-  },
-  {
-   "at": "place-creative.sources.1",
-   "zh": "正式申请表",
-   "en": "Official application form",
-   "fr": "Formulaire de candidature officiel"
   },
   {
    "at": "place-creative.sources.2",
@@ -1146,106 +474,10 @@
    "fr": "Site du salon"
   },
   {
-   "at": "tech-spirit.value",
-   "zh": "AI、创业、硬件和投资交流；有产品化与国际合作目标时值得出行。",
-   "en": "AI, startups, hardware and investor networking; worth the trip if we have a product to launch and international partnerships in view.",
-   "fr": "IA, startups, matériel et échanges avec des investisseurs ; le déplacement se justifie si nous visons un produit et des partenariats internationaux."
-  },
-  {
-   "at": "tech-spirit.who",
-   "zh": "本人以产品团队或企业代表参加。",
-   "en": "I attend as product team member or company representative.",
-   "fr": "J’y vais au titre de l’équipe produit ou comme représentant de l’entreprise."
-  },
-  {
-   "at": "tech-spirit.entry",
-   "zh": "免费参会登记开放；首轮资料记录投资人十分钟会谈于 11 月 18 日开放预约，需对方接受，法国企业条件待核对。",
-   "en": "Free registration is open. The first survey records that ten-minute investor meetings opened for booking on 18 November; the investor has to accept, and the conditions for French companies are still to be checked.",
-   "fr": "L’inscription gratuite est ouverte. Le premier relevé indique que les entretiens de dix minutes avec des investisseurs se réservent depuis le 18 novembre ; l’investisseur doit accepter et les conditions pour les entreprises françaises restent à vérifier."
-  },
-  {
-   "at": "tech-spirit.fee",
-   "zh": "免费入场，须注册；差旅另计。",
-   "en": "Free entry with registration; travel extra.",
-   "fr": "Entrée gratuite sur inscription ; déplacement en sus."
-  },
-  {
-   "at": "tech-spirit.action",
-   "zh": "查看投资人会谈的预约状态和资格。收到对方确认后再安排差旅。",
-   "en": "Check booking status and eligibility for the investor meetings. Arrange travel only once a meeting is confirmed.",
-   "fr": "Vérifier l’état des réservations et les conditions des entretiens avec les investisseurs. N’organiser le déplacement qu’une fois un entretien confirmé."
-  },
-  {
-   "at": "tech-spirit.sources.0",
-   "zh": "正式参会登记",
-   "en": "Official registration",
-   "fr": "Inscription officielle"
-  },
-  {
-   "at": "tech-spirit.sources.1",
-   "zh": "ACCIÓ 投资交流",
-   "en": "ACCIÓ investor meetings",
-   "fr": "Rencontres investisseurs ACCIÓ"
-  },
-  {
-   "at": "aeromart.value",
-   "zh": "用学生入口了解航空产业、参加企业交流和展会参观，本地投入低。",
-   "en": "The student route into the aerospace industry: company meetings and a visit to the show, locally and at little cost.",
-   "fr": "L’accès étudiant pour approcher la filière aéronautique : échanges avec des entreprises et visite du salon, sur place et à peu de frais."
-  },
-  {
-   "at": "aeromart.who",
-   "zh": "本人以 UT Capitole MIAGE M1 学生身份申请；合伙人不能套用学生资格。",
-   "en": "I apply as a first-year MIAGE master’s student at UT Capitole; my partner cannot use student status.",
-   "fr": "Je candidate comme étudiant en M1 MIAGE à l’UT Capitole ; mon associé ne peut pas se prévaloir du statut étudiant."
-  },
-  {
-   "at": "aeromart.entry",
-   "zh": "学生须提前联系 psouques@advbe.com 报名；不接受现场报名。",
-   "en": "Students must register in advance by writing to psouques@advbe.com; no registration on site.",
-   "fr": "Les étudiants s’inscrivent à l’avance en écrivant à psouques@advbe.com ; pas d’inscription sur place."
-  },
-  {
-   "at": "aeromart.fee",
-   "zh": "学生日免费。普通商务观众单日票为 750€ HT，且不含预安排 B2B 会谈（首轮资料）。",
-   "en": "Student Day is free. A one-day ticket for an ordinary business visitor costs €750 excl. VAT and does not include pre-arranged B2B meetings (first-survey data).",
-   "fr": "Le Student Day est gratuit. Le billet d’une journée pour un visiteur professionnel coûte 750 € HT et ne comprend pas les rendez-vous B2B préprogrammés (premier relevé)."
-  },
-  {
-   "at": "aeromart.action",
-   "zh": "按官方学生日流程申请，确认学生证明与参观安排；不将学生票当成完整商务配对票。",
-   "en": "Apply through the official Student Day procedure and confirm the proof of enrolment required and the visit arrangements; a student pass is not a full business matchmaking ticket.",
-   "fr": "Candidater selon la procédure officielle du Student Day, confirmer le justificatif étudiant demandé et l’organisation de la visite ; le pass étudiant ne vaut pas billet complet avec rendez-vous d’affaires."
-  },
-  {
-   "at": "aeromart.sources.0",
-   "zh": "学生日说明",
-   "en": "Student Day details",
-   "fr": "Présentation du Student Day"
-  },
-  {
-   "at": "aeromart.sources.1",
-   "zh": "商务观众权益",
-   "en": "Business visitor entitlements",
-   "fr": "Prestations visiteurs professionnels"
-  },
-  {
    "at": "energaia.value",
    "zh": "可再生能源、工业、建筑与农业能源场景，适合工单、运维和设备数据看板。",
    "en": "Renewable energy in industry, buildings and farming; suits work orders, operations and maintenance, and equipment data dashboards.",
    "fr": "Énergies renouvelables dans l’industrie, le bâtiment et l’agriculture ; adapté aux bons d’intervention, à l’exploitation-maintenance et aux tableaux de bord de données d’équipements."
-  },
-  {
-   "at": "energaia.who",
-   "zh": "本人以软件服务商或学生入口参加，合伙人可按农业业务身份核对。",
-   "en": "I attend as a software provider or through the student route; my partner can check eligibility on the strength of the farming business.",
-   "fr": "J’y vais comme prestataire logiciel ou par l’accès étudiant ; mon associé peut vérifier son accès au titre de l’activité agricole."
-  },
-  {
-   "at": "energaia.entry",
-   "zh": "免费观众报名开放，有专业人士和学生入口；晚间 networking 另行订票。",
-   "en": "Free visitor registration is open, with separate routes for professionals and students; the evening networking event is ticketed separately.",
-   "fr": "L’inscription visiteur gratuite est ouverte, avec des accès distincts pour les professionnels et les étudiants ; la soirée networking fait l’objet d’un billet à part."
   },
   {
    "at": "energaia.fee",
@@ -1410,18 +642,6 @@
    "fr": "Mon associé pilote ; je m’occupe du volet numérique."
   },
   {
-   "at": "agriflanders.entry",
-   "zh": "2027 展商申请表存在；普通观众开票与票价尚未核实。",
-   "en": "An exhibitor application form for 2027 exists; ticket sales and prices for ordinary visitors not yet checked.",
-   "fr": "Un formulaire de candidature exposant existe pour 2027 ; ouverture de la billetterie et tarifs visiteurs non vérifiés."
-  },
-  {
-   "at": "agriflanders.fee",
-   "zh": "观众票价与展商报价待确认。",
-   "en": "Visitor ticket prices and exhibitor rates to be confirmed.",
-   "fr": "Tarifs visiteurs et tarifs exposants à confirmer."
-  },
-  {
    "at": "agriflanders.eligibility",
    "zh": "适合养殖软件成为明确业务线后参加。",
    "en": "Worth attending once livestock software is an established line of business.",
@@ -1512,18 +732,6 @@
    "fr": "Interventions techniques uniquement ; pas le lieu pour un pitch commercial de REX."
   },
   {
-   "at": "fosdem.action",
-   "zh": "主会场 11 月 16 日截稿。准备公开技术分享的团队可查看各开发者分会场各自的征集期限。",
-   "en": "Main-track submissions closed on 16 November. A team preparing a public technical talk can check the separate deadline of each developer room.",
-   "fr": "Les soumissions pour les conférences principales se sont closes le 16 novembre. Une équipe qui prépare une intervention technique publique peut consulter l’échéance propre à chaque devroom."
-  },
-  {
-   "at": "fosdem.checked",
-   "zh": "11 月 24 日核对 FOSDEM 日历和投稿系统。",
-   "en": "FOSDEM calendar and submission system checked on 24 November.",
-   "fr": "Calendrier et système de soumission de FOSDEM vérifiés le 24 novembre."
-  },
-  {
    "at": "fosdem.sources.0",
    "zh": "官方日历",
    "en": "Official calendar",
@@ -1578,12 +786,6 @@
    "fr": "L’entreprise doit avoir un numéro de TVA et une réponse technique précise au défi : offre, produit ou résultat de R&D. Le conseil seul ou le développement logiciel à façon ne sont pas admis. Une inscription par organisation, deux personnes au plus par rendez-vous."
   },
   {
-   "at": "ise.action",
-   "zh": "查看已发布的 19 项挑战，选能用现有产品回应的一项。企业资料获审后可请求会谈，由需求方决定是否接受。",
-   "en": "Read the 19 published challenges and choose one that an existing product can answer. Once the company profile is approved we can request meetings; the challenge owner decides whether to accept.",
-   "fr": "Lire les 19 défis publiés et en choisir un auquel un produit existant répond. Une fois le profil de l’entreprise validé, nous pouvons demander des rendez-vous ; le porteur du défi décide de les accepter ou non."
-  },
-  {
    "at": "ise.contacts",
    "zh": "公开挑战的业务负责人和技术负责人；以实际发布的需求为准。",
    "en": "Business and technical leads of the published challenges, according to the needs actually posted.",
@@ -1600,12 +802,6 @@
    "zh": "选一项可用现有技术实现的问题，约定数据、交付物与验收范围；硬件、现场安装和设备集成单独核算。",
    "en": "Choose a problem that existing technology can solve and agree the data, deliverables and acceptance scope; cost hardware, on-site installation and equipment integration separately.",
    "fr": "Choisir un problème que la technologie existante permet de résoudre et convenir des données, des livrables et du périmètre de recette ; chiffrer à part le matériel, l’installation sur site et l’intégration aux équipements."
-  },
-  {
-   "at": "ise.checked",
-   "zh": "11 月 24 日核对主办方的挑战目录、技术供应商截止日及对接规则。",
-   "en": "Challenge catalogue, technology-supplier deadline and matchmaking rules checked with the organiser on 24 November.",
-   "fr": "Catalogue des défis, date limite des fournisseurs de technologie et règles de mise en relation vérifiés auprès de l’organisateur le 24 novembre."
   },
   {
    "at": "ise.sources.0",
@@ -1650,12 +846,6 @@
    "fr": "Salon réservé aux professionnels ; billets vendus uniquement en ligne."
   },
   {
-   "at": "fruit-logistica.fee",
-   "zh": "常规票价含 19% VAT。单日 49 €，全展期 89 €，学生全展期 19 €。11 月 23 至 29 日，专业观众可从官网优惠入口输入 FRESHWEEK 享八折。学生票是否适用以结算页为准。",
-   "en": "Standard prices include 19% VAT. Day ticket €49, full-show ticket €89, student full-show ticket €19. From 23 to 29 November, trade visitors get 20% off by entering FRESHWEEK through the offer link on the official site. Whether the student ticket applies to us is settled by the checkout page.",
-   "fr": "Les tarifs standard incluent 19 % de TVA. Billet d’un jour : 49 € ; toute la durée du salon : 89 € ; étudiant, toute la durée : 19 €. Du 23 au 29 novembre, les visiteurs professionnels obtiennent 20 % de réduction en saisissant FRESHWEEK depuis le lien promotionnel du site officiel. L’accès au tarif étudiant se vérifie sur la page de paiement."
-  },
-  {
    "at": "fruit-logistica.eligibility",
    "zh": "学生与专业身份按本人实际情况；没有完成的农业模块注明原型。",
    "en": "Student or trade status according to each person’s actual situation; any farming module that is not finished is labelled as a prototype.",
@@ -1678,12 +868,6 @@
    "zh": "限定一个品类、一个仓点、一条流程，记录数量与质量争议的处理方式。",
    "en": "Limit it to one product category, one warehouse and one process, and record how quantity and quality disputes are handled.",
    "fr": "Se limiter à une catégorie de produits, un entrepôt et un processus, et consigner la façon dont sont traités les litiges de quantité et de qualité."
-  },
-  {
-   "at": "fruit-logistica.checked",
-   "zh": "11 月 24 日核对官网专业观众票价、优惠码及有效期。",
-   "en": "Trade visitor prices, discount code and its validity checked on the official site on 24 November.",
-   "fr": "Tarifs visiteurs professionnels, code de réduction et période de validité vérifiés sur le site officiel le 24 novembre."
   },
   {
    "at": "fruit-logistica.sources.0",
@@ -1800,12 +984,6 @@
    "fr": "Inscription visiteurs professionnels"
   },
   {
-   "at": "waicf.status",
-   "zh": "演讲征集中",
-   "en": "Call for speakers open",
-   "fr": "Appel à intervenants ouvert"
-  },
-  {
    "at": "waicf.value",
    "zh": "有可衡量结果的 AI 实际案例分享。",
    "en": "Talks on real AI use cases with measurable results.",
@@ -1818,34 +996,10 @@
    "fr": "Je candidate avec un cas réel : extraction de documents, classement de tickets, recherche ou aide à la saisie."
   },
   {
-   "at": "waicf.entry",
-   "zh": "演讲滚动审核，无统一最后截止日；普通参会主要为 2027 意向登记。",
-   "en": "Speaker applications are reviewed on a rolling basis with no single final deadline; for ordinary attendance there is mainly an expression-of-interest form for 2027.",
-   "fr": "Les candidatures d’intervenants sont examinées au fil de l’eau, sans date limite unique ; pour une simple participation, il existe surtout un formulaire de manifestation d’intérêt pour 2027."
-  },
-  {
-   "at": "waicf.fee",
-   "zh": "入选提供会议通行证；差旅住宿自理，无演讲报酬。",
-   "en": "Selected speakers receive a conference pass; travel and accommodation at their own expense, no speaker fee.",
-   "fr": "Les intervenants retenus reçoivent un pass pour la conférence ; déplacement et hébergement à leur charge, intervention non rémunérée."
-  },
-  {
-   "at": "waicf.eligibility",
-   "zh": "非商业推销，需解释错误、人工复核和实际效果。",
-   "en": "No sales pitches; the talk must explain errors, human review and actual results.",
-   "fr": "Pas de discours commercial ; l’intervention doit expliquer les erreurs, la vérification humaine et les résultats réels."
-  },
-  {
    "at": "waicf.action",
    "zh": "先准备一个具体业务案例；演讲获选或约到明确企业后再考虑远行。",
    "en": "Prepare one specific business case first; consider the trip only once a talk is accepted or meetings with named companies are booked.",
    "fr": "Préparer d’abord un cas métier précis ; n’envisager le déplacement qu’une fois l’intervention retenue ou des rendez-vous pris avec des entreprises identifiées."
-  },
-  {
-   "at": "waicf.checked",
-   "zh": "11 月 24 日核对官方演讲申请页的滚动审核、差旅和报酬条款。",
-   "en": "Rolling review, travel and fee terms checked on the official speaker application page on 24 November.",
-   "fr": "Examen au fil de l’eau, déplacement et rémunération vérifiés le 24 novembre sur la page officielle de candidature des intervenants."
   },
   {
    "at": "waicf.sources.0",
@@ -1866,12 +1020,6 @@
    "fr": "Je me renseigne sur l’éligibilité à mon titre réel : étudiant en M1 MIAGE à l’UT Capitole et développeur chez REX. C’est à l’université ou à l’organisateur de dire si cela correspond à la définition de cofondateur actif."
   },
   {
-   "at": "engage.entry",
-   "zh": "ENGAGE 申请截止 2026/12/03 23:59 CET。入选项目一名创业者代表；pitch 可能再次筛选，展位另选一家。",
-   "en": "ENGAGE applications close on 3 December 2026 at 23:59 CET. Each selected project sends one founder; there may be a further selection for the pitch, and one project is chosen separately for the stand.",
-   "fr": "Les candidatures ENGAGE se closent le 3 décembre 2026 à 23:59 CET. Chaque projet retenu est représenté par un entrepreneur ; une nouvelle sélection est possible pour le pitch, et un projet est choisi à part pour le stand."
-  },
-  {
    "at": "engage.fee",
    "zh": "入选项目获四日票，差旅支持仅为可能。原报告记录普通自费票 399€ 含税，购买前需复核现价。",
    "en": "Selected projects receive a four-day ticket; travel support is only a possibility. The original report recorded an ordinary self-funded ticket at €399 incl. VAT; recheck the current price before buying.",
@@ -1882,18 +1030,6 @@
    "zh": "活跃共同创始人须具有大学关联，团队须有相应校内孵化／加速经历、可用 MVP、实际验证和流利英语。本人目前不是 REX 股东，参与开发及 UT Capitole 学籍不自动满足 active co-founder；请 Léa／学校确认申报团队与角色。",
    "en": "The active co-founder must be affiliated with the university, and the team needs a matching university incubation or acceleration record, a working MVP, real-world validation and fluent English. I am not currently a REX shareholder; working on the development and being enrolled at UT Capitole do not automatically make me an active co-founder. Ask Léa or the university to confirm the applying team and roles.",
    "fr": "Le cofondateur actif doit être rattaché à l’université ; l’équipe doit justifier d’un passage par l’incubation ou l’accélération de l’établissement, d’un MVP utilisable, d’une validation réelle et d’un anglais courant. Je ne suis pas actionnaire de REX à ce jour ; participer au développement et être inscrit à l’UT Capitole ne font pas d’office de moi un « active co-founder ». Demander à Léa ou à l’université de confirmer l’équipe candidate et les rôles."
-  },
-  {
-   "at": "engage.action",
-   "zh": "先向学校确认申报角色和孵化经历。用英文准备产品网站、试点或用户证据、动机信及 4YFN 参会目标，12 月 3 日 23:59 CET 前提交。",
-   "en": "First confirm with the university the role we apply under and the incubation record. Prepare in English the product website, pilot or user evidence, a motivation letter and our goals for 4YFN, and submit before 3 December, 23:59 CET.",
-   "fr": "Confirmer d’abord avec l’université le rôle déclaré et le parcours d’incubation. Préparer en anglais le site du produit, des preuves de pilote ou d’usage, une lettre de motivation et les objectifs pour 4YFN, puis déposer le dossier avant le 3 décembre à 23:59 CET."
-  },
-  {
-   "at": "engage.checked",
-   "zh": "11 月 24 日核对 ENGAGE.EU 的申请要求、材料清单和截止时间。",
-   "en": "ENGAGE.EU application requirements, list of documents and deadline checked on 24 November.",
-   "fr": "Conditions de candidature, liste des pièces et date limite d’ENGAGE.EU vérifiées le 24 novembre."
   },
   {
    "at": "engage.sources.0",
@@ -2076,24 +1212,6 @@
    "fr": "Nous visitons à deux, comme fournisseur de logiciels et comme exploitant d’entrepôt, ou nous étudions une présence commune."
   },
   {
-   "at": "global-industrie.entry",
-   "zh": "展商申请开放；普通观众开票未核实，Pré-inscription 实际为订阅通知。创业比赛已于 2026/11/10 截止。",
-   "en": "Exhibitor applications are open; ticket sales for ordinary visitors not checked, and the “Pré-inscription” is in fact a notification sign-up. The startup competition closed on 10 November 2026.",
-   "fr": "Les candidatures exposants sont ouvertes ; l’ouverture de la billetterie visiteurs n’a pas été vérifiée et la « Pré-inscription » n’est en réalité qu’un abonnement aux notifications. Le concours de startups s’est clos le 10 novembre 2026."
-  },
-  {
-   "at": "global-industrie.fee",
-   "zh": "观众票价尚未核实；展位询价。",
-   "en": "Visitor prices not yet checked; stand prices on request.",
-   "fr": "Tarifs visiteurs non vérifiés ; stands sur devis."
-  },
-  {
-   "at": "global-industrie.action",
-   "zh": "优先拓展法国制造业客户；观众正式票务待确认，创业比赛已于 11/10 截止。与 3/16–18 LogiMAT 按制造业或仓储目标取舍。",
-   "en": "Priority: French manufacturing clients. Official visitor ticketing is still to be confirmed and the startup competition closed on 10 November. Choose between this and LogiMAT (16–18 March) according to whether the target is manufacturing or warehousing.",
-   "fr": "Priorité aux clients industriels français. La billetterie visiteurs officielle reste à confirmer et le concours de startups s’est clos le 10 novembre. Arbitrer avec LogiMAT (16–18 mars) selon que la cible est l’industrie ou l’entreposage."
-  },
-  {
    "at": "global-industrie.contacts",
    "zh": "工厂生产、质量、维护、物流和 IT 负责人，以及设备商、系统集成商。",
    "en": "Plant managers for production, quality, maintenance, logistics and IT, plus equipment makers and systems integrators.",
@@ -2142,12 +1260,6 @@
    "fr": "Intralogistique, stocks, gestion des processus et automatisation ; on y cherche des fabricants d’équipements et des partenaires d’intégration logicielle."
   },
   {
-   "at": "logimat.who",
-   "zh": "两人共同参加，合伙人讲运营，本人讲系统与接口。",
-   "en": "We both attend: my partner talks operations, I talk systems and interfaces.",
-   "fr": "Nous y allons à deux : mon associé parle exploitation, je parle systèmes et interfaces."
-  },
-  {
    "at": "logimat.entry",
    "zh": "3 月 18 日可从斯图加特展览中心 ICS 入口参加 CareerDay，在场内换票后可参观当天的 LogiMAT。CareerDay 将于 2027 年 2 月开放注册。",
    "en": "On 18 March, CareerDay is reached through the ICS entrance of Messe Stuttgart; after exchanging the ticket inside, we can visit LogiMAT that day. CareerDay registration opens in February 2027.",
@@ -2172,12 +1284,6 @@
    "fr": "Prioritaire si la cible est le système d’entrepôt et l’intégration d’équipements ; arbitrer avec Global Industrie à Lyon selon l’orientation retenue."
   },
   {
-   "at": "logimat.checked",
-   "zh": "11 月 24 日核对 CareerDay 注册月份和换票规则。普通专业观众票价待确认。",
-   "en": "CareerDay registration month and ticket-exchange rule checked on 24 November. Standard trade visitor price to be confirmed.",
-   "fr": "Mois d’ouverture des inscriptions au CareerDay et règle d’échange du billet vérifiés le 24 novembre. Tarif visiteur professionnel standard à confirmer."
-  },
-  {
    "at": "logimat.sources.1",
    "zh": "CareerDay 注册规则",
    "en": "CareerDay registration rules",
@@ -2194,12 +1300,6 @@
    "zh": "REX 的有权企业代表，基于 REX 自身营收和财务资料申请。",
    "en": "An authorised representative of REX, applying on the basis of REX’s own revenue and financial records.",
    "fr": "Un représentant habilité de REX, qui candidate sur la base du chiffre d’affaires et des comptes propres de REX."
-  },
-  {
-   "at": "occitanie-invest.entry",
-   "zh": "申请截止 2026/12/10；需要差异化产品或服务、营收、健康财务和明确融资计划。",
-   "en": "Applications close on 10 December 2026; they require a differentiated product or service, revenue, sound finances and a clear funding plan.",
-   "fr": "Les candidatures se closent le 10 décembre 2026 ; il faut un produit ou service différencié, du chiffre d’affaires, des finances saines et un plan de financement précis."
   },
   {
    "at": "occitanie-invest.fee",
@@ -2250,12 +1350,6 @@
    "fr": "La billetterie visiteurs n’est pas ouverte, mais on peut s’abonner aux notifications ; les demandes exposants sont possibles."
   },
   {
-   "at": "sitl.fee",
-   "zh": "本届票价与商务预约规则未公布。",
-   "en": "Ticket prices and business meeting rules for this edition have not been published.",
-   "fr": "Tarifs et règles des rendez-vous d’affaires de cette édition non publiés."
-  },
-  {
    "at": "sitl.eligibility",
    "zh": "订阅通知不等于取得 badge。",
    "en": "Signing up for notifications is not the same as getting a badge.",
@@ -2266,12 +1360,6 @@
    "zh": "先整理目标企业，规则公布后再选观众或展示方式。",
    "en": "Draw up the target company list first; once the rules are published, choose between visiting and exhibiting.",
    "fr": "Dresser d’abord la liste des entreprises cibles ; une fois les règles publiées, choisir entre visite et exposition."
-  },
-  {
-   "at": "sitl.checked",
-   "zh": "11 月 24 日核对官方 FAQ。普通观众可订阅开票通知，票价待公布。",
-   "en": "Official FAQ checked on 24 November. Ordinary visitors can sign up to be told when tickets go on sale; prices to be announced.",
-   "fr": "FAQ officielle vérifiée le 24 novembre. Les visiteurs peuvent s’abonner à l’alerte d’ouverture de la billetterie ; tarifs non encore annoncés."
   },
   {
    "at": "sitl.sources.0",
@@ -2604,12 +1692,6 @@
    "fr": "Gratuit pour les visiteurs. Les données d’origine relèvent 9 m² sur le pavillon à 3 591 € HT, plus 380 € HT obligatoires par exposant ; stand partagé sur demande."
   },
   {
-   "at": "medfel.action",
-   "zh": "农业软件和果蔬流通是本期业务重点时列 A，两人可共同参观。若同期主攻国际运输，则列 B，优先评估慕尼黑已约到的会谈。",
-   "en": "Rated A if farming software and fresh-produce distribution are the business focus for the period, in which case we can visit together. Rated B if the focus at that time is international transport; then assess first the meetings already booked in Munich.",
-   "fr": "Classé A si le logiciel agricole et la distribution de fruits et légumes sont la priorité de la période : nous pouvons alors visiter à deux. Classé B si la priorité est alors le transport international ; examiner d’abord les rendez-vous déjà pris à Munich."
-  },
-  {
    "at": "medfel.contacts",
    "zh": "果蔬生产和批发经营者、运输与仓储负责人、包装设备及技术服务商。",
    "en": "Fruit and vegetable growers and wholesalers, transport and warehouse managers, packaging equipment makers and technical service providers.",
@@ -2632,12 +1714,6 @@
    "zh": "在一个仓库与一类果蔬业务验证追踪流程，冷链硬件和接口另行评估。",
    "en": "Test the tracking flow in one warehouse on one type of fresh produce; assess cold-chain hardware and interfaces separately.",
    "fr": "Tester le suivi dans un entrepôt, sur un type de fruits ou de légumes ; évaluer à part le matériel de chaîne du froid et les interfaces."
-  },
-  {
-   "at": "medfel.checked",
-   "zh": "11 月 16 日周报按业务方向评为 A/B。11 月 24 日核对 medFEL 官网，观众证预计年底开放。展团报价沿用首轮资料。",
-   "en": "The 16 November weekly report rated it A/B depending on business focus. medFEL website checked on 24 November: visitor badges are expected by the end of the year. Pavilion prices come from the first survey.",
-   "fr": "Le rapport du 16 novembre l’a classé A/B selon l’orientation retenue. Site de medFEL vérifié le 24 novembre : les badges visiteurs sont attendus pour la fin de l’année. Les tarifs du pavillon viennent du premier relevé."
   },
   {
    "at": "medfel.sources.0",
@@ -2802,54 +1878,6 @@
    "fr": "Annonce officielle"
   },
   {
-   "at": "notices.0.label",
-   "zh": "柏林果蔬展专业观众票",
-   "en": "FRUIT LOGISTICA trade visitor tickets (Berlin)",
-   "fr": "Billets visiteurs professionnels, FRUIT LOGISTICA (Berlin)"
-  },
-  {
-   "at": "notices.0.note",
-   "zh": "官方专业观众票八折至 11 月 29 日，使用 FRESHWEEK。",
-   "en": "Official trade visitor tickets are 20% off until 29 November with the code FRESHWEEK.",
-   "fr": "Billets visiteurs professionnels officiels à 20 % de réduction jusqu’au 29 novembre avec le code FRESHWEEK."
-  },
-  {
-   "at": "notices.1.label",
-   "zh": "SOFT 商务配对",
-   "en": "SOFT business matchmaking",
-   "fr": "Rendez-vous d’affaires SOFT"
-  },
-  {
-   "at": "notices.1.note",
-   "zh": "约到相关对象再安排马赛行程。",
-   "en": "Plan the Marseille trip only once relevant meetings are booked.",
-   "fr": "N’organiser le déplacement à Marseille qu’une fois des rendez-vous utiles obtenus."
-  },
-  {
-   "at": "notices.2.note",
-   "zh": "规则为 12/1 前提交，建议最迟 11/30；既有 SAS 产品资格待确认。",
-   "en": "The rules require submission before 1 December; 30 November at the latest is advised. Eligibility of a product from an existing SAS to be confirmed.",
-   "fr": "Le règlement demande un dépôt avant le 1er décembre ; viser le 30 novembre au plus tard. Admission d’un produit porté par une SAS existante à confirmer."
-  },
-  {
-   "at": "notices.3.label",
-   "zh": "BtoBuild 登记",
-   "en": "BtoBuild registration",
-   "fr": "Inscription BtoBuild"
-  },
-  {
-   "at": "notices.3.note",
-   "zh": "登记页时间不保证临时仍能约到会谈。",
-   "en": "The closing time on the registration page does not guarantee that meetings can still be booked at the last minute.",
-   "fr": "L’heure de clôture affichée sur la page d’inscription ne garantit pas de pouvoir encore obtenir des rendez-vous au dernier moment."
-  },
-  {
-   "at": "notices.4.note",
-   "zh": "确认共同创始人、孵化与 MVP 验证条件。",
-   "en": "Confirm the co-founder, incubation and MVP validation requirements.",
-   "fr": "Confirmer les conditions de cofondateur, d’incubation et de validation du MVP."
-  },
-  {
    "at": "notices.5.note",
    "zh": "有明确产品、收入与融资计划后推进。",
    "en": "Go ahead only with a clear product, revenue and funding plan.",
@@ -2904,10 +1932,652 @@
    "fr": "Préparer le processus réel, les résultats d’usage et les limites."
   },
   {
-   "at": "scope",
-   "zh": "法国全境、西班牙、德国、比利时；按价值加入荷兰等欧洲目的地，不设图卢兹距离限制。",
-   "en": "All of France, Spain, Germany and Belgium; other European destinations such as the Netherlands are added where the value justifies it, with no distance limit from Toulouse.",
-   "fr": "Toute la France, l’Espagne, l’Allemagne et la Belgique ; d’autres destinations européennes, comme les Pays-Bas, s’ajoutent selon leur intérêt, sans limite de distance depuis Toulouse."
+   "at": "report",
+   "zh": "法国、西班牙、德国、比利时、荷兰、卢森堡与葡萄牙的行业活动，以及欧洲企业发布的合作需求。",
+   "en": "Industry events in France, Spain, Germany, Belgium, the Netherlands, Luxembourg and Portugal, alongside European business partnership requests.",
+   "fr": "Salons et rencontres en France, en Espagne, en Allemagne, en Belgique, aux Pays-Bas, au Luxembourg et au Portugal, et offres de coopération d’entreprises européennes."
+  },
+  {
+   "at": "vinackathon.status",
+   "zh": "供应商席位待确认",
+   "en": "Supplier places to be confirmed",
+   "fr": "Places prestataires à confirmer"
+  },
+  {
+   "at": "vinackathon.value",
+   "zh": "酒庄围绕实际经营问题组队，13:00 安排技术供应商路演，16:30 展示方案。",
+   "en": "Wine producers bring an operational problem. Suppliers pitch at 13:00 and teams present proposals at 16:30.",
+   "fr": "Les domaines apportent un problème de terrain. Les prestataires présentent leurs solutions à 13:00 et les équipes à 16:30."
+  },
+  {
+   "at": "engage.checked",
+   "zh": "12 月 7 日核对主办方页面。余位以主办方回复为准。",
+   "en": "Organiser’s page checked on 7 December. Availability depends on confirmation from the organiser.",
+   "fr": "Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui."
+  },
+  {
+   "at": "vinackathon.pilot",
+   "zh": "用已有经销商目录及订单演示，询问酒庄库存与网店销售如何核对。从一个酒庄的产品目录开始。",
+   "en": "Show the distributor catalogue and order workflow. Ask how stock is reconciled with web sales. Pilot one winery catalogue.",
+   "fr": "Montrer le catalogue du distributeur et le suivi des commandes. Demander comment le domaine rapproche stocks et ventes en ligne. Tester sur un seul catalogue."
+  },
+  {
+   "at": "itopp-robotics.name",
+   "zh": "工业机器人与功率电子交流会",
+   "en": "Power electronics and robotics at ITOPP",
+   "fr": "Électronique de puissance et robotique chez ITOPP"
+  },
+  {
+   "at": "itopp-robotics.status",
+   "zh": "须报名，名额有限",
+   "en": "Registration required, limited places",
+   "fr": "Inscription obligatoire, places limitées"
+  },
+  {
+   "at": "itopp-robotics.value",
+   "zh": "AD’OCC、Cauvaldex 和 Mecanic Vallée 组织。议程含 Power’Occ、CEA 演示、Captronic、地区机器人产业交流及 16:00 参观 ITOPP。",
+   "en": "AD’OCC, Cauvaldex and Mecanic Vallée host Power’Occ, a CEA demonstration, Captronic, a regional robotics discussion and an ITOPP tour at 16:00.",
+   "fr": "AD’OCC, Cauvaldex et Mecanic Vallée réunissent Power’Occ, le CEA avec démonstration et Captronic. Point sur la robotique régionale et visite d’ITOPP à 16:00."
+  },
+  {
+   "at": "itopp-robotics.entry",
+   "zh": "活动页提供报名表和拼车入口。费用及剩余名额待确认。",
+   "en": "The event page links to registration and car sharing. Fee and remaining places unconfirmed.",
+   "fr": "La page donne accès au formulaire et au covoiturage. Tarif et places restantes à confirmer."
+  },
+  {
+   "at": "itopp-robotics.pilot",
+   "zh": "向集成商演示仓储检测与工单记录，讨论检测结果采集、生成报告和回写数据库。机械臂控制、电气和安全认证需要专业伙伴。",
+   "en": "Show integrators the inspection and work-order software. Discuss collecting measurements, reporting and writing results back to the database. Arm controls, electrical work and certification need specialist partners.",
+   "fr": "Présenter le logiciel de contrôle et de suivi des interventions aux intégrateurs. Étudier l’acquisition des mesures, le rapport et l’écriture en base. La commande du bras, l’électricité et la certification relèvent de partenaires spécialisés."
+  },
+  {
+   "at": "food-ai-vergeze.name",
+   "zh": "食品加工中小企业 AI 交流会",
+   "en": "AI trials for food-processing SMEs",
+   "fr": "IA et performance des PME agroalimentaires"
+  },
+  {
+   "at": "food-ai-vergeze.status",
+   "zh": "供应商资格待确认",
+   "en": "Supplier eligibility unconfirmed",
+   "fr": "Accès des prestataires à confirmer"
+  },
+  {
+   "at": "food-ai-vergeze.value",
+   "zh": "AD’OCC 与 AREA Occitanie 安排企业经验分享、EDIH OccitanIA 介绍、11:00 企业讨论希望试验的项目，12:00 参观酒庄。",
+   "en": "AD’OCC and AREA Occitanie host industry cases and EDIH OccitanIA. At 11:00 companies identify trials they want to run. The winery visit starts at 12:00.",
+   "fr": "AD’OCC et AREA Occitanie présentent des retours industriels et l’EDIH OccitanIA. À 11:00, les entreprises identifient les essais souhaités. Visite du caveau à 12:00."
+  },
+  {
+   "at": "food-ai-vergeze.entry",
+   "zh": "已有报名表，费用与服务商资格待确认。联系人为 elodie.ledrean@agence-adocc.com 和 anne.chassang@areaoccitanie.com。",
+   "en": "Registration form available. Ask elodie.ledrean@agence-adocc.com or anne.chassang@areaoccitanie.com about fees and supplier eligibility.",
+   "fr": "Formulaire disponible. Tarif et accès des prestataires à vérifier auprès d’elodie.ledrean@agence-adocc.com ou d’anne.chassang@areaoccitanie.com."
+  },
+  {
+   "at": "food-ai-vergeze.pilot",
+   "zh": "两人分别负责技术与行业访谈，演示库存、质检与异常记录。选择一个车间的一项人工记录试点。",
+   "en": "Split technical and industry interviews between the partners. Demonstrate stock, quality checks and exceptions. Pilot one manual record in one workshop.",
+   "fr": "Répartir les échanges techniques et métier entre les deux partenaires. Montrer les stocks, contrôles et anomalies. Tester un enregistrement manuel dans un atelier."
+  },
+  {
+   "at": "printemps-numerique.status",
+   "zh": "免费，报名待开放",
+   "en": "Free, registration pending",
+   "fr": "Gratuit, inscriptions à venir"
+  },
+  {
+   "at": "printemps-numerique.value",
+   "zh": "CCI 面向中小企业经营者和员工举办，设 60 余场工作坊。可向商会提出基于真实客户案例的 PME 业务自动化分享，公开 CFP 待确认。",
+   "en": "The CCI invites SME owners and staff to more than 60 workshops. Propose a session on automating an SME workflow using a client case. A public call for speakers is unconfirmed.",
+   "fr": "La CCI accueille les dirigeants et salariés de PME pour plus de 60 ateliers. Proposer une intervention sur l’automatisation d’un processus à partir d’un cas client. Appel public à intervenants à confirmer."
+  },
+  {
+   "at": "anuga-foodtec.status",
+   "zh": "商务配对已开放",
+   "en": "Business matchmaking open",
+   "fr": "Rendez-vous B2B ouverts"
+  },
+  {
+   "at": "anuga-foodtec.value",
+   "zh": "展商和专业观众可用英文企业资料预约 20 分钟会谈。优先找食品包装、自动化与设备集成伙伴，约到对口企业后再订行程。",
+   "en": "Exhibitors and trade visitors can use an English company profile to book 20-minute meetings. Arrange meetings with food packaging, automation and integration firms before booking travel.",
+   "fr": "Exposants et visiteurs professionnels peuvent réserver des rendez-vous de 20 minutes avec un profil en anglais. Prendre rendez-vous avec des entreprises d’emballage alimentaire, d’automatisation ou d’intégration avant de réserver le voyage."
+  },
+  {
+   "at": "anuga-foodtec.fee",
+   "zh": "配对免费。展会另需入场证。积极参与配对者可向 NRW.Europa 申请免费观展票，KUKA 另有新客户申请表。获票须经确认。",
+   "en": "Matchmaking is free. Fair admission requires a ticket. Active participants can request a free visitor ticket from NRW.Europa. KUKA has a separate form for new customers. Confirm allocation before travel.",
+   "fr": "Les rencontres sont gratuites. Un billet est nécessaire pour le salon. Les participants actifs peuvent en demander un à NRW.Europa. KUKA propose un formulaire distinct aux nouveaux clients. Vérifier l’attribution avant le départ."
+  },
+  {
+   "at": "anuga-foodtec.entry",
+   "zh": "EEN 显示 2 月 22 日截止，b2match 显示 2 月 26 日。按较早日期准备。",
+   "en": "EEN lists 22 February and b2match lists 26 February. Work to the earlier date.",
+   "fr": "L’EEN indique le 22 février et b2match le 26 février. Retenir la première date pour les démarches."
+  },
+  {
+   "at": "nexus.status",
+   "zh": "配对计划已公布",
+   "en": "Matchmaking announced",
+   "fr": "Rencontres annoncées"
+  },
+  {
+   "at": "nexus.value",
+   "zh": "工商会公布两天商务配对，参与者可获大会入场票。与雷恩 CFIA 撞期，有合适的跨境会面再去。报名细则待确认。",
+   "en": "The chamber announces two days of meetings including a conference ticket. Nexus overlaps with CFIA in Rennes. Choose it for confirmed cross-border meetings. Entry terms still need checking.",
+   "fr": "La chambre annonce deux jours de rendez-vous avec un billet pour la conférence. Le CFIA de Rennes a lieu en même temps. Privilégier Nexus si des rendez-vous transfrontaliers sont confirmés. Modalités à vérifier."
+  },
+  {
+   "at": "industry-show.status",
+   "zh": "票务已公布",
+   "en": "Ticketing published",
+   "fr": "Billetterie publiée"
+  },
+  {
+   "at": "industry-show.value",
+   "zh": "工业 AI、机器人、MES、ERP 与供应链。以软件供应商身份预约制造企业，再决定是否购票。",
+   "en": "Industrial AI, robotics, MES, ERP and supply chains. Arrange meetings with manufacturers as a software supplier before buying a ticket.",
+   "fr": "IA industrielle, robotique, MES, ERP et logistique. Prendre rendez-vous avec des industriels en qualité de prestataire logiciel avant l’achat."
+  },
+  {
+   "at": "industry-show.fee",
+   "zh": "标准票 352 € TTC。免费行业决策者票按实际职务审核，活动仅限专业人士。",
+   "en": "Standard badge €352 incl. VAT. The free industrial decision-maker badge depends on the applicant’s role. Professionals only.",
+   "fr": "Badge standard à 352 € TTC. L’accès gratuit des décideurs industriels dépend de la fonction exercée. Salon professionnel."
+  },
+  {
+   "at": "emaf.status",
+   "zh": "参展商名单已公布",
+   "en": "Exhibitor list published",
+   "fr": "Liste des exposants publiée"
+  },
+  {
+   "at": "emaf.value",
+   "zh": "展商含 AMMA AUTOMATION、Albipack、Cachapuz、4Lean、Bresimar Automação 和 Atlas Copco。可分别讨论自动化、包装、称重、流程改进、系统集成和维护。采购意向待访谈。",
+   "en": "Confirmed exhibitors include AMMA AUTOMATION, Albipack, Cachapuz, 4Lean, Bresimar Automação and Atlas Copco. Approach them about automation, packaging, weighing, process improvement, integration and maintenance respectively. Purchasing needs remain unconfirmed.",
+   "fr": "Parmi les exposants figurent AMMA AUTOMATION, Albipack, Cachapuz, 4Lean, Bresimar Automação et Atlas Copco. Pistes respectives : automatisation, emballage, pesage, amélioration des processus, intégration et maintenance. Besoins d’achat à vérifier."
+  },
+  {
+   "at": "emaf.fee",
+   "zh": "专业观众页注明 5 月 31 日前免费，页底仍有旧日期。核对表单届次和确认邮件后再订行程。",
+   "en": "The professional visitor page offers free entry through 31 May but its footer retains old dates. Check the year on the form and the confirmation email before booking travel.",
+   "fr": "L’accès professionnel est annoncé gratuit jusqu’au 31 mai. Le bas de page conserve d’anciennes dates. Vérifier l’édition du formulaire et la confirmation avant de réserver."
+  },
+  {
+   "at": "food-hotel-tech.status",
+   "zh": "观众意向登记",
+   "en": "Visitor interest list",
+   "fr": "Préinscription visiteurs"
+  },
+  {
+   "at": "food-hotel-tech.value",
+   "zh": "酒店餐饮订单、AI 和运营软件。观众留资入口及创业竞赛须分开看，竞赛规则待公布。",
+   "en": "Order management, AI and operations for hospitality. The visitor interest list is separate from the startup competition, whose rules are pending.",
+   "fr": "Gestion des commandes, IA et exploitation dans l’hôtellerie-restauration. La liste d’intérêt visiteurs est distincte du concours de start-up, dont le règlement reste à publier."
+  },
+  {
+   "at": "occitanie-invest.checked",
+   "zh": "依据 12 月 7 日第四期周报。",
+   "en": "From the 7 December report (issue 4).",
+   "fr": "D’après le rapport du 7 décembre (n° 4)."
+  },
+  {
+   "at": "contact-leipzig.status",
+   "zh": "免费商务配对",
+   "en": "Free matchmaking",
+   "fr": "Rencontres B2B gratuites"
+  },
+  {
+   "at": "contact-leipzig.value",
+   "zh": "工业服务商可预约 30 分钟会谈，涉及机械制造、检测、自动化及物流。建议以五场对口预约作内部出行参考。",
+   "en": "Industrial service providers can book 30-minute meetings on manufacturing, inspections, automation and logistics. Five relevant appointments is a suggested internal travel threshold.",
+   "fr": "Les prestataires industriels peuvent réserver des rendez-vous de 30 minutes en fabrication, contrôle, automatisation et logistique. Cinq rendez-vous pertinents constituent un repère interne pour décider du déplacement."
+  },
+  {
+   "at": "devoxx.status",
+   "zh": "演讲征集开放",
+   "en": "Call for speakers open",
+   "fr": "Appel à conférences ouvert"
+  },
+  {
+   "at": "food4future.value",
+   "zh": "可用已实际运行的库存、质检与供应商目录讲解食品行业中小企业数字化。准备案例及可测量指标。演讲资格、费用与截止日待确认。",
+   "en": "Use working stock, inspection and catalogue examples to discuss digitalisation for food SMEs. Prepare measured outcomes. Speaker eligibility, costs and deadline remain to be confirmed.",
+   "fr": "Présenter la numérisation des PME alimentaires à partir de cas de stocks, de contrôle et de catalogues déjà utilisés. Préparer des résultats mesurés. Conditions, frais et date limite à confirmer."
+  },
+  {
+   "at": "logimat.checked",
+   "zh": "依据 11 月 30 日第三期周报。",
+   "en": "From the 30 November report (issue 3).",
+   "fr": "D’après le rapport du 30 novembre (n° 3)."
+  },
+  {
+   "at": "circular-valley.status",
+   "zh": "商务配对开放",
+   "en": "Matchmaking open",
+   "fr": "Rencontres ouvertes"
+  },
+  {
+   "at": "circular-valley.value",
+   "zh": "翻新电子产品检测报告、库存追踪和回收管理适合演示。B2B 无额外费用，大会票另购。与 Hispack 撞期，有更合适的预约时才选杜塞尔多夫。",
+   "en": "Demonstrate refurbished electronics inspection reports, inventory tracking and returns. Meetings have no extra charge but require a conference ticket. Choose Düsseldorf over the overlapping Hispack only for stronger appointments.",
+   "fr": "Présenter les rapports de contrôle du matériel reconditionné, les stocks et les retours. Les rencontres sont sans supplément avec un billet du congrès. Choisir Düsseldorf si les rendez-vous sont plus pertinents que ceux d’Hispack."
+  },
+  {
+   "at": "devoxx.value",
+   "zh": "建议投稿 30 分钟 Tools-in-Action，展示如何把 8000 页供应商 PDF 转成可核验的产品库。解释多模态抽取、复核、重试、成本和人工验收。对外使用客户数据须先获授权。",
+   "en": "Propose a 30-minute Tools-in-Action demo on turning 8,000 PDF pages into a verifiable product database. Cover multimodal extraction, review, retries, cost and human checks. Obtain permission for public use of client data.",
+   "fr": "Proposer une démo Tools-in-Action de 30 minutes sur la conversion de 8 000 pages PDF en base produits vérifiable. Montrer extraction multimodale, revue, reprises, coûts et contrôle humain. Obtenir l’autorisation du client pour toute donnée présentée."
+  },
+  {
+   "at": "figan.status",
+   "zh": "观众与展商入口已公布",
+   "en": "Visitor and exhibitor routes published",
+   "fr": "Accès visiteurs et exposants publiés"
+  },
+  {
+   "at": "figan.value",
+   "zh": "合伙人优先约养殖场和设备商，带只读监控原型，询问控制器接口、报警和数据采集。远程控制仍需现场合作。",
+   "en": "The farming partner can meet livestock operators and equipment makers. Show a read-only monitoring prototype and ask about controller interfaces, alarms and data capture. Remote control needs on-site partners.",
+   "fr": "Le partenaire agricole peut rencontrer éleveurs et équipementiers. Montrer un prototype de lecture seule et aborder interfaces, alertes et collecte. La commande à distance nécessite des partenaires sur site."
+  },
+  {
+   "at": "ecommerce-berlin.status",
+   "zh": "服务商早鸟票",
+   "en": "Early-bird supplier ticket",
+   "fr": "Billet prestataire à tarif anticipé"
+  },
+  {
+   "at": "ecommerce-berlin.value",
+   "zh": "目录和电商案例适合寻找经销商。服务商早鸟票 49 € HT，1 月 3 日或本档售罄即结束。",
+   "en": "Use the catalogue and online sales case to approach distributors. Early-bird supplier tickets cost €49 excl. VAT through 3 January or until sold out.",
+   "fr": "Présenter le catalogue et la boutique en ligne aux distributeurs. Tarif prestataire de 49 € HT jusqu’au 3 janvier, dans la limite du contingent."
+  },
+  {
+   "at": "empack.status",
+   "zh": "观众资格待核实",
+   "en": "Visitor terms to check",
+   "fr": "Conditions visiteurs à vérifier"
+  },
+  {
+   "at": "rolling-stock.value",
+   "zh": "铁路制造业商务配对，先确认服务商入口和费用。",
+   "en": "Rail manufacturing meetings. Check eligibility and fees for service providers.",
+   "fr": "Rendez-vous de la filière ferroviaire. Vérifier les conditions et le tarif des prestataires."
+  },
+  {
+   "at": "sepem.value",
+   "zh": "面向工业维护、生产和自动化。先核对当届观众入口。",
+   "en": "Factory maintenance, production and automation. Check the visitor route for this edition.",
+   "fr": "Maintenance, production et automatisation industrielles. Vérifier l’accès visiteur de cette édition."
+  },
+  {
+   "at": "maintenance.value",
+   "zh": "展商可询价，普通观众票待核实。与里昂、斯图加特及萨拉戈萨撞期。",
+   "en": "Exhibitors can request quotes. Visitor tickets unconfirmed. Overlaps with Lyon, Stuttgart and Zaragoza.",
+   "fr": "Devis exposant sur demande. Billetterie visiteur à vérifier. Chevauchement avec Lyon, Stuttgart et Saragosse."
+  },
+  {
+   "at": "empack.value",
+   "zh": "包装、仓储和 AI，免费观众登记预计 3 月初开放。",
+   "en": "Packaging, warehousing and AI. Free visitor registration is expected in early March.",
+   "fr": "Emballage, entreposage et IA. Ouverture des inscriptions gratuites prévue début mars."
+  },
+  {
+   "at": "ai-sprint.status",
+   "zh": "工作坊",
+   "en": "Workshop",
+   "fr": "Atelier"
+  },
+  {
+   "at": "ai-sprint.value",
+   "zh": "La Mêlée 的 Softr 与 AI 产品工作坊，适合学生创业者练习原型。",
+   "en": "La Mêlée workshop on building a prototype with Softr and AI for student entrepreneurs.",
+   "fr": "Atelier de La Mêlée sur le prototypage avec Softr et l’IA pour étudiants entrepreneurs."
+  },
+  {
+   "at": "js-auto.status",
+   "zh": "技术交流",
+   "en": "Technical meetup",
+   "fr": "Rencontre technique"
+  },
+  {
+   "at": "js-auto.value",
+   "zh": "在 La Cantine 交流汽车行业的软件技术与平台依赖。",
+   "en": "Discuss automotive software and platform dependence at La Cantine.",
+   "fr": "Échanges à La Cantine sur le logiciel automobile et la dépendance aux plateformes."
+  },
+  {
+   "at": "js-seo.status",
+   "zh": "免费交流",
+   "en": "Free meetup",
+   "fr": "Rencontre gratuite"
+  },
+  {
+   "at": "js-seo.value",
+   "zh": "在 La Cantine 讨论企业网站的搜索优化。蒙彼利埃地区活动结束后按交通决定是否参加。",
+   "en": "An evening at La Cantine on search visibility for company websites. Check travel time after the event near Montpellier.",
+   "fr": "Soirée à La Cantine sur le référencement des sites d’entreprise. Vérifier le temps de trajet après la rencontre près de Montpellier."
+  },
+  {
+   "at": "cci-first-clients.status",
+   "zh": "付费课程",
+   "en": "Paid course",
+   "fr": "Formation payante"
+  },
+  {
+   "at": "cci-first-clients.value",
+   "zh": "初创企业制定获客计划的培训。费用 90 € HT，即 108 € TTC。",
+   "en": "Client acquisition training for founders, €90 excl. VAT or €108 incl. VAT.",
+   "fr": "Formation à la prospection pour créateurs d’entreprise, 90 € HT soit 108 € TTC."
+  },
+  {
+   "at": "een-maintenance.name",
+   "zh": "德国机械维护企业征集知识管理方案",
+   "en": "Knowledge capture for a German maintenance firm",
+   "fr": "Capitalisation des savoirs en maintenance industrielle"
+  },
+  {
+   "at": "een-maintenance.when",
+   "zh": "持续征集，公告至 2027/07/23",
+   "en": "Open call, profile valid until 23 July 2027",
+   "fr": "Recherche en cours, fiche valable jusqu’au 23 juillet 2027"
+  },
+  {
+   "at": "een-fr-workflow.status",
+   "zh": "企业合作征集",
+   "en": "Business partnership request",
+   "fr": "Recherche de partenaires"
+  },
+  {
+   "at": "een-maintenance.value",
+   "zh": "TRDE20260723020。退休员工的维修经验需要留存，企业愿意试点，成功后有机会推广到另外三家企业。",
+   "en": "TRDE20260723020. The firm wants to preserve the know-how of retiring technicians. A successful pilot could extend to three other companies.",
+   "fr": "TRDE20260723020. L’entreprise veut conserver les savoirs des techniciens proches de la retraite. Un essai concluant pourrait être étendu à trois autres entreprises."
+  },
+  {
+   "at": "een-maintenance.checked",
+   "zh": "12 月 7 日核对 EEN 合作网络所载完整技术说明。",
+   "en": "Full technical brief checked on 7 December through the EEN network.",
+   "fr": "Cahier des besoins consulté le 7 décembre auprès du réseau EEN."
+  },
+  {
+   "at": "een-maintenance.eligibility",
+   "zh": "现场免手持录制、德语转写与步骤检索、办公系统集成、可替换的欧洲模型。员工审核后发布，避免持续录制。",
+   "en": "Hands-free capture, German transcription and retrieval, office integration and interchangeable European models. Workers approve material before release. Avoid continuous recording.",
+   "fr": "Capture mains libres, transcription et recherche en allemand, intégration bureautique et modèles européens interchangeables. Validation par les salariés avant diffusion. Éviter la captation en continu."
+  },
+  {
+   "at": "een-maintenance.pilot",
+   "zh": "制作一条经授权的维修样例，演示录制、转写、员工校对和检索，另找可穿戴硬件伙伴。金额与采购承诺待确认。",
+   "en": "Use one authorised repair sample to demonstrate capture, transcription, employee review and retrieval. Seek a wearable hardware partner. Budget and purchase commitment unconfirmed.",
+   "fr": "Tester sur une intervention autorisée : capture, transcription, validation par le salarié et recherche. Chercher un partenaire matériel. Budget et engagement d’achat à confirmer."
+  },
+  {
+   "at": "een-de-platform.name",
+   "zh": "德国工业 B2B 平台",
+   "en": "German industrial B2B platform",
+   "fr": "Plateforme B2B industrielle allemande"
+  },
+  {
+   "at": "een-de-platform.value",
+   "zh": "寻求多语言平台及 AI 工作流伙伴。目标国家未列法国，先确认地区资格。",
+   "en": "Seeks partners for a multilingual platform and AI workflows. France is absent from the target list. Check eligibility first.",
+   "fr": "Recherche des partenaires pour une plateforme multilingue et des flux IA. La France ne figure pas dans les pays ciblés. Vérifier l’éligibilité."
+  },
+  {
+   "at": "een-it-software.name",
+   "zh": "意大利软件联合开发",
+   "en": "Italian software co-development",
+   "fr": "Codéveloppement logiciel en Italie"
+  },
+  {
+   "at": "een-it-software.value",
+   "zh": "法国在目标国家中。可探讨物流、旅游及工业服务的软件联合开发、测试和交付，预算待协商。",
+   "en": "France is a target country. Discuss joint development, testing and delivery in logistics, tourism and industrial services. Budget to be negotiated.",
+   "fr": "La France est ciblée. Pistes de codéveloppement, de test et de livraison en logistique, tourisme et services industriels. Budget à négocier."
+  },
+  {
+   "at": "een-industrial-cyber.name",
+   "zh": "德国工业 AI 网络安全试点",
+   "en": "German industrial AI security pilot",
+   "fr": "Pilote allemand en cybersécurité industrielle et IA"
+  },
+  {
+   "at": "een-industrial-cyber.value",
+   "zh": "法国和德国工业中小企业可参与试点。技术供应商须有成熟组件，参与主体需满足欧盟或欧洲经济区设立和控制条件。意向截止 12 月 18 日。",
+   "en": "Industrial SMEs in France and Germany can pilot the tools. Technology providers need mature components. EU or EEA establishment and control requirements apply. Expressions of interest close on 18 December.",
+   "fr": "Les PME industrielles françaises et allemandes peuvent tester les outils. Les fournisseurs doivent disposer de composants matures. Conditions d’établissement et de contrôle dans l’UE ou l’EEE. Manifestations d’intérêt avant le 18 décembre."
+  },
+  {
+   "at": "een-malta.name",
+   "zh": "马耳他 AI 工程联合开发",
+   "en": "AI engineering partnership in Malta",
+   "fr": "Coopération en ingénierie IA à Malte"
+  },
+  {
+   "at": "een-malta.value",
+   "zh": "TRMT20260804002。寻找工业视觉、实时视频或教育 AI 研发伙伴，法国在目标范围内。公告至 2027 年 8 月 4 日。",
+   "en": "TRMT20260804002. Seeks R&D partners for industrial vision, real-time video or AI in education. France is eligible. Profile valid until 4 August 2027.",
+   "fr": "TRMT20260804002. Recherche de partenaires R&D en vision industrielle, vidéo temps réel ou IA éducative. La France est ciblée. Fiche valable jusqu’au 4 août 2027."
+  },
+  {
+   "at": "een-fr-workflow.name",
+   "zh": "法国工作流与数据追踪平台",
+   "en": "French workflow and traceability platform",
+   "fr": "Plateforme française de suivi des processus et des données"
+  },
+  {
+   "at": "een-fr-workflow.value",
+   "zh": "TRFR20260410008。联合开发数据追踪、证据管理和 AI 分析，涉及区块链。先确认分工、知识产权和经费。公告至 2027 年 4 月 10 日。",
+   "en": "TRFR20260410008. Joint work on traceability, evidence and AI analytics involves blockchain. Clarify roles, IP and funding first. Profile valid until 10 April 2027.",
+   "fr": "TRFR20260410008. Le codéveloppement en traçabilité, gestion des preuves et analyse IA implique la blockchain. Préciser rôles, propriété intellectuelle et financement. Fiche valable jusqu’au 10 avril 2027."
+  },
+  {
+   "at": "energaia.who",
+   "zh": "两人按客户名单分工；若确认 Vinackathon 供应商席位，可留一人去 Lattes。",
+   "en": "Split by target account. If the Vinackathon supplier slot is confirmed, one partner can attend in Lattes.",
+   "fr": "Répartir les visites selon les prospects. Si le créneau du Vinackathon est confirmé, un partenaire peut aller à Lattes."
+  },
+  {
+   "at": "energaia.entry",
+   "zh": "专业观众免费注册。12 月 9 日 18:00 的周年晚会另购票。",
+   "en": "Trade visitor registration is free. The anniversary evening on 9 December at 18:00 is ticketed separately.",
+   "fr": "Inscription gratuite pour les visiteurs professionnels. Billet distinct pour la soirée anniversaire du 9 décembre à 18:00."
+  },
+  {
+   "at": "engage.entry",
+   "zh": "官网列 12 月 8 日 23:59 CET 截止，阶段表仍写 12 月 3 日结束。向学校核实 eJourney 是否仍接受申请。",
+   "en": "The deadline is 8 December at 23:59 CET. The timeline still ends the application phase on 3 December. Ask the university whether eJourney still accepts submissions.",
+   "fr": "Échéance affichée le 8 décembre à 23:59 CET. Le tableau clôt la phase de dépôt le 3 décembre. Vérifier auprès de l’université si eJourney accepte encore les dossiers."
+  },
+  {
+   "at": "engage.action",
+   "zh": "以真实团队身份向学校核实活跃共同创始人和校内孵化要求，提交前备妥英文 MVP 及市场验证材料。",
+   "en": "Ask the university to confirm the active co-founder role and internal incubation record. Prepare English MVP and market validation evidence before applying.",
+   "fr": "Vérifier auprès de l’université le rôle de cofondateur actif et le parcours d’incubation interne. Préparer en anglais les preuves de MVP et de validation du marché."
+  },
+  {
+   "at": "waicf.status",
+   "zh": "展览通行证及青年计划",
+   "en": "Expo Pass and Future AI Leaders",
+   "fr": "Expo Pass et Future AI Leaders"
+  },
+  {
+   "at": "waicf.entry",
+   "zh": "展览票优惠至 1 月 3 日，Future AI Leaders 申请至 1 月 4 日。两个入口分别办理。",
+   "en": "Expo Pass offer through 3 January. Future AI Leaders applications close on 4 January. Separate forms.",
+   "fr": "Offre Expo Pass jusqu’au 3 janvier. Candidatures Future AI Leaders jusqu’au 4 janvier. Démarches distinctes."
+  },
+  {
+   "at": "waicf.fee",
+   "zh": "Expo Pass 优惠期免费，随后标价 50 €。青年计划提供少量 Delegate Pass。",
+   "en": "Expo Pass is free during the offer, then listed at €50. A limited number of Delegate Passes are available through the young professionals programme.",
+   "fr": "L’Expo Pass est gratuit pendant l’offre, puis affiché à 50 €. Le programme jeunes propose un nombre limité de Delegate Pass."
+  },
+  {
+   "at": "waicf.eligibility",
+   "zh": "MIAGE M1 学生不能按硕士最后一年申报。具备 1 至 4 年相关 AI 岗位经验者可核对青年专业人士条件与推荐信。",
+   "en": "A first-year master’s student cannot use the final-year route. Check the young professional route if you have one to four years of relevant AI experience and a referee.",
+   "fr": "Le M1 ne remplit pas le critère de dernière année. Vérifier la voie jeune professionnel avec un à quatre ans d’expérience pertinente en IA et une recommandation."
+  },
+  {
+   "at": "ise.action",
+   "zh": "11 月 30 日周报列 19 项挑战，14 项涉及 AI，15 项涉及概念验证或试点。用可运行产品回应具体挑战，优先预约线上会议。",
+   "en": "The 30 November report counted 19 challenges, 14 tagged AI and 15 tagged proof of concept or pilot. Use a working product to address a specific challenge, starting with online meetings.",
+   "fr": "Le rapport du 30 novembre recensait 19 défis, dont 14 liés à l’IA et 15 à une preuve de concept ou un pilote. Proposer un produit fonctionnel sur un défi précis et privilégier les rendez-vous en ligne."
+  },
+  {
+   "at": "fruit-logistica.fee",
+   "zh": "含税票价为单日 49 €、三日 89 €、学生三日 19 €。11 月优惠已结束。",
+   "en": "Prices incl. VAT are €49 for one day, €89 for three days and €19 for a three-day student ticket. The November discount has ended.",
+   "fr": "Tarifs TTC : 49 € la journée, 89 € les trois jours, 19 € les trois jours pour les étudiants. La promotion de novembre est terminée."
+  },
+  {
+   "at": "agriflanders.entry",
+   "zh": "官网已公布观众票价，学生优惠由学校提前办理。",
+   "en": "Visitor prices are published. Schools must arrange the student rate in advance.",
+   "fr": "Tarifs visiteurs publiés. Le tarif étudiant passe par une démarche préalable de l’établissement."
+  },
+  {
+   "at": "agriflanders.fee",
+   "zh": "成人票 19 €，学生票 10 €，限学校提前办理。",
+   "en": "Adult €19, student €10 when arranged by the school in advance.",
+   "fr": "Adulte 19 €, étudiant 10 € sur demande préalable de l’établissement."
+  },
+  {
+   "at": "global-industrie.status",
+   "zh": "免费观众入口已公布",
+   "en": "Free visitor badge available",
+   "fr": "Accès visiteur gratuit annoncé"
+  },
+  {
+   "at": "global-industrie.entry",
+   "zh": "第三期记录了免费观众证和展位申请两个入口。",
+   "en": "Issue 3 recorded separate routes for a free visitor badge and stand applications.",
+   "fr": "Le n° 3 signale deux démarches distinctes pour le badge visiteur gratuit et le stand."
+  },
+  {
+   "at": "global-industrie.fee",
+   "zh": "普通观众免费。展位另询价。",
+   "en": "Standard visitor badge free. Stand prices on request.",
+   "fr": "Badge visiteur gratuit. Stand sur devis."
+  },
+  {
+   "at": "global-industrie.action",
+   "zh": "按会谈对象在里昂制造业和斯图加特仓储物流之间选择，合伙人可去 FIGAN。",
+   "en": "Choose Lyon for manufacturing meetings or Stuttgart for intralogistics. The farming partner can attend FIGAN.",
+   "fr": "Choisir Lyon pour les industriels ou Stuttgart pour l’intralogistique selon les rendez-vous. Le partenaire agricole peut se rendre à FIGAN."
+  },
+  {
+   "at": "sitl.fee",
+   "zh": "预售 100 € HT，现场 200 € HT。第三期记录时尚未开售。",
+   "en": "Advance price €100 excl. VAT, on-site €200 excl. VAT. Sales were pending at the time of issue 3.",
+   "fr": "Prévente 100 € HT, sur place 200 € HT. La billetterie n’était pas ouverte lors du n° 3."
+  },
+  {
+   "at": "occitanie-invest.entry",
+   "zh": "企业遴选页列 12 月 10 日截止，商务会谈登记为另一阶段。以申请主体自身财务资料判断是否融资。",
+   "en": "The company selection page lists 10 December. Meeting registration is a separate stage. Assess the funding need on the applicant’s own accounts.",
+   "fr": "La sélection des entreprises indique le 10 décembre. L’inscription aux rendez-vous relève d’une autre phase. Évaluer le besoin de financement à partir des comptes du candidat."
+  },
+  {
+   "at": "medfel.action",
+   "zh": "合伙人优先筛选果蔬批发商、合作社和包装企业，准备批次与出货记录演示。",
+   "en": "Shortlist produce wholesalers, cooperatives and packers. Demonstrate lot tracking and dispatch records.",
+   "fr": "Cibler grossistes en fruits et légumes, coopératives et conditionneurs. Préparer une démo de suivi des lots et des expéditions."
+  },
+  {
+   "at": "fosdem.action",
+   "zh": "此前关注的专题已截稿，保留普通参会信息。",
+   "en": "The tracked devroom deadline has passed. Keep the visitor option.",
+   "fr": "Le dépôt pour la salle thématique suivie est clos. L’accès visiteur reste une option."
+  },
+  {
+   "at": "logimat.who",
+   "zh": "技术负责人面向 WMS 厂商和集成商演示仓储检测流程，合伙人同期可去 FIGAN。",
+   "en": "The technical lead can show the inspection workflow to WMS vendors and integrators while the farming partner attends FIGAN.",
+   "fr": "Le responsable technique peut présenter le contrôle en entrepôt aux éditeurs WMS et intégrateurs pendant que le partenaire agricole participe à FIGAN."
+  },
+  {
+   "at": "notice",
+   "zh": "向学校确认联合创始人角色及孵化经历。",
+   "en": "Confirm co-founder status and incubation history with the university.",
+   "fr": "Vérifier le statut de cofondateur et le parcours d’incubation auprès de l’université."
+  },
+  {
+   "at": "notice",
+   "zh": "工业网络安全试点征集。",
+   "en": "Expressions of interest for the industrial security pilot.",
+   "fr": "Manifestations d’intérêt pour le pilote en cybersécurité industrielle."
+  },
+  {
+   "at": "notice",
+   "zh": "展览票免费期结束。",
+   "en": "End of the free Expo Pass offer.",
+   "fr": "Fin de l’offre gratuite Expo Pass."
+  },
+  {
+   "at": "notice",
+   "zh": "服务商早鸟票，可能提前售罄。",
+   "en": "Early supplier rate, subject to availability.",
+   "fr": "Tarif anticipé prestataire, sous réserve de disponibilité."
+  },
+  {
+   "at": "notice",
+   "zh": "核对青年专业人士资格及推荐信。",
+   "en": "Check professional eligibility and the reference requirement.",
+   "fr": "Vérifier l’expérience requise et la recommandation."
+  },
+  {
+   "at": "notice",
+   "zh": "准备技术演示摘要和可公开的案例。",
+   "en": "Prepare the technical demo abstract and a case cleared for public use.",
+   "fr": "Préparer le résumé de la démo et un cas autorisé à la diffusion."
+  },
+  {
+   "at": "notice",
+   "zh": "按 EEN 较早日期准备，平台显示 2 月 26 日。",
+   "en": "Use the earlier EEN date. The platform shows 26 February.",
+   "fr": "Retenir la date EEN, antérieure au 26 février affiché par la plateforme."
+  },
+  {
+   "at": "notice",
+   "zh": "免费工业会谈，可提前预约。",
+   "en": "Free industrial meetings, bookable in advance.",
+   "fr": "Rencontres industrielles gratuites sur rendez-vous."
+  },
+  {
+   "at": "notice",
+   "zh": "会谈需另持大会入场票。",
+   "en": "A separate conference ticket is required.",
+   "fr": "Un billet du congrès est nécessaire."
+  },
+  {
+   "at": "notice",
+   "zh": "复核专业观众免费登记表的届次。",
+   "en": "Check the edition on the free professional visitor form.",
+   "fr": "Vérifier l’édition du formulaire gratuit pour les professionnels."
+  },
+  {
+   "at": "vinackathon.entry",
+   "zh": "专题页的合作伙伴入口已链接到创业企业报名表。13:00 路演席位、费用和表单受理情况仍需向 elodie.ledrean@agence-adocc.com 确认。",
+   "en": "The partner link leads to a startup registration form. Ask elodie.ledrean@agence-adocc.com to confirm that submissions are being accepted, the fee and a place at the 13:00 pitch.",
+   "fr": "Le lien partenaire mène au formulaire start-up. Vérifier auprès d’elodie.ledrean@agence-adocc.com que les dossiers sont acceptés, le tarif et la disponibilité pour le pitch de 13:00."
+  },
+  {
+   "at": "cci-pitch.status",
+   "zh": "报名已于 12 月 2 日截止",
+   "en": "Registration closed on 2 December",
+   "fr": "Inscriptions closes le 2 décembre"
+  },
+  {
+   "at": "cci-pitch.value",
+   "zh": "一人一分钟介绍公司，限创办或接手企业未满三年的负责人。仅供已报名者安排行程。",
+   "en": "One minute to present a company. Restricted to executives who started or took over a business less than three years ago. Relevant to attendees already registered.",
+   "fr": "Une minute pour présenter son entreprise. Réservé aux dirigeants qui ont créé ou repris une entreprise il y a moins de trois ans. Séance à prévoir pour les personnes déjà inscrites."
   }
  ]
 }

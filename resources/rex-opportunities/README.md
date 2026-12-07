@@ -53,11 +53,12 @@ Before replacing a dated snapshot, retain its events, report and prompt under
 `archive/YYYY-MM-DD/`, then update `issue` in `locales.mjs` (priorities, calendar,
 plans, clashes, materials, archive rows) for the three languages.
 
-The 2026-11-16 snapshot, revised on 2026-11-24, combines the supplied initial report,
-local additions and expanded European coverage: 46 opportunities, including 24
-additions, and 10 application/opening notices from the revision date. It preserves the
-2026-11-15 and 2026-11-16 snapshots. Country, sector, activity dates and application
-deadlines are separate fields. An unknown event date remains unknown, including World FIRA.
+Issue 4 (7 December 2026) covers 7 December 2026 to 7 June 2027. The Chinese
+research notes for issues 3 and 4 and the 24 November revision are available in
+the archive. The current guide integrates both weeks, with 59 records, including
+6 published partnership requests and 15 additions since issue 3, and 15 reminders.
+For EEN calls, `type: "partnership"` enables the business requests filter. Keep
+the event date empty and distinguish a response deadline from profile validity.
 
 The prompt removes the 300 km limit, preserves actual eligibility boundaries, and
 records the existing Monday 08:00 Europe/Paris research plan. This static page does not

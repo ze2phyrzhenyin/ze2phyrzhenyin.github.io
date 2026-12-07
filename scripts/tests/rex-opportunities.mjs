@@ -24,17 +24,31 @@ for(const n of data.notices) {
   assert(!isNaN(Date.parse(n.date)),`invalid reminder date ${n.date}`);
 }
 const byID=Object.fromEntries(data.events.map(e=>[e.id,e]));
-assert.equal(byID.medfel.priority,'A/B');
-assert(byID['tech-retail'].fee.includes('330 € TTC'));
-assert(data.notices.every(n => n.date >= data.revisedDate));
-assert.equal(byID.frames.deadline,'2026-11-17');
+const november = JSON.parse(await read('archive/2026-11-24/events.json'));
+const archived = Object.fromEntries(november.events.map(e => [e.id, e]));
+assert.equal(archived.medfel.priority,'A/B');
+assert.equal(byID.medfel.priority,'A');
+assert(archived['tech-retail'].fee.includes('330 € TTC'));
+assert(data.notices.every(n => n.date >= data.reportDate));
+assert.equal(archived.frames.deadline,'2026-11-17');
 assert.equal(byID.ise.deadline,'2027-02-02');
 assert(byID.ise.eligibility.includes('VAT') && byID.ise.eligibility.includes('一般受托软件开发'));
 assert(byID.engage.eligibility.includes('不是 REX 股东'));
 assert(byID['startup-world'].fee.includes('税别不明确'));
 assert(byID.sitl.status.includes('待开放'));
 assert(!prompt.includes('约 300 公里') && prompt.includes('荷兰'));
-assert(html.includes('2026.11.16') && report.includes('2027-05-16'));
+assert.equal(data.reportDate, '2026-12-07');
+assert.equal(data.period[1], '2027-06-07');
+assert.equal(byID.engage.deadline, '2026-12-08');
+assert.equal(byID['anuga-foodtec'].deadline, '2027-02-22');
+assert.equal(byID['een-maintenance'].date, '');
+assert.equal(byID['een-industrial-cyber'].deadline, '2026-12-18');
+assert(!byID.vinitech && !byID.frames);
+assert(data.events.filter(e => e.type === 'partnership').length === 6);
+assert(data.events.filter(e => e.update === '本期新增').every(e => !archived[e.id]));
+assert((await read('archive/2026-11-30/report.md')).includes('TRDE20260723020'));
+assert((await read('archive/2026-12-07/research.md')).includes('Vinackathon'));
+assert(prompt.includes('SNEE') && html.includes('PÉPITE ÉCRIN'));
 const archive=JSON.parse(await read('archive/2026-11-15/events.json'));
 assert.equal(archive.reportDate,'2026-11-15');
 assert((await read('archive/2026-11-15/prompt.txt')).includes('约 300 公里'));
@@ -123,12 +137,12 @@ for(const lang of ['en','fr']) {
   for(const e of data.events) assert(reports[lang].includes(`### ${cjk.test(e.name)?frenchSpacing(translated(e.id)):e.name}\n`),`${lang} report: ${e.id}`);
   assert.equal([...page.matchAll(/<a href="\.\.\/archive\/[^"]+" download hreflang="zh-Hans">[^<]+<\/a>/g)].filter(m=>m[0].includes(ui.chineseOnly)).length,issue.archive.filter(row=>!row.current).length,`${lang}: archive links say Chinese only`);
   assert(page.includes(`<a href="../prompt.txt" download hreflang="zh-Hans">`)&&page.includes(`href="../prompt.${lang}.txt"`)&&page.includes(`href="../report.${lang}.md"`),`${lang}: downloads`);
-  assert(reports[lang].includes(`${site}archive/2026-11-16/report.md`),`${lang} report: link to the original`);
+  assert(reports[lang].includes(`${site}${issue.previous.path}`),`${lang} report: link to the previous edition`);
 }
 const translation=(id,field,lang)=>memory.strings.find(entry=>entry.zh===byID[id][field])[lang];
 assert(translation('engage','eligibility','en').includes('not currently a REX shareholder')&&translation('engage','eligibility','fr').includes('pas actionnaire de REX'));
 assert(translation('ise','eligibility','en').includes('VAT number')&&translation('ise','eligibility','fr').includes('numéro de TVA'));
-assert(pages.en.includes('€330 incl. VAT')&&pages.fr.includes('330\u202f€ TTC'));
+assert(pages.en.includes('€352 incl. VAT')&&pages.fr.includes('352\u202f€ TTC'));
 // French typography in what the reader sees: no-break spaces before ; : ? ! and inside « », 1 234,5 €.
 for(const [name,text] of [['page',strip(pages.fr)],['report',reports.fr],['prompt',prompts.fr]]) {
   const prose=text.replace(/https?:\/\/[^\s)]+/g,'').replace(/\S+@\S+/g,'');

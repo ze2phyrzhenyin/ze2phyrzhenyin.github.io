@@ -3,6 +3,7 @@
 一、我们的背景
 
 我是 Université Toulouse Capitole（图卢兹第一大学）的 MIAGE M1 学生，目前参与 REX 创业，目前不是 REX 股东；不要把参与开发或学生身份自动写成 active co-founder。
+2026/2027 学年已获 SNEE。已有法国瓷砖客户的目录与电商项目、内部使用的仓储检测系统。养殖场数字化仍在需求阶段，机械臂为未来半年的研发方向。优先记录企业公开需求、配对预约和技术演示，继续排除昂热农业黑客松。向学校核实校内孵化资格。
 我们的公司为法国 SAS，官网为 https://rex31.com/。我的合伙人是法国人，实际从事农业和海外仓储业务。
 我们的数字业务包括定制软件、网站、Web 和移动应用、业务系统、仓储与库存管理、设备检测、工单、文档自动化、系统集成，以及 AI 在企业流程中的应用。已有实际项目和应用场景。
 请同时利用公司官网与我明确补充的背景，不要因为官网主要展示数字业务，就忽略合伙人的农业和海外仓储经验。
@@ -121,6 +122,6 @@
 
 每周一约 08:00（Europe/Paris）沿用既有更新任务，不重复创建。每期读取 events.json 的周报日期、补订日期和覆盖区间，再按执行当日滚动计算未来六个月及下一期周一日期。
 当前网站清单：https://zhaoyang.fr/guides/rex-opportunities/ 。以 events.json 和历史报告比较，报告新增、资格变化、未来 7／14／30 天截止，并保留原来源。
-本地继续关注 FRAMES、Transfo Digitale Day、Rencontres Protéinées；行业重点包括 Vinitech、SIVAL、CFIA、FRUIT LOGISTICA、Global Industrie、LogiMAT、SITL、medFEL 与 Hispack。演讲关注 Advanced Factories 与 WAICF，大学资源关注 ENGAGE.EU／4YFN。
+以最近一期为基准，追踪 Vinackathon、EnerGaïa、ITOPP、Vergèze、Anuga FoodTec、CONTACT、FIGAN 和 EMAF。演讲跟进 Devoxx、Advanced Factories、Food 4 Future。单列 EEN 合作征集，分别记录意向截止和公告有效期。已结束活动只保留在历史报告。
 ISE 需 VAT 号码与具体方案，普通软件外包不自动符合资格；SIPRHO 访客身份、ENGAGE 共同创始人与孵化条件、Startup World 余位及税别须单独核实。
 持续发现新活动，不能只重复上述名单。实际购票、提交申请和联系主办方只按后续明确指示执行。

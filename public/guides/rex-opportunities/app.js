@@ -24,7 +24,7 @@
   } catch { /* Browsing remains available when storage is blocked. */ }
   const query = new URLSearchParams(location.search);
   for (const [id,field] of Object.entries(fields)) if (query.has(id)) field.value = query.get(id);
-  if (['all','new','priority','saved'].includes(query.get('view'))) view = query.get('view');
+  if (['all','new','partners','priority','saved'].includes(query.get('view'))) view = query.get('view');
   if (['date','priority','deadline'].includes(query.get('sort'))) sort.value = query.get('sort');
   if (windows.includes(query.get('due'))) deadlineWindow = query.get('due');
   function toast(message) {
@@ -56,6 +56,7 @@
         (!fields.city.value || e.dataset.city === fields.city.value) &&
         (!fields.priority.value || e.dataset.priority.split('/').includes(fields.priority.value)) &&
         (!fields.month.value || e.dataset.date.startsWith(fields.month.value)) &&
+        (view!=='partners' || e.dataset.type === 'partnership') &&
         (view!=='new' || e.dataset.update === 'new') &&
         (view!=='priority' || e.dataset.priority.split('/').includes('A')) &&
         (view!=='saved' || saved.has(e.id))
