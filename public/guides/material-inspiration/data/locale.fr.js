@@ -3,7 +3,7 @@ window.ATLAS_LOCALE = {
   lang: "fr",
   collation: "fr",
   groups: [
-    ["industry", "Carrelage / mobilier"], ["product", "Informations produit"], ["contact", "Contact / formulaires"], ["assistant", "Assistants IA"], ["hero", "Premier écran"], ["visualizer", "Simulation sur photo"], ["3d", "3D / fabrication"], ["homepage", "Pages d’accueil"]
+    ["industry", "Carrelage / mobilier"], ["product", "Informations produit"], ["contact", "Contact / formulaires"], ["assistant", "Assistants IA"], ["hero", "Premier écran"], ["visualizer", "Simulation sur photo"], ["3d", "3D / fabrication"], ["homepage", "Pages d’accueil"], ["catalogue", "Catalogues produits"]
   ],
   groupDescriptions: {
     industry: "design de marque, réalisations, collections et catalogues de matières",
@@ -13,7 +13,8 @@ window.ATLAS_LOCALE = {
     hero: "langage visuel du premier écran, cadrage et première interaction",
     visualizer: "photos de vraies pièces, détection des surfaces et aperçu des produits",
     "3d": "configuration de produit, modèles en temps réel, AR et séquences de fabrication",
-    homepage: "rythme visuel de la page entière, hiérarchie du contenu et parcours de conversion"
+    homepage: "rythme visuel de la page entière, hiérarchie du contenu et parcours de conversion",
+    catalogue: "classement, filtres, niveaux de produit, caractéristiques, unités et demandes de devis"
   },
   categoryCaveats: {
     industry: "Ces références servent à étudier le design de marque et la présentation de produits physiques. Les pages d’accueil ont pu changer depuis\u202f; pour les collections, le nombre de produits et les visuels, c’est le site en ligne qui fait foi.",
@@ -23,7 +24,8 @@ window.ATLAS_LOCALE = {
     hero: "Le premier écran dépend beaucoup de l’écran, du réseau et du matériel\u202f; une version antérieure ou l’année d’une récompense ne prouvent rien sur les performances du site actuel. L’animation doit prévoir un mode léger et un mode animations réduites.",
     visualizer: "Images de style par IA, segmentation des surfaces d’une photo, application exacte d’une référence, AR et 3D sont des capacités différentes. Sans échelle connue, une seule photo ne permet ni de mesurer une surface avec précision ni de produire seule un devis.",
     "3d": "Les références peuvent utiliser de la 3D temps réel, des séquences d’images, de la vidéo précalculée ou de l’AR. Sans preuve venant du studio ou du code, la technique employée n’est pas supposée.",
-    homepage: "Ce groupe suit la progression de l’information du premier écran au pied de page. Une capture de la page d’accueil ne permet de juger ni le taux de conversion, ni la vitesse, ni l’interaction sur tous les appareils."
+    homepage: "Ce groupe suit la progression de l’information du premier écran au pied de page. Une capture de la page d’accueil ne permet de juger ni le taux de conversion, ni la vitesse, ni l’interaction sur tous les appareils.",
+    catalogue: "Étude du 7\u00a0décembre 2026, faite surtout à partir du texte et de la structure des pages officielles. Le filtrage en direct, la précision de la recherche, l’affichage mobile, les prix, les stocks et l’envoi des demandes de devis n’ont pas été testés site par site. Les prix, stocks et délais relevés servent seulement à étudier leur présentation."
   },
   exactLooks: {
     I01: "Commencer par Interiors\u202f; regarder comment on passe de l’espace entier aux gros plans du matériau, à la collection, au designer et aux produits liés.",
@@ -58,6 +60,7 @@ window.ATLAS_LOCALE = {
     W05: "Regarder comment chaque partie explique la tâche suivante et comment les notions complexes se déploient écran par écran.",
     W06: "Étudier l’organisation en niveaux des fonctions, des types de clients, des exemples et des appels à l’action."
   },
+  groupResearchDates: { catalogue: "Date de l’étude\u00a0: 7\u00a0décembre 2026." },
   additionalSources: {
     I17: [["European Design Awards · fiche du projet Floema","https://awards.europeandesign.org/winner/263020"]],
     W01: [["European Design Awards · fiche du projet Floema","https://awards.europeandesign.org/winner/263020"]],
@@ -108,7 +111,7 @@ window.ATLAS_LOCALE = {
       market: "Pays / secteur",
       insight: "Principe",
       look: "Où regarder",
-      application: "Pour un site de carrelage",
+      application: "Pour un site de carrelage", avoid: "À ne pas copier",
       tags: "Mots-clés",
       dating: "Nature / date",
       caveat: "Risques et limites",
@@ -117,7 +120,7 @@ window.ATLAS_LOCALE = {
     pickSuffix: ", sélection",
     detailRows: {
       look: "Où regarder",
-      application: "Pour un site de carrelage",
+      application: "Pour un site de carrelage", avoid: "À ne pas copier",
       tags: "Mots-clés",
       dating: "Version et nature",
       caveat: "Limites",
@@ -131,13 +134,13 @@ window.ATLAS_LOCALE = {
       link: "Lien\u00a0: ",
       look: "Où regarder\u00a0: ",
       insight: "Principe\u00a0: ",
-      application: "Pour un site de carrelage\u00a0: ",
+      application: "Pour un site de carrelage\u00a0: ", avoid: "À ne pas copier\u00a0: ",
       tags: "Mots-clés\u00a0: ",
       dating: "Version / nature\u00a0: ",
       caveat: "Limites\u00a0: ",
       source: "Source complémentaire\u00a0: "
     },
-    reportHead: (n, date) => n < 2 ? `Matériaux et interfaces\u00a0: mes favoris\n${n}\u00a0référence · étude du 2026-11-21 · exporté le ${date}\nChaque entrée donne la page étudiée, le principe, ce qu’un site de carrelage peut reprendre, les mots-clés et les limites de la vérification.\n` : `Matériaux et interfaces\u00a0: mes favoris\n${n}\u00a0références · étude du 2026-11-21 · exporté le ${date}\nChaque entrée donne la page étudiée, le principe, ce qu’un site de carrelage peut reprendre, les mots-clés et les limites de la vérification.\n`,
+    reportHead: (n, date) => n < 2 ? `Matériaux et interfaces\u00a0: mes favoris\n${n}\u00a0référence · études du 2026-11-21 et du 2026-12-07 · exporté le ${date}\nChaque entrée donne la page étudiée, le principe, ce qu’un site de carrelage peut reprendre, les mots-clés et les limites de la vérification.\n` : `Matériaux et interfaces\u00a0: mes favoris\n${n}\u00a0références · études du 2026-11-21 et du 2026-12-07 · exporté le ${date}\nChaque entrée donne la page étudiée, le principe, ce qu’un site de carrelage peut reprendre, les mots-clés et les limites de la vérification.\n`,
     copied: "Prompt complet copié",
     copyFallback: "Impossible d’écrire dans le presse-papiers. Le prompt est sélectionné\u00a0: appuyez sur Ctrl+C ou ⌘C pour le copier.",
     compareCleared: "Comparaison vidée",
@@ -145,7 +148,7 @@ window.ATLAS_LOCALE = {
     nothingToExport: "Aucun favori pour l’instant. Ajoutez d’abord des références aux favoris, puis exportez.",
     exported: (n) => n < 2 ? `${n}\u00a0favori exporté` : `${n}\u00a0favoris exportés`,
     exportFile: "material-inspiration-favoris.fr.txt",
-    dataMissing: "Les données n’ont pas pu être chargées. Téléchargez le texte complet de l’étude ou le fichier CSV pour voir les 90\u00a0références.",
+    dataMissing: "Les données n’ont pas pu être chargées. Téléchargez le texte complet de l’étude ou le fichier CSV pour voir les 140\u00a0références.",
     promptLength: (n) => `${n}\u00a0caractères, au format Markdown`,
     promptMissing: "Le prompt n’a pas pu être chargé\u202f; téléchargez le fichier TXT."
   }

@@ -1735,5 +1735,1400 @@ window.ATLAS_CASES = [
     "isConcept": false,
     "isHistorical": true,
     "featured": false
+  },
+  {
+    "id": "K01",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Marazzi",
+    "market": "Italy · Tile brand",
+    "url": "https://www.marazzigroup.com/collections/",
+    "insight": "Each collection first gives its range of colors, sizes and finishes, then labels the products and sizes used in the room photos. Useful for tying collection images to products, so customers do not like a look and then fail to find the matching model.",
+    "application": "Start with the collection and color-family summary cards, and with labeling the tile used in every room photo, so customers never like a photo without knowing which product it shows.",
+    "avoid": "Do not copy everything on a big brand's long collection pages; a dealer also needs prices, sizes that can actually be bought and supply information higher up. Show catalog counts only when the underlying size data is reliable.",
+    "tags": [
+      "collection range",
+      "traceable room photos"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Collection Uniche",
+        "https://www.marazzigroup.com/collections/uniche-collection/"
+      ]
+    ]
+  },
+  {
+    "id": "K02",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Atlas Concorde",
+    "market": "Italy · Tile brand",
+    "url": "https://www.atlasconcorde.com/en/advanced-search",
+    "insight": "Color pages list the standard sizes, anti-slip versions, matching pieces and other colors separately. Useful for sorting out the levels of collection, color/finish, size and trims, so different kinds of items are not mixed in one comparison grid.",
+    "application": "Build collection → color/finish → valid size combinations, with trims in their own group. Specialist filters can stay under \"More filters\"; the main entry points only show use, color, look, size and price.",
+    "avoid": "Do not open a dozen specialist filters by default, and do not quietly drop filters when the category changes. A filter reset should be clearly announced, or compatible filters kept.",
+    "tags": [
+      "grouped trims",
+      "valid combinations"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Log Select Bright Pure",
+        "https://www.atlasconcorde.com/en/ac-collection/log-select/bright-pure"
+      ],
+      [
+        "Porcelain Tile Collections",
+        "https://www.atlasconcorde.com/en/ac-collection"
+      ]
+    ]
+  },
+  {
+    "id": "K03",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Florim",
+    "market": "Italy · Tile brand",
+    "url": "https://www.florim.com/en/products/all-collections",
+    "insight": "The specifications area links color, finish, size and item code in one table, split into base tiles, decors and special pieces. Useful for checking valid combinations, so customers do not assume any color comes in any size.",
+    "application": "Make \"view collections / view products\" a clear switch; on the product page, replace free-combination dropdowns with a matrix of sizes that really exist, and keep standard tiles, decor tiles and baseboards apart.",
+    "avoid": "Designer stories can go in a secondary area; a dealer does not need a long art feature for every collection. Do not just put color and size lists side by side, which suggests every combination is available.",
+    "tags": [
+      "size matrix",
+      "grouped trims"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Compatta",
+        "https://www.florim.com/en/products/all-collections/compatta"
+      ]
+    ]
+  },
+  {
+    "id": "K04",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Porcelanosa Store",
+    "market": "Spain · Brand store",
+    "url": "https://store.porcelanosa.com/uk/tiles",
+    "insight": "The product page shows price per m², price per box, pieces per box and coverage together, with inputs for boxes and area. Useful for consistent units, so a quote or purchase points to an exact size and quantity.",
+    "application": "Borrow the structure where rooms help people find a direction and the product type decides the filters; the product page must put €/m², €/box, m²/box, number of boxes and actual coverage in the same buying area.",
+    "avoid": "The price, waste percentage and lead time on the sample page are only what that product showed at the time. A dealer must not fill these in without reliable price, stock and lead-time data; say \"price on request\" and explain how it is confirmed.",
+    "tags": [
+      "units",
+      "boxes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Carrara Blanco Pulido 59.6X59.6",
+        "https://store.porcelanosa.com/uk/carrara-blanco-pulido-59-6x59-6"
+      ]
+    ]
+  },
+  {
+    "id": "K05",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Laminam",
+    "market": "Italy · Large-format slabs",
+    "url": "https://www.laminam.com/en/products/",
+    "insight": "You choose a finish first, then see the sizes, thicknesses and number of vein faces available for it, with a link to the book-matched version. Good for correcting a size selector so it only offers combinations that exist.",
+    "application": "A material view can group by \"collection + color/finish\", but different product types in the same collection still need to be separate; cards give the size and finish range, and the product page only offers combinations that exist for that color.",
+    "avoid": "Laminam's range is fairly uniform; a multi-brand catalog also needs brand, product type and unit. Convert the maker's thickness names into millimeters customers understand, and keep the original name.",
+    "tags": [
+      "valid combinations",
+      "thickness"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Taj Mahal",
+        "https://www.laminam.com/en/products/taj-mahal/"
+      ],
+      [
+        "Collections",
+        "https://www.laminam.com/en/collections/"
+      ]
+    ]
+  },
+  {
+    "id": "K06",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Neolith",
+    "market": "Spain · Large-format slabs",
+    "url": "https://www.neolith.com/en/all-colours/",
+    "insight": "The product entry point finds materials by model, color or design, with uses in rooms in a separate menu. The split between materials and rooms is worth a look; the dynamic cards and current product page text were not fully checked, so the evidence is limited.",
+    "application": "Consider separate entry points for \"browse by material model\" and \"browse by use\", with full-slab vein images, room photos and technical documents each doing their own job; these are design suggestions, not results of testing the current site.",
+    "avoid": "A well-known brand does not mean every part of its current site is good. This case should not be on the shortlist of verified best interactions; the dynamic list needs a manual check later.",
+    "tags": [
+      "materials and rooms apart"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Victoria (search index); Victoria (opened directly now)",
+        "https://www.neolith.com/en/collections/iconic-design/victoria/"
+      ]
+    ]
+  },
+  {
+    "id": "K07",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Cosentino",
+    "market": "Spain · Countertops and slabs",
+    "url": "https://www.cosentino.com/fr-fr/couleurs/dekton/",
+    "insight": "The product page groups finish, thickness, slab size and specialist documents, and shows the full slab pattern and projects using it. Helps tell a small color sample from the whole slab, so customers understand the slab's veining.",
+    "application": "Add a short explanation next to terms like Mat, Poli, Structuré and Antidérapant, and show a full-slab image for large slabs, so the veining is not judged from one small crop.",
+    "avoid": "Same color does not mean same material, use or price. Similar suggestions must first meet the use and size conditions, then compare color; do not suggest a material that cannot replace the original just because it looks alike.",
+    "tags": [
+      "full-slab pattern",
+      "finish explanations"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Dekton Kreta",
+        "https://www.cosentino.com/fr-fr/couleurs/dekton/kreta/"
+      ]
+    ]
+  },
+  {
+    "id": "K08",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Mutina",
+    "market": "Italy · Design tiles",
+    "url": "https://www.mutina.it/en/collection",
+    "insight": "Each collection explains its module sizes, colors and finishes, how they combine with joints, and its corner and special pieces. Decor tiles can use this so customers see how the tiles are laid, not just a photo of one tile.",
+    "application": "Decor tiles, mosaics and shaped tiles should show laying patterns and joint diagrams, not just one tile photo; the collection page says which colors and shapes go together.",
+    "avoid": "Designer is not the first filter most customers use; do not copy an art brand's abstract names and leave out size, material, use and the way to ask for a quote.",
+    "tags": [
+      "laying patterns",
+      "shaped tiles"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "DIN by Konstantin Grcic",
+        "https://www.mutina.it/en/collection/din-by-konstantin-grcic"
+      ]
+    ]
+  },
+  {
+    "id": "K09",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "LEA Ceramiche",
+    "market": "Italy · Tile brand",
+    "url": "https://www.leaceramiche.com/products",
+    "insight": "Each collection is summarized by thickness, sizes, number of colors and finishes, and each color then lists its sizes and baseboards. Its layering is worth following, so the main tile range and trim sizes are not merged into one vague number.",
+    "application": "Copy the split into four groups of ideas: look, room, where it goes, technical. The main catalog only says what the product is; other properties are handled through parallel entry points and filters.",
+    "avoid": "Brand technology claims such as \"antibacterial\" do not replace performance fields that can be checked; and a collection suited to a room does not mean every SKU in it suits wet areas or floors.",
+    "tags": [
+      "collection range",
+      "grouped trims"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Bio Recover",
+        "https://www.leaceramiche.com/products/collection/bio-recover"
+      ]
+    ]
+  },
+  {
+    "id": "K10",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Cotto d’Este",
+    "market": "Italy · Tile brand",
+    "url": "https://www.cottodeste.com/products",
+    "insight": "The product page organizes sizes and finishes by thickness, and lists special pieces and technical downloads separately. Useful for making clear how size affects use, and for explaining the maker's technical names in terms customers understand.",
+    "application": "For products where thickness affects use, set out the valid thickness → size → finish relations on the product page, with trims listed separately; summarize as \"4 colors / 3 sizes / 2 finishes\" instead of a long list of SKU titles.",
+    "avoid": "Do not copy the brand's technical abbreviations, and do not treat the maker's marketing text on strength or antibacterial properties as a guarantee for every product; key uses still belong to a specific size and its evidence.",
+    "tags": [
+      "thickness",
+      "technical documents"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Blutech",
+        "https://www.cottodeste.com/products/collection/blutech?color=6387"
+      ]
+    ]
+  },
+  {
+    "id": "K11",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Mirage",
+    "market": "Italy · Tile brand",
+    "url": "https://mirage.it/en/products/find-product",
+    "insight": "Each collection lists its color/finish variants, with links to save, add to a mood board, and open the technical sheet and laying documents. Lets featured content lead to products that can actually be chosen, keeping the exact model and size.",
+    "application": "Keep both paths: \"browse collections for ideas\" and \"find products by criteria\"; saved items should build a project material list with the exact color, finish and size, to discuss in the showroom.",
+    "avoid": "Not every case needs a complex mood-board tool. First make sure saved items keep their size, then think about collages; the many technical filters on the search page should be collapsed by default.",
+    "tags": [
+      "saved list",
+      "collections and product search"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Collections",
+        "https://mirage.it/en/products/collections"
+      ],
+      [
+        "Glocal",
+        "https://mirage.it/en/products/collections/glocal"
+      ]
+    ]
+  },
+  {
+    "id": "K12",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Ceramiche Refin",
+    "market": "Italy · Tile brand",
+    "url": "https://www.refin-ceramic-tiles.com/tile-flooring/",
+    "insight": "Under each color it lists sizes, finishes, thicknesses and item codes, with decors and mosaics in their own section. Cuts down on jumping between pages for each size, and clearly separates the main product from its matching decors.",
+    "application": "A size filter can first offer \"small / standard / large / long planks\", then the standard sizes; each color group on the product page lists the sizes for sale and their codes, so people do not compare across several pages.",
+    "avoid": "\"Large format\" is a friendly entry point but does not replace real length and width; allow exact filtering with clear units. Do not merge each brand's own size names into dozens of duplicate options.",
+    "tags": [
+      "size filter",
+      "codes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Vetri",
+        "https://www.refin-ceramic-tiles.com/tile-flooring/vetri/"
+      ]
+    ]
+  },
+  {
+    "id": "K13",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Emilgroup",
+    "market": "Italy · Tile group",
+    "url": "https://www.emilgroup.com/collections/",
+    "insight": "Brand sits among the filters next to color, look, use, size and thickness, and you do not have to choose a brand first. Good for a multi-supplier catalog: customers start from what they need, then compare brands and collections.",
+    "application": "Brand should be an optional filter, not a required first level of the tile catalog. Build one shared vocabulary for color, look, unit and use across all suppliers, with the maker's original name kept as extra information.",
+    "avoid": "The same filter label does not guarantee the same performance; map brand-specific finish names to plain descriptions and keep the original. Never fill in unverified data automatically.",
+    "tags": [
+      "brand filter",
+      "attribute vocabulary"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Unique Concrete",
+        "https://www.emilgroup.com/fr/collections/marque/provenza/unique-concrete/"
+      ]
+    ]
+  },
+  {
+    "id": "K14",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Ragno",
+    "market": "Italy · Tile brand",
+    "url": "https://www.ragno.co.uk/collections/",
+    "insight": "Each collection first sums up its color and size range, and room photos then label product names, sizes and codes. Useful for a fixed order of fields on cards, and for making sure inspiration photos lead back to real products.",
+    "application": "Use the same field order on every collection card, and make room photos traceable to specific products. Category and use entry points can share the same product data without duplicating products.",
+    "avoid": "Marazzi and Ragno work in a similar way here; both are kept as cases, but do not count them as two independent pieces of user research. Long collection pages need navigation and sections that open on demand.",
+    "tags": [
+      "traceable room photos",
+      "card fields"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Incanto",
+        "https://www.ragno.co.uk/collections/incanto-collections/"
+      ]
+    ]
+  },
+  {
+    "id": "K15",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "FAP Ceramiche",
+    "market": "Italy · Tile brand",
+    "url": "https://www.fapceramiche.com/en/products/",
+    "insight": "In the same collection, white-body wall tiles and porcelain tiles are shown separately, and laying photos and trim documents are split by type too. Prevents products with the same name and color from being taken as having the same uses and performance.",
+    "application": "When a collection has both wall and floor tiles, group them clearly and state the material; do not merge them by name or color into sizes that seem interchangeable.",
+    "avoid": "Being in the same collection does not guarantee the same use. Wall tiles, porcelain floor tiles, decors and edge trims each need their own use notes and size relations.",
+    "tags": [
+      "wall and floor tiles",
+      "use notes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "ROMA",
+        "https://www.fapceramiche.com/en/products/roma/"
+      ]
+    ]
+  },
+  {
+    "id": "K16",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "ABK",
+    "market": "Italy · Tile brand",
+    "url": "https://www.abkgroup.it/en/abk/floor-and-wall-tiles/",
+    "insight": "The collection page gives a short technical summary of material, finish, size and thickness, with catalog and data-sheet links in one place. Helps customers identify the product first, before the complex technical documents and photo galleries.",
+    "application": "Put \"spec sheet / enquire\" links near the product page title, and state material, size, thickness and finish in a summary on the first screen or right after it; keep the full technical files for detailed checking.",
+    "avoid": "Do not just list every finish next to every size as if they combine freely; keep the valid combinations. Advanced tools like Virtual Stylist should not come before a clear basic catalog.",
+    "tags": [
+      "technical summary",
+      "technical documents"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Advanced Search",
+        "https://www.abkgroup.it/en/abk/floor-and-wall-tiles/advanced-search/"
+      ],
+      [
+        "SENSI ROMA",
+        "https://www.abkgroup.it/en/abk/floor-and-wall-tiles/sensi-roma/"
+      ]
+    ]
+  },
+  {
+    "id": "K17",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Living Ceramics",
+    "market": "Spain · Architectural ceramics",
+    "url": "https://livingceramics.com/en/products/",
+    "insight": "The size matrix lists both nominal and actual sizes, and separates different materials in the same collection. Works for both common size searches and technical checks, without treating the sales name as the exact installed size.",
+    "application": "Store and show sales sizes like \"60×60\" separately from actual sizes like \"59.8×59.8\"; different materials in one collection should also be grouped, not listed in one flat column of names.",
+    "avoid": "Do not replace the nominal size with the measured size, or customers will not find it in search; show the friendly sales size by default and keep the exact size in the technical area. Do not pool stock across materials in the same collection.",
+    "tags": [
+      "nominal and actual sizes",
+      "size matrix"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Bera&Beren",
+        "https://livingceramics.com/en/productos/beraberen-6/"
+      ]
+    ]
+  },
+  {
+    "id": "K18",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "WOW Design",
+    "market": "Spain · Design tiles",
+    "url": "https://www.wowdesigneu.com/collections/",
+    "insight": "Each collection first sums up material, colors, finishes and sizes; individual items then list name and code and explain how the making process changes them. Good for organizing decor tiles, so the main tile, trims and variations in look each have a clear place.",
+    "application": "A decor tile list needs a shape filter; the product page should show the laid pattern, corner and edge pieces, and notes on differences in look. State uses clearly as \"suitable / not suitable / to be confirmed\", tied to the specific material and size.",
+    "avoid": "Do not read every word in the use table as full support, and do not apply the size variation of handmade-style tiles to ordinary tiles. Pool water colors only help imagine the result; they do not replace a real sample.",
+    "tags": [
+      "laying patterns",
+      "use notes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Bejmat",
+        "https://www.wowdesigneu.com/collection/bejmat/"
+      ],
+      [
+        "Zellige Hexa",
+        "https://www.wowdesigneu.com/collection/zellige-hexa/"
+      ],
+      [
+        "Texiture (name/code search)",
+        "https://www.wowdesigneu.com/collection/texiture/"
+      ]
+    ]
+  },
+  {
+    "id": "K19",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "TileBar",
+    "market": "USA · Tile retail",
+    "url": "https://www.tilebar.com/plp/shop-tile-by-material/porcelain-tiles.html",
+    "insight": "Price per area, price per box, coverage per box and total price sit in the same buying area, with color and size chosen separately. Worth copying how the selected SKU and the price information stay in line.",
+    "application": "Copy the size confirmation area: the chosen color/size, sales unit, box coverage and total price match. After filtering, the size that actually matches must be preselected.",
+    "avoid": "Its style and size filters are very long and should not be copied as is; imperial units and US delivery rules do not apply in France.",
+    "tags": [
+      "units",
+      "size confirmation"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Clay Calm product page; Clay Calm size index",
+        "https://www.tilebar.com/product/clay-calm-16x32-matte-porcelain-tile.html"
+      ]
+    ]
+  },
+  {
+    "id": "K20",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Fireclay Tile",
+    "market": "USA · Handmade tiles",
+    "url": "https://www.fireclaytile.com/collections/original-ceramic",
+    "insight": "You browse by color and style first, then choose finish, shape and size; a Yes/No use table says whether the chosen product works on floors, in showers, in pools or outdoors.",
+    "application": "Keep style cards separate from specific SKUs; the selected size must drive the use, lead time, price, and quote/sample details.",
+    "avoid": "A maker that produces to order is not a model for a multi-brand dealer; never create color × size combinations the maker does not offer.",
+    "tags": [
+      "use notes",
+      "valid combinations"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Limewash 2x8 Matte product page",
+        "https://www.fireclaytile.com/products/original-ceramic-matte-limewash-tile-2x8"
+      ]
+    ]
+  },
+  {
+    "id": "K21",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Heath Ceramics",
+    "market": "USA · Handmade tiles",
+    "url": "https://www.heathceramics.com/collections/classic-field",
+    "insight": "Collection pages link room photos to the colors and sizes used, and set out lead time, shapes, joint width, pieces per area and matching trims in one place.",
+    "application": "Give each room photo its collection, color and size, so it is not confused with the card's default size; show matching trims together on the collection page.",
+    "avoid": "A small handmade brand's long case studies and consultation-style buying do not suit a catalog of tens of thousands of products.",
+    "tags": [
+      "traceable room photos",
+      "grouped trims"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Tile collections entry",
+        "https://www.heathceramics.com/pages/heath-tile"
+      ]
+    ]
+  },
+  {
+    "id": "K22",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Claybrook",
+    "market": "UK · Tile retail",
+    "url": "https://www.claybrookstudio.co.uk/wall-and-floor-tiles/range/concreta",
+    "insight": "Within a collection, the standard, anti-slip and 2 cm outdoor versions are named plainly, uses are marked Yes/No/Ask us, and trims keep a clear identity apart from the main tile.",
+    "application": "Show indoor standard, outdoor 2 cm and anti-slip versions clearly, and keep trims apart from the main tile. Allow \"ask us\" as a use value.",
+    "avoid": "Size-by-size comparison works inside a collection but should not be the site-wide default; a price per piece needs a price per m² next to it.",
+    "tags": [
+      "anti-slip and outdoor versions",
+      "use notes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Concreta Shell 2cm outdoor version",
+        "https://www.claybrookstudio.co.uk/concreta-shell-60x60-2cm.html"
+      ],
+      [
+        "Type category index",
+        "https://www.claybrookstudio.co.uk/wall-and-floor-tiles/type"
+      ]
+    ]
+  },
+  {
+    "id": "K23",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Mandarin Stone",
+    "market": "UK · Stone and tiles",
+    "url": "https://www.mandarinstone.com/collections/porcelain-tiles/",
+    "insight": "Cards give a readable model name and a \"from\" price per m²; the product page puts size, price per piece and price per m² side by side, and its use table separates ordinary floors from wet shower floors.",
+    "application": "Cards and product pages show both the model and the selected size; other matching materials in the photo are linked separately and do not blend into the main product.",
+    "avoid": "Its Material menu mixes real materials with look-alike effects, so the data model should still keep them apart; its many style tags should not all become main categories.",
+    "tags": [
+      "units",
+      "use notes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Hoxton buying information; Hoxton uses and sizes",
+        "https://www.mandarinstone.com/product/hoxton-bottle-green-gloss-porcelain/"
+      ]
+    ]
+  },
+  {
+    "id": "K24",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Topps Tiles",
+    "market": "UK · Tile chain",
+    "url": "https://www.toppstiles.co.uk/floor-tiles",
+    "insight": "Collection cards and specific-size cards change with the path taken, and show more options, stock, samples and compare; a specific SKU page states area/pieces and rounds up to whole boxes.",
+    "application": "When a filter or search leads to a specific size, the card shows the matching size directly, with a way back to \"other sizes available\".",
+    "avoid": "Do not copy the density of promotions; do not show same-day pickup without reliable store stock; comparison needs the same fields for products of the same type first.",
+    "tags": [
+      "search-matched size",
+      "boxes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Rhomba product page",
+        "https://www.toppstiles.co.uk/rhomba/rhombatm-torrano"
+      ],
+      [
+        "Quantity and delivery notes index",
+        "https://www.toppstiles.co.uk/hallway/rhombatm-torrano"
+      ],
+      [
+        "Specific size card with more options",
+        "https://www.toppstiles.co.uk/bathroom-tiles/bold-marble"
+      ]
+    ]
+  },
+  {
+    "id": "K25",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Ca’ Pietra",
+    "market": "UK · Tile retail",
+    "url": "https://capietra.com/collections/floor-tiles",
+    "insight": "It offers Room/Product views; each color lists its sizes and prices, samples, area and box count are separate, and room and product views point to the same item.",
+    "application": "The room/material switch can stay, but it must always show the same model; a trim image must not stand in for the main tile.",
+    "avoid": "There are many specialist filters, which should open step by step as the task needs them; US/UK standards and taxes do not carry over directly.",
+    "tags": [
+      "room and product views",
+      "units"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Dorset color, size and area selection",
+        "https://capietra.com/products/dorset-porcelain-white?variant=53512830648658"
+      ]
+    ]
+  },
+  {
+    "id": "K26",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Porcelain Superstore",
+    "market": "UK · Tile retail",
+    "url": "https://www.porcelainsuperstore.co.uk/collections/floor-tiles",
+    "insight": "Cards give name, size and price per m² directly; the product page goes from area entered to whole boxes, area received and total price, and explains technical data in groups.",
+    "application": "The list is the part most worth copying: product name + matching size + finish + price with unit; on the product page, area → whole boxes → coverage → total price can be followed step by step.",
+    "avoid": "Petra's description says six pieces per box, while its specifications say Tiles per box=4, a conflict on the same page. Copying a structure does not mean the reference site's data is always right.",
+    "tags": [
+      "card fields",
+      "boxes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Petra buying area; Petra packaging and sizes",
+        "https://www.porcelainsuperstore.co.uk/products/petra-ivory-modular-floor-tile"
+      ]
+    ]
+  },
+  {
+    "id": "K27",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Tile Mountain",
+    "market": "UK · Tile retail",
+    "url": "https://www.tilemountain.co.uk/all-tiles-collection",
+    "insight": "An index of the official site shows size, SKU, m² in stock, price unit, and a choice of area or pieces; the clear buying information is worth learning from, but the dynamic pages were not checked.",
+    "application": "Give the exact size, sales unit, and the area covered by stock you can trust. Showing the size matched by the search correctly comes first; a maker's format code is not automatically a unique SKU.",
+    "avoid": "Without stock syncing, do not imitate exact in-stock areas; this case was checked through the content index only and cannot get a score for its full interaction.",
+    "tags": [
+      "stock",
+      "codes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Color filter index",
+        "https://www.tilemountain.co.uk/all-tiles-collection?page=11"
+      ],
+      [
+        "Cliff product page index",
+        "https://www.tilemountain.co.uk/cliff-grafite-grey-porcelain-wall-and-floor-tiles-600x300"
+      ]
+    ]
+  },
+  {
+    "id": "K28",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Walls and Floors",
+    "market": "UK · Tile retail",
+    "url": "https://www.wallsandfloors.co.uk/all-tiles",
+    "insight": "The list index gives full sizes and price per m², and product pages list wall/floor, indoor/outdoor, underfloor heating, rectified edges and pieces per m²; good for consistent fields, but direct access was restricted.",
+    "application": "Structure wall/floor, indoor/outdoor, size and pieces per m², and keep the matching item's size and price unit on the card.",
+    "avoid": "Do not blend R ratings, PTV and other systems into a vague anti-slip promise; technical suitability needs evidence for the selected SKU.",
+    "tags": [
+      "card fields",
+      "use notes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Patterned Floor card index",
+        "https://www.wallsandfloors.co.uk/patterned-floor-tiles?page=1"
+      ],
+      [
+        "Scintilla product page index",
+        "https://www.wallsandfloors.co.uk/antiquity-scintilla-black-tiles?_br_psugg_q=star"
+      ]
+    ]
+  },
+  {
+    "id": "K29",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "The Tile Shop",
+    "market": "USA · Tile chain",
+    "url": "https://www.tileshop.com/material/porcelain",
+    "insight": "Material category pages explain choices with short guidance, themed lists group tiles by how they will be laid, and the sample page says a cut sample does not show the real size of the full tile.",
+    "application": "Keep only the few sentences in category intros that help people decide, and explain whether a sample is cut or whole, its size and what range it represents.",
+    "avoid": "Long keyword-style names should not be the only layer of information; the product page evidence this round was incomplete, so it cannot count as a top interaction reference.",
+    "tags": [
+      "category notes",
+      "samples"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Brick Layout list",
+        "https://www.tileshop.com/shop/brick-layout-tiles"
+      ],
+      [
+        "Montpellier product page",
+        "https://www.tileshop.com/products/montpellier-almond-matte-porcelain-wall-and-floor-tile-12-x-24-in-683740"
+      ],
+      [
+        "Sample notes",
+        "https://www.tileshop.com/products/montpellier-almond-matte-porcelain-wall-and-floor-tile-sample-683740SS"
+      ]
+    ]
+  },
+  {
+    "id": "K30",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Daltile",
+    "market": "USA · Tile maker",
+    "url": "https://www.daltile.com/all-products",
+    "insight": "The spec page separates collection, color code, maker's color name, generic color family, nominal size and actual size, with use and test tables to help confirm projects.",
+    "application": "Separate collection, maker's color name, generic color family, nominal size and actual size; once a color code matches, every field follows that SKU.",
+    "avoid": "Do not apply US DCOF thresholds as compliance for every situation in France; a blank checkbox must not be read as \"suitable\".",
+    "tags": [
+      "nominal and actual sizes",
+      "color names and families"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Exposition Gesso specifications",
+        "https://www.daltile.com/products/concrete-look/exposition/gesso-rectangle-12x24-matte?p=1"
+      ],
+      [
+        "Choose by look",
+        "https://www.daltile.com/tile-product-category"
+      ]
+    ]
+  },
+  {
+    "id": "K31",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Bedrosians",
+    "market": "USA · Tile and stone",
+    "url": "https://www.bedrosians.com/en/product/list/?page=1&pageSize=120",
+    "insight": "Specific size cards put size, finish, material and wall/floor use in the name; an FAQ answers whether it is handmade, whether it can go on floors, and sample questions. HTML checks were limited.",
+    "application": "Let the FAQ answer real questions; match each sample to the right maker model, and make clear the difference between a handmade look and real handmade.",
+    "avoid": "Template {{variables}} and missing values must never reach the customer catalog; this round only proves the content, not that the full page works.",
+    "tags": [
+      "card fields",
+      "FAQ"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Cloé product FAQ",
+        "https://www.bedrosians.com/en/product/detail/cloe-tile/?itemNo=DECCLOWHI28G&queryid=67972833918a3c465a2c8da55f89dcfb"
+      ],
+      [
+        "Technical information template",
+        "https://www.bedrosians.com/en/product/detail/cloe-tile/?itemNo=DECCLOWHI28G&queryid=229bb96d9b7f73f3895b800cc1235d9d"
+      ],
+      [
+        "Cloé maker documents",
+        "https://static.bedrosians.com/bd/pdfs/tearsheets/MKTTERDECCLO.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "K32",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Crossville",
+    "market": "USA · Tile maker",
+    "url": "https://www.crossville.com/products/?type=tile",
+    "insight": "The catalog uses collection cards that show material and number of colors; inside a collection you choose color, samples and technical documents, and can collect items for a project. The raw attribute vocabulary still needs cleaning.",
+    "application": "Collection cards give the exact number of colors, with sizes chosen inside the collection; technical files and samples sit close to the selected model.",
+    "avoid": "Do not copy the raw filter vocabulary; cleaning attributes such as GRAY/GREY and SAMPLE matters more than adding filters.",
+    "tags": [
+      "collection range",
+      "attribute vocabulary"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Access Point samples and documents",
+        "https://www.crossville.com/collections/access-point/"
+      ],
+      [
+        "Application, look and material menus",
+        "https://www.crossville.com/company/our-products/"
+      ]
+    ]
+  },
+  {
+    "id": "K33",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Ann Sacks",
+    "market": "USA · Upmarket tiles",
+    "url": "https://www.annsacks.com/tile/all-tile-products",
+    "insight": "Category entry points explain the material range through a few design collections, then lead to the full catalog, with in-stock items as a separate entry; good for inspiration pages, not enough evidence on individual products.",
+    "application": "Explain categories with a few distinct images and texts, then link straight to the full catalog; treat in-stock as a delivery filter, separate from material properties.",
+    "avoid": "Long brand tours should not block customers who already know which product they want; evidence on individual products is limited.",
+    "tags": [
+      "category notes",
+      "in stock"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Ceramic collections tour",
+        "https://www.annsacks.com/ceramic"
+      ],
+      [
+        "MADE collection notes",
+        "https://www.annsacks.com/tile/made-by-ann-sacks?Collection=MADE+Elements+Earthenware"
+      ],
+      [
+        "Ready-to-Ship entry",
+        "https://www.annsacks.com/in-stock/products"
+      ]
+    ]
+  },
+  {
+    "id": "K34",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Zia Tile",
+    "market": "USA · Handmade tiles",
+    "url": "https://ziatile.com/collections/zellige",
+    "insight": "Color × size cards show three states: in stock, on the way, made to order; the product page separates samples from the actual order, with clear box counts, coverage and total price.",
+    "application": "Distinguish in stock, on the way and made to order precisely; keep samples apart from the actual order, with the final box count and coverage clear.",
+    "avoid": "Listing every size of every color flat across the site makes it feel repetitive; keep exact SKU search, and group items in the browsing catalog.",
+    "tags": [
+      "stock status",
+      "samples"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Casablanca 4x4 buying and uses",
+        "https://ziatile.com/products/casablanca-white-zellige-tile"
+      ]
+    ]
+  },
+  {
+    "id": "K35",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Architonic",
+    "market": "Switzerland · Design product platform",
+    "url": "https://www.architonic.com/en/pg/wall-coverings-wall-tiles/3239821",
+    "insight": "Wall tiles can be filtered by brand, material, use and more, and cards gather variant thumbnails together; good for finding materials across brands. Dynamic filters were not used and product pages were not checked closely.",
+    "application": "Keep both \"find by use\" and \"find by look\", show the brand on cards, and gather variants of the same color and collection; discontinued or unavailable products are left out of buyable results by default.",
+    "avoid": "Do not copy a huge menu that covers the whole building industry; filters like designer or design year can go further back. The site has ad placements, so its default sort cannot be read as the best fit for users.",
+    "tags": [
+      "cross-brand",
+      "grouped variants"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Wall coverings category levels",
+        "https://www.architonic.com/en/pg/wall-coverings/3221602"
+      ],
+      [
+        "Site-wide categories and image search entry",
+        "https://www.architonic.com/en"
+      ]
+    ]
+  },
+  {
+    "id": "K36",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Archiproducts",
+    "market": "Italy · Design product platform",
+    "url": "https://www.archiproducts.com/en/products/wall-tiles/material_ceramic",
+    "insight": "The product page states collection, use, size, variants and technical files, and separates asking for a quote from asking for documents; good for a multi-brand catalog. Dynamic filters on category pages were not checked.",
+    "application": "Make \"request a quote\", \"request a sample\" and \"technical files\" separate actions with clear meanings; let people reach the same product by use, look or brand, without duplicate product pages.",
+    "avoid": "Opening the category page directly only returned an empty shell this time, and the filter information comes from the site's search index; do not report it as fully tested. Long brand stories on the product page should not outweigh choosing a size either.",
+    "tags": [
+      "quotes and documents",
+      "cross-brand"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "ARKETIPO product page",
+        "https://www.archiproducts.com/en/products/cotto-d-este/porcelain-stoneware-wall-tiles-flooring-arketipo_704915"
+      ]
+    ]
+  },
+  {
+    "id": "K37",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Material Bank",
+    "market": "USA · Sample platform",
+    "url": "https://www.materialbank.com/eu/en-GB/category/materials-surfaces-laminate",
+    "insight": "The official description says you can search for materials by natural language, image and color, and it organizes the sample process; the public catalog returned an error this time, so it is a reference for features only, not a tested case.",
+    "application": "Later, customers could build a project material board, compare similar colors across brands and order several samples at once; at the start, get the vocabulary, filters and sample requests right.",
+    "avoid": "The platform presenting AI is no reason to make AI search the first priority of a redesign. Access limited to professionals, cross-brand shipping promises and fast delivery need matching business capacity and do not transfer to an ordinary dealer catalog.",
+    "tags": [
+      "samples",
+      "search by image"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Official feature description",
+        "https://www.materialbank.com/eu/en-GB/how-it-works"
+      ],
+      [
+        "Official search and samples FAQ",
+        "https://www.materialbank.com/eu/en-GB/faq"
+      ]
+    ]
+  },
+  {
+    "id": "K38",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "REUTER",
+    "market": "Germany · Bathroom store",
+    "url": "https://www.reuter.com/fr-fr/c/salle-de-bains",
+    "insight": "Cards show brand, use, size, number of variants and availability side by side; good for grouping bathroom product specifications. Dynamic filter behavior and individual product pages were not checked closely.",
+    "application": "On bathroom cards, use \"name + installation type + key dimensions\" to tell items apart quickly; gather colors and sizes into a variant count, and link required accessories on the product page.",
+    "avoid": "Do not apply tile filters such as look, square meters or R rating to taps; do not copy dense promotion labels. A promise to check compatibility needs a real business process behind it.",
+    "tags": [
+      "bathroom specs",
+      "grouped variants"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Bathroom categories (English)",
+        "https://www.reuter.com/c/bathroom"
+      ],
+      [
+        "Official FAQ on sizes and compatibility",
+        "https://www.reuter.com/fr-fr/service-client/foire-aux-questions.html"
+      ]
+    ]
+  },
+  {
+    "id": "K39",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Leroy Merlin France",
+    "market": "France · Building materials retail",
+    "url": "https://www.leroymerlin.fr/produits/revetement-sol-et-mur/carrelage/carrelage-sol/",
+    "insight": "The product page explains price per m², price per box, area and quantity together, and each size version has its own price; good for consistent tile units and quotes. The calculator results were not tested.",
+    "application": "Explain \"price per m², coverage per box, price per box, number of boxes to buy\" on the same screen; choose between common sizes on the product page instead of listing dozens of SKUs of the same model flat.",
+    "avoid": "Do not copy the marketplace sellers, sponsored items and heavy promotions. Length, width, area, pack quantity and price must come from real SKU data; a calculator interface cannot hide missing base data.",
+    "tags": [
+      "units",
+      "boxes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Urban ARTENS 60×120 product page",
+        "https://www.leroymerlin.fr/produits/carrelage-sol-mur-interieur-effet-beton-beige-urban-artens-l-60-x-l-120-cm-x-ep-9-mm-95598445.html"
+      ]
+    ]
+  },
+  {
+    "id": "K40",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "POINT.P",
+    "market": "France · Building materials dealer",
+    "url": "https://www.pointp.fr/c/carrelage-sol-interieur/x2snv2_dig_2026786",
+    "insight": "The product page separates the dealer's code, the maker's code and the barcode, and puts baseboards from the same collection in a matching-items area; good for trade quotes and linking trims. Personalized prices were not checked, as that needs a login.",
+    "application": "On the customer product page, keep \"our code / maker code / EAN\" one level down but searchable, and keep matching pieces from the same collection apart from similar alternatives; B2B/B2C prices state the tax basis and customer type.",
+    "avoid": "A dealer does not need to copy a national store network's complex structure; do not let several internal codes fill the title. Without a stock feed, do not describe products that are on request as in stock.",
+    "tags": [
+      "codes",
+      "grouped trims"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Ragno Realstone Travertino product page",
+        "https://www.pointp.fr/p/carrelage-interieur/gres-cerame-ragno-realstone-travertino-cross-beige-rectifie-60-x-60-cm-rcct-A4749303"
+      ]
+    ]
+  },
+  {
+    "id": "K41",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Lapeyre",
+    "market": "France · Building materials retail",
+    "url": "https://www.lapeyre.fr/produits/revetement-sol-mur/carrelage-interieur/carrelage-sol",
+    "insight": "The catalog shows price, color, material, finish and model first, with other conditions under all filters; cards with several versions offer an options link. Good for simplifying the first filtering; dynamic behavior not tested.",
+    "application": "Put the most used filters first and move rare ones under \"All filters\"; the product page splits description, specifications and files, with pack coverage right after the unit price.",
+    "avoid": "The sample description says it can be used outdoors, while the Destination attribute only lists indoor floors, an inconsistency; uses must be checked against the SKU's technical data, and contradictory text must never be stitched together automatically.",
+    "tags": [
+      "filter layers",
+      "use notes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "PALERMO 60×120 product page",
+        "https://www.lapeyre.fr/produits/carrelage-sols-palermo-60x120-cm-FPC10879277"
+      ]
+    ]
+  },
+  {
+    "id": "K42",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Saint Maclou",
+    "market": "France · Flooring retail",
+    "url": "https://www.saint-maclou.com/produits/revetement-sol/carrelage/carrelage-sol",
+    "insight": "The product page first explains wet areas, underfloor heating and care in plain terms, then lists technical documents and matching items such as baseboards and adhesive; good for turning technical data into decisions customers can make.",
+    "application": "Below the first screen of the product page, put a short \"where it can go\" list, then the full technical table; present \"matching baseboards\" and \"installation supplies\" as recommendations with a reason.",
+    "avoid": "\"Suitable for wet areas\" does not replace a floor's specific anti-slip rating, and does not automatically mean it can be used on a shower floor. A price including installation must also say what it covers, and must not be mixed up with the product's own unit price.",
+    "tags": [
+      "use notes",
+      "installation supplies"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "HALLEY floor tile product page",
+        "https://www.saint-maclou.com/produit/carrelage-halley-beige-aspect-pierre-beige-dim-60-00-x-60-00-cm-003061-06061"
+      ]
+    ]
+  },
+  {
+    "id": "K43",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Quick-Step",
+    "market": "Belgium · Flooring brand",
+    "url": "https://int.quick-step.com/en/find-your-floor",
+    "insight": "The product page is split into features, sizes, design, files and accessories, and gives area and pieces per pack; good for organizing long product pages and pack units. Quantity calculation and room preview were not tested.",
+    "application": "Keep the \"material image / room image\" switch; the product page separates size, color, laid look and accessories. Customers who do not know the collections can take a short \"help me choose\" path.",
+    "avoid": "Do not apply the same cutting allowance to every tile by default; the allowance depends on the layout and the actual job. Do not assume the buying and sample services on the UK site are also offered in France.",
+    "tags": [
+      "product page sections",
+      "pack units"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Limestone MUS5486 product page",
+        "https://www.quick-step.co.uk/en-gb/laminate/muse/mus5486_limestone"
+      ]
+    ]
+  },
+  {
+    "id": "K44",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Tarkett",
+    "market": "France · Flooring",
+    "url": "https://professionnels.tarkett.fr/fr_FR/collection-C000771-id-inspiration-ht-70/fibra-black",
+    "insight": "The product page names the collection and design, separates description, models, specifications and files, and offers compare and sample request links; good for organizing specialist documents. The dynamic format area did not fully load this time.",
+    "application": "Show the few facts that affect the choice at the top of the product page, and put the full project documents in a clearly sorted download area; the comparison tool only compares products of the same type, with the design and size stated.",
+    "avoid": "Do not pass the whole collection's performance down to every format or finish version; specialist environmental terms need an explanation for ordinary customers, and the first screen does not need every certification.",
+    "tags": [
+      "technical documents",
+      "comparison"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Oxide STEEL official index of technical and environmental documents",
+        "https://professionnels.tarkett.fr/fr_FR/collection-C000773-id-inspiration-55-click-click-plus/oxide-steel"
+      ],
+      [
+        "UK residential site search notes",
+        "https://home.tarkett.co.uk/en_GB/node/faq-82?translate=articleSlug"
+      ]
+    ]
+  },
+  {
+    "id": "K45",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Interface",
+    "market": "USA · Carpet tiles",
+    "url": "https://shop.interface.com/GB/en-GB/carpet-tile/",
+    "insight": "The product page separates color name and code, size and backing, flags combinations that are not available, and groups specifications by performance, environment and installation; good for limiting choices to valid sizes. Variant interaction was not tested.",
+    "application": "Group the list by design by default, marked \"8 colors / 3 sizes\"; selected conditions should match combinations that really exist, with incompatible options disabled and the reason given.",
+    "avoid": "Do not copy carpet filters for backing, acoustics and commercial certifications onto tiles. Hidden template and empty-state text on the product page gets picked up by scraping; it does not mean the real page showed an error.",
+    "tags": [
+      "valid combinations",
+      "grouped variants"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Accent Hour product page",
+        "https://shop.interface.com/GB/en-GB/carpet-tile/accent-hour/1905C.html"
+      ]
+    ]
+  },
+  {
+    "id": "K46",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Forbo Flooring Systems",
+    "market": "Switzerland · Flooring",
+    "url": "https://www.forbo.com/flooring/en-uk/commercial-products/marmoleum/c0aq3g",
+    "insight": "The collection page splits technical and environmental data, installation and care, application photos and color charts, and document names say what each is for; good for reorganizing a tile download area. The product finder was not used.",
+    "application": "A landing page for \"tile looks\" can first explain which style each look suits, then lead into the real filtered list; name documents by what they are for, not by meaningless PDF file names.",
+    "avoid": "Do not put a long material brand introduction on the first screen of every SKU; customers should not have to read an environmental story before finding size and price. Performance documents should belong to a real product version.",
+    "tags": [
+      "technical documents",
+      "file names"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Marmoleum Linear product page and documents",
+        "https://www.forbo.com/flooring/en-uk/commercial-products/marmoleum/marmoleum-linear/b43ikc"
+      ]
+    ]
+  },
+  {
+    "id": "K47",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Bolon",
+    "market": "Sweden · Woven flooring",
+    "url": "https://www.bolon.com/en/products/floors",
+    "insight": "Under one design, the roll, tile and acoustic versions each have their own code, size and thickness; good for separating a design from the sizes that can be sold. Sample and option interactions were not tested.",
+    "application": "Separate a tile's \"design\" from its \"available sizes\": one visual product can have different thicknesses, finishes, sizes and uses, and each sellable combination has its own SKU and technical data.",
+    "avoid": "Different forms of the same design should not share one thickness or performance. Tiles also need pack coverage, box counts and batch/shade numbers, so the Bolon model cannot be used unchanged as a full tile order page.",
+    "tags": [
+      "design and sizes",
+      "codes"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "BKB Sisal Umber multi-size product page",
+        "https://www.bolon.com/en/floors/bkb/sisal-umber"
+      ]
+    ]
+  },
+  {
+    "id": "K48",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Villeroy & Boch",
+    "market": "Germany · Bathroom",
+    "url": "https://pro.villeroy-boch.com/en/aso/bathroom-and-wellness/products/product-search",
+    "insight": "The page for a specific item code covers dimensions, finish, installation conditions, scope of delivery and compatible products, with spec text and files; good for trade customers checking details. Downloads were not tested.",
+    "application": "Add an optional \"trade list view\" for checking codes, sizes and finishes; ordinary customers keep the image cards. The product page states clearly \"what is included\" and the matching and installation constraints.",
+    "avoid": "A model table should not be everyone's default entry point; color coating or installation differences should not hide at the end of an item code. The example comes from the international trade site, so availability cannot be assumed for France.",
+    "tags": [
+      "scope of delivery",
+      "trade list"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Venticello 41048J01 product page",
+        "https://pro.villeroy-boch.com/en/aso/bw/p/Venticello-Vanity-washbasin-Rectangle-41048J01?cHash=30d9e9f8b60f202e41a27dcc2365257f"
+      ]
+    ]
+  },
+  {
+    "id": "K49",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "Duravit",
+    "market": "Germany · Bathroom",
+    "url": "https://pro.duravit.co.uk/pro/content/homepage/products/categories/overview~402880943a1b6e1b013a1bd065b4001f.uk-en.html?categories=washbasins",
+    "insight": "Washbasins are filtered by installation type, tap holes, overflow and size, showing that each product type has its own set of attributes; good for separating use from installation method. Dynamic filters were not used.",
+    "application": "Make separate attribute sets for washbasins, taps and showers, and clearly separate relations into \"required installation parts, compatible parts, matching designs from the same collection, spare parts\".",
+    "avoid": "In the example, the variant at the top says Trop-plein Oui while the general description says Sans Trop-plein, a possible conflict between the general text and the variant data; the selected SKU must be the final source, and even a brand's product page can contradict itself.",
+    "tags": [
+      "bathroom specs",
+      "accessory relations"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "Vero #032912 product page (France)",
+        "https://pro.duravit.fr/pro/html/default/402880943a1b6e1b013a1bd282eb0051.fr-fr.html?ncat=washbasins&nser=0205&product=94078"
+      ]
+    ]
+  },
+  {
+    "id": "K50",
+    "category": "catalogue",
+    "categoryLabel": "Product catalogs",
+    "title": "IKEA France",
+    "market": "France · Home furnishings retail",
+    "url": "https://www.ikea.com/fr/fr/cat/solutions-salle-de-bain-completes-700450/",
+    "insight": "The product page first says what the set includes, which parts are sold separately and how price changes with size, then lists sizes, materials and assembly documents; good for separating a room photo from what is actually sold. Stock interaction was not tested.",
+    "application": "Make clear what is the room in the photo, what is the set and what is actually sold; once a size or color of the same model is chosen, update its price, packaging and technical documents. Card names use \"collection + a product description anyone can read\".",
+    "avoid": "Furniture, taps and baseboards in a nice room photo must not be assumed to be in the quote; a combined set also needs its components, required parts and separately sold items stated.",
+    "tags": [
+      "what the set includes",
+      "card fields"
+    ],
+    "dating": "Updated regularly",
+    "isNew": false,
+    "isConcept": false,
+    "isHistorical": false,
+    "featured": false,
+    "more": [
+      [
+        "ÄNGSJÖN/ORRSJÖN set product page",
+        "https://www.ikea.com/fr/fr/p/aengsjoen-orrsjoen-meuble-lavabo-avec-tiroirs-vasque-motif-chene-s29629608/"
+      ],
+      [
+        "Bathroom inspiration entry",
+        "https://www.ikea.com/fr/fr/rooms/bathroom/"
+      ]
+    ]
   }
 ];

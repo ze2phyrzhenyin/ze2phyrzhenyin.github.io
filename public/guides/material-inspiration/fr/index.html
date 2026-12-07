@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="90 références de design web : 20 sites de marques de carrelage, de pierre et de mobilier, puis 10 références pour chacun de ces thèmes : informations produit, formulaires de contact, assistants IA, premier écran, simulation sur photo, 3D et fabrication, page d’accueil complète. Avec trois pistes pour un site de carrelage, un parcours d’essai sur photo en sept étapes et le prompt de recherche complet.">
+  <meta name="description" content="140 références de design web : 20 sites de marques de carrelage, de pierre et de mobilier, puis 10 références pour chacun de ces thèmes : informations produit, formulaires de contact, assistants IA, premier écran, simulation sur photo, 3D et fabrication, page d’accueil complète, ainsi qu’une étude de 50 catalogues de carrelage, de matériaux et de salle de bains. Avec trois pistes pour un site de carrelage, un parcours d’essai sur photo en sept étapes et le prompt de recherche complet.">
   <meta name="theme-color" content="#ECEDE9">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="/guides/favicon.svg" type="image/svg+xml"><link rel="icon" href="/guides/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/guides/apple-touch-icon.png"><title>Matériaux et interfaces : références de design pour sites de carrelage et de mobilier</title>
@@ -12,11 +12,11 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Matériaux et interfaces | Références de design pour sites de carrelage et de mobilier">
   <meta property="og:image" content="https://zhaoyang.fr/guides/material-inspiration/assets/material-study.webp">
-  <link rel="stylesheet" href="/guides/material-inspiration/styles.css?v=2">
-  <script defer src="/guides/material-inspiration/data/cases.fr.js?v=2"></script>
-  <script defer src="/guides/material-inspiration/data/prompt.fr.js?v=2"></script>
-  <script defer src="/guides/material-inspiration/data/locale.fr.js?v=2"></script>
-  <script defer src="/guides/material-inspiration/app.js?v=2"></script>
+  <link rel="stylesheet" href="/guides/material-inspiration/styles.css?v=3">
+  <script defer src="/guides/material-inspiration/data/cases.fr.js?v=3"></script>
+  <script defer src="/guides/material-inspiration/data/prompt.fr.js?v=3"></script>
+  <script defer src="/guides/material-inspiration/data/locale.fr.js?v=3"></script>
+  <script defer src="/guides/material-inspiration/app.js?v=3"></script>
 </head>
 <body id="top">
   <a class="skip" href="#library">Aller aux références</a>
@@ -32,6 +32,7 @@
       <ul>
         <li><a href="#library">Références</a></li>
         <li><a href="#directions">Pistes</a></li>
+        <li><a href="#catalogue">Catalogues</a></li>
         <li><a href="#workflow">Essai photo</a></li>
         <li><a href="#prompt">Prompt</a></li>
         <li><a href="#method">Sources</a></li>
@@ -44,8 +45,8 @@
     <section class="hero" aria-labelledby="pageTitle">
       <h1 id="pageTitle" class="hero-title">Matériaux<br> et interfaces</h1>
       <div class="hero-text">
-        <p class="hero-intro">90 références pour concevoir un site de carrelage ou de mobilier. Voyez comment Mutina photographie le carrelage posé, ou comment Roomvo place le carreau choisi dans la photo d’une pièce.</p>
-        <p class="hero-date">Étude du 21 novembre 2026</p>
+        <p class="hero-intro">140 références pour concevoir un site de carrelage ou de mobilier. Voyez comment Mutina photographie le carrelage posé, ou comment Roomvo place le carreau choisi dans la photo d’une pièce.</p>
+        <p class="hero-date">Étude du 21 novembre 2026, catalogues produits le 7 décembre</p>
         <div class="hero-actions">
           <button type="button" class="btn btn-solid" data-quick="featured"><span>Voir la sélection (<span data-count="featured">12</span>)</span></button>
           <button type="button" class="btn btn-line" data-quick="new">Voir les références 2026</button>
@@ -104,10 +105,10 @@
 
       <div class="results">
         <div class="results-head">
-          <p id="resultStatus" class="result-status" tabindex="-1" aria-live="polite">90 références</p>
+          <p id="resultStatus" class="result-status" tabindex="-1" aria-live="polite">140 références</p>
           <div id="groupNote" class="group-note" hidden></div>
         </div>
-        <noscript><p class="noscript">La recherche et les filtres demandent JavaScript. Les 90 références figurent aussi dans le <a href="/guides/material-inspiration/downloads/research.fr.txt">texte complet de l’étude</a> et dans le <a href="/guides/material-inspiration/downloads/research-cases.fr.csv">fichier CSV</a>.</p></noscript>
+        <noscript><p class="noscript">La recherche et les filtres demandent JavaScript. Les 140 références figurent aussi dans le <a href="/guides/material-inspiration/downloads/research.fr.txt">texte complet de l’étude</a> et dans le <a href="/guides/material-inspiration/downloads/research-cases.fr.csv">fichier CSV</a>.</p></noscript>
         <ul id="caseList" class="case-list"></ul>
         <div id="emptyState" class="empty" hidden>
           <p id="emptyText">Aucune référence ne correspond.</p>
@@ -211,6 +212,188 @@
       </div>
     </section>
 
+    <section id="catalogue" class="study" aria-labelledby="catalogueTitle">
+      <h2 id="catalogueTitle" class="section-title">Étude des catalogues produits</h2>
+      <div class="study-intro">
+        <div class="study-text">
+          <p>Le 7 décembre 2026, le site de test d’un catalogue multimarque de carrelage et de salle de bains a été comparé à 50 sites de carrelage, de matériaux et de sanitaires. Il propose déjà des filtres, des regroupements par collection, une bascule entre vues, la comparaison, les favoris, les échantillons et la demande de devis. Le désordre tient aux objets et aux niveaux : marques, collections, modèles, couleurs, formats, pièces coordonnées et pages d’inspiration apparaissent en même temps ; le client ne sait plus à quel niveau il se trouve, si les résultats respectent ses critères, ni quoi choisir ensuite.</p>
+          <p>Sur ces 50 cas, 18 sont des fabricants de carrelage et de grandes plaques, 16 des sites de vente de carrelage, 16 des plateformes de revêtements de sol, de sanitaires et de matériaux. Ils ont été ajoutés aux références ci-dessus, sous le thème « Catalogues produits ». Les numéros servent à les retrouver, ce n’est pas un classement.</p>
+          <button type="button" class="btn btn-line" data-quick-cat="catalogue">Voir ces 50 références</button>
+        </div>
+        <div class="study-first">
+          <h3>Cinq choses à faire en premier</h3>
+          <ol>
+            <li>Le menu « Carrelage » mène directement à la liste de produits filtrable ; les carrousels de marques et de collections passent après.</li>
+            <li>Dans une même liste, chaque carte représente le même type d’objet.</li>
+            <li>La variante trouvée par la recherche reste la même sur la carte, la fiche et la demande de devis.</li>
+            <li>Carrelage, robinetterie, lavabos, meubles de salle de bains et douches ont chacun leurs propres filtres.</li>
+            <li>Avant le bouton de devis, écrire en entier la sélection en cours, par exemple « Cedro · 20 × 120 cm ».</li>
+          </ol>
+        </div>
+      </div>
+
+      <h3 class="study-h">Sept problèmes relevés sur le site de test</h3>
+      <div class="study-table">
+        <table>
+          <thead><tr><th scope="col">Ce qu’on voit</th><th scope="col">Ce que le client doit démêler</th><th scope="col">Recommandation</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Ce qu’on voit">Après un clic sur « Carrelage », on voit d’abord une grande photo d’ambiance, des entrées par type et des carrousels de collections classés par marque ; la liste filtrable complète se trouve un niveau plus bas</td><td data-label="Ce que le client doit démêler">Avant d’avoir choisi usage, couleur ou format, il doit déjà connaître les fabricants et les noms de collections</td><td data-label="Recommandation"><b>P0</b> L’entrée principale mène directement à la liste filtrable</td></tr>
+            <tr><td data-label="Ce qu’on voit">Catalogue, Collections, Intérieurs, Nuancier, Chez vous sont côte à côte, et certains montrent la même collection</td><td data-label="Ce que le client doit démêler">Il ne sait pas quelle entrée sert à trouver un produit, à s’inspirer, à voir les couleurs ou à prévisualiser</td><td data-label="Recommandation"><b>P0</b> Une seule fonction par entrée, avec un nom explicite</td></tr>
+            <tr><td data-label="Ce qu’on voit">Au-dessus de la liste, plusieurs groupes de commandes : « Par série / Par référence », « Produits / En situation », tri, 2/3/4 colonnes</td><td data-label="Ce que le client doit démêler">Avant de choisir un produit, il doit apprendre à se servir de cet outil</td><td data-label="Recommandation"><b>P1</b> Une vue par défaut claire, les commandes rares plus loin</td></tr>
+            <tr><td data-label="Ce qu’on voit">Dans les cartes, un grand carreau et une petite mosaïque n’occupent pas la même part de l’image ; certaines cartes de collection montrent une pièce spéciale ou une mosaïque pour représenter toute la collection</td><td data-label="Ce que le client doit démêler">Il ne voit pas si deux cartes montrent des choses comparables</td><td data-label="Recommandation"><b>P0</b> Définir ce que représente une carte et comment choisir l’image principale</td></tr>
+            <tr><td data-label="Ce qu’on voit">Une collection effet bois affiche « 4 formats », en comptant les dimensions du carreau principal et celles des plinthes</td><td data-label="Ce que le client doit démêler">Il peut croire que le carreau principal existe en 4 formats</td><td data-label="Recommandation"><b>P0</b> Compter à part carreaux principaux et pièces coordonnées (cause supposée, à vérifier dans les données)</td></tr>
+            <tr><td data-label="Ce qu’on voit">L’« usage » de la robinetterie mélange lavabo, lavabo haut, douche et encastré</td><td data-label="Ce que le client doit démêler">Usage, hauteur et mode d’installation se retrouvent dans un même groupe d’options</td><td data-label="Recommandation"><b>P0</b> En faire plusieurs attributs distincts</td></tr>
+            <tr><td data-label="Ce qu’on voit">Une recherche exacte du code format P2012E renvoie une carte marquée P2616E, et le lien ne garde pas la variante trouvée</td><td data-label="Ce que le client doit démêler">Le produit est trouvé, mais impossible de vérifier que c’est bien la variante saisie</td><td data-label="Recommandation"><b>P0</b> La variante trouvée suit sur la carte, la fiche et le devis</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="study-note">P2012E est un code format commun aux couleurs Cedro et Nogal : obtenir deux résultats n’est donc pas une erreur. Le problème, c’est que le code saisi, le code affiché sur la carte et la sélection conservée à l’ouverture ne concordent pas. Chaque résultat devrait indiquer « Cedro, 20 × 120 cm, trouvé par le code format P2012E » et garder ce format à l’ouverture. Il en va de même pour le filtre « beige + 60 × 120 » : carte, prix et fiche doivent correspondre à une même variante qui remplit les deux critères, et non associer une couleur A beige et une couleur B en 60 × 120 pour former une combinaison qui n’existe pas.</p>
+
+      <h3 class="study-h">Les 10 à regarder en premier</h3>
+      <div class="study-table">
+        <table>
+          <thead><tr><th scope="col">Site</th><th scope="col">Ce qu’on peut vérifier sur le site officiel</th><th scope="col">Comment s’en servir</th><th scope="col">À ne pas recopier</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://www.porcelainsuperstore.co.uk/collections/floor-tiles" target="_blank" rel="noopener noreferrer">Porcelain Superstore</a></th><td data-label="Ce qu’on peut vérifier sur le site officiel">La liste indique le nom, le format et le prix au m²</td><td data-label="Comment s’en servir">Fixer l’ordre des champs des cartes, pour voir d’un coup d’œil ce qui distingue des produits proches</td><td data-label="À ne pas recopier">Les étiquettes promotionnelles et la densité d’un site de vente au détail</td></tr>
+            <tr><th scope="row"><a href="https://www.fireclaytile.com/products/original-ceramic-matte-limewash-tile-2x8" target="_blank" rel="noopener noreferrer">Fireclay Tile</a></th><td data-label="Ce qu’on peut vérifier sur le site officiel">Couleur, surface, forme et format se choisissent par étapes ; un tableau des usages répond oui ou non point par point</td><td data-label="Comment s’en servir">Permettre au client de vérifier ce qu’il a choisi et où il peut le poser</td><td data-label="À ne pas recopier">Les unités impériales, les délais et leurs conclusions techniques</td></tr>
+            <tr><th scope="row"><a href="https://www.laminam.com/en/products/taj-mahal/" target="_blank" rel="noopener noreferrer">Laminam</a></th><td data-label="Ce qu’on peut vérifier sur le site officiel">Chaque finition ne liste que les dimensions de plaque, épaisseurs et nombres de faces graphiques qui existent</td><td data-label="Comment s’en servir">Ne proposer que les combinaisons existantes ; expliquer la différence entre plaque entière et détail du veinage</td><td data-label="À ne pas recopier">Prendre les noms techniques propres au fabricant pour des catégories générales</td></tr>
+            <tr><th scope="row"><a href="https://www.florim.com/en/products/all-collections/compatta" target="_blank" rel="noopener noreferrer">Florim</a></th><td data-label="Ce qu’on peut vérifier sur le site officiel">Le tableau des variantes relie couleur, finition, format et code, et sépare carreaux de base, décors et pièces spéciales</td><td data-label="Comment s’en servir">Établir de vraies relations entre variantes, et séparer carreau principal et pièces coordonnées</td><td data-label="À ne pas recopier">Un long récit de collection qui passe avant la vérification du produit</td></tr>
+            <tr><th scope="row"><a href="https://www.atlasconcorde.com/en/ac-collection/log-select/bright-pure" target="_blank" rel="noopener noreferrer">Atlas Concorde</a></th><td data-label="Ce qu’on peut vérifier sur le site officiel">La page d’une couleur sépare formats courants, versions antidérapantes et pièces de finition</td><td data-label="Comment s’en servir">Les versions d’un même modèle aux performances différentes, et les pièces de finition, ont chacune leur identité</td><td data-label="À ne pas recopier">Remplacer les performances de la variante choisie par celles de toute la collection</td></tr>
+            <tr><th scope="row"><a href="https://capietra.com/collections/floor-tiles" target="_blank" rel="noopener noreferrer">Ca’ Pietra</a></th><td data-label="Ce qu’on peut vérifier sur le site officiel">Deux vues, ambiance / produit ; les formats sont listés sous chaque couleur</td><td data-label="Comment s’en servir">Garder la bascule ambiance / produit, les deux images renvoyant au même produit</td><td data-label="À ne pas recopier">Créer un second jeu de données qui ne concorde pas avec le catalogue</td></tr>
+            <tr><th scope="row"><a href="https://www.mandarinstone.com/product/hoxton-bottle-green-gloss-porcelain/" target="_blank" rel="noopener noreferrer">Mandarin Stone</a></th><td data-label="Ce qu’on peut vérifier sur le site officiel">Formats et prix clairs ; le tableau des usages distingue sol de salle de bains et sol de douche</td><td data-label="Comment s’en servir">Transformer les données techniques en questions auxquelles le client peut répondre</td><td data-label="À ne pas recopier">Un simple « convient à la salle de bains » qui efface la différence entre mur, sol et sol de douche</td></tr>
+            <tr><th scope="row"><a href="https://www.marazzigroup.com/collections/uniche-collection/" target="_blank" rel="noopener noreferrer">Marazzi</a></th><td data-label="Ce qu’on peut vérifier sur le site officiel">La collection donne d’abord son éventail, et les photos d’ambiance signalent les produits et formats utilisés</td><td data-label="Comment s’en servir">Chaque photo de pièce renvoie à un vrai produit disponible</td><td data-label="À ne pas recopier">Additionner modèles et pièces coordonnées en un nombre flou</td></tr>
+            <tr><th scope="row"><a href="https://pro.duravit.co.uk/pro/content/homepage/products/categories/overview~402880943a1b6e1b013a1bd065b4001f.uk-en.html?categories=washbasins" target="_blank" rel="noopener noreferrer">Duravit</a></th><td data-label="Ce qu’on peut vérifier sur le site officiel">Les lavabos se filtrent par type, trou de robinetterie, trop-plein et dimensions</td><td data-label="Comment s’en servir">Robinetterie, lavabos, meubles et douches ont chacun leurs caractéristiques</td><td data-label="À ne pas recopier">Montrer tels quels les symboles techniques au client particulier</td></tr>
+            <tr><th scope="row"><a href="https://www.ikea.com/fr/fr/p/aengsjoen-orrsjoen-meuble-lavabo-avec-tiroirs-vasque-motif-chene-s29629608/" target="_blank" rel="noopener noreferrer">IKEA France</a></th><td data-label="Ce qu’on peut vérifier sur le site officiel">Nom de collection + nom courant du produit + dimensions, avec ce qui est inclus et ce qui est vendu à part</td><td data-label="Comment s’en servir">Éviter que le client prenne toute la photo d’ambiance pour un seul devis</td><td data-label="À ne pas recopier">Créer de faux ensembles quand on ne vend pas d’ensemble</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="study-parts">
+        <details class="study-part">
+          <summary>Catégories : savoir d’abord ce que le client veut acheter</summary>
+          <div class="study-body">
+            <dl class="notes">
+              <div><dt>Produits</dt><dd>Quel produit je cherche ? Cinq grandes familles de produits et une liste filtrable.</dd></div>
+              <div><dt>Inspirations</dt><dd>Quel espace, quel style je veux ? Exemples de pièces, collections choisies, associations de couleurs et calepinages ; chaque image renvoie aux produits.</dd></div>
+              <div><dt>Marques</dt><dd>Je connais déjà le fabricant. Présentation de la marque, ses produits et ses collections.</dd></div>
+              <div><dt>Ma sélection</dt><dd>Qu’ai-je choisi, et comment tout valider ensemble ? Configurations précises mises en favoris, comparaison entre produits du même type, échantillons et devis de projet.</dd></div>
+              <div><dt>Contact</dt><dd>Qui peut m’aider à vérifier ? Conseil, magasin ou contact projet, avec le produit consulté.</dd></div>
+            </dl>
+            <p>Famille de produits, forme (carreau, mosaïque, carreau de forme), rôle (pose principale, décor, finition, plinthe), emplacement, pièce, aspect, matière, marque et collection sont des dimensions différentes : ne pas les entasser dans une seule arborescence. La mosaïque est une forme, elle peut couvrir tout un mur et n’est pas une pièce coordonnée ; un carrelage effet bois n’est pas du bois. « Salle de bains », « beige », « effet marbre » peuvent servir de raccourcis, avec en dessous les mêmes attributs.</p>
+            <p>L’« usage » de la robinetterie se limite à lavabo, douche, baignoire, bidet, cuisine. La version haute relève d’un attribut de hauteur, le montage mural de l’emplacement, apparent / encastré du corps du robinet. Mural et encastré peuvent être vrais en même temps : ce ne sont pas des options exclusives.</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>Niveaux de produit : ce que représente une carte</summary>
+          <div class="study-body">
+            <dl class="notes">
+              <div><dt>Marque</dt><dd>Qui fabrique, par exemple Baldocer.</dd></div>
+              <div><dt>Collection</dt><dd>Famille commerciale ou de design, par exemple Otawa ; elle peut comprendre carreau principal et pièces coordonnées. Ne pas inventer de collection pour un produit qui n’en a pas.</dd></div>
+              <div><dt>Modèle</dt><dd>Un dessin et un type qu’on peut comparer comme une même chose. Le carreau principal effet bois Otawa est un modèle, la plinthe Otawa une pièce coordonnée ; dans une même collection, le mitigeur de lavabo et celui de douche sont deux modèles.</dd></div>
+              <div><dt>Variante</dt><dd>Combinaison réelle de couleur, surface, format et épaisseur, par exemple Cedro + 20 × 120 cm ; chaque combinaison a un identifiant interne unique.</dd></div>
+              <div><dt>Vente et approvisionnement</dt><dd>Unité, conditionnement, prix, délai. Vente au carton, au carreau ou au m² : l’information se rattache à la variante, pas seulement à la collection.</dd></div>
+              <div><dt>Associations</dt><dd>Pièces d’installation indispensables, pièces compatibles, produits assortis et pièces de remplacement sont notés à part ; « va bien avec » ne veut pas dire « indispensable à la pose ».</dd></div>
+            </dl>
+            <p>Pour la couleur, enregistrer à la fois le nom du fabricant et la famille de couleur ; pour les dimensions, le format nominal et les dimensions réelles (60 × 60 et 59,8 × 59,8) ; référence fabricant, code format, référence du distributeur et code-barres ont chacun leur type : ne pas tous les appeler « Référence ».</p>
+            <p>Trois tâches, trois niveaux de détail : quand la couleur et le format ne sont pas choisis, regrouper par modèle avec des pastilles de couleur ; quand couleur, usage et format sont filtrés, ne lister que les modèles ou variantes qui remplissent tous les critères, et les présélectionner à l’ouverture ; quand un code précis est saisi, lister les résultats exacts en indiquant le type de code. Une vue appelée « par collection » ne contient que des collections.</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>Recherche : trouver, puis comprendre pourquoi</summary>
+          <div class="study-body">
+            <dl class="notes">
+              <div><dt>P2012E</dt><dd>Correspondance exacte avec le code fabricant, dont le type est reconnu : « ce code format correspond à 2 couleurs », affichage en 20 × 120.</dd></div>
+              <div><dt>Otawa Cedro</dt><dd>Collection et couleur : montrer d’abord cette couleur et les formats qui existent réellement.</dd></div>
+              <div><dt>carrelage beige 60x120</dt><dd>Catégorie, famille de couleur et format nominal reconnus ensemble ; afficher les critères compris ; chaque résultat doit avoir une variante qui les remplit tous.</dd></div>
+              <div><dt>effet bois salle de bain</dt><dd>Aspect et pièce, puis demander : mur ou sol ? « Convient au mur de salle de bains » ne permet pas de conclure « convient au sol de douche ».</dd></div>
+              <div><dt>60 x 120, 60×120, 600x1200 mm</dt><dd>Harmoniser l’écriture et les unités, en gardant séparés format nominal et dimensions réelles.</dd></div>
+            </dl>
+            <p>Ordre : codes et modèles exacts, puis intentions précises comme collection + couleur, puis produits qui remplissent tous les critères. Les résultats obtenus en assouplissant les critères sont signalés « Choix proches », avec le critère assoupli. Un 60 × 120 ne doit pas se glisser parmi les 60 × 60 ; effet bois et bois véritable, effet marbre et marbre naturel ne sont pas synonymes. Sans chiffres de vente réels, ne pas appeler un tri « Meilleures ventes ».</p>
+            <p>Sans résultat, dire au client si c’est le format, la couleur ou l’usage qui ne correspond pas, et proposer d’assouplir critère par critère ; les critères qui décident si le produit peut être posé, comme l’antidérapance ou l’usage extérieur, ne sont pas supprimés automatiquement. La variante trouvée détermine l’image, le titre et le format de la carte, les options par défaut de la fiche, le prix et le conditionnement, la comparaison, les favoris et le devis.</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>Page liste et cartes</summary>
+          <div class="study-body">
+            <ol class="study-steps">
+              <li><b>Image du produit</b>Cadres de même taille, en précisant s’il s’agit du carreau entier, d’un gros plan de texture ou d’un rendu posé ; les lames ne sont pas étirées, et une pièce coordonnée ne représente pas le carreau principal.</li>
+              <li><b>Nom courant</b>Par exemple Carrelage effet bois – Otawa Cedro, pas seulement le nom de collection ou un code.</li>
+              <li><b>Marque et collection</b>Pour retrouver l’origine, sans masquer ce qui distingue le produit.</li>
+              <li><b>Format correspondant à la recherche</b>Si 60 × 120 a été choisi, afficher ce format ; sans filtre, afficher l’éventail disponible.</li>
+              <li><b>Informations clés</b>Usage vérifié, surface, prix avec son unité, ou un accès clair au devis.</li>
+              <li><b>Couleurs et actions secondaires</b>Quelques pastilles, le nombre d’autres couleurs, favoris et comparaison, sans tout empiler sur l’image.</li>
+            </ol>
+            <p>Ordre de la page : fil d’Ariane, titre, une phrase d’explication et le nombre de résultats avec son unité ; quelques entrées fréquentes (aspect, emplacement) ; critères choisis et tri ; puis la première rangée de cartes, le plus tôt possible. Guides d’achat et histoire des marques vont là où ils ne gênent pas la liste.</p>
+            <p>« 662 références » et « 44 collections » ne comptent pas la même chose : si la liste montre des modèles, donner le nombre de modèles ; si elle montre des variantes vendues, le nombre de variantes. Pour le carrelage, indiquer le €/m², le prix du carton et la surface par carton ; la robinetterie se vend à la pièce, les plinthes à la pièce ou au mètre. Sans prix ni stock fiables, écrire « Sur devis », ne pas afficher 0 €, et ne pas laisser croire qu’un produit présent au catalogue est en stock.</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>Fiche produit : confirmer le choix, puis la documentation</summary>
+          <div class="study-body">
+            <p>Premier écran : à gauche l’image principale et les miniatures (couleur en cours, carreau ou plaque entière, détail, ambiance, schéma des dimensions) ; à droite la zone de confirmation : nom courant, marque et collection, couleur, format, surface, usages clés, état de vente ou de devis, et seulement ensuite les boutons. À côté du bouton, d’abord une ligne « Configuration sélectionnée : Cedro · 20 × 120 cm », puis « Code format fabricant : P2012E » ; le bouton principal est « Demander un devis pour cette configuration », et les plinthes et pièces analogues vont dans « Plinthes et pièces coordonnées ».</p>
+            <dl class="notes">
+              <div><dt>Usages et caractéristiques</dt><dd>Où le poser, avec quelles limites ; « inconnu » et « ne convient pas » sont distincts.</dd></div>
+              <div><dt>Dimensions et conditionnement</dt><dd>Format nominal et dimensions réelles, épaisseur, carreaux et surface par carton, unité de vente.</dd></div>
+              <div><dt>Photos du produit et des pièces</dt><dd>Préciser quel produit est photographié ; plaque entière et détail séparés.</dd></div>
+              <div><dt>Documentation technique et de pose</dt><dd>Fiches techniques, pose, entretien et documents de performance groupés, avec le modèle et la version concernés.</dd></div>
+              <div><dt>Accessoires indispensables ou compatibles</dt><dd>Pièces d’installation indispensables, compatibles, assorties et de remplacement signalées séparément.</dd></div>
+              <div><dt>Choix proches</dt><dd>Avec la raison : même aspect dans un autre format, autre couleur de la même collection, etc.</dd></div>
+            </dl>
+            <p>Avec des données de conditionnement fiables, on peut calculer la quantité. Exemple : 20 m², le client choisit 10 % de marge, 1,44 m² par carton ; il faut 22 m², soit 16 cartons en arrondissant au-dessus, pour 23,04 m² obtenus. Les 10 % ne sont qu’un exemple, pas une recommandation fixe ; sans données de conditionnement, passer la main à un conseiller, sans inventer de résultat précis. Le devis conserve la variante choisie, le nom affiché, le type et la valeur du code, la surface ou la quantité, les remarques et le lien d’origine ; échantillon et commande ferme sont séparés.</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>Mettre d’abord les données en ordre</summary>
+          <div class="study-body">
+            <dl class="notes">
+              <div><dt>Identité</dt><dd>Identifiant interne unique de la variante, marque, collection et modèle du fabricant, code fabricant d’origine et son type, source.</dd></div>
+              <div><dt>Objet</dt><dd>Type de produit, forme, rôle ; la collection peut rester vide, mais ne doit pas être inventée.</dd></div>
+              <div><dt>Aspect</dt><dd>Nom de coloris du fabricant, famille de couleur standard, effet, finition ; les correspondances sont relues.</dd></div>
+              <div><dt>Dimensions</dt><dd>Format nominal et dimensions réelles enregistrés séparément, unités harmonisées, épaisseur distincte de la longueur et de la largeur.</dd></div>
+              <div><dt>Combinaisons existantes</dt><dd>N’enregistrer que les combinaisons réelles, sans générer toutes les permutations couleur × format × surface.</dd></div>
+              <div><dt>Usages et performances</dt><dd>Pour chaque valeur, la variante concernée, la page ou le document source, la version ou la date de vérification ; « inconnu » ne veut pas dire « non ».</dd></div>
+              <div><dt>Images</dt><dd>Type d’image, modèle, couleur et format représentés ; produits réellement utilisés sur chaque photo d’ambiance.</dd></div>
+              <div><dt>Vente</dt><dd>Unité de prix, conditionnement, source du prix et de la disponibilité, conduite à tenir quand ils manquent.</dd></div>
+              <div><dt>Associations</dt><dd>Les quatre liens indispensable, compatible, assorti, remplacement, et leur portée.</dd></div>
+            </dl>
+            <p>Pour les produits extraits de PDF, garder le nom du fichier, la page, l’année ou la version du fabricant, distinguer extraction automatique et vérification manuelle, et marquer les champs clés « vérifié / à vérifier / manquant ». Cartes, pages d’inspiration, fiches et récapitulatifs de devis sont tous produits à partir du même enregistrement. Les sites de référence se trompent aussi : chez Porcelain Superstore, un produit annonce 6 carreaux par carton dans le texte et 4 dans les caractéristiques ; chez Duravit, la variante et la description générale d’un lavabo se contredisent sur le trop-plein. On reprend la manière de présenter ; les faits sur les produits sont à vérifier soi-même.</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>Ordre de mise en œuvre et dix critères de recette</summary>
+          <div class="study-body">
+            <dl class="notes">
+              <div><dt>P0 Objets et parcours</dt><dd>Unifier la définition de collection, modèle, variante et pièce coordonnée, séparer les attributs de robinetterie, préciser les types de code, réparer la chaîne qui va de la recherche par code au devis, et faire mener l’entrée du catalogue directement à la liste.</dd></div>
+              <div><dt>P1 Deux modèles de page</dt><dd>Construire les gabarits liste et fiche du carrelage et de la robinetterie avec 20 à 30 cas réels difficiles : plusieurs couleurs et formats, même nom mais matière différente, carreau principal et pièces coordonnées, un code commun à plusieurs couleurs, sans prix, usage inconnu, produit arrêté, sans collection, pièce d’installation indispensable en sanitaire.</dd></div>
+              <div><dt>P2 Recherche et projet</dt><dd>Croisement de plusieurs critères, état sélectionné, favoris, comparaison et enregistrement du devis ; calcul de la quantité et du conditionnement quand les données existent.</dd></div>
+              <div><dt>P3 Extension des données et vérification sur mobile</dt><dd>Normaliser les données des fournisseurs, publier selon le degré de vérification, nettoyer images et sources, vérifier l’usage au téléphone et au clavier.</dd></div>
+              <div><dt>P4 Améliorations facultatives</dt><dd>Recherche en langage courant, recherche par image, outils de visualisation dans la pièce, une fois que la recherche et la confirmation d’un produit sont fiables.</dd></div>
+            </dl>
+            <ol class="study-checks">
+              <li>Un client qui ne connaît pas les marques trouve depuis « Carrelage » un produit « beige, 60 × 120, vérifié pour le sol intérieur », et peut dire ce qu’il a sélectionné.</li>
+              <li>Une recherche de P2012E indique qu’il s’agit d’un code format ; la carte affiche 20 × 120, ce format est conservé à l’ouverture et la couleur n’est pas changée sans le dire.</li>
+              <li>Couleur, format et usage sont remplis par une même variante, et non séparément par plusieurs variantes de la collection.</li>
+              <li>La vue « par collection » ne contient pas de produits isolés sans explication ; le nombre de résultats correspond aux objets affichés.</li>
+              <li>Mosaïques, carreaux courants, décors et pièces de finition ont une forme et un rôle définis ; l’image principale n’est pas remplacée par celle d’une pièce coordonnée.</li>
+              <li>Une combinaison de couleur et de format qui n’existe pas ne peut pas être choisie ; s’il faut changer une autre option, la raison est donnée et le client confirme.</li>
+              <li>On peut comparer trois produits du même type ; une donnée absente est notée « à confirmer », pas « non », et aucune certification sans source n’apparaît.</li>
+              <li>Le devis garde le produit, le type de code, le format, la couleur, la quantité et l’intention du client.</li>
+              <li>Au retour à la liste, filtres, tri et position sont conservés ; sur téléphone, les longs noms de produits en français, les unités et le bouton principal restent lisibles.</li>
+              <li>Pour un même produit, page d’inspiration, page collection, liste, fiche et devis tirent les données clés du même enregistrement.</li>
+            </ol>
+            <p>On peut demander à 5 clients cibles qui ne connaissent pas ces marques de faire ces tâches : au moins 4 doivent trouver en 60 à 90 secondes un produit répondant à un critère donné et le nommer correctement, et un code exact ne doit pas mener à une mauvaise variante. C’est un objectif proposé, pas un résultat mesuré.</p>
+          </div>
+        </details>
+      </div>
+      <p class="study-note">Sur le site de test, on s’en est tenu à un accès sur ordinateur, des captures d’écran et quelques clics : aucune demande de devis envoyée, aucune modification du site, ni version mobile, ni prix et stocks réels, ni données internes consultés. Pour les 50 cas externes, on a surtout lu le texte et la structure des pages officielles ; recherche dynamique, version mobile, prix et stocks, panier et envoi de devis n’ont pas été testés site par site. Le catalogue public de Material Bank ne s’ouvrait pas ; Neolith, Tile Mountain, Walls and Floors et Bedrosians ont des contenus dynamiques ou un accès restreint.</p>
+    </section>
+
     <section id="workflow" class="workflow" aria-labelledby="workflowTitle">
       <h2 id="workflowTitle" class="section-title">Parcours d’essai sur photo</h2>
       <div class="workflow-layout">
@@ -256,7 +439,7 @@
 
     <section id="method" class="method" aria-labelledby="methodTitle">
       <h2 id="methodTitle" class="section-title">Méthode</h2>
-      <p class="section-lead">Données réunies le 21 novembre 2026. Les liens mènent aux sites des marques, à des démos publiques, aux présentations des studios ou aux palmarès.</p>
+      <p class="section-lead">Données réunies le 21 novembre 2026, et le 7 décembre pour les catalogues produits. Les liens mènent aux sites des marques, à des démos publiques, aux présentations des studios ou aux palmarès.</p>
 
       <div class="method-block">
         <h3>Critères</h3>
@@ -274,7 +457,7 @@
           <h3>Lecture et vérification</h3>
           <dl class="notes">
             <div><dt>Sélection</dt><dd>C’est une liste courte pour un projet de carrelage. Le goût et la pertinence commerciale dépendent de la marque, de ses clients et de son marché.</dd></div>
-            <div><dt>Une marque peut apparaître deux fois</dt><dd>Les 90 entrées sont comptées par usage. Le catalogue de Floema et sa page d’accueil, par exemple, ont chacun leur entrée.</dd></div>
+            <div><dt>Une marque peut apparaître deux fois</dt><dd>Les 140 entrées sont comptées par usage. Le catalogue de Floema et sa page d’accueil, par exemple, ont chacun leur entrée, et Florim comme Mutina figurent à la fois parmi les sites de marque et parmi les catalogues produits.</dd></div>
             <div><dt>Sources publiques et essais réels sont séparés</dt><dd>Les sources sont les sites des marques, les pages des fonctions, les annonces officielles, les présentations des studios et les palmarès. Trouver la page, regarder une vidéo et tout essayer soi-même sont trois niveaux de preuve différents. Cette étude n’a pas testé en entier les performances et l’interaction de chaque site.</dd></div>
             <div><dt>Travaux récents et références établies côte à côte</dt><dd>Version du site, année de lancement, année de mise à jour de l’article et année de la récompense ne se confondent pas ; « Classique », « Version antérieure » et « Concept » sont des mentions obligatoires.</dd></div>
           </dl>
@@ -295,7 +478,7 @@
           <h3>Périmètre</h3>
           <ul class="plain-list">
             <li>Chaque référence garde le lien exact de la page étudiée. Certains mécanismes importants ont aussi une présentation du studio ou une source officielle, pour distinguer maquette, capacité réelle du produit et essai.</li>
-            <li>Le tableau des sources contient les 90 liens des références et 11 sources complémentaires. Les autres sources citées dans les premières recherches n’y figurent pas.</li>
+            <li>Le tableau des sources contient les 140 liens des références, 11 sources complémentaires et les autres pages officielles des catalogues étudiés. Les autres sources citées dans les premières recherches n’y figurent pas.</li>
 
             <li>Les références anciennes sont décrites dans leur version d’origine. Obys a refait sa page de contact ; l’entrée renvoie à la page de son site actuel où figure l’adresse e-mail.</li>
           </ul>
@@ -321,10 +504,10 @@
     <section id="downloads" class="downloads" aria-labelledby="downloadsTitle">
       <h2 id="downloadsTitle" class="section-title">Téléchargements</h2>
       <ul class="download-list">
-        <li><a href="/guides/material-inspiration/downloads/research.fr.txt" download>Texte complet de l’étude</a><span>TXT, les 90 références, les pistes pour le site et le prompt de recherche</span></li>
+        <li><a href="/guides/material-inspiration/downloads/research.fr.txt" download>Texte complet de l’étude</a><span>TXT, les 140 références, les pistes pour le site, l’étude des catalogues et le prompt de recherche</span></li>
         <li><a href="/guides/material-inspiration/downloads/research-cases.fr.json" download>Données des références</a><span>JSON, un objet par référence</span></li>
         <li><a href="/guides/material-inspiration/downloads/research-cases.fr.csv" download>Tableau des références</a><span>CSV, s’ouvre dans un tableur</span></li>
-        <li><a href="/guides/material-inspiration/downloads/source-links.fr.csv" download>Liens des sources</a><span>CSV, 90 liens de références et 11 sources complémentaires</span></li>
+        <li><a href="/guides/material-inspiration/downloads/source-links.fr.csv" download>Liens des sources</a><span>CSV, 140 liens de références et les sources complémentaires</span></li>
         <li><a href="/guides/material-inspiration/downloads/research-prompt.fr.txt" download>Prompt de recherche</a><span>TXT</span></li>
       </ul>
       <div class="export-saved">
@@ -335,7 +518,7 @@
   </main>
 
   <footer class="colophon">
-    <p>Matériaux et interfaces · Étude du 21 novembre 2026 · Un guide de Zhaoyang Sui</p>
+    <p>Matériaux et interfaces · Études du 21 novembre et du 7 décembre 2026 · Un guide de Zhaoyang Sui</p>
 
     <p><a href="#top">Haut de page</a></p>
   </footer>

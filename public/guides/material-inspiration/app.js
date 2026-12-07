@@ -18,13 +18,15 @@
   const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
   const clean = (s) => String(s ?? '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLocaleLowerCase().trim();
   const safeUrl = (url) => { try { const u = new URL(url); return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '#'; } catch { return '#'; } };
+  const sourcesFor = (c) => additionalSources[c.id] || c.more || [];
+  const researchNote = (c) => (L.groupResearchDates && L.groupResearchDates[c.category]) || T.researchDate;
   const lookFor = (c) => exactLooks[c.id] || T.lookForFallback(groupDescriptions[c.category] || '');
   const groupName = (key) => (groups.find((g) => g[0] === key) || [key, key])[1];
   const splitMarket = (m) => String(m || '').split(/\s*·\s*/);
   const tagText = (c) => (c.tags || []).join(T.tagSeparator);
   const newWin = `<span class="vh">${esc(T.newWindow)}</span>`;
   const ext = (href, label, cls = '') => `<a${cls ? ` class="${cls}"` : ''} href="${esc(safeUrl(href))}" target="_blank" rel="noopener noreferrer">${label}${newWin}</a>`;
-  const searchText = new Map(items.map((c) => [c.id, clean([c.id, c.title, c.market, c.categoryLabel, c.insight, c.application, ...(c.tags || []), c.dating, exactLooks[c.id] || ''].join(' '))]));
+  const searchText = new Map(items.map((c) => [c.id, clean([c.id, c.title, c.market, c.categoryLabel, c.insight, c.application, c.avoid || '', ...(c.tags || []), c.dating, exactLooks[c.id] || ''].join(' '))]));
 
   function readStored(key) {
     try {
@@ -260,6 +262,7 @@
     ${row(R.insight, (c) => esc(c.insight))}
     ${row(R.look, (c) => esc(exactLooks[c.id] || groupDescriptions[c.category]))}
     ${row(R.application, (c) => esc(c.application))}
+    ${selected.some((c) => c.avoid) ? row(R.avoid, (c) => esc(c.avoid || '—')) : ''}
     ${row(R.tags, (c) => esc(tagText(c)))}
     ${row(R.dating, (c) => esc(c.dating) + (c.featured ? esc(T.pickSuffix) : ''))}
     ${row(R.caveat, (c) => esc(categoryCaveats[c.category]))}
@@ -286,7 +289,7 @@
   function showDetail(id) {
     const c = byId.get(id);
     if (!c) return false;
-    const refs = additionalSources[c.id] || [];
+    const refs = sourcesFor(c);
     const [place, trade] = splitMarket(c.market);
     const D = T.detailRows;
     $('detailBody').innerHTML = `<p class="entry-meta"><span class="entry-id">${esc(c.id)}</span><span class="entry-cat">${esc(c.categoryLabel)}</span><span class="entry-marks">${marks(c)}</span></p>
@@ -297,12 +300,13 @@
 <dl class="detail-list">
   <div><dt>${esc(D.look)}</dt><dd>${esc(lookFor(c))}</dd></div>
   <div><dt>${esc(D.application)}</dt><dd>${esc(c.application)}</dd></div>
+  ${c.avoid ? `<div><dt>${esc(D.avoid)}</dt><dd>${esc(c.avoid)}</dd></div>` : ''}
   <div><dt>${esc(D.tags)}</dt><dd>${esc(tagText(c))}</dd></div>
   <div><dt>${esc(D.dating)}</dt><dd>${esc(c.dating)}${c.isConcept ? esc(T.conceptNote) : ''}</dd></div>
   <div><dt>${esc(D.caveat)}</dt><dd>${esc(categoryCaveats[c.category])}</dd></div>
   <div><dt>${esc(D.sources)}</dt><dd><ul class="detail-sources"><li>${ext(c.url, esc(c.url), 'url')}</li>${refs.map(([label, url]) => `<li>${ext(url, esc(label))}</li>`).join('')}</ul></dd></div>
 </dl>
-<p class="detail-note">${esc(T.researchDate)}</p>`;
+<p class="detail-note">${esc(researchNote(c))}</p>`;
     openDetailId = id;
     const d = $('detailDialog');
     if (!d.open) d.showModal();
@@ -322,7 +326,7 @@
 
   /* ---------- 导出收藏（原格式） ---------- */
   const X = T.txtLabels;
-  const txtCase = (c) => `${c.id} | ${c.title}\n${X.category}${c.categoryLabel}\n${X.market}${c.market}\n${X.link}${c.url}\n${X.look}${exactLooks[c.id] || groupDescriptions[c.category]}\n${X.insight}${c.insight}\n${X.application}${c.application}\n${X.tags}${tagText(c)}\n${X.dating}${c.dating}\n${X.caveat}${categoryCaveats[c.category]}\n${(additionalSources[c.id] || []).map(([label, url]) => `${X.source}${label} — ${url}`).join('\n')}`;
+  const txtCase = (c) => `${c.id} | ${c.title}\n${X.category}${c.categoryLabel}\n${X.market}${c.market}\n${X.link}${c.url}\n${X.look}${exactLooks[c.id] || groupDescriptions[c.category]}\n${X.insight}${c.insight}\n${X.application}${c.application}\n${c.avoid ? `${X.avoid}${c.avoid}\n` : ''}${X.tags}${tagText(c)}\n${X.dating}${c.dating}\n${X.caveat}${categoryCaveats[c.category]}\n${sourcesFor(c).map(([label, url]) => `${X.source}${label} — ${url}`).join('\n')}`;
   function makeReport(cases) {
     const byGroup = groups.map(([key, name]) => {
       const inGroup = cases.filter((c) => c.category === key);
@@ -359,8 +363,8 @@
   }
 
   /* ---------- 跳转到参考库的快捷操作 ---------- */
-  function showLibraryWith(facet) {
-    state.category = 'all';
+  function showLibraryWith(facet, category = 'all') {
+    state.category = category;
     state.facet = facet;
     state.query = '';
     resetAndRender();
@@ -420,6 +424,8 @@
       if (cat) { state.category = cat.dataset.cat; resetAndRender(); return; }
       const facet = t.closest('[data-facet]');
       if (facet) { state.facet = facet.dataset.facet; resetAndRender(); return; }
+      const quickCat = t.closest('[data-quick-cat]');
+      if (quickCat) { showLibraryWith('all', quickCat.dataset.quickCat); return; }
       const quick = t.closest('[data-quick]');
       if (quick) { showLibraryWith(quick.dataset.quick); return; }
       const close = t.closest('[data-close]');

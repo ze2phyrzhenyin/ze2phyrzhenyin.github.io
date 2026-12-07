@@ -5,7 +5,7 @@ window.ATLAS_LOCALE = {
   groups: [
     ['industry', '瓷砖 / 家具'], ['product', '产品信息'], ['contact', '联系 / 表单'],
     ['assistant', 'AI 助手'], ['hero', '首屏体验'], ['visualizer', '照片换材质'],
-    ['3d', '3D / 制作过程'], ['homepage', '整个首页']
+    ['3d', '3D / 制作过程'], ['homepage', '整个首页'], ['catalogue', '产品目录']
   ],
   groupDescriptions: {
     industry: '品牌设计、空间案例、系列与材料目录',
@@ -15,7 +15,8 @@ window.ATLAS_LOCALE = {
     hero: '首屏视觉语言、镜头与首次交互',
     visualizer: '真实空间照片、表面识别与商品预览',
     '3d': '产品配置、实时模型、AR 与制作序列',
-    homepage: '整页的视觉节奏、内容层级与转化路径'
+    homepage: '整页的视觉节奏、内容层级与转化路径',
+    catalogue: '分类、筛选、产品层级、规格、计量单位与询价'
   },
   categoryCaveats: {
     industry: '这些案例用于研究品牌设计与实体商品的表达。官方首页可能已经改版，系列信息、商品数量与视觉效果请以实时官网为准。',
@@ -25,7 +26,8 @@ window.ATLAS_LOCALE = {
     hero: '首屏视觉容易受屏幕、网络和硬件影响；历史版本和获奖年份不是现站性能证据。动效需要低性能与减少动效模式。',
     visualizer: 'AI 风格图、照片表面分割、精确 SKU 贴图、AR 和 3D 是不同能力。单张照片缺少尺度时不能准确测量面积或自动产生正式报价。',
     '3d': '不同案例可能使用实时 3D、图片序列、预渲染视频或 AR；没有制作方或代码证据时不推断底层技术。',
-    homepage: '本组研究从首屏到页尾的信息推进，不能仅凭首页截图断定转化率、速度或所有设备的交互质量。'
+    homepage: '本组研究从首屏到页尾的信息推进，不能仅凭首页截图断定转化率、速度或所有设备的交互质量。',
+    catalogue: '2026 年 12 月 7 日研究。主要读官方页面的文字和结构；动态筛选、搜索准确度、手机端、价格库存和询价提交没有逐站实测。页面上的价格、库存和交期只用来分析写法。'
   },
   exactLooks: {
     I01: '优先进入 Interiors；观察完整空间、材料近景、系列、设计师和相关产品之间的跳转。',
@@ -60,6 +62,7 @@ window.ATLAS_LOCALE = {
     W05: '观察每个章节如何解释下一步工作任务，以及复杂概念如何逐屏展开。',
     W06: '研究功能、客户类型、实例与行动入口的多层组织。'
   },
+  groupResearchDates: { catalogue: '研究日期：2026 年 12 月 7 日。' },
   additionalSources: {
     I17: [['European Design Awards · Floema 作品说明', 'https://awards.europeandesign.org/winner/263020']],
     W01: [['European Design Awards · Floema 作品说明', 'https://awards.europeandesign.org/winner/263020']],
@@ -106,21 +109,21 @@ window.ATLAS_LOCALE = {
     compareTitle: '并排对比',
     idSeparator: '　',
     compareRows: {
-      market: '地区／行业', insight: '核心机制', look: '具体看哪里', application: '瓷砖项目借鉴',
+      market: '地区／行业', insight: '核心机制', look: '具体看哪里', application: '瓷砖项目借鉴', avoid: '不要照搬',
       tags: '标签', dating: '性质／时间', caveat: '风险与限制', link: '原始链接'
     },
     pickSuffix: '，精选',
     detailRows: {
-      look: '重点看哪里', application: '瓷砖项目借鉴', tags: '标签', dating: '版本与性质',
+      look: '重点看哪里', application: '瓷砖项目借鉴', avoid: '不要照搬', tags: '标签', dating: '版本与性质',
       caveat: '适用限制', sources: '研究来源'
     },
     conceptNote: '。此条为概念作品，不应作为真实在售产品或技术能力的证明。',
     researchDate: '原研究日期：2026 年 11 月 21 日。',
     txtLabels: {
       category: '类别：', market: '地区 / 行业：', link: '链接：', look: '推荐看：', insight: '核心机制：',
-      application: '瓷砖项目可借鉴：', tags: '标签：', dating: '版本 / 类型：', caveat: '核验限制：', source: '补充来源：'
+      application: '瓷砖项目可借鉴：', avoid: '不要照搬：', tags: '标签：', dating: '版本 / 类型：', caveat: '核验限制：', source: '补充来源：'
     },
-    reportHead: (n, date) => `材料与界面 — 我的收藏\n${n} 条 · 研究日期 2026-11-21 · 导出于 ${date}\n以下每条均含研究入口、核心机制、瓷砖项目借鉴、分类标签和验证限制。\n`,
+    reportHead: (n, date) => `材料与界面 — 我的收藏\n${n} 条 · 研究日期 2026-11-21 / 2026-12-07 · 导出于 ${date}\n以下每条均含研究入口、核心机制、瓷砖项目借鉴、分类标签和验证限制。\n`,
     copied: '已复制完整提示词',
     copyFallback: '无法直接写入剪贴板。提示词已选中，按 Ctrl+C 或 ⌘C 复制。',
     compareCleared: '已清空对比',
@@ -128,7 +131,7 @@ window.ATLAS_LOCALE = {
     nothingToExport: '还没有收藏。先在参考库里收藏条目，再导出。',
     exported: (n) => `已导出 ${n} 条收藏`,
     exportFile: 'material-inspiration-favorites.txt',
-    dataMissing: '案例数据没有载入。可以下载完整研究文本或案例 CSV 查看全部 90 条。',
+    dataMissing: '案例数据没有载入。可以下载完整研究文本或案例 CSV 查看全部 140 条。',
     promptLength: (n) => `全文 ${n} 字符，Markdown 格式`,
     promptMissing: '提示词没有载入，可以直接下载 TXT。'
   }

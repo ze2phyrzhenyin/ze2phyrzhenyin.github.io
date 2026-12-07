@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="90 条网站设计参考：20 个瓷砖、石材和家具品牌官网，加上产品信息、联系表单、AI 助手、首屏、照片换材质、3D 与制作过程、整个首页七个专题各 10 条。附三套瓷砖官网方向、照片换砖七步流程和完整研究提示词。">
+  <meta name="description" content="140 条网站设计参考：20 个瓷砖、石材和家具品牌官网，加上产品信息、联系表单、AI 助手、首屏、照片换材质、3D 与制作过程、整个首页七个专题各 10 条，另有 50 个瓷砖、建材和卫浴网站的产品目录研究。附三套瓷砖官网方向、照片换砖七步流程和完整研究提示词。">
   <meta name="theme-color" content="#ECEDE9">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="/guides/favicon.svg" type="image/svg+xml"><link rel="icon" href="/guides/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/guides/apple-touch-icon.png"><title>材料与界面：瓷砖与家居网站设计参考</title>
@@ -12,11 +12,11 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="材料与界面｜瓷砖与家居网站设计参考">
   <meta property="og:image" content="https://zhaoyang.fr/guides/material-inspiration/assets/material-study.webp">
-  <link rel="stylesheet" href="/guides/material-inspiration/styles.css?v=2">
-  <script defer src="/guides/material-inspiration/data/cases.js?v=2"></script>
-  <script defer src="/guides/material-inspiration/data/prompt.js?v=2"></script>
-  <script defer src="/guides/material-inspiration/data/locale.zh.js?v=2"></script>
-  <script defer src="/guides/material-inspiration/app.js?v=2"></script>
+  <link rel="stylesheet" href="/guides/material-inspiration/styles.css?v=3">
+  <script defer src="/guides/material-inspiration/data/cases.js?v=3"></script>
+  <script defer src="/guides/material-inspiration/data/prompt.js?v=3"></script>
+  <script defer src="/guides/material-inspiration/data/locale.zh.js?v=3"></script>
+  <script defer src="/guides/material-inspiration/app.js?v=3"></script>
 </head>
 <body id="top">
   <a class="skip" href="#library">跳到案例库</a>
@@ -32,6 +32,7 @@
       <ul>
         <li><a href="#library">案例库</a></li>
         <li><a href="#directions">建站方案</a></li>
+        <li><a href="#catalogue">目录研究</a></li>
         <li><a href="#workflow">照片试铺</a></li>
         <li><a href="#prompt">提示词</a></li>
         <li><a href="#method">来源</a></li>
@@ -44,8 +45,8 @@
     <section class="hero" aria-labelledby="pageTitle">
       <h1 id="pageTitle" class="hero-title">材料与界面</h1>
       <div class="hero-text">
-        <p class="hero-intro">做瓷砖和家居网站，可以从这 90 个案例里找参考。看 Mutina 怎样拍铺贴实景，或看 Roomvo 怎样把选中的地砖放进一张房间照片。</p>
-        <p class="hero-date">研究日期 2026 年 11 月 21 日</p>
+        <p class="hero-intro">做瓷砖和家居网站，可以从这 140 个案例里找参考。看 Mutina 怎样拍铺贴实景，或看 Roomvo 怎样把选中的地砖放进一张房间照片。</p>
+        <p class="hero-date">研究日期 2026 年 11 月 21 日，产品目录 12 月 7 日</p>
         <div class="hero-actions">
           <button type="button" class="btn btn-solid" data-quick="featured">看精选 <span data-count="featured">12</span> 条</button>
           <button type="button" class="btn btn-line" data-quick="new">看 2026 年案例</button>
@@ -104,10 +105,10 @@
 
       <div class="results">
         <div class="results-head">
-          <p id="resultStatus" class="result-status" tabindex="-1" aria-live="polite">90 条参考</p>
+          <p id="resultStatus" class="result-status" tabindex="-1" aria-live="polite">140 条参考</p>
           <div id="groupNote" class="group-note" hidden></div>
         </div>
-        <noscript><p class="noscript">参考库的搜索和筛选需要 JavaScript。全部 90 条也可以在<a href="/guides/material-inspiration/downloads/research.txt">完整研究文本</a>或<a href="/guides/material-inspiration/downloads/research-cases.csv">案例 CSV</a>里查看。</p></noscript>
+        <noscript><p class="noscript">参考库的搜索和筛选需要 JavaScript。全部 140 条也可以在<a href="/guides/material-inspiration/downloads/research.txt">完整研究文本</a>或<a href="/guides/material-inspiration/downloads/research-cases.csv">案例 CSV</a>里查看。</p></noscript>
         <ul id="caseList" class="case-list"></ul>
         <div id="emptyState" class="empty" hidden>
           <p id="emptyText">没有符合条件的参考。</p>
@@ -211,6 +212,188 @@
       </div>
     </section>
 
+    <section id="catalogue" class="study" aria-labelledby="catalogueTitle">
+      <h2 id="catalogueTitle" class="section-title">产品目录研究</h2>
+      <div class="study-intro">
+        <div class="study-text">
+          <p>2026 年 12 月 7 日，拿 50 个瓷砖、建材和卫浴网站对照检查了一个跨品牌瓷砖与卫浴目录的测试站。它已经有筛选、系列聚合、场景切换、比较、收藏、样品和询价，乱在对象和层级：品牌、系列、款式、颜色、规格、配件和灵感页同时出现，顾客分不清自己在看哪一层、结果是否符合条件、下一步该选什么。</p>
+          <p>50 个案例里有 18 个瓷砖和板材制造商、16 个瓷砖销售网站、16 个地板、卫浴和材料平台，已经加进上面的案例库，主题为「产品目录」。编号只为查找，不是排名。</p>
+          <button type="button" class="btn btn-line" data-quick-cat="catalogue">在案例库里看这 50 个</button>
+        </div>
+        <div class="study-first">
+          <h3>最先做的五件事</h3>
+          <ol>
+            <li>点「瓷砖」直接进可筛选的产品列表，品牌和系列轮播退到后面。</li>
+            <li>同一个列表里，每张卡片代表同一种对象。</li>
+            <li>搜索命中的规格一直带到卡片、详情和询价。</li>
+            <li>瓷砖、龙头、洗手盆、浴室柜、淋浴各用自己的筛选项。</li>
+            <li>询价按钮前写出完整的当前选择，例如「Cedro · 20 × 120 cm」。</li>
+          </ol>
+        </div>
+      </div>
+
+      <h3 class="study-h">测试站上看到的七个问题</h3>
+      <div class="study-table">
+        <table>
+          <thead><tr><th scope="col">看到的情况</th><th scope="col">顾客要多想的事</th><th scope="col">建议</th></tr></thead>
+          <tbody>
+            <tr><td data-label="看到的情况">点「瓷砖」后先是大幅场景图、类型入口和按品牌展开的系列轮播，完整筛选列表在更深一层</td><td data-label="顾客要多想的事">还没定用途、颜色、尺寸，就得先认识厂家和系列名</td><td data-label="建议"><b>P0</b> 主入口直达可筛选列表</td></tr>
+            <tr><td data-label="看到的情况">Catalogue、Collections、Intérieurs、Nuancier、Chez vous 并列，部分展示同一个系列</td><td data-label="顾客要多想的事">不知道哪个入口找产品、哪个看灵感、看颜色或预览</td><td data-label="建议"><b>P0</b> 每个入口只做一件事，名字说清楚</td></tr>
+            <tr><td data-label="看到的情况">列表上方有「按系列 / 按编号」「产品 / 场景」、排序、2/3/4 列等好几组控制</td><td data-label="顾客要多想的事">开始选产品前，先要学会这个浏览器</td><td data-label="建议"><b>P1</b> 默认视图清楚，少用的操作往后放</td></tr>
+            <tr><td data-label="看到的情况">大片主砖和小块马赛克在卡片里占图比例不同，有的系列卡用特殊件或马赛克代表整个系列</td><td data-label="顾客要多想的事">看不出两张卡片是不是可以比较的同一种东西</td><td data-label="建议"><b>P0</b> 定下卡片代表什么、主图怎么选</td></tr>
+            <tr><td data-label="看到的情况">一个木纹砖系列显示「4 个规格」，主砖和踢脚线的尺寸都算在里面</td><td data-label="顾客要多想的事">可能以为主砖有 4 种尺寸</td><td data-label="建议"><b>P0</b> 主砖和配件分开计数（原因属推断，要对数据）</td></tr>
+            <tr><td data-label="看到的情况">龙头的「用途」里同时有洗手盆、高款洗手盆、淋浴、暗装</td><td data-label="顾客要多想的事">用途、高度、安装方式混在一组选项里</td><td data-label="建议"><b>P0</b> 拆成几个独立属性</td></tr>
+            <tr><td data-label="看到的情况">精确搜索格式码 P2012E，结果卡上写的却是 P2616E，链接也没带上命中的规格</td><td data-label="顾客要多想的事">搜到了，却无法确认是不是刚才输入的那个规格</td><td data-label="建议"><b>P0</b> 命中的规格贯通卡片、详情和询价</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="study-note">P2012E 是格式码，在 Cedro、Nogal 两种颜色间共用，所以搜出两条并不算错。问题在于输入的代码、卡片上显示的代码和点开后保留的选择不一致。两条结果应各自写明「Cedro，20 × 120 cm，命中格式码 P2012E」，点开后保持这个规格。筛选「米色 + 60 × 120」也一样：卡片、价格和详情要对应同一个同时满足两项的变体，不能用 A 颜色满足米色、B 颜色满足 60 × 120 拼出一个不存在的组合。</p>
+
+      <h3 class="study-h">先细看这 10 个</h3>
+      <div class="study-table">
+        <table>
+          <thead><tr><th scope="col">网站</th><th scope="col">官网上能确认的做法</th><th scope="col">可以怎么用</th><th scope="col">不要照搬</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://www.porcelainsuperstore.co.uk/collections/floor-tiles" target="_blank" rel="noopener noreferrer">Porcelain Superstore</a></th><td data-label="官网上能确认的做法">列表写清名称、尺寸和每平方米价格</td><td data-label="可以怎么用">统一卡片字段顺序，一眼看出相似产品的区别</td><td data-label="不要照搬">促销标签和零售式的密度</td></tr>
+            <tr><th scope="row"><a href="https://www.fireclaytile.com/products/original-ceramic-matte-limewash-tile-2x8" target="_blank" rel="noopener noreferrer">Fireclay Tile</a></th><td data-label="官网上能确认的做法">颜色、表面、形状尺寸分层选；用途表逐项写是或否</td><td data-label="可以怎么用">让顾客确认选中的是什么、能用在哪里</td><td data-label="不要照搬">美制单位、交期和他们的技术结论</td></tr>
+            <tr><th scope="row"><a href="https://www.laminam.com/en/products/taj-mahal/" target="_blank" rel="noopener noreferrer">Laminam</a></th><td data-label="官网上能确认的做法">每个饰面只列它真有的板幅、厚度和纹理面数</td><td data-label="可以怎么用">规格选择只给存在的组合；说清整板和局部纹理</td><td data-label="不要照搬">把厂家专有技术名当成普通分类</td></tr>
+            <tr><th scope="row"><a href="https://www.florim.com/en/products/all-collections/compatta" target="_blank" rel="noopener noreferrer">Florim</a></th><td data-label="官网上能确认的做法">规格表把颜色、饰面、尺寸和代码关联起来，分基础、装饰和特殊件</td><td data-label="可以怎么用">建立真实的规格关系，主砖和配件分开</td><td data-label="不要照搬">长篇系列故事压过确认产品</td></tr>
+            <tr><th scope="row"><a href="https://www.atlasconcorde.com/en/ac-collection/log-select/bright-pure" target="_blank" rel="noopener noreferrer">Atlas Concorde</a></th><td data-label="官网上能确认的做法">颜色页分普通规格、防滑版和收边件</td><td data-label="可以怎么用">同款的不同性能版本、收边件各有自己的身份</td><td data-label="不要照搬">用整个系列的性能代替所选规格的性能</td></tr>
+            <tr><th scope="row"><a href="https://capietra.com/collections/floor-tiles" target="_blank" rel="noopener noreferrer">Ca’ Pietra</a></th><td data-label="官网上能确认的做法">场景 / 产品两种浏览，颜色下面列规格</td><td data-label="可以怎么用">保留场景和产品切换，两种图指向同一个产品</td><td data-label="不要照搬">另做一套和目录对不上的数据</td></tr>
+            <tr><th scope="row"><a href="https://www.mandarinstone.com/product/hoxton-bottle-green-gloss-porcelain/" target="_blank" rel="noopener noreferrer">Mandarin Stone</a></th><td data-label="官网上能确认的做法">尺寸和计价清楚，用途表分开浴室地面和淋浴地面</td><td data-label="可以怎么用">把技术数据变成顾客能判断的问题</td><td data-label="不要照搬">一句「适用浴室」盖过墙、地面、淋浴地面的差别</td></tr>
+            <tr><th scope="row"><a href="https://www.marazzigroup.com/collections/uniche-collection/" target="_blank" rel="noopener noreferrer">Marazzi</a></th><td data-label="官网上能确认的做法">系列先给范围，场景图标出所用产品和规格</td><td data-label="可以怎么用">每张空间图都能找到真实可选的产品</td><td data-label="不要照搬">把不同型号和配件合成一个含糊的数量</td></tr>
+            <tr><th scope="row"><a href="https://pro.duravit.co.uk/pro/content/homepage/products/categories/overview~402880943a1b6e1b013a1bd065b4001f.uk-en.html?categories=washbasins" target="_blank" rel="noopener noreferrer">Duravit</a></th><td data-label="官网上能确认的做法">洗手盆按类型、龙头孔、溢水口和尺寸筛选</td><td data-label="可以怎么用">龙头、盆、柜、淋浴各用一套参数</td><td data-label="不要照搬">工程符号原样给普通顾客</td></tr>
+            <tr><th scope="row"><a href="https://www.ikea.com/fr/fr/p/aengsjoen-orrsjoen-meuble-lavabo-avec-tiroirs-vasque-motif-chene-s29629608/" target="_blank" rel="noopener noreferrer">IKEA France</a></th><td data-label="官网上能确认的做法">系列名 + 通俗品名 + 尺寸，写明包含什么、哪些另售</td><td data-label="可以怎么用">别让顾客把整张场景照当成一整套报价</td><td data-label="不要照搬">不卖套装时做出假的套装商品</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="study-parts">
+        <details class="study-part">
+          <summary>分类：先问清顾客要买什么</summary>
+          <div class="study-body">
+            <dl class="notes">
+              <div><dt>Produits</dt><dd>我要找什么产品？五大产品家族和可筛选列表。</dd></div>
+              <div><dt>Inspirations</dt><dd>我想要什么空间和风格？房间案例、精选系列、配色和铺法，每张图都连到产品。</dd></div>
+              <div><dt>Marques</dt><dd>我已经知道厂家。品牌介绍、它的产品和系列。</dd></div>
+              <div><dt>Ma sélection</dt><dd>我选了哪些，怎么一起确认？收藏的具体配置、同类比较、样品和项目询价。</dd></div>
+              <div><dt>Contact</dt><dd>谁能帮我确认？咨询、门店或项目联系，带上正在看的产品。</dd></div>
+            </dl>
+            <p>产品家族、形态（片砖、马赛克、异形）、角色（主铺面、装饰、收边、踢脚线）、适用位置、空间、外观、材质、品牌系列是不同的维度，不要塞进一棵分类树。马赛克是形态，可以铺满整面墙，不等于配件；木纹瓷砖不是木材。「浴室」「米色」「大理石纹」可以做快捷入口，底下仍用同一套属性。</p>
+            <p>龙头的「用途」只放洗手盆、淋浴、浴缸、坐浴盆、厨房。高款另作高度属性，壁挂属于安装位置，明装 / 暗装属于阀体。壁挂和暗装可以同时成立，不能做成互斥选项。</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>产品层级：一张卡片到底代表什么</summary>
+          <div class="study-body">
+            <dl class="notes">
+              <div><dt>品牌</dt><dd>谁生产，例如 Baldocer。</dd></div>
+              <div><dt>系列</dt><dd>营销或设计家族，例如 Otawa，可以包含主砖和配件。没有系列的商品不要硬造一个。</dd></div>
+              <div><dt>款式 / 型号</dt><dd>可以当同一种东西比较的设计和类型。Otawa 木纹主砖是一款，Otawa 踢脚线是配件；同系列的台盆龙头和淋浴龙头是两个型号。</dd></div>
+              <div><dt>变体</dt><dd>真实存在的颜色、表面、尺寸、厚度组合，例如 Cedro + 20 × 120 cm，每个组合有内部唯一编号。</dd></div>
+              <div><dt>销售与供货</dt><dd>单位、包装、价格、交期。按箱、按片还是按平方米卖，要挂在变体上，不能只挂在系列上。</dd></div>
+              <div><dt>配套关系</dt><dd>必需安装件、兼容件、同款搭配、替换件分开写，别把「看起来搭」当成「安装必需」。</dd></div>
+            </dl>
+            <p>颜色同时存厂家色名和通用色系；尺寸分标称尺寸和实际尺寸（60 × 60 与 59.8 × 59.8）；厂家货号、格式码、经销商编号和条码各有类型，不要都叫「Référence」。</p>
+            <p>三种任务用三种颗粒度：还没定颜色规格时，按款式聚合并带色样；已经筛了颜色、用途、尺寸时，只列满足全部条件的款式或变体，点开就预选；输入明确代码时，列精确命中的结果，并说明代码类型。叫「按系列」的视图里就只放系列。</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>搜索：搜到之后还要看懂为什么命中</summary>
+          <div class="study-body">
+            <dl class="notes">
+              <div><dt>P2012E</dt><dd>精确匹配厂家代码并识别类型：「这个格式码对应 2 种颜色」，显示 20 × 120。</dd></div>
+              <div><dt>Otawa Cedro</dt><dd>系列加颜色，先给这个颜色和它实际有的规格。</dd></div>
+              <div><dt>carrelage beige 60x120</dt><dd>类别、色系和标称尺寸一起匹配，显示识别出的条件，每条结果都要有满足全部条件的变体。</dd></div>
+              <div><dt>effet bois salle de bain</dt><dd>外观加空间，再问是墙还是地。「适合浴室墙」不能推成「适合淋浴地面」。</dd></div>
+              <div><dt>60 x 120、60×120、600x1200 mm</dt><dd>统一写法和单位，标称尺寸和实际尺寸仍然分开。</dd></div>
+            </dl>
+            <p>顺序：精确代码和型号，然后系列加颜色这类明确意图，再是满足全部条件的产品。放宽条件的结果要标明「相近选择」并说放宽了哪一项。60 × 120 不能悄悄混进 60 × 60，木纹和真木、大理石纹和天然大理石不能当同义词。没有真实销量时，不把排序叫「畅销」。</p>
+            <p>没有结果时，告诉顾客是尺寸、颜色还是用途没对上，给出逐项放宽的选择；防滑、户外这类影响能不能用的条件，不要自动取消。命中的变体决定卡片图片、标题、规格、详情默认选项、价格包装、比较、收藏和询价。</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>列表页和卡片</summary>
+          <div class="study-body">
+            <ol class="study-steps">
+              <li><b>产品图</b>同样大小的图框，说明是整片、纹理近照还是铺贴效果；长条砖不拉伸，配件不代表主砖。</li>
+              <li><b>通俗品名</b>例如 Carrelage effet bois – Otawa Cedro，不能只有系列名或代码。</li>
+              <li><b>品牌和系列</b>方便追溯，不抢产品本身的区别。</li>
+              <li><b>这次匹配的规格</b>选了 60 × 120 就显示这个规格；没筛选时显示可选范围。</li>
+              <li><b>关键信息</b>核实过的用途、表面、带单位的价格，或明确的询价入口。</li>
+              <li><b>颜色和次要操作</b>少量色样、更多颜色的数量、收藏和比较，不全堆在图上。</li>
+            </ol>
+            <p>页面顺序：面包屑、标题、一句说明和带单位的结果数；几个高频入口（效果、使用位置）；已选条件和排序；然后尽早出现第一排卡片。选购指南和品牌故事放在不挡列表的地方。</p>
+            <p>「662 个编号」和「44 个系列」不是同一种数量：列的是款式就写款式数，列的是可售规格就写规格数。瓷砖写清 €/m²、每箱价格和每箱覆盖面积，龙头按件，踢脚线按片或按米。没有可靠价格和库存时写「询价」，不显示 0 €，也不把在目录里当成有现货。</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>详情页：先确认选择，再看专业资料</summary>
+          <div class="study-body">
+            <p>第一屏左边主图和缩略图（当前颜色、整片或整板、细节、场景、尺寸图），右边确认区：通俗品名、品牌系列、当前颜色、尺寸、表面、关键用途、销售或询价状态，然后才是按钮。按钮旁边先写一句「Configuration sélectionnée : Cedro · 20 × 120 cm」，再写「Code format fabricant : P2012E」，主按钮是「Demander un devis pour cette configuration」，踢脚线等放进「Plinthes et pièces coordonnées」。</p>
+            <dl class="notes">
+              <div><dt>用途与特点</dt><dd>能用在哪里、有什么限制；未知和不适用分开写。</dd></div>
+              <div><dt>尺寸和包装</dt><dd>标称和实际尺寸、厚度、每箱片数和面积、按什么卖。</dd></div>
+              <div><dt>产品图和空间图</dt><dd>写明拍的是哪个产品，整板和局部分开。</dd></div>
+              <div><dt>技术与安装资料</dt><dd>规格表、安装、保养、性能文件分组，注明适用型号和版本。</dd></div>
+              <div><dt>必需或兼容配件</dt><dd>必需安装件、兼容件、同款搭配、替换件分别标出。</dd></div>
+              <div><dt>相近选择</dt><dd>说明理由：同效果不同尺寸、同系列其他颜色等。</dd></div>
+            </dl>
+            <p>有可靠包装数据时可以算数量。例：20 m²，顾客选 10 % 余量，每箱 1.44 m²，需要 22 m²，向上取整 16 箱，实得 23.04 m²。10 % 只是示例，不是固定建议；缺包装数据就转人工确认，不编精确结果。询价保留所选变体、显示名称、代码类型和值、面积或数量、备注和来源链接；样品和正式订货分开。</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>先整理数据</summary>
+          <div class="study-body">
+            <dl class="notes">
+              <div><dt>身份</dt><dd>内部唯一变体编号、品牌、厂家系列和型号、厂家代码原文和类型、来源。</dd></div>
+              <div><dt>对象</dt><dd>产品类型、形态、角色；系列可以为空，不能伪造。</dd></div>
+              <div><dt>外观</dt><dd>厂家色名、标准色系、效果、饰面，映射要经过审核。</dd></div>
+              <div><dt>尺寸</dt><dd>标称和实际尺寸分开存，单位统一，厚度不和长宽混在一起。</dd></div>
+              <div><dt>有效组合</dt><dd>只存真实组合，不生成颜色 × 尺寸 × 表面的全部排列。</dd></div>
+              <div><dt>用途与性能</dt><dd>每个值注明适用规格、来源页或文件、版本或核对日期；未知不等于否。</dd></div>
+              <div><dt>图片</dt><dd>图片类型，对应哪个型号、颜色、尺寸；场景图里实际用了哪些产品。</dd></div>
+              <div><dt>销售</dt><dd>计价单位、包装、价格和供货的来源，缺失时怎么处理。</dd></div>
+              <div><dt>配套</dt><dd>必需、兼容、搭配、替换四种关系和适用范围。</dd></div>
+            </dl>
+            <p>从 PDF 提取的产品，保留文件名、页码、厂家年份或版本，区分自动提取和人工确认，关键字段标「已核实 / 待核实 / 缺失」。卡片、灵感页、详情和报价摘要都从同一条产品记录生成。标杆网站也会出错：Porcelain Superstore 一个产品正文写每箱 6 片、参数写 4 片，Duravit 一款洗手盆的变体和通用描述对溢水口说法相反。学的是表达方法，产品事实要自己核对。</p>
+          </div>
+        </details>
+
+        <details class="study-part">
+          <summary>实施顺序和十项验收</summary>
+          <div class="study-body">
+            <dl class="notes">
+              <div><dt>P0 对象和路径</dt><dd>统一系列、款式、变体、配件的定义，拆开龙头属性，明确代码类型，修好代码搜索到询价这条链，目录入口直达列表。</dd></div>
+              <div><dt>P1 两类页面样板</dt><dd>用 20—30 个真实的难样本做瓷砖和龙头的列表、详情模板：多色多尺寸、同名不同材质、主砖和配件、一个代码跨颜色、没有价格、用途未知、停售、没有系列、卫浴必需安装件。</dd></div>
+              <div><dt>P2 搜索和项目</dt><dd>多条件交集、选中状态、收藏比较和询价保存；有数据时联动数量和包装。</dd></div>
+              <div><dt>P3 数据扩展和手机检查</dt><dd>规范供应商数据，按核实程度发布，清理图片和来源，检查手机和键盘操作。</dd></div>
+              <div><dt>P4 可选增强</dt><dd>自然语言搜索、以图找材、空间工具，等找货和确认都可靠之后再做。</dd></div>
+            </dl>
+            <ol class="study-checks">
+              <li>不认识品牌的顾客能从「瓷砖」找到「米色、60 × 120、核实可用于室内地面」的产品，并说出当前选择。</li>
+              <li>搜索 P2012E，结果说明这是格式码；卡片显示 20 × 120，点开后保留这个规格，颜色不被悄悄换掉。</li>
+              <li>颜色、尺寸、用途在同一个变体上同时满足，系列里分别存在不算。</li>
+              <li>「按系列」视图里没有混入没说明的单品；结果数和展示的对象一致。</li>
+              <li>马赛克、普通砖、装饰砖、收边件各有明确的形态和角色，主图不被配件图替代。</li>
+              <li>不存在的颜色和尺寸组合选不了；需要改其他选项时说明原因，由顾客确认。</li>
+              <li>能比较三款同类产品；没有资料的项写「待确认」，不写「否」，也不出现无来源的认证。</li>
+              <li>询价保留产品、代码类型、尺寸、颜色、数量和意图。</li>
+              <li>返回列表时筛选、排序和位置都还在；手机上长法语品名、单位和主按钮看得清。</li>
+              <li>同一个产品在灵感页、系列页、列表、详情和询价里，关键数据来自同一条记录。</li>
+            </ol>
+            <p>可以请 5 位不熟悉这些品牌的目标顾客来做这些任务，至少 4 人在 60—90 秒内找到并说对一个指定条件的产品，精确代码不把人带到错误规格。这是建议的目标，不是已经测到的结果。</p>
+          </div>
+        </details>
+      </div>
+      <p class="study-note">测试站只做了桌面访问、截图和有限点击，没有提交询价，没有改网站，没有看手机端、真实价格库存和后台数据。50 个外部案例主要读官方页面的文字和结构，动态搜索、手机端、价格库存、购物车和询价提交没有逐站实测；Material Bank 公开目录打不开，Neolith、Tile Mountain、Walls and Floors、Bedrosians 有动态内容或访问限制。</p>
+    </section>
+
     <section id="workflow" class="workflow" aria-labelledby="workflowTitle">
       <h2 id="workflowTitle" class="section-title">照片换砖流程</h2>
       <div class="workflow-layout">
@@ -256,7 +439,7 @@
 
     <section id="method" class="method" aria-labelledby="methodTitle">
       <h2 id="methodTitle" class="section-title">研究说明</h2>
-      <p class="section-lead">资料整理于 2026 年 11 月 21 日。案例链接指向品牌官网、公开演示、制作方说明或奖项记录。</p>
+      <p class="section-lead">资料整理于 2026 年 11 月 21 日，产品目录部分整理于 12 月 7 日。案例链接指向品牌官网、公开演示、制作方说明或奖项记录。</p>
 
       <div class="method-block">
         <h3>评价标准</h3>
@@ -274,7 +457,7 @@
           <h3>阅读与核验方法</h3>
           <dl class="notes">
             <div><dt>筛选依据</dt><dd>这是面向瓷砖项目的短名单。审美与商业适用性受品牌、客户和市场影响。</dd></div>
-            <div><dt>同一品牌可以出现两次</dt><dd>90 条按用途分别计数。例如 Floema 的产品目录和首页各占一条。</dd></div>
+            <div><dt>同一品牌可以出现两次</dt><dd>140 条按用途分别计数。例如 Floema 的产品目录和首页各占一条，Florim、Mutina 也同时出现在品牌官网和产品目录两组。</dd></div>
             <div><dt>公开资料与交互实测分开</dt><dd>来源包括品牌官网、功能入口、官方说明、制作方与奖项记录。找到入口、看过录像和完整亲自操作是不同层级。本轮未逐站完成完整性能与交互测试。</dd></div>
             <div><dt>新例与成熟案例并列</dt><dd>网站版本、项目发布年、文章更新年和获奖年不可混写；“经典”“历史版本”“概念”是必要标记。</dd></div>
           </dl>
@@ -295,7 +478,7 @@
           <h3>资料范围</h3>
           <ul class="plain-list">
             <li>每条参考都保留精确的研究入口。部分重要机制还附制作方或官方说明，帮助区别效果图、产品能力与实测。</li>
-            <li>来源表收录 90 个案例入口和 11 条补充记录。早期研究提到的其余记录未收录。</li>
+            <li>来源表收录 140 个案例入口、11 条补充记录和产品目录案例的其他官网页面。早期研究提到的其余记录未收录。</li>
 
             <li>历史案例按原版本记录。Obys 的联系页已改版，条目链接到官网现有的联系邮箱所在页。</li>
           </ul>
@@ -321,10 +504,10 @@
     <section id="downloads" class="downloads" aria-labelledby="downloadsTitle">
       <h2 id="downloadsTitle" class="section-title">下载</h2>
       <ul class="download-list">
-        <li><a href="/guides/material-inspiration/downloads/research.txt" download>完整研究文本</a><span>TXT，90 条案例、建站方案和研究提示词</span></li>
+        <li><a href="/guides/material-inspiration/downloads/research.txt" download>完整研究文本</a><span>TXT，140 条案例、建站方案、产品目录研究和研究提示词</span></li>
         <li><a href="/guides/material-inspiration/downloads/research-cases.json" download>案例数据</a><span>JSON，每条一个对象</span></li>
         <li><a href="/guides/material-inspiration/downloads/research-cases.csv" download>案例表格</a><span>CSV，可用表格软件打开</span></li>
-        <li><a href="/guides/material-inspiration/downloads/source-links.csv" download>来源链接</a><span>CSV，90 个案例入口和 11 个补充来源</span></li>
+        <li><a href="/guides/material-inspiration/downloads/source-links.csv" download>来源链接</a><span>CSV，140 个案例入口和补充来源</span></li>
         <li><a href="/guides/material-inspiration/downloads/research-prompt.txt" download>研究提示词</a><span>TXT</span></li>
       </ul>
       <div class="export-saved">
@@ -335,7 +518,7 @@
   </main>
 
   <footer class="colophon">
-    <p>材料与界面　研究日期 2026 年 11 月 21 日　Zhaoyang Sui 的指南</p>
+    <p>材料与界面　研究日期 2026 年 11 月 21 日、12 月 7 日　Zhaoyang Sui 的指南</p>
 
     <p><a href="#top">回到顶部</a></p>
   </footer>

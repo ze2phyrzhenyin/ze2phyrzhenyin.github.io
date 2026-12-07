@@ -1162,3 +1162,696 @@ Fournissez aussi une version complète en texte brut, facile à archiver, à con
 - Le rapport se termine-t-il par une combinaison concrète et réalisable de modules pour le site de carrelage ?
 
 Menez la recherche selon ces critères et recoupez les sources tout au long du travail. Si une exigence ne peut pas être remplie, indiquez franchement le manque. Ne comblez pas les vides avec des entrées faibles pour atteindre le chiffre : la fiabilité et l’utilité passent d’abord.
+
+
+## Étude des catalogues produits (2026-12-07)
+
+Le 7 décembre 2026, le site de test d’un catalogue multimarque de carrelage et de salle de bains a été comparé à 50 sites de carrelage, de matériaux et de sanitaires. Il propose déjà des filtres, des regroupements par collection, une bascule entre vues, la comparaison, les favoris, les échantillons et la demande de devis. Le désordre tient aux objets et aux niveaux : marques, collections, modèles, couleurs, formats, pièces coordonnées et pages d’inspiration apparaissent en même temps ; le client ne sait plus à quel niveau il se trouve, si les résultats respectent ses critères, ni quoi choisir ensuite.
+
+Sur ces 50 cas, 18 sont des fabricants de carrelage et de grandes plaques, 16 des sites de vente de carrelage, 16 des plateformes de revêtements de sol, de sanitaires et de matériaux. Ils ont été ajoutés aux références ci-dessus, sous le thème « Catalogues produits ». Les numéros servent à les retrouver, ce n’est pas un classement.
+
+### Cinq choses à faire en premier
+
+- Le menu « Carrelage » mène directement à la liste de produits filtrable ; les carrousels de marques et de collections passent après.
+- Dans une même liste, chaque carte représente le même type d’objet.
+- La variante trouvée par la recherche reste la même sur la carte, la fiche et la demande de devis.
+- Carrelage, robinetterie, lavabos, meubles de salle de bains et douches ont chacun leurs propres filtres.
+- Avant le bouton de devis, écrire en entier la sélection en cours, par exemple « Cedro · 20 × 120 cm ».
+
+### Sept problèmes relevés sur le site de test
+
+Ce qu’on voit | Ce que le client doit démêler | Recommandation
+Après un clic sur « Carrelage », on voit d’abord une grande photo d’ambiance, des entrées par type et des carrousels de collections classés par marque ; la liste filtrable complète se trouve un niveau plus bas | Avant d’avoir choisi usage, couleur ou format, il doit déjà connaître les fabricants et les noms de collections | P0 L’entrée principale mène directement à la liste filtrable
+Catalogue, Collections, Intérieurs, Nuancier, Chez vous sont côte à côte, et certains montrent la même collection | Il ne sait pas quelle entrée sert à trouver un produit, à s’inspirer, à voir les couleurs ou à prévisualiser | P0 Une seule fonction par entrée, avec un nom explicite
+Au-dessus de la liste, plusieurs groupes de commandes : « Par série / Par référence », « Produits / En situation », tri, 2/3/4 colonnes | Avant de choisir un produit, il doit apprendre à se servir de cet outil | P1 Une vue par défaut claire, les commandes rares plus loin
+Dans les cartes, un grand carreau et une petite mosaïque n’occupent pas la même part de l’image ; certaines cartes de collection montrent une pièce spéciale ou une mosaïque pour représenter toute la collection | Il ne voit pas si deux cartes montrent des choses comparables | P0 Définir ce que représente une carte et comment choisir l’image principale
+Une collection effet bois affiche « 4 formats », en comptant les dimensions du carreau principal et celles des plinthes | Il peut croire que le carreau principal existe en 4 formats | P0 Compter à part carreaux principaux et pièces coordonnées (cause supposée, à vérifier dans les données)
+L’« usage » de la robinetterie mélange lavabo, lavabo haut, douche et encastré | Usage, hauteur et mode d’installation se retrouvent dans un même groupe d’options | P0 En faire plusieurs attributs distincts
+Une recherche exacte du code format P2012E renvoie une carte marquée P2616E, et le lien ne garde pas la variante trouvée | Le produit est trouvé, mais impossible de vérifier que c’est bien la variante saisie | P0 La variante trouvée suit sur la carte, la fiche et le devis
+
+P2012E est un code format commun aux couleurs Cedro et Nogal : obtenir deux résultats n’est donc pas une erreur. Le problème, c’est que le code saisi, le code affiché sur la carte et la sélection conservée à l’ouverture ne concordent pas. Chaque résultat devrait indiquer « Cedro, 20 × 120 cm, trouvé par le code format P2012E » et garder ce format à l’ouverture. Il en va de même pour le filtre « beige + 60 × 120 » : carte, prix et fiche doivent correspondre à une même variante qui remplit les deux critères, et non associer une couleur A beige et une couleur B en 60 × 120 pour former une combinaison qui n’existe pas.
+
+### Les 10 à regarder en premier
+
+Site | Ce qu’on peut vérifier sur le site officiel | Comment s’en servir | À ne pas recopier
+Porcelain Superstore | La liste indique le nom, le format et le prix au m² | Fixer l’ordre des champs des cartes, pour voir d’un coup d’œil ce qui distingue des produits proches | Les étiquettes promotionnelles et la densité d’un site de vente au détail
+Fireclay Tile | Couleur, surface, forme et format se choisissent par étapes ; un tableau des usages répond oui ou non point par point | Permettre au client de vérifier ce qu’il a choisi et où il peut le poser | Les unités impériales, les délais et leurs conclusions techniques
+Laminam | Chaque finition ne liste que les dimensions de plaque, épaisseurs et nombres de faces graphiques qui existent | Ne proposer que les combinaisons existantes ; expliquer la différence entre plaque entière et détail du veinage | Prendre les noms techniques propres au fabricant pour des catégories générales
+Florim | Le tableau des variantes relie couleur, finition, format et code, et sépare carreaux de base, décors et pièces spéciales | Établir de vraies relations entre variantes, et séparer carreau principal et pièces coordonnées | Un long récit de collection qui passe avant la vérification du produit
+Atlas Concorde | La page d’une couleur sépare formats courants, versions antidérapantes et pièces de finition | Les versions d’un même modèle aux performances différentes, et les pièces de finition, ont chacune leur identité | Remplacer les performances de la variante choisie par celles de toute la collection
+Ca’ Pietra | Deux vues, ambiance / produit ; les formats sont listés sous chaque couleur | Garder la bascule ambiance / produit, les deux images renvoyant au même produit | Créer un second jeu de données qui ne concorde pas avec le catalogue
+Mandarin Stone | Formats et prix clairs ; le tableau des usages distingue sol de salle de bains et sol de douche | Transformer les données techniques en questions auxquelles le client peut répondre | Un simple « convient à la salle de bains » qui efface la différence entre mur, sol et sol de douche
+Marazzi | La collection donne d’abord son éventail, et les photos d’ambiance signalent les produits et formats utilisés | Chaque photo de pièce renvoie à un vrai produit disponible | Additionner modèles et pièces coordonnées en un nombre flou
+Duravit | Les lavabos se filtrent par type, trou de robinetterie, trop-plein et dimensions | Robinetterie, lavabos, meubles et douches ont chacun leurs caractéristiques | Montrer tels quels les symboles techniques au client particulier
+IKEA France | Nom de collection + nom courant du produit + dimensions, avec ce qui est inclus et ce qui est vendu à part | Éviter que le client prenne toute la photo d’ambiance pour un seul devis | Créer de faux ensembles quand on ne vend pas d’ensemble
+
+### Catégories : savoir d’abord ce que le client veut acheter
+
+- Produits: Quel produit je cherche ? Cinq grandes familles de produits et une liste filtrable.
+- Inspirations: Quel espace, quel style je veux ? Exemples de pièces, collections choisies, associations de couleurs et calepinages ; chaque image renvoie aux produits.
+- Marques: Je connais déjà le fabricant. Présentation de la marque, ses produits et ses collections.
+- Ma sélection: Qu’ai-je choisi, et comment tout valider ensemble ? Configurations précises mises en favoris, comparaison entre produits du même type, échantillons et devis de projet.
+- Contact: Qui peut m’aider à vérifier ? Conseil, magasin ou contact projet, avec le produit consulté.
+
+Famille de produits, forme (carreau, mosaïque, carreau de forme), rôle (pose principale, décor, finition, plinthe), emplacement, pièce, aspect, matière, marque et collection sont des dimensions différentes : ne pas les entasser dans une seule arborescence. La mosaïque est une forme, elle peut couvrir tout un mur et n’est pas une pièce coordonnée ; un carrelage effet bois n’est pas du bois. « Salle de bains », « beige », « effet marbre » peuvent servir de raccourcis, avec en dessous les mêmes attributs.
+
+L’« usage » de la robinetterie se limite à lavabo, douche, baignoire, bidet, cuisine. La version haute relève d’un attribut de hauteur, le montage mural de l’emplacement, apparent / encastré du corps du robinet. Mural et encastré peuvent être vrais en même temps : ce ne sont pas des options exclusives.
+
+### Niveaux de produit : ce que représente une carte
+
+- Marque: Qui fabrique, par exemple Baldocer.
+- Collection: Famille commerciale ou de design, par exemple Otawa ; elle peut comprendre carreau principal et pièces coordonnées. Ne pas inventer de collection pour un produit qui n’en a pas.
+- Modèle: Un dessin et un type qu’on peut comparer comme une même chose. Le carreau principal effet bois Otawa est un modèle, la plinthe Otawa une pièce coordonnée ; dans une même collection, le mitigeur de lavabo et celui de douche sont deux modèles.
+- Variante: Combinaison réelle de couleur, surface, format et épaisseur, par exemple Cedro + 20 × 120 cm ; chaque combinaison a un identifiant interne unique.
+- Vente et approvisionnement: Unité, conditionnement, prix, délai. Vente au carton, au carreau ou au m² : l’information se rattache à la variante, pas seulement à la collection.
+- Associations: Pièces d’installation indispensables, pièces compatibles, produits assortis et pièces de remplacement sont notés à part ; « va bien avec » ne veut pas dire « indispensable à la pose ».
+
+Pour la couleur, enregistrer à la fois le nom du fabricant et la famille de couleur ; pour les dimensions, le format nominal et les dimensions réelles (60 × 60 et 59,8 × 59,8) ; référence fabricant, code format, référence du distributeur et code-barres ont chacun leur type : ne pas tous les appeler « Référence ».
+
+Trois tâches, trois niveaux de détail : quand la couleur et le format ne sont pas choisis, regrouper par modèle avec des pastilles de couleur ; quand couleur, usage et format sont filtrés, ne lister que les modèles ou variantes qui remplissent tous les critères, et les présélectionner à l’ouverture ; quand un code précis est saisi, lister les résultats exacts en indiquant le type de code. Une vue appelée « par collection » ne contient que des collections.
+
+### Recherche : trouver, puis comprendre pourquoi
+
+- P2012E: Correspondance exacte avec le code fabricant, dont le type est reconnu : « ce code format correspond à 2 couleurs », affichage en 20 × 120.
+- Otawa Cedro: Collection et couleur : montrer d’abord cette couleur et les formats qui existent réellement.
+- carrelage beige 60x120: Catégorie, famille de couleur et format nominal reconnus ensemble ; afficher les critères compris ; chaque résultat doit avoir une variante qui les remplit tous.
+- effet bois salle de bain: Aspect et pièce, puis demander : mur ou sol ? « Convient au mur de salle de bains » ne permet pas de conclure « convient au sol de douche ».
+- 60 x 120, 60×120, 600x1200 mm: Harmoniser l’écriture et les unités, en gardant séparés format nominal et dimensions réelles.
+
+Ordre : codes et modèles exacts, puis intentions précises comme collection + couleur, puis produits qui remplissent tous les critères. Les résultats obtenus en assouplissant les critères sont signalés « Choix proches », avec le critère assoupli. Un 60 × 120 ne doit pas se glisser parmi les 60 × 60 ; effet bois et bois véritable, effet marbre et marbre naturel ne sont pas synonymes. Sans chiffres de vente réels, ne pas appeler un tri « Meilleures ventes ».
+
+Sans résultat, dire au client si c’est le format, la couleur ou l’usage qui ne correspond pas, et proposer d’assouplir critère par critère ; les critères qui décident si le produit peut être posé, comme l’antidérapance ou l’usage extérieur, ne sont pas supprimés automatiquement. La variante trouvée détermine l’image, le titre et le format de la carte, les options par défaut de la fiche, le prix et le conditionnement, la comparaison, les favoris et le devis.
+
+### Page liste et cartes
+
+- Image du produit Cadres de même taille, en précisant s’il s’agit du carreau entier, d’un gros plan de texture ou d’un rendu posé ; les lames ne sont pas étirées, et une pièce coordonnée ne représente pas le carreau principal.
+- Nom courant Par exemple Carrelage effet bois – Otawa Cedro, pas seulement le nom de collection ou un code.
+- Marque et collection Pour retrouver l’origine, sans masquer ce qui distingue le produit.
+- Format correspondant à la recherche Si 60 × 120 a été choisi, afficher ce format ; sans filtre, afficher l’éventail disponible.
+- Informations clés Usage vérifié, surface, prix avec son unité, ou un accès clair au devis.
+- Couleurs et actions secondaires Quelques pastilles, le nombre d’autres couleurs, favoris et comparaison, sans tout empiler sur l’image.
+
+Ordre de la page : fil d’Ariane, titre, une phrase d’explication et le nombre de résultats avec son unité ; quelques entrées fréquentes (aspect, emplacement) ; critères choisis et tri ; puis la première rangée de cartes, le plus tôt possible. Guides d’achat et histoire des marques vont là où ils ne gênent pas la liste.
+
+« 662 références » et « 44 collections » ne comptent pas la même chose : si la liste montre des modèles, donner le nombre de modèles ; si elle montre des variantes vendues, le nombre de variantes. Pour le carrelage, indiquer le €/m², le prix du carton et la surface par carton ; la robinetterie se vend à la pièce, les plinthes à la pièce ou au mètre. Sans prix ni stock fiables, écrire « Sur devis », ne pas afficher 0 €, et ne pas laisser croire qu’un produit présent au catalogue est en stock.
+
+### Fiche produit : confirmer le choix, puis la documentation
+
+Premier écran : à gauche l’image principale et les miniatures (couleur en cours, carreau ou plaque entière, détail, ambiance, schéma des dimensions) ; à droite la zone de confirmation : nom courant, marque et collection, couleur, format, surface, usages clés, état de vente ou de devis, et seulement ensuite les boutons. À côté du bouton, d’abord une ligne « Configuration sélectionnée : Cedro · 20 × 120 cm », puis « Code format fabricant : P2012E » ; le bouton principal est « Demander un devis pour cette configuration », et les plinthes et pièces analogues vont dans « Plinthes et pièces coordonnées ».
+
+- Usages et caractéristiques: Où le poser, avec quelles limites ; « inconnu » et « ne convient pas » sont distincts.
+- Dimensions et conditionnement: Format nominal et dimensions réelles, épaisseur, carreaux et surface par carton, unité de vente.
+- Photos du produit et des pièces: Préciser quel produit est photographié ; plaque entière et détail séparés.
+- Documentation technique et de pose: Fiches techniques, pose, entretien et documents de performance groupés, avec le modèle et la version concernés.
+- Accessoires indispensables ou compatibles: Pièces d’installation indispensables, compatibles, assorties et de remplacement signalées séparément.
+- Choix proches: Avec la raison : même aspect dans un autre format, autre couleur de la même collection, etc.
+
+Avec des données de conditionnement fiables, on peut calculer la quantité. Exemple : 20 m², le client choisit 10 % de marge, 1,44 m² par carton ; il faut 22 m², soit 16 cartons en arrondissant au-dessus, pour 23,04 m² obtenus. Les 10 % ne sont qu’un exemple, pas une recommandation fixe ; sans données de conditionnement, passer la main à un conseiller, sans inventer de résultat précis. Le devis conserve la variante choisie, le nom affiché, le type et la valeur du code, la surface ou la quantité, les remarques et le lien d’origine ; échantillon et commande ferme sont séparés.
+
+### Mettre d’abord les données en ordre
+
+- Identité: Identifiant interne unique de la variante, marque, collection et modèle du fabricant, code fabricant d’origine et son type, source.
+- Objet: Type de produit, forme, rôle ; la collection peut rester vide, mais ne doit pas être inventée.
+- Aspect: Nom de coloris du fabricant, famille de couleur standard, effet, finition ; les correspondances sont relues.
+- Dimensions: Format nominal et dimensions réelles enregistrés séparément, unités harmonisées, épaisseur distincte de la longueur et de la largeur.
+- Combinaisons existantes: N’enregistrer que les combinaisons réelles, sans générer toutes les permutations couleur × format × surface.
+- Usages et performances: Pour chaque valeur, la variante concernée, la page ou le document source, la version ou la date de vérification ; « inconnu » ne veut pas dire « non ».
+- Images: Type d’image, modèle, couleur et format représentés ; produits réellement utilisés sur chaque photo d’ambiance.
+- Vente: Unité de prix, conditionnement, source du prix et de la disponibilité, conduite à tenir quand ils manquent.
+- Associations: Les quatre liens indispensable, compatible, assorti, remplacement, et leur portée.
+
+Pour les produits extraits de PDF, garder le nom du fichier, la page, l’année ou la version du fabricant, distinguer extraction automatique et vérification manuelle, et marquer les champs clés « vérifié / à vérifier / manquant ». Cartes, pages d’inspiration, fiches et récapitulatifs de devis sont tous produits à partir du même enregistrement. Les sites de référence se trompent aussi : chez Porcelain Superstore, un produit annonce 6 carreaux par carton dans le texte et 4 dans les caractéristiques ; chez Duravit, la variante et la description générale d’un lavabo se contredisent sur le trop-plein. On reprend la manière de présenter ; les faits sur les produits sont à vérifier soi-même.
+
+### Ordre de mise en œuvre et dix critères de recette
+
+- P0 Objets et parcours: Unifier la définition de collection, modèle, variante et pièce coordonnée, séparer les attributs de robinetterie, préciser les types de code, réparer la chaîne qui va de la recherche par code au devis, et faire mener l’entrée du catalogue directement à la liste.
+- P1 Deux modèles de page: Construire les gabarits liste et fiche du carrelage et de la robinetterie avec 20 à 30 cas réels difficiles : plusieurs couleurs et formats, même nom mais matière différente, carreau principal et pièces coordonnées, un code commun à plusieurs couleurs, sans prix, usage inconnu, produit arrêté, sans collection, pièce d’installation indispensable en sanitaire.
+- P2 Recherche et projet: Croisement de plusieurs critères, état sélectionné, favoris, comparaison et enregistrement du devis ; calcul de la quantité et du conditionnement quand les données existent.
+- P3 Extension des données et vérification sur mobile: Normaliser les données des fournisseurs, publier selon le degré de vérification, nettoyer images et sources, vérifier l’usage au téléphone et au clavier.
+- P4 Améliorations facultatives: Recherche en langage courant, recherche par image, outils de visualisation dans la pièce, une fois que la recherche et la confirmation d’un produit sont fiables.
+- Un client qui ne connaît pas les marques trouve depuis « Carrelage » un produit « beige, 60 × 120, vérifié pour le sol intérieur », et peut dire ce qu’il a sélectionné.
+- Une recherche de P2012E indique qu’il s’agit d’un code format ; la carte affiche 20 × 120, ce format est conservé à l’ouverture et la couleur n’est pas changée sans le dire.
+- Couleur, format et usage sont remplis par une même variante, et non séparément par plusieurs variantes de la collection.
+- La vue « par collection » ne contient pas de produits isolés sans explication ; le nombre de résultats correspond aux objets affichés.
+- Mosaïques, carreaux courants, décors et pièces de finition ont une forme et un rôle définis ; l’image principale n’est pas remplacée par celle d’une pièce coordonnée.
+- Une combinaison de couleur et de format qui n’existe pas ne peut pas être choisie ; s’il faut changer une autre option, la raison est donnée et le client confirme.
+- On peut comparer trois produits du même type ; une donnée absente est notée « à confirmer », pas « non », et aucune certification sans source n’apparaît.
+- Le devis garde le produit, le type de code, le format, la couleur, la quantité et l’intention du client.
+- Au retour à la liste, filtres, tri et position sont conservés ; sur téléphone, les longs noms de produits en français, les unités et le bouton principal restent lisibles.
+- Pour un même produit, page d’inspiration, page collection, liste, fiche et devis tirent les données clés du même enregistrement.
+
+On peut demander à 5 clients cibles qui ne connaissent pas ces marques de faire ces tâches : au moins 4 doivent trouver en 60 à 90 secondes un produit répondant à un critère donné et le nommer correctement, et un code exact ne doit pas mener à une mauvaise variante. C’est un objectif proposé, pas un résultat mesuré.
+
+Sur le site de test, on s’en est tenu à un accès sur ordinateur, des captures d’écran et quelques clics : aucune demande de devis envoyée, aucune modification du site, ni version mobile, ni prix et stocks réels, ni données internes consultés. Pour les 50 cas externes, on a surtout lu le texte et la structure des pages officielles ; recherche dynamique, version mobile, prix et stocks, panier et envoi de devis n’ont pas été testés site par site. Le catalogue public de Material Bank ne s’ouvrait pas ; Neolith, Tile Mountain, Walls and Floors et Bedrosians ont des contenus dynamiques ou un accès restreint.
+
+### Catalogues produits (50)
+
+#### K01 · Marazzi
+Pays / secteur : Italie · Marque de carrelage
+Lien exact : https://www.marazzigroup.com/collections/
+Principe : La collection indique d’abord l’éventail des couleurs, formats et finitions, puis signale sur les photos d’ambiance les produits et formats utilisés. Utile pour relier le visuel principal d’une collection à ses produits, afin que le client qui aime un rendu retrouve le modèle correspondant.
+Pour un site de carrelage : Reprendre d’abord les cartes qui regroupent une collection ou une famille de couleurs, et indiquer sur chaque visuel le carreau utilisé, pour que le client sache quel modèle il a vu sur l’image.
+À ne pas copier : Ne pas reprendre tout le contenu des longues pages de collection d’une grande marque ; un distributeur doit placer plus haut le devis, les formats disponibles et les conditions d’approvisionnement. N’afficher des chiffres sur le catalogue que si les liens entre variantes sont fiables.
+Mots-clés : éventail de la collection / produits repérés sur les photos
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Collection Uniche https://www.marazzigroup.com/collections/uniche-collection/
+
+#### K02 · Atlas Concorde
+Pays / secteur : Italie · Marque de carrelage
+Lien exact : https://www.atlasconcorde.com/en/advanced-search
+Principe : La page d’une couleur liste séparément les formats courants, les versions antidérapantes, les pièces coordonnées et les autres couleurs. Utile pour hiérarchiser collection, coloris, format et pièces coordonnées, sans mélanger des objets différents dans une même grille de comparaison.
+Pour un site de carrelage : Organiser collection → couleur / surface → combinaisons de formats existantes, avec les pièces coordonnées dans un groupe à part. Les filtres techniques peuvent rester sous « Plus de filtres » ; l’accès courant ne montre que l’usage, la couleur, l’aspect, le format et le prix.
+À ne pas copier : Ne pas déplier par défaut une dizaine de critères techniques, ni abandonner des filtres sans le dire en changeant de catégorie. Une réinitialisation des filtres doit être clairement signalée, ou conserver les critères compatibles.
+Mots-clés : pièces coordonnées à part / combinaisons existantes
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Log Select Bright Pure https://www.atlasconcorde.com/en/ac-collection/log-select/bright-pure ; Porcelain Tile Collections https://www.atlasconcorde.com/en/ac-collection
+
+#### K03 · Florim
+Pays / secteur : Italie · Marque de carrelage
+Lien exact : https://www.florim.com/en/products/all-collections
+Principe : La zone des caractéristiques relie dans un tableau couleur, finition, format et référence, et sépare carreaux de base, décors et pièces spéciales. Utile pour corriger les combinaisons proposées et éviter que le client croie que toute couleur existe dans tout format.
+Pour un site de carrelage : Faire de « Voir les collections / Voir les produits » un choix explicite ; sur la fiche, remplacer les listes déroulantes à combinaison libre par un tableau des variantes réellement disponibles, et séparer carreaux courants, décors et plinthes.
+À ne pas copier : L’histoire du designer peut aller dans une zone secondaire ; un distributeur n’a pas besoin de faire de chaque collection un long dossier artistique. Ne pas simplement juxtaposer la liste des couleurs et celle des formats, ce qui laisse croire que toute combinaison est disponible.
+Mots-clés : tableau des variantes / pièces coordonnées à part
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Compatta https://www.florim.com/en/products/all-collections/compatta
+
+#### K04 · Porcelanosa Store
+Pays / secteur : Espagne · Boutique en ligne de la marque
+Lien exact : https://store.porcelanosa.com/uk/tiles
+Principe : La fiche réunit le prix au m², le prix du carton, le nombre de carreaux et la surface couverte, avec une saisie en cartons ou en surface. Utile pour harmoniser les unités de vente, afin qu’un devis ou un achat porte sur un format et une quantité précis.
+Pour un site de carrelage : On peut reprendre la structure « les entrées par pièce orientent, le type de produit détermine les filtres » ; la fiche doit réunir dans la même zone d’achat le €/m², le €/carton, les m²/carton, le nombre de cartons et la surface réellement couverte.
+À ne pas copier : Le prix, le taux de chute et le délai de la page d’exemple ne valent que pour ce produit, au moment de la consultation. Un distributeur ne doit pas remplir ces champs sans prix, stock ou délai fiables ; il affiche alors « Sur devis » et explique comment la demande est confirmée.
+Mots-clés : unités de vente / nombre de cartons
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Carrara Blanco Pulido 59.6X59.6 https://store.porcelanosa.com/uk/carrara-blanco-pulido-59-6x59-6
+
+#### K05 · Laminam
+Pays / secteur : Italie · Grandes plaques
+Lien exact : https://www.laminam.com/en/products/
+Principe : On choisit d’abord la finition, puis la page liste les formats, épaisseurs et nombres de faces graphiques disponibles pour cette finition, avec un lien vers la version en livre ouvert. Utile pour corriger le sélecteur de variantes et ne montrer au client que les combinaisons qui existent.
+Pour un site de carrelage : La vue par matière peut regrouper par « collection + couleur / surface », en séparant toutefois les différents types de produit d’une même collection ; la carte indique l’éventail des formats et finitions, et la fiche ne montre que les combinaisons qui existent dans cette couleur.
+À ne pas copier : La gamme Laminam est assez homogène ; un catalogue multimarque a aussi besoin de la marque, du type de produit et de l’unité de vente. Les noms d’épaisseur propres au fabricant doivent être convertis en millimètres compréhensibles par tous, en gardant le nom d’origine.
+Mots-clés : combinaisons existantes / épaisseur
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Taj Mahal https://www.laminam.com/en/products/taj-mahal/ ; Collections https://www.laminam.com/en/collections/
+
+#### K06 · Neolith
+Pays / secteur : Espagne · Grandes plaques
+Lien exact : https://www.neolith.com/en/all-colours/
+Principe : L’entrée produits permet de chercher un matériau par modèle, couleur ou motif ; les usages par espace ont leur propre navigation. On peut s’inspirer de cette séparation entre matériaux et espaces ; les cartes dynamiques et le contenu actuel des fiches n’ont pas été entièrement vérifiés, les éléments sont limités.
+Pour un site de carrelage : On peut reprendre la séparation entre « voir par modèle de matériau » et « voir par usage », ainsi que la répartition des rôles entre photo de la plaque entière, photo de réalisation et documentation technique ; ce sont des recommandations, pas les résultats d’un test de l’interface actuelle.
+À ne pas copier : La notoriété de la marque ne veut pas dire que chaque partie du site actuel est réussie. Ce cas ne doit pas figurer dans la liste courte des interfaces vérifiées comme les meilleures ; les listes dynamiques sont à revoir à la main.
+Mots-clés : matériaux et espaces séparés
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Victoria (index de recherche) ; Victoria (page ouverte directement) https://www.neolith.com/en/collections/iconic-design/victoria/
+
+#### K07 · Cosentino
+Pays / secteur : Espagne · Plans de travail et grandes plaques
+Lien exact : https://www.cosentino.com/fr-fr/couleurs/dekton/
+Principe : La fiche regroupe finition, épaisseur, dimensions de plaque et documents techniques, avec le veinage de la plaque entière et des réalisations. Cela aide à distinguer un échantillon de couleur d’une plaque entière et à bien comprendre le motif d’une grande plaque.
+Pour un site de carrelage : Ajouter une courte explication à côté de termes comme Mat, Poli, Structuré, Antidérapant, et montrer la plaque entière pour les grands formats, plutôt qu’un petit extrait qui trompe sur le veinage.
+À ne pas copier : Même couleur ne veut pas dire même matériau, même usage ou même prix. Une suggestion de produit similaire doit d’abord respecter l’usage et le format, puis seulement comparer la couleur ; ne pas proposer un matériau qui ne peut pas remplacer l’autre au seul motif qu’il lui ressemble.
+Mots-clés : veinage de la plaque entière / explication des finitions
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Dekton Kreta https://www.cosentino.com/fr-fr/couleurs/dekton/kreta/
+
+#### K08 · Mutina
+Pays / secteur : Italie · Carrelage design
+Lien exact : https://www.mutina.it/en/collection
+Principe : La collection explique les modules de formats, les couleurs et finitions, les règles d’assemblage et de joints, et présente les pièces d’angle et de finition. Utile pour les carreaux décoratifs : le client comprend comment les poser ensemble, au lieu de voir un seul carreau.
+Pour un site de carrelage : Pour les carreaux décoratifs, les mosaïques et les carreaux de forme, montrer des calepinages et le schéma des joints, pas seulement la photo d’un carreau ; la page collection précise quelles couleurs et formes vont ensemble.
+À ne pas copier : Le designer n’est pas le premier filtre qu’utilise un client ordinaire ; ne pas reprendre les noms abstraits d’une marque d’art en omettant le format, la matière, l’usage et l’accès au devis.
+Mots-clés : calepinage / carreaux de forme
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : DIN by Konstantin Grcic https://www.mutina.it/en/collection/din-by-konstantin-grcic
+
+#### K09 · LEA Ceramiche
+Pays / secteur : Italie · Marque de carrelage
+Lien exact : https://www.leaceramiche.com/products
+Principe : La collection se résume par le nombre d’épaisseurs, de formats, de couleurs et de finitions ; chaque couleur liste ensuite ses formats et ses plinthes. Cette présentation par niveaux évite de fondre l’éventail du carreau principal et les dimensions des pièces coordonnées en un chiffre flou.
+Pour un site de carrelage : Reprendre directement la séparation en quatre groupes : aspect, pièce, emplacement, caractéristiques techniques. Le catalogue principal dit seulement ce qu’est le produit ; les autres attributs passent par des entrées parallèles et des filtres.
+À ne pas copier : Un argument technique de marque comme « antibactérien » ne remplace pas une caractéristique vérifiable ; une collection adaptée à une pièce ne signifie pas que chaque référence convient aux zones humides ou au sol.
+Mots-clés : éventail de la collection / pièces coordonnées à part
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Bio Recover https://www.leaceramiche.com/products/collection/bio-recover
+
+#### K10 · Cotto d’Este
+Pays / secteur : Italie · Marque de carrelage
+Lien exact : https://www.cottodeste.com/products
+Principe : La fiche organise formats et finitions par épaisseur, et liste à part les pièces spéciales et les documents techniques. Utile pour expliciter les liens entre variantes qui changent l’usage, et traduire les noms techniques du fabricant en informations compréhensibles.
+Pour un site de carrelage : Pour les produits dont l’épaisseur change l’usage, écrire clairement sur la fiche les combinaisons valables épaisseur → format → finition, avec les pièces coordonnées à part ; résumer par « 4 couleurs / 3 formats / 2 finitions » au lieu d’une longue suite de références.
+À ne pas copier : Ne pas recopier les sigles techniques de la marque, ni prendre les textes commerciaux du fabricant sur la résistance ou l’effet antibactérien pour une garantie valable pour tous les produits ; les usages clés restent liés à une variante précise et à une preuve.
+Mots-clés : épaisseur / documentation technique
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Blutech https://www.cottodeste.com/products/collection/blutech?color=6387
+
+#### K11 · Mirage
+Pays / secteur : Italie · Marque de carrelage
+Lien exact : https://mirage.it/en/products/find-product
+Principe : La collection liste ses variantes de coloris et donne accès aux favoris, à une planche de matériaux, aux fiches techniques et aux documents de pose. La sélection mise en avant renvoie ainsi à des produits réellement disponibles, avec le modèle et le format exacts.
+Pour un site de carrelage : Garder deux chemins : « s’inspirer par collection » et « chercher un produit par critères » ; les favoris doivent pouvoir produire une liste de matériaux du projet, avec le coloris et le format exacts, à discuter en magasin.
+À ne pas copier : Toutes les situations n’ont pas besoin d’un outil complexe de planche d’ambiance. Il faut d’abord que les favoris gardent le format, ensuite seulement penser au montage d’images ; les nombreux critères techniques de la page de recherche doivent être repliés par défaut.
+Mots-clés : liste de favoris / collections et recherche de produits
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Collections https://mirage.it/en/products/collections ; Glocal https://mirage.it/en/products/collections/glocal
+
+#### K12 · Ceramiche Refin
+Pays / secteur : Italie · Marque de carrelage
+Lien exact : https://www.refin-ceramic-tiles.com/tile-flooring/
+Principe : Sous une même couleur figurent format, finition, épaisseur et référence ; décors et mosaïques ont leur propre rubrique. Cela évite d’aller et venir entre les pages de formats et sépare clairement le produit principal de ses décors.
+Pour un site de carrelage : Le filtre de format peut proposer d’abord « petit / courant / grand format / lame », puis les dimensions standard ; sur la fiche, chaque couleur liste les formats vendus et leurs références, pour éviter de comparer sur plusieurs pages.
+À ne pas copier : « Grand format » est une entrée commode mais ne remplace pas les vraies dimensions ; il faut permettre un filtrage précis et indiquer l’unité. Ne pas additionner les appellations de format propres à chaque marque en des dizaines d’options en double.
+Mots-clés : filtre par format / codes et références
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Vetri https://www.refin-ceramic-tiles.com/tile-flooring/vetri/
+
+#### K13 · Emilgroup
+Pays / secteur : Italie · Groupe céramique
+Lien exact : https://www.emilgroup.com/collections/
+Principe : La marque est un filtre parmi d’autres (couleur, aspect, usage, format, épaisseur) et il n’est pas obligatoire de la choisir d’abord. Utile pour un catalogue multifournisseur : le client part de son besoin, puis compare marques et collections.
+Pour un site de carrelage : La marque doit être un filtre facultatif, pas le premier niveau obligatoire du catalogue de carrelage. Établir pour tous les fournisseurs un même vocabulaire de couleurs, d’aspects, d’unités et d’usages, en gardant le nom d’origine du fabricant en complément.
+À ne pas copier : Un même libellé de filtre ne garantit pas des performances équivalentes ; les noms de finitions déposés par les marques doivent être rattachés à une description générale, en gardant le texte d’origine. Ne pas compléter automatiquement des données non vérifiées.
+Mots-clés : filtre par marque / dictionnaire d’attributs
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Unique Concrete https://www.emilgroup.com/fr/collections/marque/provenza/unique-concrete/
+
+#### K14 · Ragno
+Pays / secteur : Italie · Marque de carrelage
+Lien exact : https://www.ragno.co.uk/collections/
+Principe : La collection résume d’abord l’éventail des couleurs et des formats, et les photos d’ambiance indiquent le nom, le format et le code des produits. Utile pour fixer un ordre commun des champs sur les cartes et garantir que chaque photo d’inspiration renvoie à un vrai produit.
+Pour un site de carrelage : Fixer le même ordre de champs sur toutes les cartes de collection, et rattacher chaque photo d’ambiance à un produit précis. Les entrées par catégorie et par usage peuvent s’appuyer sur les mêmes données produit, sans dupliquer les produits.
+À ne pas copier : Marazzi et Ragno sont proches sur ce point ; les deux cas sont gardés, mais ne comptent pas comme deux études utilisateurs indépendantes. Les longues pages de collection ont besoin d’une navigation et de sections dépliables.
+Mots-clés : produits repérés sur les photos / champs des cartes
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Incanto https://www.ragno.co.uk/collections/incanto-collections/
+
+#### K15 · FAP Ceramiche
+Pays / secteur : Italie · Marque de carrelage
+Lien exact : https://www.fapceramiche.com/en/products/
+Principe : Dans une même collection, la faïence murale à pâte blanche et le grès cérame sont présentés séparément, de même que les calepinages et les documents des pièces coordonnées. Cela évite de prendre des produits de même nom et de même couleur pour des variantes aux emplacements et performances identiques.
+Pour un site de carrelage : Quand une collection comprend à la fois de la faïence et du carrelage de sol, les regrouper clairement et indiquer la matière ; ne pas les fusionner par nom ou par couleur en variantes interchangeables.
+À ne pas copier : « Même collection » ne garantit pas le même usage. Faïence, sol en grès cérame, décors et pièces de finition ont chacun leurs usages possibles et leurs propres variantes.
+Mots-clés : faïence et carrelage de sol / usages possibles
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : ROMA https://www.fapceramiche.com/en/products/roma/
+
+#### K16 · ABK
+Pays / secteur : Italie · Marque de carrelage
+Lien exact : https://www.abkgroup.it/en/abk/floor-and-wall-tiles/
+Principe : La fiche collection résume en quelques lignes la matière, la finition, le format et l’épaisseur, et regroupe l’accès au catalogue et aux fiches techniques. Le client identifie d’abord le produit, puis ouvre si besoin la documentation technique et les galeries de photos.
+Pour un site de carrelage : Près du titre de la fiche, prévoir un accès « Fiche technique / Nous consulter » ; dans le premier écran ou juste après, un résumé clair de la matière, du format, de l’épaisseur et de la finition ; la documentation complète sert aux vérifications approfondies.
+À ne pas copier : Ne pas aligner toutes les finitions et tous les formats possibles comme s’ils se combinaient librement : il faut garder les combinaisons disponibles. Des outils avancés comme Virtual Stylist ne passent pas avant la clarté du catalogue de base.
+Mots-clés : résumé technique / documentation technique
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Advanced Search https://www.abkgroup.it/en/abk/floor-and-wall-tiles/advanced-search/ ; SENSI ROMA https://www.abkgroup.it/en/abk/floor-and-wall-tiles/sensi-roma/
+
+#### K17 · Living Ceramics
+Pays / secteur : Espagne · Céramique architecturale
+Lien exact : https://livingceramics.com/en/products/
+Principe : Le tableau des variantes donne à la fois le format nominal et les dimensions réelles, et sépare les matières différentes d’une même collection. On peut ainsi chercher par format courant tout en vérifiant les cotes, sans prendre le nom commercial pour une dimension de pose exacte.
+Pour un site de carrelage : Enregistrer et afficher séparément le format commercial (« 60 × 60 ») et les dimensions réelles (« 59,8 × 59,8 ») ; dans une même collection, regrouper aussi par matière plutôt que de lister tous les noms à la suite.
+À ne pas copier : Ne pas remplacer le format nominal par la cote mesurée, sinon le client ne trouve plus le produit ; afficher par défaut le format commercial et garder la cote exacte dans la partie technique. Ne pas fusionner le stock de matières différentes d’une même collection.
+Mots-clés : format nominal et dimensions réelles / tableau des variantes
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Bera&Beren https://livingceramics.com/en/productos/beraberen-6/
+
+#### K18 · WOW Design
+Pays / secteur : Espagne · Carrelage design
+Lien exact : https://www.wowdesigneu.com/collections/
+Principe : La collection résume la matière, les couleurs, les finitions et les formats ; chaque produit a ensuite son nom et son code, avec une explication des différences de fabrication. Utile pour organiser les carreaux décoratifs : carreau principal, pièces coordonnées et variations d’aspect ont chacun leur place.
+Pour un site de carrelage : La liste des carreaux décoratifs a besoin d’un filtre par forme ; la fiche montre le calepinage, les pièces d’angle et de finition, et explique les variations d’aspect. Pour l’usage, utiliser clairement « oui / non / à confirmer », lié à une matière et un format précis.
+À ne pas copier : Un mot présent dans le tableau des usages ne signifie pas que tout est possible, et les écarts de dimensions propres au style artisanal ne s’appliquent pas au carrelage courant. Les couleurs d’eau de piscine ne sont qu’une aide visuelle et ne remplacent pas un vrai échantillon.
+Mots-clés : calepinage / usages possibles
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Bejmat https://www.wowdesigneu.com/collection/bejmat/ ; Zellige Hexa https://www.wowdesigneu.com/collection/zellige-hexa/ ; Texiture (recherche par nom ou référence) https://www.wowdesigneu.com/collection/texiture/
+
+#### K19 · TileBar
+Pays / secteur : États-Unis · Vente de carrelage
+Lien exact : https://www.tilebar.com/plp/shop-tile-by-material/porcelain-tiles.html
+Principe : Prix au m², prix du carton, surface par carton et total sont réunis dans la même zone d’achat ; couleur et format se choisissent à part. À retenir : la variante choisie et les informations de prix restent cohérentes.
+Pour un site de carrelage : Reprendre la zone de récapitulatif : couleur et format choisis, unité de vente, surface par carton et total concordent. Après filtrage, présélectionner la variante qui correspond vraiment.
+À ne pas copier : Ses filtres de style et de format sont longs et ne sont pas à recopier tels quels ; les unités impériales et les conditions de livraison américaines ne s’appliquent pas en France.
+Mots-clés : unités de vente / récapitulatif de la variante
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Clay Calm, fiche produit ; Clay Calm, index des formats https://www.tilebar.com/product/clay-calm-16x32-matte-porcelain-tile.html
+
+#### K20 · Fireclay Tile
+Pays / secteur : États-Unis · Carrelage fait main
+Lien exact : https://www.fireclaytile.com/collections/original-ceramic
+Principe : On parcourt d’abord par couleur, puis on choisit la surface, la forme et le format ; un tableau oui / non indique si le produit choisi peut aller au sol, en douche, en piscine ou à l’extérieur.
+Pour un site de carrelage : Séparer la carte du modèle et la variante précise ; la variante choisie détermine l’usage, le délai, le prix et les informations transmises pour un devis ou un échantillon.
+À ne pas copier : Un fabricant qui produit à la demande n’est pas dans la situation d’un distributeur multimarque ; ne jamais créer de combinaison couleur × format que le fabricant ne propose pas.
+Mots-clés : usages possibles / combinaisons existantes
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Limewash 2x8 Matte, fiche produit https://www.fireclaytile.com/products/original-ceramic-matte-limewash-tile-2x8
+
+#### K21 · Heath Ceramics
+Pays / secteur : États-Unis · Carrelage fait main
+Lien exact : https://www.heathceramics.com/collections/classic-field
+Principe : La page collection relie les photos de réalisation à la couleur et au format utilisés, et regroupe délais, formes, largeur de joint, nombre de carreaux par surface et pièces de finition assorties.
+Pour un site de carrelage : Indiquer collection, couleur et format sous chaque photo d’ambiance, pour ne pas les confondre avec le format par défaut de la carte ; réunir les pièces de finition assorties sur la page collection.
+À ne pas copier : Les longues études de cas et la vente sur conseil d’une petite marque artisanale ne conviennent pas à un catalogue général de dizaines de milliers de références.
+Mots-clés : produits repérés sur les photos / pièces coordonnées à part
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Entrée des collections Tile https://www.heathceramics.com/pages/heath-tile
+
+#### K22 · Claybrook
+Pays / secteur : Royaume-Uni · Vente de carrelage
+Lien exact : https://www.claybrookstudio.co.uk/wall-and-floor-tiles/range/concreta
+Principe : Dans une même collection, la version courante, la version antidérapante et la version extérieure de 2 cm portent des noms explicites ; un oui / non / nous consulter distingue les usages, et pièces coordonnées et carreau principal restent bien identifiés.
+Pour un site de carrelage : Afficher clairement intérieur courant, extérieur 2 cm et antidérapant, et séparer les pièces coordonnées du carreau principal. Autoriser « nous consulter » pour l’usage.
+À ne pas copier : La comparaison variante par variante convient à l’intérieur d’une collection, pas à tout le site par défaut ; le prix au carreau doit être accompagné du prix au m².
+Mots-clés : versions antidérapante et extérieure / usages possibles
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Concreta Shell 2 cm, version extérieure https://www.claybrookstudio.co.uk/concreta-shell-60x60-2cm.html ; Index par type https://www.claybrookstudio.co.uk/wall-and-floor-tiles/type
+
+#### K23 · Mandarin Stone
+Pays / secteur : Royaume-Uni · Pierre et carrelage
+Lien exact : https://www.mandarinstone.com/collections/porcelain-tiles/
+Principe : Les cartes donnent un nom de modèle lisible et un prix au m² « à partir de » ; la fiche met côte à côte format, prix au carreau et prix au m², et un tableau des usages distingue sol courant et sol de douche.
+Pour un site de carrelage : Carte et fiche indiquent à la fois le modèle et le format choisi ; les autres matériaux visibles sur la photo sont liés à part, sans se mêler à l’identité du produit principal.
+À ne pas copier : Son entrée Material mélange vraies matières et effets d’imitation : le modèle de données doit les séparer. Les nombreuses étiquettes de style ne doivent pas toutes devenir des catégories principales.
+Mots-clés : unités de vente / usages possibles
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Hoxton, informations d’achat ; Hoxton, usages et formats https://www.mandarinstone.com/product/hoxton-bottle-green-gloss-porcelain/
+
+#### K24 · Topps Tiles
+Pays / secteur : Royaume-Uni · Chaîne de magasins de carrelage
+Lien exact : https://www.toppstiles.co.uk/floor-tiles
+Principe : Les cartes de collection et de variante changent selon le parcours, avec la mention d’autres options, le stock, les échantillons et la comparaison ; la fiche d’une variante indique surface, nombre de carreaux et arrondi au carton entier.
+Pour un site de carrelage : Quand un filtre ou une recherche mène à une variante précise, la carte affiche directement cette variante, tout en gardant un lien « autres formats disponibles ».
+À ne pas copier : Ne pas reproduire la densité de promotions ; sans stock magasin fiable, ne pas annoncer de retrait le jour même ; la comparaison suppose d’abord des champs harmonisés entre produits du même type.
+Mots-clés : variante trouvée par la recherche / nombre de cartons
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Rhomba, page produit https://www.toppstiles.co.uk/rhomba/rhombatm-torrano ; Index quantités et livraison https://www.toppstiles.co.uk/hallway/rhombatm-torrano ; Carte de variante avec autres options https://www.toppstiles.co.uk/bathroom-tiles/bold-marble
+
+#### K25 · Ca’ Pietra
+Pays / secteur : Royaume-Uni · Vente de carrelage
+Lien exact : https://capietra.com/collections/floor-tiles
+Principe : Deux vues, Room et Product ; sous chaque couleur figurent les formats et leurs prix ; échantillon, surface et nombre de cartons sont séparés, et photo d’ambiance et produit renvoient au même modèle.
+Pour un site de carrelage : On peut garder la bascule ambiance / matière, à condition qu’elle montre toujours le même modèle ; ne pas illustrer le carreau principal par la photo d’une pièce coordonnée.
+À ne pas copier : Les filtres techniques sont nombreux et doivent se déplier selon la tâche du client ; les unités et la fiscalité américaines ou britanniques ne se transposent pas telles quelles.
+Mots-clés : bascule ambiance / produit / unités de vente
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Dorset, choix de la couleur, du format et de la surface https://capietra.com/products/dorset-porcelain-white?variant=53512830648658
+
+#### K26 · Porcelain Superstore
+Pays / secteur : Royaume-Uni · Vente de carrelage
+Lien exact : https://www.porcelainsuperstore.co.uk/collections/floor-tiles
+Principe : La carte donne directement nom, format et prix au m² ; la fiche enchaîne surface saisie, nombre de cartons entiers, surface obtenue et total, et regroupe les caractéristiques techniques avec des explications.
+Pour un site de carrelage : La liste est le point le plus utile : nom du produit + format correspondant + surface + unité de prix ; sur la fiche, garder traçable la suite surface → cartons entiers → surface couverte → total.
+À ne pas copier : Pour Petra, le texte annonce six carreaux par carton, mais les caractéristiques indiquent Tiles per box = 4 : contradiction sur une même page. Reprendre une structure ne veut pas dire que les données du site de référence sont toujours justes.
+Mots-clés : champs des cartes / nombre de cartons
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Petra, zone d’achat ; Petra, conditionnement et formats https://www.porcelainsuperstore.co.uk/products/petra-ivory-modular-floor-tile
+
+#### K27 · Tile Mountain
+Pays / secteur : Royaume-Uni · Vente de carrelage
+Lien exact : https://www.tilemountain.co.uk/all-tiles-collection
+Principe : L’index détaillé du site montre format, référence, m² en stock, unité de prix et choix par surface ou par carreau ; à retenir pour la clarté des informations d’achat ; les pages dynamiques n’ont pas été vérifiées.
+Pour un site de carrelage : Donner un format précis, l’unité de vente et la surface disponible selon un stock fiable. Afficher d’abord correctement la variante trouvée par la recherche ; un code de format du fabricant n’équivaut pas automatiquement à une référence unique.
+À ne pas copier : Sans synchronisation des stocks, ne pas imiter la surface exacte en stock ; ce cas n’a été vérifié que sur l’index du contenu et ne peut pas recevoir de note complète sur la qualité de l’interface.
+Mots-clés : stock / codes et références
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Index du filtre couleur https://www.tilemountain.co.uk/all-tiles-collection?page=11 ; Cliff, index de la fiche produit https://www.tilemountain.co.uk/cliff-grafite-grey-porcelain-wall-and-floor-tiles-600x300
+
+#### K28 · Walls and Floors
+Pays / secteur : Royaume-Uni · Vente de carrelage
+Lien exact : https://www.wallsandfloors.co.uk/all-tiles
+Principe : L’index des listes donne le format complet et le prix au m² ; la fiche indique mur ou sol, intérieur ou extérieur, chauffage au sol, bords rectifiés et carreaux par m². Utile pour harmoniser les champs ; l’accès direct est limité.
+Pour un site de carrelage : Structurer mur / sol, intérieur / extérieur, format et carreaux par m², et garder sur la carte le format et l’unité de prix du modèle correspondant.
+À ne pas copier : Les classements R et PTV ne doivent pas se fondre en une vague promesse d’antidérapance ; l’usage technique doit s’appuyer sur une preuve pour la référence choisie.
+Mots-clés : champs des cartes / usages possibles
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Patterned Floor, index des cartes https://www.wallsandfloors.co.uk/patterned-floor-tiles?page=1 ; Scintilla, index de la fiche produit https://www.wallsandfloors.co.uk/antiquity-scintilla-black-tiles?_br_psugg_q=star
+
+#### K29 · The Tile Shop
+Pays / secteur : États-Unis · Chaîne de magasins de carrelage
+Lien exact : https://www.tileshop.com/material/porcelain
+Principe : Les pages de catégorie de matière expliquent le choix en quelques lignes, et des listes thématiques regroupent par intention de pose ; la page échantillon précise qu’un échantillon découpé ne montre pas la taille réelle du carreau entier.
+Pour un site de carrelage : Ne garder dans la présentation de catégorie que les quelques phrases utiles à la décision, et expliquer pour l’échantillon s’il est découpé ou entier, sa taille et ce qu’il représente.
+À ne pas copier : Les longs noms construits sur des mots-clés ne doivent pas être le seul niveau d’information ; les éléments sur les fiches sont incomplets dans cette étude, ce cas n’est pas une référence d’interface de premier rang.
+Mots-clés : présentation des catégories / échantillons
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Liste Brick Layout https://www.tileshop.com/shop/brick-layout-tiles ; Montpellier, fiche produit https://www.tileshop.com/products/montpellier-almond-matte-porcelain-wall-and-floor-tile-12-x-24-in-683740 ; Explication sur les échantillons https://www.tileshop.com/products/montpellier-almond-matte-porcelain-wall-and-floor-tile-sample-683740SS
+
+#### K30 · Daltile
+Pays / secteur : États-Unis · Fabricant de carrelage
+Lien exact : https://www.daltile.com/all-products
+Principe : La page technique sépare collection, numéro de coloris, nom de coloris du fabricant, famille de couleur, format nominal et dimensions réelles, et s’appuie sur des tableaux d’usages et d’essais pour la validation sur chantier.
+Pour un site de carrelage : Séparer collection, nom de coloris du fabricant, famille de couleur, format nominal et dimensions réelles ; quand la recherche trouve un numéro de coloris, tous les champs suivent cette référence.
+À ne pas copier : Ne pas appliquer le seuil DCOF américain comme preuve de conformité pour tous les usages en France ; une case vide ne vaut pas « convient ».
+Mots-clés : format nominal et dimensions réelles / nom de coloris et famille de couleur
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Exposition Gesso, caractéristiques https://www.daltile.com/products/concrete-look/exposition/gesso-rectangle-12x24-matte?p=1 ; Choisir par aspect https://www.daltile.com/tile-product-category
+
+#### K31 · Bedrosians
+Pays / secteur : États-Unis · Carrelage et pierre
+Lien exact : https://www.bedrosians.com/en/product/list/?page=1&pageSize=120
+Principe : Le nom de chaque carte de variante indique directement format, surface, matière et usage mur ou sol ; la FAQ dit si le produit est fait main, s’il peut aller au sol, et répond sur les échantillons. La vérification du HTML a été limitée.
+Pour un site de carrelage : La FAQ répond à de vraies questions ; chaque échantillon correspond au bon modèle du fabricant, et la différence entre aspect artisanal (handmade look) et vrai fait main est claire.
+À ne pas copier : Les variables de gabarit {{variable}} et les valeurs manquantes ne doivent pas apparaître dans le catalogue client ; cette étude prouve le contenu, pas le bon fonctionnement de la page entière.
+Mots-clés : champs des cartes / questions fréquentes
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Cloé, FAQ produit https://www.bedrosians.com/en/product/detail/cloe-tile/?itemNo=DECCLOWHI28G&queryid=67972833918a3c465a2c8da55f89dcfb ; Gabarit des informations techniques https://www.bedrosians.com/en/product/detail/cloe-tile/?itemNo=DECCLOWHI28G&queryid=229bb96d9b7f73f3895b800cc1235d9d ; Cloé, documentation du fabricant https://static.bedrosians.com/bd/pdfs/tearsheets/MKTTERDECCLO.pdf
+
+#### K32 · Crossville
+Pays / secteur : États-Unis · Fabricant de carrelage
+Lien exact : https://www.crossville.com/products/?type=tile
+Principe : Chaque carte de collection indique la matière et le nombre de couleurs ; dans la collection, on choisit couleur, échantillon et documentation, et on peut réunir des produits dans un projet. Le dictionnaire d’attributs d’origine reste à nettoyer.
+Pour un site de carrelage : La carte de collection donne un nombre de couleurs précis, et le format se choisit dans la collection ; documents techniques et échantillons sont placés près du modèle choisi.
+À ne pas copier : Ne pas recopier le dictionnaire de filtres brut ; nettoyer des attributs comme GRAY/GREY ou SAMPLE compte plus qu’ajouter des filtres.
+Mots-clés : éventail de la collection / dictionnaire d’attributs
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Access Point, échantillons et documents https://www.crossville.com/collections/access-point/ ; Navigation par usage, aspect et matière https://www.crossville.com/company/our-products/
+
+#### K33 · Ann Sacks
+Pays / secteur : États-Unis · Carrelage haut de marché
+Lien exact : https://www.annsacks.com/tile/all-tile-products
+Principe : L’entrée de catégorie explique l’éventail des matières par quelques collections de design, puis mène au catalogue complet ; le stock disponible a sa propre entrée. Bon pour une page d’inspiration ; peu d’éléments sur l’interface des produits.
+Pour un site de carrelage : Quelques textes et images bien distincts expliquent la catégorie, puis un lien mène directement au catalogue complet ; le stock disponible est un filtre de livraison, séparé des attributs de matière.
+À ne pas copier : Une longue visite guidée de la marque ne doit pas retenir le client qui sait déjà quel produit il cherche ; peu d’éléments sur les fiches produit.
+Mots-clés : présentation des catégories / stock disponible
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Présentation de la collection Ceramic https://www.annsacks.com/ceramic ; Présentation de la collection MADE https://www.annsacks.com/tile/made-by-ann-sacks?Collection=MADE+Elements+Earthenware ; Entrée Ready-to-Ship https://www.annsacks.com/in-stock/products
+
+#### K34 · Zia Tile
+Pays / secteur : États-Unis · Carrelage fait main
+Lien exact : https://ziatile.com/collections/zellige
+Principe : Les cartes couleur × format distinguent trois états : en stock, en cours d’acheminement, sur commande ; la fiche sépare échantillon et marchandise, et le nombre de cartons, la surface couverte et le total sont clairs.
+Pour un site de carrelage : Distinguer précisément en stock, en cours d’acheminement et sur commande ; séparer échantillon et commande ferme, avec un nombre de cartons et une surface couverte finaux clairs.
+À ne pas copier : Afficher à plat tous les formats d’une même couleur sur tout le site accentue l’impression de répétition ; garder la recherche exacte par référence, et regrouper dans le catalogue d’exploration.
+Mots-clés : état du stock / échantillons
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Casablanca 4x4, achat et usages https://ziatile.com/products/casablanca-white-zellige-tile
+
+#### K35 · Architonic
+Pays / secteur : Suisse · Plateforme de produits design
+Lien exact : https://www.architonic.com/en/pg/wall-coverings-wall-tiles/3239821
+Principe : Les revêtements muraux se filtrent par marque, matière, usage, etc., et chaque carte regroupe les vignettes des variantes ; utile pour chercher un matériau entre plusieurs marques. Les filtres dynamiques n’ont pas été manipulés ni les fiches examinées en détail.
+Pour un site de carrelage : Garder à la fois « chercher par usage » et « chercher par aspect », afficher la marque sur la carte et regrouper les variantes d’une même couleur et collection ; les produits arrêtés ou indisponibles sont exclus par défaut des résultats achetables.
+À ne pas copier : Ne pas reprendre l’énorme menu qui couvre tout le secteur du bâtiment ; les filtres par designer ou par année de création peuvent aller en second niveau. Le site contient des emplacements publicitaires : l’ordre par défaut ne signifie pas le plus adapté au client.
+Mots-clés : multimarque / variantes regroupées
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Hiérarchie de la catégorie Wall coverings https://www.architonic.com/en/pg/wall-coverings/3221602 ; Catégories du site et recherche par image https://www.architonic.com/en
+
+#### K36 · Archiproducts
+Pays / secteur : Italie · Plateforme de produits design
+Lien exact : https://www.archiproducts.com/en/products/wall-tiles/material_ceramic
+Principe : La fiche indique clairement collection, usage, format, variantes et documents techniques, et sépare la demande de prix de la demande de documentation ; utile pour un catalogue multimarque. Les filtres dynamiques des pages de catégorie n’ont pas été vérifiés.
+Pour un site de carrelage : Faire de « Demander un devis », « Demander un échantillon » et « Documents techniques » des actions distinctes au sens clair ; un même produit peut être atteint par usage, aspect ou marque, sans dupliquer les fiches.
+À ne pas copier : Cette fois, l’accès direct à la page de catégorie n’a renvoyé qu’une page vide, et les informations sur les filtres viennent de l’index de recherche du site : ne pas la présenter comme entièrement testée. Le long récit de marque de la fiche ne doit pas non plus prendre le pas sur le choix de la variante.
+Mots-clés : devis et documentation / multimarque
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : ARKETIPO, fiche produit https://www.archiproducts.com/en/products/cotto-d-este/porcelain-stoneware-wall-tiles-flooring-arketipo_704915
+
+#### K37 · Material Bank
+Pays / secteur : États-Unis · Plateforme d’échantillons
+Lien exact : https://www.materialbank.com/eu/en-GB/category/materials-surfaces-laminate
+Principe : La présentation officielle annonce une recherche en langage courant, par image et par couleur, et organise le parcours des échantillons. Le catalogue public a renvoyé une erreur : ce cas sert seulement de repère sur les fonctions, ce n’est pas un test.
+Pour un site de carrelage : Plus tard, permettre au client de créer une planche de matériaux par projet, de comparer des couleurs proches entre marques et de demander plusieurs échantillons en une fois ; au départ, soigner d’abord le vocabulaire, les filtres et la demande d’échantillons.
+À ne pas copier : Ce n’est pas parce que la plateforme parle d’IA que la recherche par IA doit être la priorité de la refonte. L’accès réservé aux professionnels, les engagements logistiques multimarques et la livraison immédiate demandent des moyens adaptés et ne se transposent pas au catalogue d’un distributeur ordinaire.
+Mots-clés : échantillons / recherche par image
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Présentation officielle des fonctions https://www.materialbank.com/eu/en-GB/how-it-works ; FAQ officielle sur la recherche et les échantillons https://www.materialbank.com/eu/en-GB/faq
+
+#### K38 · REUTER
+Pays / secteur : Allemagne · Boutique en ligne de sanitaires
+Lien exact : https://www.reuter.com/fr-fr/c/salle-de-bains
+Principe : La carte réunit marque, usage, dimensions, nombre de variantes et disponibilité ; utile pour regrouper les variantes en sanitaire. Le comportement des filtres et les fiches n’ont pas été examinés en détail.
+Pour un site de carrelage : Sur les cartes sanitaires, distinguer rapidement par « nom + type d’installation + dimension clé » ; regrouper couleurs et dimensions sous un nombre de variantes, et relier sur la fiche les accessoires indispensables.
+À ne pas copier : Ne pas appliquer à la robinetterie les filtres d’aspect, de m² ou de classe R du carrelage ; ne pas copier les étiquettes promotionnelles trop serrées. Promettre une vérification de compatibilité suppose un vrai processus derrière.
+Mots-clés : caractéristiques sanitaires / variantes regroupées
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Catégorie salle de bains (site anglais) https://www.reuter.com/c/bathroom ; FAQ officielle sur les caractéristiques et la compatibilité https://www.reuter.com/fr-fr/service-client/foire-aux-questions.html
+
+#### K39 · Leroy Merlin France
+Pays / secteur : France · Distribution de matériaux de construction
+Lien exact : https://www.leroymerlin.fr/produits/revetement-sol-et-mur/carrelage/carrelage-sol/
+Principe : La fiche explique à la fois le prix au m², le prix du carton et la quantité en surface, et chaque format a son prix ; utile pour harmoniser unités de vente et devis. Le résultat du calculateur n’a pas été testé.
+Pour un site de carrelage : Indiquer sur le même écran « prix au m², surface par carton, prix du carton, nombre de cartons à acheter » ; les formats courants se choisissent sur la fiche, sans aligner des dizaines de références d’un même modèle.
+À ne pas copier : Ne pas reprendre les vendeurs tiers, la mise en avant payante et les nombreuses promotions de la place de marché. Longueur, largeur, surface, conditionnement et prix doivent venir des vraies données de chaque référence ; un calculateur ne masque pas l’absence de données de base.
+Mots-clés : unités de vente / nombre de cartons
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Urban ARTENS 60×120, fiche produit https://www.leroymerlin.fr/produits/carrelage-sol-mur-interieur-effet-beton-beige-urban-artens-l-60-x-l-120-cm-x-ep-9-mm-95598445.html
+
+#### K40 · POINT.P
+Pays / secteur : France · Négoce de matériaux
+Lien exact : https://www.pointp.fr/c/carrelage-sol-interieur/x2snv2_dig_2026786
+Principe : La fiche distingue référence du distributeur, référence du fabricant et code-barres, et place les plinthes de la même collection dans une zone dédiée ; utile pour les devis professionnels et les pièces coordonnées. Les prix personnalisés n’ont pas été vérifiés, faute de compte.
+Pour un site de carrelage : Garder sur la fiche, à un second niveau mais cherchables, « référence du site / référence fabricant / EAN » ; séparer les pièces coordonnées de la même collection des produits similaires de remplacement ; pour les prix pro et particuliers, préciser HT ou TTC et le type de client.
+À ne pas copier : Un distributeur n’a pas à reproduire la structure complexe d’un réseau national d’agences ; ne pas laisser plusieurs codes internes envahir le titre. Sans interface de stock, ne pas présenter comme disponible un produit en cours de devis.
+Mots-clés : codes et références / pièces coordonnées à part
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Ragno Realstone Travertino, fiche produit https://www.pointp.fr/p/carrelage-interieur/gres-cerame-ragno-realstone-travertino-cross-beige-rectifie-60-x-60-cm-rcct-A4749303
+
+#### K41 · Lapeyre
+Pays / secteur : France · Distribution de matériaux de construction
+Lien exact : https://www.lapeyre.fr/produits/revetement-sol-mur/carrelage-interieur/carrelage-sol
+Principe : Le catalogue montre d’abord prix, couleur, matière, surface et modèle ; les autres critères passent dans « Tous les filtres », et les cartes à plusieurs versions donnent accès aux options. Utile pour simplifier le premier tri ; le comportement dynamique n’a pas été testé.
+Pour un site de carrelage : Placer en tête les filtres les plus utilisés, et les critères rares dans « Tous les filtres » ; sur la fiche, séparer description, caractéristiques et documents, et mettre la surface du carton juste après le prix unitaire.
+À ne pas copier : Dans l’exemple, la description annonce un usage extérieur alors que l’attribut Destination ne cite que le sol intérieur. L’usage doit être vérifié sur les données techniques de la référence ; ne pas assembler automatiquement des textes contradictoires.
+Mots-clés : filtres par niveaux / usages possibles
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : PALERMO 60×120, fiche produit https://www.lapeyre.fr/produits/carrelage-sols-palermo-60x120-cm-FPC10879277
+
+#### K42 · Saint Maclou
+Pays / secteur : France · Vente de revêtements de sol
+Lien exact : https://www.saint-maclou.com/produits/revetement-sol/carrelage/carrelage-sol
+Principe : La fiche explique d’abord en mots simples les pièces humides, le chauffage au sol et l’entretien, puis liste la documentation technique et les produits associés comme plinthes et colle ; utile pour traduire les données techniques en choix que le client peut faire lui-même.
+Pour un site de carrelage : Juste sous le premier écran de la fiche, une courte liste « Où le poser », puis le tableau technique complet ; présenter les plinthes assorties et les fournitures de pose comme des suggestions justifiées.
+À ne pas copier : « Convient aux pièces humides » ne remplace pas la classe d’antidérapance du sol, et ne veut pas dire « convient au sol de douche ». Un prix pose comprise doit en préciser le périmètre et ne pas se confondre avec le prix du produit seul.
+Mots-clés : usages possibles / fournitures de pose
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : HALLEY, fiche carrelage de sol https://www.saint-maclou.com/produit/carrelage-halley-beige-aspect-pierre-beige-dim-60-00-x-60-00-cm-003061-06061
+
+#### K43 · Quick-Step
+Pays / secteur : Belgique · Marque de revêtements de sol
+Lien exact : https://int.quick-step.com/en/find-your-floor
+Principe : La fiche est découpée en fonctions, dimensions, design, documents et accessoires, et indique la surface et le nombre de lames par paquet ; utile pour structurer une longue fiche et l’unité de conditionnement. Le calcul de quantité et l’aperçu dans une pièce n’ont pas été testés.
+Pour un site de carrelage : Garder la bascule « photo de la matière / photo de la pièce » ; sur la fiche, séparer dimensions, couleur, rendu posé et accessoires. Pour le client qui ne connaît pas les collections, prévoir un court parcours « Aidez-moi à choisir ».
+À ne pas copier : Ne pas appliquer à tout carrelage le même taux de chute par défaut : la chute dépend du mode de pose et du chantier. Ne pas supposer que les services d’achat ou d’échantillons du site britannique existent aussi en France.
+Mots-clés : fiche par sections / unité de conditionnement
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Limestone MUS5486, fiche produit https://www.quick-step.co.uk/en-gb/laminate/muse/mus5486_limestone
+
+#### K44 · Tarkett
+Pays / secteur : France · Revêtements de sol
+Lien exact : https://professionnels.tarkett.fr/fr_FR/collection-C000771-id-inspiration-ht-70/fibra-black
+Principe : La fiche indique clairement collection et décor, sépare description, modèles, caractéristiques et documents, et propose comparaison et demande d’échantillon ; utile pour organiser la documentation professionnelle. La zone dynamique des formats n’a pas été entièrement chargée cette fois.
+Pour un site de carrelage : En haut de la fiche, les quelques faits qui comptent pour le choix ; la documentation complète va dans une zone de téléchargement bien classée ; le comparateur ne compare que des produits du même type, avec décor et format précisés.
+À ne pas copier : Ne pas attribuer d’office les performances de toute la collection à chaque format ou finition ; les termes environnementaux techniques doivent être expliqués aux particuliers, inutile d’aligner toutes les certifications dans le premier écran.
+Mots-clés : documentation technique / comparaison
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Oxide STEEL, index officiel des documents techniques et environnementaux https://professionnels.tarkett.fr/fr_FR/collection-C000773-id-inspiration-55-click-click-plus/oxide-steel ; Explication de la recherche sur le site résidentiel britannique https://home.tarkett.co.uk/en_GB/node/faq-82?translate=articleSlug
+
+#### K45 · Interface
+Pays / secteur : États-Unis · Dalles de moquette
+Lien exact : https://shop.interface.com/GB/en-GB/carpet-tile/
+Principe : La fiche sépare nom et numéro de coloris, dimensions et dossier, signale les combinaisons indisponibles et regroupe les caractéristiques par performance, environnement et pose ; utile pour limiter le choix aux variantes valables. Les interactions entre variantes n’ont pas été testées.
+Pour un site de carrelage : La liste regroupe par défaut par modèle, avec « 8 couleurs / 3 formats » ; les critères choisis doivent correspondre à des combinaisons réellement disponibles, et les options incompatibles sont désactivées avec leur raison.
+À ne pas copier : Ne pas reprendre pour le carrelage les filtres de dossier, d’acoustique et de certifications professionnelles de la moquette. Les textes masqués ou d’état vide du gabarit apparaissent dans la page récupérée : ils ne prouvent pas qu’une vraie visite rencontre une erreur.
+Mots-clés : combinaisons existantes / variantes regroupées
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Accent Hour, fiche produit https://shop.interface.com/GB/en-GB/carpet-tile/accent-hour/1905C.html
+
+#### K46 · Forbo Flooring Systems
+Pays / secteur : Suisse · Revêtements de sol
+Lien exact : https://www.forbo.com/flooring/en-uk/commercial-products/marmoleum/c0aq3g
+Principe : La page collection sépare caractéristiques techniques et environnementales, pose et entretien, photos d’usage et nuancier, et le nom de chaque document dit à quoi il sert ; utile pour réorganiser la zone de téléchargement du carrelage. Le sélecteur de produits n’a pas été manipulé.
+Pour un site de carrelage : Une page « effets de carrelage » peut d’abord expliquer à quel style convient chaque effet, puis mener à la vraie liste filtrable ; les documents sont nommés selon leur usage, pas avec des noms de PDF sans signification.
+À ne pas copier : Ne pas mettre une longue présentation de la marque en tête de chaque référence ; le client ne doit pas lire un récit environnemental avant de trouver format et prix. Les documents de performance doivent correspondre à la vraie version du produit.
+Mots-clés : documentation technique / nom des documents
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Marmoleum Linear, fiche et documents https://www.forbo.com/flooring/en-uk/commercial-products/marmoleum/marmoleum-linear/b43ikc
+
+#### K47 · Bolon
+Pays / secteur : Suède · Sols tissés
+Lien exact : https://www.bolon.com/en/products/floors
+Principe : Sous un même modèle visuel, les versions en rouleau, en dalles et acoustique ont chacune leur référence, leurs dimensions et leur épaisseur ; utile pour séparer décor et formats vendus. Les échantillons et le choix des options n’ont pas été testés.
+Pour un site de carrelage : Pour le carrelage, séparer le « décor » des « formats disponibles » : un même produit visuel peut exister en plusieurs épaisseurs, finitions, formats et usages, et chaque combinaison vendue a sa propre référence et ses données techniques.
+À ne pas copier : Les différentes formes d’un même décor ne doivent pas partager une seule épaisseur ou une seule performance. Le carrelage demande aussi la surface par carton, le nombre de cartons, les numéros de lot et de nuance ; le modèle Bolon ne suffit pas tel quel pour une page de commande de carrelage.
+Mots-clés : décor et formats vendus / codes et références
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : BKB Sisal Umber, fiche à plusieurs formats https://www.bolon.com/en/floors/bkb/sisal-umber
+
+#### K48 · Villeroy & Boch
+Pays / secteur : Allemagne · Sanitaires
+Lien exact : https://pro.villeroy-boch.com/en/aso/bathroom-and-wellness/products/product-search
+Principe : La fiche d’une référence précise sépare dimensions, surface, conditions d’installation, contenu de la livraison et produits compatibles, avec texte de prescription et documents ; utile pour la vérification par les professionnels. Les téléchargements n’ont pas été testés.
+Pour un site de carrelage : Ajouter une « vue liste pour professionnels » facultative pour vérifier références, dimensions et finitions ; les particuliers gardent les cartes avec images. La fiche dit clairement « ce qui est inclus » et les contraintes d’association et d’installation.
+À ne pas copier : Le tableau des références ne doit pas être l’entrée par défaut pour tous ; une différence de revêtement de couleur ou d’installation ne doit pas se cacher à la fin d’une référence. L’exemple vient du site international pour professionnels : on ne peut pas en déduire l’offre en France.
+Mots-clés : contenu de la livraison / vue liste pour professionnels
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Venticello 41048J01, fiche produit https://pro.villeroy-boch.com/en/aso/bw/p/Venticello-Vanity-washbasin-Rectangle-41048J01?cHash=30d9e9f8b60f202e41a27dcc2365257f
+
+#### K49 · Duravit
+Pays / secteur : Allemagne · Sanitaires
+Lien exact : https://pro.duravit.co.uk/pro/content/homepage/products/categories/overview~402880943a1b6e1b013a1bd065b4001f.uk-en.html?categories=washbasins
+Principe : Les lavabos se filtrent par type d’installation, trou de robinetterie, trop-plein et dimensions : chaque famille de produits a son propre modèle d’attributs. Utile pour séparer usage et mode d’installation ; les filtres dynamiques n’ont pas été manipulés.
+Pour un site de carrelage : Prévoir des modèles d’attributs différents pour lavabos, robinetterie et douches, avec des liens clairement distingués : « pièce d’installation indispensable, pièce compatible, modèle assorti de la même collection, pièce détachée ».
+À ne pas copier : Dans l’exemple, la variante en haut de page indique Trop-plein Oui et la description générale Sans Trop-plein : description générale et données de variante semblent se contredire. La variante choisie doit faire foi ; ne pas supposer qu’une fiche de marque est exempte de contradictions.
+Mots-clés : caractéristiques sanitaires / liens entre pièces
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : Vero #032912 (France), fiche produit https://pro.duravit.fr/pro/html/default/402880943a1b6e1b013a1bd282eb0051.fr-fr.html?ncat=washbasins&nser=0205&product=94078
+
+#### K50 · IKEA France
+Pays / secteur : France · Distribution d’ameublement
+Lien exact : https://www.ikea.com/fr/fr/cat/solutions-salle-de-bain-completes-700450/
+Principe : La fiche dit d’abord ce que comprend l’ensemble, ce qui est vendu séparément et l’écart de prix selon la taille, puis liste dimensions, matériaux et notices de montage ; utile pour distinguer la photo d’ambiance du produit vendu. Le stock n’a pas été testé.
+Pour un site de carrelage : Expliquer clairement ce qui, sur la photo, relève de la mise en scène, de l’ensemble ou du produit réellement vendu ; quand on choisit la taille ou la couleur d’un modèle, mettre à jour le prix, le conditionnement et la documentation. Nom de carte : « collection + description compréhensible par tous ».
+À ne pas copier : Les meubles, la robinetterie et les plinthes d’une belle photo de pièce ne sont pas compris d’office dans le devis ; un ensemble composé doit aussi préciser ses éléments, les pièces indispensables et ce qui est vendu à part.
+Mots-clés : contenu de l’ensemble / champs des cartes
+Version / nature : Mis à jour régulièrement
+Rubrique : Catalogues produits
+Autres pages officielles : ÄNGSJÖN/ORRSJÖN, fiche de l’ensemble https://www.ikea.com/fr/fr/p/aengsjoen-orrsjoen-meuble-lavabo-avec-tiroirs-vasque-motif-chene-s29629608/ ; Inspiration salle de bains https://www.ikea.com/fr/fr/rooms/bathroom/

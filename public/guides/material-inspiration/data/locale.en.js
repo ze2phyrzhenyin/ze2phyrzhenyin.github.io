@@ -3,7 +3,7 @@ window.ATLAS_LOCALE = {
   lang: "en",
   collation: "en",
   groups: [
-    ["industry", "Tile / furniture"], ["product", "Product information"], ["contact", "Contact / forms"], ["assistant", "AI assistants"], ["hero", "Hero sections"], ["visualizer", "Photo visualizers"], ["3d", "3D / making-of"], ["homepage", "Full homepages"]
+    ["industry", "Tile / furniture"], ["product", "Product information"], ["contact", "Contact / forms"], ["assistant", "AI assistants"], ["hero", "Hero sections"], ["visualizer", "Photo visualizers"], ["3d", "3D / making-of"], ["homepage", "Full homepages"], ["catalogue", "Product catalogs"]
   ],
   groupDescriptions: {
     industry: "brand design, room projects, collections and material catalogs",
@@ -13,7 +13,8 @@ window.ATLAS_LOCALE = {
     hero: "the visual language of the first screen, camera work and the first interaction",
     visualizer: "real room photos, surface detection and product previews",
     "3d": "product configuration, real-time models, AR and production sequences",
-    homepage: "the visual rhythm of the whole page, content hierarchy and the path to conversion"
+    homepage: "the visual rhythm of the whole page, content hierarchy and the path to conversion",
+    catalogue: "categories, filters, product levels, specs, units and quote requests"
   },
   categoryCaveats: {
     industry: "These cases are studied for brand design and for how physical products are presented. The official homepages may have been redesigned since; for collections, product counts and visuals, the live site is the reference.",
@@ -23,7 +24,8 @@ window.ATLAS_LOCALE = {
     hero: "First-screen visuals depend heavily on screen, network and hardware; an earlier version or an award year is no evidence of how the current site performs. Motion needs a low-power mode and a reduced-motion mode.",
     visualizer: "AI style images, surface segmentation of a photo, exact SKU texture mapping, AR and 3D are different capabilities. Without a known scale, a single photo cannot measure an area accurately or produce a formal quote on its own.",
     "3d": "Cases may use real-time 3D, image sequences, pre-rendered video or AR. Without evidence from the studio or the code, the underlying technology is not guessed.",
-    homepage: "This group follows how information unfolds from the first screen to the footer. A homepage screenshot cannot show conversion rate, speed or interaction quality on every device."
+    homepage: "This group follows how information unfolds from the first screen to the footer. A homepage screenshot cannot show conversion rate, speed or interaction quality on every device.",
+    catalogue: "Researched on December 7, 2026, mostly from the text and structure of official pages. Live filtering, search accuracy, mobile layouts, prices, stock and quote submission were not tested site by site. Prices, stock and lead times seen on these pages are only used to study how they are presented."
   },
   exactLooks: {
     I01: "Start with Interiors. Watch how you move between the full room, material close-ups, the collection, the designer and related products.",
@@ -58,6 +60,7 @@ window.ATLAS_LOCALE = {
     W05: "Watch how each section explains the next work task, and how complex ideas unfold one screen at a time.",
     W06: "Study how features, customer types, examples and calls to action are organized across several layers."
   },
+  groupResearchDates: { catalogue: "Research date: December 7, 2026." },
   additionalSources: {
     I17: [["European Design Awards · Floema project page","https://awards.europeandesign.org/winner/263020"]],
     W01: [["European Design Awards · Floema project page","https://awards.europeandesign.org/winner/263020"]],
@@ -108,7 +111,7 @@ window.ATLAS_LOCALE = {
       market: "Place / trade",
       insight: "How it works",
       look: "Where to look",
-      application: "For a tile site",
+      application: "For a tile site", avoid: "Don’t copy",
       tags: "Tags",
       dating: "Type / date",
       caveat: "Risks and limits",
@@ -117,7 +120,7 @@ window.ATLAS_LOCALE = {
     pickSuffix: ", pick",
     detailRows: {
       look: "Where to look",
-      application: "For a tile site",
+      application: "For a tile site", avoid: "Don’t copy",
       tags: "Tags",
       dating: "Version and type",
       caveat: "Limits",
@@ -131,13 +134,13 @@ window.ATLAS_LOCALE = {
       link: "Link: ",
       look: "Where to look: ",
       insight: "How it works: ",
-      application: "For a tile site: ",
+      application: "For a tile site: ", avoid: "Don’t copy: ",
       tags: "Tags: ",
       dating: "Version / type: ",
       caveat: "Limits: ",
       source: "Supplementary source: "
     },
-    reportHead: (n, date) => n === 1 ? `Materials and interfaces: my saved references\n${n} reference · research date 2026-11-21 · exported ${date}\nEach entry has the page studied, how it works, what a tile site can borrow, tags and the limits of what was checked.\n` : `Materials and interfaces: my saved references\n${n} references · research date 2026-11-21 · exported ${date}\nEach entry has the page studied, how it works, what a tile site can borrow, tags and the limits of what was checked.\n`,
+    reportHead: (n, date) => n === 1 ? `Materials and interfaces: my saved references\n${n} reference · research dates 2026-11-21 / 2026-12-07 · exported ${date}\nEach entry has the page studied, how it works, what a tile site can borrow, tags and the limits of what was checked.\n` : `Materials and interfaces: my saved references\n${n} references · research dates 2026-11-21 / 2026-12-07 · exported ${date}\nEach entry has the page studied, how it works, what a tile site can borrow, tags and the limits of what was checked.\n`,
     copied: "Full prompt copied",
     copyFallback: "Could not write to the clipboard. The prompt is selected: press Ctrl+C or ⌘C to copy it.",
     compareCleared: "Comparison cleared",
@@ -145,7 +148,7 @@ window.ATLAS_LOCALE = {
     nothingToExport: "Nothing saved yet. Save some entries in the library first, then export.",
     exported: (n) => n === 1 ? `Exported ${n} saved reference` : `Exported ${n} saved references`,
     exportFile: "material-inspiration-favorites.en.txt",
-    dataMissing: "The case data did not load. Download the full research text or the case CSV to see all 90 references.",
+    dataMissing: "The case data did not load. Download the full research text or the case CSV to see all 140 references.",
     promptLength: (n) => `${n} characters, Markdown`,
     promptMissing: "The prompt did not load; download the TXT file instead."
   }
