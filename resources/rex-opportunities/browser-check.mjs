@@ -34,7 +34,7 @@ const setField = (page, id, value) => page.evaluate(([id, value]) => { const fie
 const switchTo = async (page, lang, { inPlace = false } = {}) => {
   const link = page.locator(`.languages a[data-language="${lang}"]`);
   await (inPlace ? link.evaluate(element => element.click()) : link.click());
-  await page.waitForFunction(l => document.documentElement.dataset.locale === l && !document.querySelector('#filters').hidden, lang);
+  await page.waitForFunction(l => document.documentElement.dataset.locale === l && document.getElementById('filters')?.hidden === false, lang);
 };
 
 try {
