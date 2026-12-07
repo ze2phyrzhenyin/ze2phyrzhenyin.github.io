@@ -38,6 +38,15 @@
       else link.removeAttribute('aria-current');
     }
   }
+  // Hub stats follow the cards on the page (also written at build time by scripts/build-guides-hub-stats.mjs).
+  if (/^\/guides\/(en|fr|zh)\/(index\.html)?$/.test(location.pathname)) {
+    const stats = document.querySelectorAll('.stats .stat strong');
+    const sections = [...document.querySelectorAll('main .section')].filter(s => s.querySelector('a.card[href]'));
+    if (stats.length === 2 && sections.length) {
+      stats[0].textContent = new Set(sections.flatMap(s => [...s.querySelectorAll('a.card[href]')].map(a => a.getAttribute('href')))).size;
+      stats[1].textContent = sections.length;
+    }
+  }
   update();
   new MutationObserver(update).observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
   document.addEventListener('click', event => {
