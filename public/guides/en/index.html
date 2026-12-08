@@ -1,260 +1,233 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html data-guide="guides" lang="en">
-<head><script src="/guides/theme.js?v=20260924c"></script><script defer="True" src="/guides/navigation.js?v=20261207"></script>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.classList.add('hub-js');try{if(sessionStorage.getItem('hub-seen'))document.documentElement.classList.add('hub-seen')}catch(e){}</script>
+<script src="/guides/theme.js?v=20260924c"></script>
+<script defer src="/guides/navigation.js?v=20261207"></script>
+<script defer src="/guides/hub/hub.js?v=20261208"></script>
+<meta name="theme-color" content="#f3f1eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0d0e" media="(prefers-color-scheme: dark)">
 <meta content="Independent pages hosted on zhaoyang.fr — travel guides, city calendars, hiking routes, match-day handbooks, job directories &amp; research roadmaps." name="description"/>
-<meta content="#f8f8f7" media="(prefers-color-scheme: light)" name="theme-color"/>
-<meta content="#0a0908" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <meta content="Field Notes — zhaoyang.fr" property="og:title"/>
 <meta content="All independent pages at a glance: travel, hiking, city life, football, careers &amp; research." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://zhaoyang.fr/guides/en/" property="og:url"/>
-<link rel="icon" href="/guides/favicon.svg" type="image/svg+xml"><link rel="icon" href="/guides/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/guides/apple-touch-icon.png"><title>Field Notes — zhaoyang.fr</title>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
-<style>
-    :root{--bg:#f8f8f7;--surface:#fff;--surface-alt:#f5f5f4;--border:#e7e5e4;--border-soft:#d6d3d1;--text:#1c1917;--text-2:#57534e;--text-m:#78716c;--accent:hsl(243,75%,46%);--accent-soft:hsl(243,60%,94%);--accent-t:hsl(243,60%,35%);--tag-bg:#f5f5f4;--tag-bdr:#e7e5e4;--tag-c:#57534e;--sh:0 1px 3px rgba(28,25,23,.06),0 1px 2px rgba(28,25,23,.04);--sh-h:0 4px 12px rgba(28,25,23,.08),0 2px 4px rgba(28,25,23,.04);--dot:rgba(28,25,23,.06)}
-    @media(prefers-color-scheme:dark){:root{--bg:#0a0908;--surface:#141211;--surface-alt:#1c1a18;--border:#292524;--border-soft:#44403c;--text:#f0eeed;--text-2:#b4ada6;--text-m:#78716c;--accent:hsl(243,70%,60%);--accent-soft:hsl(243,40%,16%);--accent-t:hsl(243,60%,72%);--tag-bg:#1c1a18;--tag-bdr:#292524;--tag-c:#b4ada6;--sh:0 1px 3px rgba(0,0,0,.3);--sh-h:0 4px 12px rgba(0,0,0,.4);--dot:rgba(240,238,235,.04)}}
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{background:var(--bg);color:var(--text);scroll-behavior:smooth}
-    body{min-height:100vh;font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;background-image:radial-gradient(var(--dot) 1px,transparent 1px);background-size:24px 24px}
-    a{color:inherit;text-decoration:none}
-    .shell{max-width:72rem;margin:0 auto;padding:0 1.5rem}
-    .header{padding:3.5rem 0 2rem}
-    .header-top{display:flex;justify-content:flex-end;margin-bottom:1.5rem}
-    .lang-sw{display:flex;gap:2px;padding:2px;background:var(--surface-alt);border:1px solid var(--border);border-radius:8px}
-    .lang-sw a{padding:5px 12px;font-size:12px;font-weight:500;border-radius:6px;color:var(--text-m);transition:all .15s}
-    .lang-sw a:hover{color:var(--text)}
-    .lang-sw a.active{background:var(--surface);color:var(--text);box-shadow:0 1px 2px rgba(0,0,0,.06)}
-    .header h1{font-family:'Lora',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin-bottom:.75rem}
-    .header .sub{max-width:560px;color:var(--text-2);font-size:15px;line-height:1.7}
-    .stats{display:flex;gap:1.5rem;padding:1rem 0 2rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin-bottom:2.5rem;flex-wrap:wrap}
-    .stat{display:flex;align-items:baseline;gap:6px}
-    .stat strong{font-size:1.5rem;font-weight:600;letter-spacing:-.02em;color:var(--accent-t)}
-    .stat span{color:var(--text-m);font-size:13px}
-    .section{margin-bottom:3rem}
-    .stitle{display:flex;align-items:center;gap:10px;margin-bottom:1rem;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-m)}
-    .stitle::after{content:'';flex:1;height:1px;background:var(--border)}
-    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:1rem}
-    .card{display:flex;flex-direction:column;padding:1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:var(--sh);transition:box-shadow .22s,transform .22s,border-color .22s;position:relative;overflow:hidden}
-    .card:hover{box-shadow:var(--sh-h);transform:translateY(-2px);border-color:var(--border-soft)}
-    .card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-    .card-icon{width:40px;height:40px;display:grid;place-items:center;border-radius:10px;margin-bottom:1rem;font-size:20px;background:var(--accent-soft)}
-    .card h2{font-size:1.05rem;font-weight:600;letter-spacing:-.01em;line-height:1.35;margin-bottom:.5rem}
-    .card:hover h2{color:var(--accent-t)}
-    .card p{flex:1;color:var(--text-2);font-size:13.5px;line-height:1.65;margin-bottom:1rem}
-    .card-tags{display:flex;flex-wrap:wrap;gap:6px}
-    .card-tags span{padding:3px 10px;font-size:11px;font-weight:500;color:var(--tag-c);background:var(--tag-bg);border:1px solid var(--tag-bdr);border-radius:999px;white-space:nowrap}
-    .card-arrow{position:absolute;top:1.25rem;right:1.25rem;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;color:var(--text-m);background:var(--surface-alt);font-size:14px;transition:all .22s}
-    .card:hover .card-arrow{color:#fff;background:var(--accent);transform:translate(1px,-1px)}
-    .footer{padding:2rem 0 3rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--text-m);font-size:12px}
-    .card{animation:fadeUp .5s ease both}
-    .card:nth-child(1){animation-delay:0ms}.card:nth-child(2){animation-delay:50ms}.card:nth-child(3){animation-delay:100ms}.card:nth-child(4){animation-delay:150ms}.card:nth-child(5){animation-delay:200ms}.card:nth-child(6){animation-delay:250ms}.card:nth-child(7){animation-delay:300ms}.card:nth-child(8){animation-delay:350ms}.card:nth-child(9){animation-delay:400ms}.card:nth-child(10){animation-delay:450ms}.card:nth-child(11){animation-delay:500ms}
-    @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-    @media(max-width:640px){.header{padding-top:2rem}.grid{grid-template-columns:1fr}.stats{gap:1rem}}
-    @media(prefers-reduced-motion:reduce){.card{animation:none}}
-  </style>
-<link href="https://zhaoyang.fr/guides/en/" rel="canonical"/><link href="https://zhaoyang.fr/guides/en/" hreflang="en" rel="alternate"/><link href="https://zhaoyang.fr/guides/fr/" hreflang="fr" rel="alternate"/><link href="https://zhaoyang.fr/guides/zh/" hreflang="zh-Hans" rel="alternate"/><link href="https://zhaoyang.fr/guides/en/" hreflang="x-default" rel="alternate"/><link href="/guides/navigation.css?v=20260924c" rel="stylesheet"/><link href="/guides/theme.css?v=20260924c" rel="stylesheet"/></head>
+<link rel="icon" href="/guides/favicon.svg" type="image/svg+xml"><link rel="icon" href="/guides/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/guides/apple-touch-icon.png">
+<title>Field Notes — zhaoyang.fr</title>
+<link href="https://zhaoyang.fr/guides/en/" rel="canonical"/><link href="https://zhaoyang.fr/guides/en/" hreflang="en" rel="alternate"/><link href="https://zhaoyang.fr/guides/fr/" hreflang="fr" rel="alternate"/><link href="https://zhaoyang.fr/guides/zh/" hreflang="zh-Hans" rel="alternate"/><link href="https://zhaoyang.fr/guides/en/" hreflang="x-default" rel="alternate"/>
+<link rel="preload" href="/guides/hub/fonts/InstrumentSerif-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/guides/navigation.css?v=20260924c">
+<link rel="stylesheet" href="/guides/theme.css?v=20260924c">
+<link rel="stylesheet" href="/guides/hub/hub.css?v=20261208">
+</head>
 <body><nav aria-label="Guide navigation" class="guide-navigation"><a href="/">← Personal website</a><span class="guide-navigation-languages"><a aria-current="page" href="/guides/en/" hreflang="en" lang="en">EN</a><a href="/guides/zh/" hreflang="zh-Hans" lang="zh">中文</a><a href="/guides/fr/" hreflang="fr" lang="fr">FR</a></span></nav>
-<main class="shell">
-<header class="header">
-<div class="header-top">
-</div>
-<h1>Field Notes</h1>
-<p class="sub">Independent pages hosted on zhaoyang.fr — travel guides, city calendars, hiking routes, match-day handbooks, job directories and research roadmaps.</p>
-</header>
+<main class="hub">
+<aside class="hub-side">
+<header class="hub-head">
+<h1 class="hub-title" aria-label="Field Notes"><span style="--i:0" aria-hidden="true">Field</span> <span style="--i:2" aria-hidden="true">Notes</span></h1>
 <div class="stats">
 <div class="stat"><strong>25</strong><span>pages</span></div>
 <div class="stat"><strong>7</strong><span>categories</span></div>
 </div>
-<section class="section">
-<div class="stitle">Business tools</div>
+</header>
+<div class="hub-globe"></div>
+<label class="hub-search"><span class="sr-only">Search the guides</span><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input type="search" placeholder="Search" autocomplete="off" spellcheck="false" enterkeyhint="search"><span class="hub-hint"><span class="count"></span><kbd>/</kbd></span></label>
+<nav class="hub-toc" aria-label="Categories"></nav>
+</aside>
+<div class="hub-main">
+<section class="section" id="tools">
+<h2 class="stitle" data-n="01">Business tools<span class="scount">5</span></h2>
 <div class="grid">
-<a class="card" href="/guides/circular-africa/en/">
-<h2>Circular consumption in Africa</h2>
+<a class="card" href="/guides/circular-africa/en/" data-place="accra kumasi">
+<span class="card-shot"><img src="/guides/hub/shots/guides-circular-africa-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Circular consumption in Africa</h3>
 <p>Ghana market research for the Manna AI team: used phones at Circle, clothing bales at Kantamanto, water refills, a 30-day field plan and 178 verified sources.</p>
-<div class="card-tags"><span>Market research</span><span>Ghana</span><span>EN / ES / 中文</span></div>
+<div class="card-tags"><span>Market research</span><span>Ghana</span><span>EN / ES / 中文</span></div></div>
 </a>
-<a class="card" href="/guides/rex-opportunities/en/">
-<h2>REX business events and opportunities</h2>
+<a class="card" href="/guides/rex-opportunities/en/" data-place="montpellier">
+<span class="card-shot"><img src="/guides/hub/shots/guides-rex-opportunities-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>REX business events and opportunities</h3>
 <p>Issue 4, 7 December. Industry meetings in Occitanie, European food industry matchmaking and published technology requests.</p>
-<div class="card-tags"><span>Business & partnerships</span><span>2026–2027</span><span>EN / FR / 中文</span></div>
+<div class="card-tags"><span>Business & partnerships</span><span>2026–2027</span><span>EN / FR / 中文</span></div></div>
 </a>
-
 <a class="card" href="/guides/work-order-quote/en/">
-<div class="card-icon" aria-hidden="true" style="font-family:monospace;font-size:17px">[R]</div>
-<h2>REX work-order quote builder</h2>
+<span class="card-shot"><img src="/guides/hub/shots/guides-work-order-quote-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>REX work-order quote builder</h3>
 <p>Choose from 30 modules. See dependencies, discounts, delivery costs and annual budgets as you go.</p>
-<div class="card-tags"><span>Quote builder</span><span>30 modules</span><span>EN / FR / 中文</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Quote builder</span><span>30 modules</span><span>EN / FR / 中文</span></div></div>
 </a>
 <a class="card" href="/guides/france-pricing/en/">
-<div class="card-icon" aria-hidden="true" style="font-family:monospace;font-size:17px">[€]</div>
-<h2>French market pricing</h2><p>6 products, 30 module costs and budget comparisons.</p>
-<div class="card-tags"><span>Market prices</span><span>Budgets</span><span>ZH / EN / FR</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<span class="card-shot"><img src="/guides/hub/shots/guides-france-pricing-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>French market pricing</h3>
+<p>6 products, 30 module costs and budget comparisons.</p>
+<div class="card-tags"><span>Market prices</span><span>Budgets</span><span>ZH / EN / FR</span></div></div>
 </a>
-<a class="card" href="/guides/rex-pitch/en/"><h2>Presentation decks</h2><p>The 3-minute English pitch of REX (10 slides, with script) and “Methods for working with AI” (15 slides in Chinese, English and Spanish). Play them in the browser or download PPTX and MP4.</p>
-<div class="card-tags"><span>Pitch</span><span>AI methods</span><span>EN / FR / 中文</span></div>
+<a class="card" href="/guides/rex-pitch/en/">
+<span class="card-shot"><img src="/guides/hub/shots/guides-rex-pitch-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Presentation decks</h3>
+<p>The 3-minute English pitch of REX (10 slides, with script) and “Methods for working with AI” (15 slides in Chinese, English and Spanish). Play them in the browser or download PPTX and MP4.</p>
+<div class="card-tags"><span>Pitch</span><span>AI methods</span><span>EN / FR / 中文</span></div></div>
 </a>
 </div>
 </section>
-<section class="section">
-<div class="stitle">Travel &amp; Hiking</div>
+<section class="section" id="travel">
+<h2 class="stitle" data-n="02">Travel &amp; Hiking<span class="scount">4</span></h2>
 <div class="grid">
-<a class="card" href="/pyrenees-guide/en/">
-<div class="card-icon">🥾</div>
-<h2>Pyrenees Half-Day Hikes</h2>
+<a class="card" href="/pyrenees-guide/en/" data-place="pyrenees">
+<span class="card-shot"><img src="/guides/hub/shots/pyrenees-guide-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Pyrenees Half-Day Hikes</h3>
 <p>Three half-day hiking routes from Toulouse: Barbazan, Plateau de Beille, Génos–Loudenvielle. Parking, picnic spots and timing included.</p>
-<div class="card-tags"><span>Pyrenees</span><span>Hiking</span><span>3 routes</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Pyrenees</span><span>Hiking</span><span>3 routes</span></div></div>
 </a>
-<a class="card" href="/medvedin/en/">
-<div class="card-icon">⛰️</div>
-<h2>Medvědín Day Hike</h2>
+<a class="card" href="/medvedin/en/" data-place="krkonose">
+<span class="card-shot"><img src="/guides/hub/shots/medvedin-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Medvědín Day Hike</h3>
 <p>Day trip from Prague via the Elbe source and Kotelní jámy, descending to Špindlerův Mlýn. Ready-to-follow itinerary.</p>
-<div class="card-tags"><span>Czechia</span><span>Hiking</span><span>18.1 km</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Czechia</span><span>Hiking</span><span>18.1 km</span></div></div>
 </a>
-<a class="card" href="/randonnee/en/">
-<div class="card-icon">🚗</div>
-<h2>Krkonoše &amp; Bohemian-Saxon Switzerland</h2>
+<a class="card" href="/randonnee/en/" data-place="krkonose saxony">
+<span class="card-shot"><img src="/guides/hub/shots/randonnee-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Krkonoše &amp; Bohemian-Saxon Switzerland</h3>
 <p>Two one-day road trips compared: route, schedule, transport, walking distance, budget and maps.</p>
-<div class="card-tags"><span>Czechia / Germany</span><span>Road trip</span><span>Day trips</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Czechia / Germany</span><span>Road trip</span><span>Day trips</span></div></div>
 </a>
-<a class="card" href="/musee-prague/en/">
-<div class="card-icon">🏛️</div>
-<h2>Prague Museums, Buildings &amp; Bookshops</h2>
+<a class="card" href="/musee-prague/en/" data-place="prague">
+<span class="card-shot"><img src="/guides/hub/shots/musee-prague-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Prague Museums, Buildings &amp; Bookshops</h3>
 <p>Noteworthy museums, historic buildings and independent bookshops with addresses, hours, booking info and official links.</p>
-<div class="card-tags"><span>Prague</span><span>Culture</span><span>City guide</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Prague</span><span>Culture</span><span>City guide</span></div></div>
 </a>
 </div>
 </section>
-<section class="section">
-<div class="stitle">City Life · Toulouse</div>
+<section class="section" id="toulouse">
+<h2 class="stitle" data-n="03">City Life · Toulouse<span class="scount">2</span></h2>
 <div class="grid">
-<a class="card" href="/toulouse-events/en/">
-<div class="card-icon">🎭</div>
-<h2>Toulouse Autumn Events 2026</h2>
+<a class="card" href="/toulouse-events/en/" data-place="toulouse">
+<span class="card-shot"><img src="/guides/hub/shots/toulouse-events-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Toulouse Autumn Events 2026</h3>
 <p>375 shows and matches from September to December, with calendar view, search filters, ticket links, bookmarks and calendar export.</p>
-<div class="card-tags"><span>Toulouse</span><span>Events</span><span>375 entries</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Toulouse</span><span>Events</span><span>375 entries</span></div></div>
 </a>
-<a class="card" href="/toulouse-bars/en/">
-<div class="card-icon">🍸</div>
-<h2>Toulouse Bar Guide</h2>
+<a class="card" href="/toulouse-bars/en/" data-place="toulouse">
+<span class="card-shot"><img src="/guides/hub/shots/toulouse-bars-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Toulouse Bar Guide</h3>
 <p>A curated list of 26 bars covering whisky lounges, speakeasies, cocktail bars, jazz venues, live music and specialty spots.</p>
-<div class="card-tags"><span>Toulouse</span><span>Bars</span><span>26 venues</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Toulouse</span><span>Bars</span><span>26 venues</span></div></div>
 </a>
 </div>
 </section>
-<section class="section">
-<div class="stitle">Football</div>
+<section class="section" id="football">
+<h2 class="stitle" data-n="04">Football<span class="scount">1</span></h2>
 <div class="grid">
-<a class="card" href="/man-city-ucl-away-guide-2026-27/en/">
-<div class="card-icon">⚽</div>
-<h2>UCL Match-Day Handbook 2026/27</h2>
+<a class="card" href="/man-city-ucl-away-guide-2026-27/en/" data-place="manchester barcelona paris">
+<span class="card-shot"><img src="/guides/hub/shots/man-city-ucl-away-guide-2026-27-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>UCL Match-Day Handbook 2026/27</h3>
 <p>Man City × Barça × PSG: fixtures, ticket windows, seat picks, travel from Toulouse, accommodation, visas and budget.</p>
-<div class="card-tags"><span>Europe</span><span>Football</span><span>18 matches</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Europe</span><span>Football</span><span>18 matches</span></div></div>
 </a>
 </div>
 </section>
-<section class="section">
-<div class="stitle">Jobs &amp; Recruiting</div>
+<section class="section" id="jobs">
+<h2 class="stitle" data-n="05">Jobs &amp; Recruiting<span class="scount">2</span></h2>
 <div class="grid">
-<a class="card" href="/francophone-sport-careers/en/">
-<div class="card-icon">🏒</div>
-<h2>Francophone Canada Sports Careers</h2>
+<a class="card" href="/francophone-sport-careers/en/" data-place="montreal quebec">
+<span class="card-shot"><img src="/guides/hub/shots/francophone-sport-careers-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Francophone Canada Sports Careers</h3>
 <p>Internships, clubs and openings filtered by region, sport and compensation, with official recruitment links.</p>
-<div class="card-tags"><span>Canada</span><span>Sports jobs</span><span>43 clubs</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Canada</span><span>Sports jobs</span><span>43 clubs</span></div></div>
 </a>
-<a class="card" href="/recruit/en/">
-<div class="card-icon">💼</div>
-<h2>Intern Recruitment</h2>
+<a class="card" href="/recruit/en/" data-place="shenzhen">
+<span class="card-shot"><img src="/guides/hub/shots/recruit-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Intern Recruitment</h3>
 <p>HongZe Digital Commerce (Shenzhen) is hiring international business and information assistant interns.</p>
-<div class="card-tags"><span>Shenzhen</span><span>Internship</span><span>Hiring</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Shenzhen</span><span>Internship</span><span>Hiring</span></div></div>
 </a>
 </div>
 </section>
-<section class="section">
-<div class="stitle">Research &amp; Academia</div>
+<section class="section" id="research">
+<h2 class="stitle" data-n="06">Research &amp; Academia<span class="scount">3</span></h2>
 <div class="grid">
 <a class="card" href="/summer-schools-religion/en/">
-<div class="card-icon">📚</div>
-<h2>European Religious Studies Summer Schools</h2>
+<span class="card-shot"><img src="/guides/hub/shots/summer-schools-religion-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>European Religious Studies Summer Schools</h3>
 <p>A trilingual directory (EN / FR / ZH) of European summer schools in religious studies for undergraduates.</p>
-<div class="card-tags"><span>Europe</span><span>Summer schools</span><span>Trilingual</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Europe</span><span>Summer schools</span><span>Trilingual</span></div></div>
 </a>
 <a class="card" href="/logic-agents/en/">
-<div class="card-icon">🧠</div>
-<h2>Logic Research Agents Roadmap</h2>
+<span class="card-shot"><img src="/guides/hub/shots/logic-agents-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Logic Research Agents Roadmap</h3>
 <p>From a first modal-logic prototype to semantics, counter-models, formal verification and human-in-the-loop collaboration.</p>
-<div class="card-tags"><span>Research</span><span>AI Agents</span><span>Logic</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Research</span><span>AI Agents</span><span>Logic</span></div></div>
 </a>
 <a class="card" href="/thesisforma/">
-<div class="card-icon">📄</div>
-<h2>ThesisForma — testing &amp; partnership invitation</h2>
+<span class="card-shot"><img src="/guides/hub/shots/thesisforma.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>ThesisForma — testing &amp; partnership invitation</h3>
 <p>An automatic thesis-formatting tool: university teachers, research groups and students are invited to join the pilot.</p>
-<div class="card-tags"><span>Thesis formatting</span><span>Academic partnership</span><span>Chinese</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Thesis formatting</span><span>Academic partnership</span><span>Chinese</span></div></div>
 </a>
 </div>
 </section>
-<section class="section">
-<div class="stitle">Study</div>
+<section class="section" id="study">
+<h2 class="stitle" data-n="07">Study<span class="scount">8</span></h2>
 <div class="grid">
 <a class="card" href="/guides/material-inspiration/en/">
-<h2>Materials and interfaces</h2>
+<span class="card-shot"><img src="/guides/hub/shots/guides-material-inspiration-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Materials and interfaces</h3>
 <p>140 web design references for tile and furniture sites, from product catalogs and specs to room visualizers.</p>
-<div class="card-tags"><span>Web design</span><span>EN / FR / 中文</span></div>
+<div class="card-tags"><span>Web design</span><span>EN / FR / 中文</span></div></div>
 </a>
-<a class="card" href="/guides/claude-3d/en/"><h2>Making 3D video with Claude</h2><p>A Blender camera study, tool comparisons and a render-time calculator.</p>
-<div class="card-tags"><span>Blender</span><span>22 tools</span><span>EN / FR / 中文</span></div>
+<a class="card" href="/guides/claude-3d/en/">
+<span class="card-shot"><img src="/guides/hub/shots/guides-claude-3d-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Making 3D video with Claude</h3>
+<p>A Blender camera study, tool comparisons and a render-time calculator.</p>
+<div class="card-tags"><span>Blender</span><span>22 tools</span><span>EN / FR / 中文</span></div></div>
 </a>
-<a class="card" href="/guides/deck-methods/en/"><h2>Deck methods</h2><p>Nine decks that do not look like PowerPoint: the method behind each and how to build it. With a playable reel and .pptx files.</p>
-<div class="card-tags"><span>PowerPoint</span><span>9 works</span><span>EN / FR / 中文</span></div>
+<a class="card" href="/guides/deck-methods/en/">
+<span class="card-shot"><img src="/guides/hub/shots/guides-deck-methods-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Deck methods</h3>
+<p>Nine decks that do not look like PowerPoint: the method behind each and how to build it. With a playable reel and .pptx files.</p>
+<div class="card-tags"><span>PowerPoint</span><span>9 works</span><span>EN / FR / 中文</span></div></div>
 </a>
-<a class="card" href="/guides/java-poo/fr/"><h2>Java OOP exam revision</h2><p>« Conception et programmation orientée objet »: what to know for a pass, 13, 16 and full marks, the theory answers in French, how to write the coding, contract, lambda and modelling questions, the 2025 paper and two mock papers. Every piece of code has been compiled and run. In French and Chinese.</p>
-<div class="card-tags"><span>Java</span><span>Past paper</span><span>FR / 中文</span></div>
+<a class="card" href="/guides/java-poo/fr/" data-place="toulouse">
+<span class="card-shot"><img src="/guides/hub/shots/guides-java-poo-fr.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Java OOP exam revision</h3>
+<p>« Conception et programmation orientée objet »: what to know for a pass, 13, 16 and full marks, the theory answers in French, how to write the coding, contract, lambda and modelling questions, the 2025 paper and two mock papers. Every piece of code has been compiled and run. In French and Chinese.</p>
+<div class="card-tags"><span>Java</span><span>Past paper</span><span>FR / 中文</span></div></div>
 </a>
-<a class="card" href="/guides/gestion-projet/en/"><h2>Project management revision</h2><p>M1 MIAGE « Gestion de projet »: the four lectures and the class notes, one French sentence to write for each exam point, PERT, Gantt and the risk matrix worked step by step, the 2025 paper and four practice papers with answers.</p>
-<div class="card-tags"><span>Gestion de projet</span><span>Past paper</span><span>EN / FR / 中文</span></div>
+<a class="card" href="/guides/gestion-projet/en/" data-place="toulouse">
+<span class="card-shot"><img src="/guides/hub/shots/guides-gestion-projet-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Project management revision</h3>
+<p>M1 MIAGE « Gestion de projet »: the four lectures and the class notes, one French sentence to write for each exam point, PERT, Gantt and the risk matrix worked step by step, the 2025 paper and four practice papers with answers.</p>
+<div class="card-tags"><span>Gestion de projet</span><span>Past paper</span><span>EN / FR / 中文</span></div></div>
 </a>
-<a class="card" href="/guides/eye-trials/zh/"><h2>Eye clinical trials in China</h2><p>Mainland China, Hong Kong and Macau: 40 trials and channels for macular degeneration with bleeding and for glaucoma with cataract, with investigators, centre phone numbers and eligibility barriers. In Chinese.</p>
-<div class="card-tags"><span>Ophthalmology</span><span>40 items</span><span>中文</span></div>
+<a class="card" href="/guides/eye-trials/zh/" data-place="hongkong macau">
+<span class="card-shot"><img src="/guides/hub/shots/guides-eye-trials-zh.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Eye clinical trials in China</h3>
+<p>Mainland China, Hong Kong and Macau: 40 trials and channels for macular degeneration with bleeding and for glaucoma with cataract, with investigators, centre phone numbers and eligibility barriers. In Chinese.</p>
+<div class="card-tags"><span>Ophthalmology</span><span>40 items</span><span>中文</span></div></div>
 </a>
-<a class="card" href="/construction-hotel-sql/">
-<div class="card-icon">🗄️</div>
-<h2>Construction &amp; Hôtel SQL — 82 questions</h2>
+<a class="card" href="/construction-hotel-sql/" data-place="toulouse">
+<span class="card-shot"><img src="/guides/hub/shots/construction-hotel-sql.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Construction &amp; Hôtel SQL — 82 questions</h3>
 <p>M1 MIAGE database exercises: French prompts with Chinese explanations, Oracle SQL solutions and pitfalls, answer-hiding self-test mode, PDF and SQL downloads.</p>
-<div class="card-tags"><span>SQL</span><span>Oracle</span><span>Chinese / French</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>SQL</span><span>Oracle</span><span>Chinese / French</span></div></div>
 </a>
-<a class="card" href="/guides/java/?from=en" data-guide-bilingual="true">
-<div class="card-icon">☕</div>
-<h2>Java revision · Chinese / French</h2>
+<a class="card" href="/guides/java/?from=en" data-place="toulouse" data-guide-bilingual="true">
+<span class="card-shot"><img src="/guides/hub/shots/guides-java-from-en.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></span>
+<div class="card-body"><h3>Java revision · Chinese / French</h3>
 <p>M1 MIAGE Java 21 revision: 11 chapters, algorithms, API reference, French vocabulary, 122 exercises and timed mock exams, with saved progress and offline use.</p>
-<div class="card-tags"><span>Java 21</span><span>Chinese / French</span><span>122 exercises</span></div>
-<span aria-hidden="true" class="card-arrow">↗</span>
+<div class="card-tags"><span>Java 21</span><span>Chinese / French</span><span>122 exercises</span></div></div>
 </a>
 </div>
 </section>
-<footer class="footer">
+<div class="hub-empty" role="status"><b>No matching page</b><button type="button">Clear search</button></div>
+<footer class="hub-foot">
 <p>zhaoyang.fr field notes</p>
-<p>Last updated: November 2026</p>
+<p>Last updated: <time class="hub-updated" datetime="2026-12-07">7 December 2026</time></p>
 </footer>
+</div>
 </main>
 </body>
 </html>
-
