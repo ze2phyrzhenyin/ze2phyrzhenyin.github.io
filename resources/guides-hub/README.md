@@ -16,7 +16,7 @@ Owner request 2026-12-08: 「布局 设计 交互 动画 全部都做成非常�
   on a desktop hover. The globe is a 4 KB land mask drawn on a canvas after the page is usable.
 - Motion: title reveal, cards rise once as they enter, globe arcs on first load, filter changes and
   language switches use view transitions. `prefers-reduced-motion` turns all of it off.
-- Counts are computed (owner rule 2026-12-07): page and category totals, per-section counts and the
+- Counts are computed (owner rule 2026-12-07): per-section counts and the
   update date are written by `scripts/build-guides-hub-stats.mjs` and recounted in the browser.
 
 ## Files

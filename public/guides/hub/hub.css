@@ -54,11 +54,6 @@ html[lang^=zh] .hub-title{font-size:clamp(3rem,5.2vw,5.4rem);letter-spacing:.02e
 .hub-title span{display:inline-block}
 .hub-js:not(.hub-seen) .hub-title span{animation:hubRise .8s var(--ease) both;animation-delay:calc(var(--i,0) * 45ms)}
 @keyframes hubRise{from{opacity:.2;transform:translateY(.4em) rotate(2deg);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
-.stats{display:flex;gap:22px;align-items:baseline;margin:18px 0 0;padding:0}
-.stat{display:flex;align-items:baseline;gap:7px}
-.stat strong{font:400 2.1rem/1 var(--serif);font-variant-numeric:tabular-nums;color:var(--h-ink)}
-.stat span{font-size:13px;color:var(--h-mut)}
-.stat+.stat{padding-left:22px;border-left:1px solid var(--h-line2)}
 
 /* Globe */
 .hub-globe{position:relative;flex:1 1 auto;min-height:220px;margin:0 -8px;view-transition-name:hub-globe;touch-action:pan-y;user-select:none;-webkit-user-select:none}
@@ -183,7 +178,6 @@ html[lang^=zh] .hub-title{font-size:clamp(3rem,5.2vw,5.4rem);letter-spacing:.02e
   .card.wide .card-shot{flex:none;margin:7px 7px 0}
   .card.wide .card-body{padding:16px 18px 18px}
   .card.wide h3{font-size:16.5px}
-  .stat strong{font-size:1.8rem}
 }
 @media (prefers-reduced-motion:reduce){
   html[data-guide=guides]{scroll-behavior:auto}

@@ -129,10 +129,12 @@ try {
     }
   });
   await check('All index cards open their localized or bilingual guides', async()=>{
+    const hubCounts=[];
     for(const lang of ['en','fr','zh']){
       await visit('guides',lang);
       const links=await page.locator('a.card').evaluateAll(as=>as.map(a=>a.getAttribute('href')));
-      assert.equal(links.length,Number(await page.locator('.stat strong').first().textContent()));
+      hubCounts.push(links.length);
+      assert(hubCounts.every(n=>n===hubCounts[0]),'every hub lists the same number of pages');
       assert.equal(new Set(links).size,links.length);
       assert(links.includes(`/guides/claude-3d/${lang}/`));
       assert(links.includes(`/guides/deck-methods/${lang}/`));

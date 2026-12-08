@@ -1,4 +1,5 @@
-// The guides hub shows « N pages · M categories », a count per section and the last update date.
+// The guides hub shows a count per section and the last update date (the « N pages · M categories »
+// line was removed by the owner on 2026-12-08; it is still filled in if it comes back).
 // All of it comes from the cards and the git history, never typed by hand
 // (owner 2026-12-07: 「这个要跟着实际情况 不要写死」). hub/hub.js recounts in the browser too.
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -26,7 +27,7 @@ export function writeStats(html, lang = 'en', updated = '') {
   const { pages, categories } = hubStats(html);
   let n = 0;
   let out = html.replace(/(<div class="stat"><strong>)\d+(<\/strong>)/g, (m, a, b) => a + [pages, categories][n++] + b);
-  if (n !== 2) throw new Error(`expected 2 stats, found ${n}`);
+  if (n !== 0 && n !== 2) throw new Error(`expected 0 or 2 stats, found ${n}`);
   out = out.replace(/(<section class="section"[^>]*>)([\s\S]*?)(<\/section>)/g, (m, open, body, close) =>
     open + body.replace(/(<span class="scount">)\d*(<\/span>)/, (x, a, b) => a + hrefsOf(body).length + b) + close);
   if (updated) out = out.replace(/<time class="hub-updated" datetime="[^"]*">[^<]*<\/time>/, `<time class="hub-updated" datetime="${updated}">${formatDate(updated, lang)}</time>`);
