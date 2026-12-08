@@ -34,3 +34,8 @@ resources/gestion-projet/translate/src/
 resources/replistage-contacts/source*.md
 resources/replistage-contacts/content/
 resources/replistage-contacts/translate/
+resources/rural-ai/source.zh.md
+resources/rural-ai/prompt.zh.md
+resources/rural-ai/contacts.csv
+resources/rural-ai/content/
+resources/rural-ai/translate/
