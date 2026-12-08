@@ -28,3 +28,9 @@ resources/thesisforma-invitation/.*.build.html
 
 # Strings to translate, written by resources/gestion-projet/extract.mjs
 resources/gestion-projet/translate/src/
+
+# RepliStage contacts guide: the reports, parsed content and translations hold contact addresses in clear;
+# they stay on the Mac (this repository is public). The published pages carry them encoded only.
+resources/replistage-contacts/source*.md
+resources/replistage-contacts/content/
+resources/replistage-contacts/translate/

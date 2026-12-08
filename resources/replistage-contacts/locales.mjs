@@ -118,3 +118,65 @@ export const PLAN_DAYS = [[1, 2], [3, 4], [5, 7], [8, 11], [12, 14]];
 export const PLAN_START = '2026-12-08';
 // Section 9 targeted lines → records.
 export const LINE_RECORDS = ['T03', 'T05', 'T01', 'FR01', 'FR02', 'FR06', 'R01', 'EU07'];
+
+// ---- China page (/guides/replistage-contacts/{lang}/china/) ----
+const regions = {
+  zh: { regionEU: '法国与欧洲', regionCN: '中国', regionLabel: '地区' },
+  en: { regionEU: 'France & Europe', regionCN: 'China', regionLabel: 'Region' },
+  fr: { regionEU: 'France et Europe', regionCN: 'Chine', regionLabel: 'Région' },
+};
+for (const l of LANGS) Object.assign(ui[l], regions[l]);
+
+export const uiCN = {
+  zh: {
+    pageTitle: 'RepliStage 中国合作联系',
+    metaDescription: '2026 年 12 月 8 日核验。中国大陆与香港 39 条话剧、舞美、舞台灯光评估者与合作入口：先联系的十二条、按城市筛选的完整档案、14 天行动和可直接改名使用的中文联系材料。',
+    nav: { first: '先联系谁', product: '产品介绍', merge: '合并联系', directory: '完整名单', students: '学生与青年设计师', routes: '去哪找', plan: '14 天行动', session: '30 分钟评估', mails: '中文材料', path: '合作路径', sources: '来源与更正', log: '进度记录' },
+    groups: { yrd: '上海与长三角', beijing: '北京院校', practice: '从业者与行业网络', research: '数字表演研究', hk: '香港补充' },
+    kinds: { own: '本人公开邮箱', office: '机构或系办转介', phone: '仅办公电话', form: '官方页面入口' },
+    fields: { '机构/地区': '机构／城市', '已核实身份': '已核实的专业事实', '匹配判断': '为什么适合（判断）', '首次请求': '第一步请求', '公开联系入口': '公开联系入口', '入口性质': '入口性质', '证据与局限': '局限／需确认' },
+    nua: '南京艺术学院数字艺术学院：杨杉与孙宗健合并一次联系',
+    covers: '覆盖', recruit: '转发文案', note: '使用说明',
+    footer: '公开资料核验于 2026 年 12 月 8 日。电话未实拨，邮箱未做投递测试；排序是研究判断，不代表对方已同意合作。',
+  },
+  en: {
+    pageTitle: 'RepliStage contacts in China',
+    metaDescription: 'Checked 8 December 2026. 39 theatre, scenography and stage lighting reviewers and partner contacts in mainland China and Hong Kong: the twelve to contact first, full records by city, a 14-day plan and Chinese mail drafts.',
+    nav: { first: 'Who first', product: 'Pitch', merge: 'One mail per school', directory: 'All records', students: 'Students & young designers', routes: 'Where to look', plan: '14-day plan', session: '30-min session', mails: 'Chinese drafts', path: 'Towards a partnership', sources: 'Sources & corrections', log: 'Contact log' },
+    groups: { yrd: 'Shanghai & Yangtze delta', beijing: 'Beijing schools', practice: 'Practitioners & networks', research: 'Digital performance research', hk: 'Hong Kong' },
+    kinds: { own: 'Own public address', office: 'Via an institution', phone: 'Office phone only', form: 'Official web page' },
+    fields: ui.en.fields,
+    nua: 'Nanjing University of the Arts, School of Digital Art: one contact for Yang Shan and Sun Zongjian',
+    covers: 'Covers', recruit: 'Text to forward', note: 'How to use',
+    footer: 'Public sources checked on 8 December 2026. Phones were not called and addresses were not test-mailed; the order is a research judgement and no one has agreed to take part.',
+  },
+  fr: {
+    pageTitle: 'RepliStage, contacts en Chine',
+    metaDescription: 'Vérifié le 8 décembre 2026. 39 contacts en Chine continentale et à Hong Kong pour évaluer RepliStage en théâtre, scénographie et lumière : les douze à contacter d’abord, les fiches par ville, un plan sur 14 jours et des modèles de mail en chinois.',
+    nav: { first: 'Qui d’abord', product: 'Présentation', merge: 'Un mail par école', directory: 'Toutes les fiches', students: 'Étudiants et jeunes concepteurs', routes: 'Où chercher', plan: 'Plan sur 14 jours', session: 'Séance de 30 min', mails: 'Modèles en chinois', path: 'Vers une collaboration', sources: 'Sources et corrections', log: 'Suivi des contacts' },
+    groups: { yrd: 'Shanghai et delta du Yangtsé', beijing: 'Écoles de Pékin', practice: 'Praticiens et réseaux', research: 'Recherche en performance numérique', hk: 'Hong Kong' },
+    kinds: { own: 'Adresse publique personnelle', office: 'Via une institution', phone: 'Téléphone du secrétariat', form: 'Page officielle' },
+    fields: ui.fr.fields,
+    nua: 'Université des arts de Nankin, école des arts numériques : un seul contact pour Yang Shan et Sun Zongjian',
+    covers: 'Concerne', recruit: 'Texte à faire suivre', note: 'Mode d’emploi',
+    footer: 'Sources publiques vérifiées le 8 décembre 2026. Aucun numéro appelé, aucune adresse testée par envoi ; l’ordre est un jugement de recherche et personne n’a encore accepté de participer.',
+  },
+};
+export const GROUP_KEYS_CN = ['yrd', 'beijing', 'practice', 'research', 'hk'];
+// [city, contact kind, « one mail » chain]. Chains 0–8 are the rows of the report's merge table; 'nua' comes from CNE10/CNE11.
+export const RECORDS_CN = {
+  CNE01: ['shanghai', 'own', 0], CNE02: ['nanjing', 'own'], CNE03: ['shanghai', 'own', 1], CNE04: ['shanghai', 'office', 1],
+  CNE05: ['shanghai', 'office', 1], CNE06: ['shanghai', 'phone', 2], CNE07: ['shanghai', 'office', 2], CNE08: ['shanghai', 'phone', 2],
+  CNE09: ['shanghai', 'office', 1], CNE10: ['nanjing', 'phone', 'nua'], CNE11: ['nanjing', 'phone', 'nua'], CNE12: ['shanghai', 'office', 0],
+  CNE13: ['shanghai', 'own', 0],
+  CNB01: ['beijing', 'own', 3], CNB02: ['beijing', 'office', 3], CNB03: ['beijing', 'office', 3], CNB04: ['beijing', 'office'],
+  CNB05: ['beijing', 'office', 3], CNB06: ['beijing', 'office', 4], CNB07: ['beijing', 'office', 4], CNB08: ['beijing', 'office', 4],
+  CNB09: ['beijing', 'office', 4], CNB10: ['beijing', 'office'],
+  CNP01: ['shanghai', 'office', 5], CNP02: ['shanghai', 'office', 5], CNP03: ['shanghai', 'office', 5], CNP04: ['shanghai', 'office', 6],
+  CNP05: ['shanghai', 'office', 6], CNP06: ['beijing', 'office'], CNP07: ['beijing', 'office'], CNP08: ['shanghai', 'phone'],
+  CNP09: ['beijing', 'phone'], CNP10: ['guangzhou', 'office'],
+  CNR01: ['beijing', 'own', 7], CNR02: ['beijing', 'own', 7],
+  CNP11: ['hongkong', 'own'], CNR03: ['hongkong', 'form', 8], CNR04: ['hongkong', 'form', 8], CNR05: ['hongkong', 'form', 8],
+};
+// Rows of « 前12条联系链 » → records.
+export const TOP_CN = [['CNE01'], ['CNE02'], ['CNB01'], ['CNE03', 'CNE04', 'CNE05'], ['CNP01', 'CNP02'], ['CNB06'], ['CNE06', 'CNE07', 'CNE08'], ['CNP05'], ['CNE10', 'CNE11'], ['CNR01'], ['CNP07'], ['CNP11']];

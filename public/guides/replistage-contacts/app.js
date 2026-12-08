@@ -52,7 +52,7 @@
   const state = { group: '', p: '', kind: '', city: '', q: '' };
   const norm = s => s.normalize('NFKD').replace(/\p{Diacritic}/gu, '').toLowerCase();
   const index = new Map(recs.map(r => [r, norm(r.dataset.s + ' ' + r.textContent)]));
-  const cityName = k => k === 'none' ? nocity.firstChild.textContent.trim() : ($(`.dot[data-city="${k}"]`)?.getAttribute('aria-label') || '').replace(/,.*$/, '');
+  const cityName = k => k === 'none' && nocity ? nocity.firstChild.textContent.trim() : ($(`.dot[data-city="${k}"]`)?.getAttribute('aria-label') || '').replace(/,.*$/, '');
 
   function apply(push = true) {
     const words = norm(state.q).split(/\s+/).filter(Boolean);
@@ -68,7 +68,7 @@
     shown.textContent = ui.shown.replace('{n}', n).replace('{t}', recs.length);
     for (const b of $$('.fl button')) b.setAttribute('aria-pressed', String(state[b.dataset.f] === b.dataset.v));
     for (const d of dots) d.setAttribute('aria-pressed', String(state.city === d.dataset.city));
-    nocity.setAttribute('aria-pressed', String(state.city === 'none'));
+    nocity?.setAttribute('aria-pressed', String(state.city === 'none'));
     mapBox.classList.toggle('filtering', !!state.city);
     cityTag.hidden = !state.city; cityTag.textContent = state.city ? '· ' + cityName(state.city) : '';
     clear.hidden = !Object.values(state).some(Boolean);
@@ -94,7 +94,7 @@
     d.addEventListener('click', () => pickCity(d.dataset.city));
     d.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pickCity(d.dataset.city); } });
   }
-  nocity.addEventListener('click', () => pickCity('none'));
+  nocity?.addEventListener('click', () => pickCity('none'));
   clear.addEventListener('click', () => { for (const k of Object.keys(state)) state[k] = ''; q.value = ''; apply(); });
   const toggleAll = $('#toggle-all');
   toggleAll.addEventListener('click', () => {

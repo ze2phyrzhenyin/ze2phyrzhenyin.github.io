@@ -7,6 +7,7 @@ import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LANGS, HTML_LANG, HREFLANG, ui, RECORDS, GROUP_KEYS, TOP_TEN, PLAN_DAYS, PLAN_START, LINE_RECORDS } from './locales.mjs';
+import { buildChina } from './build-china.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = join(here, '../..');
@@ -14,9 +15,11 @@ const out = join(repo, 'public/guides/replistage-contacts');
 const ROUTE = '/guides/replistage-contacts/';
 const read = f => JSON.parse(readFileSync(join(here, f), 'utf8'));
 const doc = read('content/blocks.json');
-const map = read('content/map.json');
+let map = read('content/map.json');
+const chinaCount = read('content/china/blocks.json').sections.flatMap(x => x.subs.flatMap(u => u.records)).length;
 const readOr = f => { try { return read(f); } catch { return {}; } };
-const tr = { en: readOr('translate/en.json'), fr: readOr('translate/fr.json') };
+let tr = { en: readOr('translate/en.json'), fr: readOr('translate/fr.json') };
+const setTr = t => { tr = t; };
 const hasHan = s => /\p{Script=Han}/u.test(s);
 const key = s => createHash('sha1').update(s).digest('hex').slice(0, 10);
 const hash = f => createHash('sha1').update(readFileSync(join(out, f))).digest('hex').slice(0, 10);
@@ -55,7 +58,9 @@ const MAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}/
 function inline(s, lang, { fr = lang === 'fr' } = {}) {
   const slots = [];
   const slot = html => `\u0000${slots.push(html) - 1}\u0000`;
-  let t = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, text, url) => slot(`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>`));
+  // ⟦…⟧ in a translation keeps Chinese (a name, a phrase to use as written); it is marked lang="zh".
+  let t = s.replace(/⟦([^⟧]+)⟧/g, (_, zh) => slot(`<span lang="zh">${esc(zh)}</span>`));
+  t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, text, url) => slot(`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>`));
   t = t.replace(MAIL, m => slot(mailChip(m)));
   t = t.replace(/https?:\/\/[^\s<>（）()，；]+[^\s<>（）()，；.。,]/g, u => slot(`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\//, ''))}</a>`));
   if (fr) t = frSpaces(t);
@@ -63,7 +68,7 @@ function inline(s, lang, { fr = lang === 'fr' } = {}) {
   return t.replace(/\u0000(\d+)\u0000/g, (_, i) => slots[+i]);
 }
 const X = (s, lang) => inline(T(s, lang), lang);
-const plain = (s, lang) => T(s, lang).replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+const plain = (s, lang) => T(s, lang).replace(/ ?⟦[^⟧]+⟧/g, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
 const lastSplit = s => s.split(/\s*[；;]\s*/);
 
 function block(b, lang) {
@@ -125,20 +130,22 @@ ${block(p0, lang)}<ul class="notes">${ul.items.map(i => `<li>${X(i, lang)}</li>`
 }
 
 // 4 · Directory with map and filters
+let META = RECORDS, mergeLabel = k => L.mergeRules[k], fieldLabels = () => L.fields;
 function recordHTML(r, lang) {
-  const [city, kind, merge] = RECORDS[r.id];
+  const [city, kind, merge] = META[r.id];
   const f = Object.fromEntries(r.fields.map(x => [x.label, x.value]));
   const inst = T(f['机构/地区'], lang);
   const search = lang === 'zh' ? '' : f['机构/地区']; // the Chinese institution line, so a Chinese place name also finds the record
   const order = ['已核实身份', '匹配判断', '首次请求', '公开联系入口', '入口性质', '证据与局限'];
   return `<details class="rec" id="${r.id}" data-group="${r.group}" data-p="${r.priority}" data-kind="${kind}" data-city="${city || 'none'}" data-s="${esc(search.replace(MAIL, '').toLowerCase())}">
 <summary><span class="rid">${r.id}</span><span class="rname">${inline(T(r.name, lang), lang)}</span><span class="prio p${r.priority}" title="${esc(L.priority)} ${r.priority}">${r.priority}</span><span class="rinst">${inline(inst.replace(/[。.]$/, ''), lang)}</span><span class="rkind k-${kind}">${esc(L.kinds[kind])}</span></summary>
-<div class="rbody">${merge ? `<p class="rmerge"><b>${esc(L.merge)}</b> ${esc(L.mergeRules[merge])} · ${Object.entries(RECORDS).filter(([, m]) => m[2] === merge).map(([id]) => id === r.id ? `<span>${id}</span>` : `<a href="#${id}" data-open="${id}">${id}</a>`).join(' ')}</p>` : ''}
-<dl>${order.map(k => `<div class="f f-${order.indexOf(k)}"><dt>${esc(L.fields[k])}</dt><dd>${X(f[k], lang)}</dd></div>`).join('')}</dl>
+<div class="rbody">${merge ? `<p class="rmerge"><b>${esc(L.merge)}</b> ${inline(mergeLabel(merge, lang), lang)} · ${Object.entries(META).filter(([, m]) => m[2] === merge).map(([id]) => id === r.id ? `<span>${id}</span>` : `<a href="#${id}" data-open="${id}">${id}</a>`).join(' ')}</p>` : ''}
+<dl>${order.map(k => `<div class="f f-${order.indexOf(k)}"><dt>${esc(fieldLabels()[k])}</dt><dd>${X(f[k], lang)}</dd></div>`).join('')}</dl>
 <p class="rsrc"><b>${esc(L.sources)}</b> ${r.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${s.n} · ${esc(s.host)}</a>`).join('')}</p>
 </div></details>`;
 }
-function mapSVG(lang) {
+let mapHref = '../map.svg';
+function mapSVG(lang, cityCount) {
   const dots = Object.entries(map.cities).map(([k, c]) => {
     const n = cityCount[k] || 0;
     const off = c.y < 0 || c.x > map.W;
@@ -151,7 +158,7 @@ function mapSVG(lang) {
     const anchor = side === 'l' ? 'end' : side === 'r' ? 'start' : 'middle';
     return `<g class="dot" data-city="${k}" tabindex="0" role="button" aria-label="${esc(c[lang])}, ${n}"><circle cx="${x}" cy="${y}" r="${r.toFixed(1)}"/><text class="n" x="${x}" y="${y + 6}" text-anchor="middle">${n}</text><text class="lb" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${anchor}">${esc(name)}</text></g>`;
   }).join('');
-  return `<svg class="map-svg" viewBox="0 0 ${map.W} ${map.H}" role="group" aria-label="${esc(L.mapLabel)}"><image href="../map.svg" x="0" y="0" width="${map.W}" height="${map.H}"/>${dots}</svg>`;
+  return `<svg class="map-svg" viewBox="0 0 ${map.W} ${map.H}" role="group" aria-label="${esc(L.mapLabel)}"><image href="${mapHref}" x="0" y="0" width="${map.W}" height="${map.H}"/>${dots}</svg>`;
 }
 function sectionDirectory(lang) {
   const noCity = records.filter(r => !RECORDS[r.id][0]).length;
@@ -159,7 +166,7 @@ function sectionDirectory(lang) {
   const groups = S[3].subs.map((sub, gi) => `<div class="rgroup" data-group="${GROUP_KEYS[gi]}"><h3>${esc(plain(sub.title, lang))}</h3>${sub.records.map(r => recordHTML({ ...r, group: GROUP_KEYS[gi] }, lang)).join('')}</div>`).join('');
   return `<section id="directory" class="sec sec-wide">${heading('directory', S[3].title, lang, 4)}
 <div class="dir">
-<div class="dir-map"><div class="map">${mapSVG(lang)}</div><button type="button" class="nocity" data-city="none" aria-pressed="false">${esc(L.noCity)} <b>${noCity}</b></button><p class="hint">${esc(L.mapHint)}</p></div>
+<div class="dir-map"><div class="map">${mapSVG(lang, cityCount)}</div><button type="button" class="nocity" data-city="none" aria-pressed="false">${esc(L.noCity)} <b>${noCity}</b></button><p class="hint">${esc(L.mapHint)}</p></div>
 <div class="dir-list">
 <form class="filters" role="search" onsubmit="return false">
 <label class="q">${ICON.search}<span class="sr">${esc(L.search)}</span><input id="q" type="search" placeholder="${esc(L.search)}" autocomplete="off" spellcheck="false"></label>
@@ -252,6 +259,11 @@ function sectionOpen(lang) {
   return `<section id="open" class="sec">${heading('open', S[9].title, lang, 10)}${S[9].blocks.map(b => block(b, lang)).join('')}</section>`;
 }
 
+// Switch between the Europe and China reports (same guide, two pages per language).
+function regionNav(lang, current, toRoot) {
+  const items = [['europe', `${toRoot}${lang}/`, ui[lang].regionEU, records.length], ['china', `${toRoot}${lang}/china/`, ui[lang].regionCN, chinaCount]];
+  return `<nav class="region" aria-label="${esc(ui[lang].regionLabel)}">${items.map(([k, href, label, n]) => `<a href="${href}"${k === current ? ' aria-current="page"' : ''}>${esc(label)}<b>${n}</b></a>`).join('')}</nav>`;
+}
 function page(lang) {
   L = ui[lang];
   const alt = LANGS.map(l => `<link rel="alternate" hreflang="${HREFLANG[l]}" href="https://zhaoyang.fr${ROUTE}${l}/">`).join('') + `<link rel="alternate" hreflang="x-default" href="https://zhaoyang.fr${ROUTE}en/">`;
@@ -275,7 +287,7 @@ function page(lang) {
 <div class="tools"><nav class="langs" aria-label="${esc(L.langs)}">${LANGS.map(l => `<a href="../${l}/" hreflang="${HREFLANG[l]}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${{ zh: '中文', en: 'EN', fr: 'FR' }[l]}</a>`).join('')}</nav><button id="theme" type="button" aria-label="${esc(L.theme)}" hidden></button></div></header>
 <nav class="toc" aria-label="${esc(L.pageTitle)}"><div>${navOrder.map(id => `<a href="#${id}">${esc(L.nav[id])}</a>`).join('')}</div></nav>
 <main id="main">
-<header class="hero"><h1>${inline(T(doc.title, lang).replace(/^RepliStage\s*[：:]\s*/, ''), lang)}<span class="h1-p">RepliStage</span></h1>
+<header class="hero">${regionNav(lang, 'europe', '../')}<h1>${inline(T(doc.title, lang).replace(/^RepliStage\s*[：:]\s*/, ''), lang)}<span class="h1-p">RepliStage</span></h1>
 <div class="meta"><p class="date">${X(lead0.text, lang)}</p><p>${X(lead1.text, lang)}</p></div></header>
 ${sectionFirst(lang)}${sectionProduct(lang)}${sectionReading(lang)}${sectionDirectory(lang)}${sectionStudents(lang)}${sectionRoutes(lang)}${sectionPlan(lang)}${sectionSession(lang)}${sectionMails(lang)}${sectionOpen(lang)}
 </main>
@@ -293,5 +305,8 @@ for (const lang of LANGS) {
   writeFileSync(join(out, lang, 'index.html'), page(lang));
 }
 writeFileSync(join(out, 'index.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="/guides/favicon.svg" type="image/svg+xml"><title>RepliStage contacts</title><link rel="canonical" href="https://zhaoyang.fr${ROUTE}en/"><script src="/guides/entry.js"></script></head><body><a href="zh/">中文</a> · <a href="en/">English</a> · <a href="fr/">Français</a></body></html>\n`);
+buildChina({ out, hash, esc, T, X, inline, plain, block, table, heading, recordHTML, mapSVG, regionNav, lastSplit, ICON, MAIL,
+  setL: v => { L = v; }, setTr, setMap: (m, href) => { map = m; mapHref = href; },
+  setMeta: (meta, merge, fields) => { META = meta; mergeLabel = merge; fieldLabels = fields; }, missing });
 if (missing.size) { console.error(`missing translations: ${missing.size}`); for (const m of [...missing].slice(0, 20)) console.error('  ' + m); process.exitCode = 1; }
 else console.log('built', LANGS.join(' '));

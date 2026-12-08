@@ -24,6 +24,8 @@
     shenzhen: [114.06, 22.543, '深圳', 'Shenzhen', 'Shenzhen'],
     hongkong: [114.17, 22.32, '香港', 'Hong Kong', 'Hong Kong'],
     macau: [113.54, 22.19, '澳门', 'Macau', 'Macao'],
+    shanghai: [121.47, 31.23, '上海', 'Shanghai', 'Shanghai'],
+    beijing: [116.40, 39.90, '北京', 'Beijing', 'Pékin'],
   };
   const HOME = 'toulouse';
   const placeName = key => PLACES[key][{ zh: 2, en: 3, fr: 4 }[lang] || 3];

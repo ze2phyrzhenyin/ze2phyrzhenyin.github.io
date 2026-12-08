@@ -33,3 +33,12 @@ address or a mail template. Clarity beats decoration.
 - Privacy: page noindex,nofollow; addresses are not written in plain HTML (decoded by JS) so the page
   is not a harvesting source; no download of the raw report (it has the addresses in clear).
 - Not a tool: no "sent" tracking, no storage beyond the filter in the URL.
+
+## China report (added 2026-12-08)
+
+Owner: 「中国的也放进去做好分类」, then 「现在的网站做得很好 仅仅是增加中国的就行」. So: the Europe page
+is unchanged apart from a region switch; China is a sibling page per language in the same design.
+Order follows the reader: who first (12 picks in two batches) → pitch → one mail per school (merge chains)
+→ 39 records with map (Shanghai, Nanjing, Beijing, Guangzhou, Hong Kong) and filters (group 8.1–8.5,
+priority, contact kind incl. office phone only) → students → where to look + search queries → 14 days →
+30-minute session → Chinese drafts (tabs) → towards a partnership → sources → contact log.
