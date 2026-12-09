@@ -272,3 +272,19 @@ table.tiers-t thead th{white-space:normal}
   body{background:#fff}
 }
 .pts.tag{white-space:normal;text-align:right;max-width:100%}
+
+/* the answer printed in the paper, quoted in a grey box */
+.corr{margin:10px 0 16px;padding:8px 12px 4px;background:var(--soft);border:1px solid var(--line);border-left:3px solid var(--muted);border-radius:2px}
+.corr-t{margin:0 0 2px!important;font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.corr .pr{margin:4px 0 6px;display:grid;grid-template-columns:minmax(0,1fr)}
+.corr .f{font-size:16.5px;line-height:1.55}
+.corr .z{font-size:13.5px;color:var(--muted);line-height:1.55}
+.corr .code{margin:6px 0 10px}
+.corr .code pre{border-left-color:var(--muted)}
+
+/* the two trees of the 2024 paper */
+.arbres-g{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:start;max-width:640px;margin:0 auto}
+.arbres svg line{stroke:var(--ink2);stroke-width:1.4}
+.arbres svg circle{fill:var(--m-bg);stroke:var(--amber);stroke-width:1.4}
+.arbres svg text{fill:var(--ink);font:16px var(--serif);text-anchor:middle;dominant-baseline:central}
+@media (max-width:520px){.arbres-g{grid-template-columns:1fr;gap:10px}.arbres svg{max-width:290px;margin:0 auto}.arbres svg.t2{max-width:210px}}

@@ -4,12 +4,12 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">
 <title>Les sujets · Java 面向对象</title>
-<meta name="description" content="《Conception et programmation orientée objet》期末复习：按及格、13 分、16 分、满分四档列出要会的内容，概念题的法语答法，五类大题的写法，三份中法对照的卷子，所有代码都编译运行过。">
+<meta name="description" content="《Conception et programmation orientée objet》期末复习：按及格、13 分、16 分、满分四档列出要会的内容，概念题的法语答法，五类大题的写法，四份中法对照的卷子（2024、2025 两份真题），所有代码都编译运行过。">
 <link rel="canonical" href="https://zhaoyang.fr/guides/java-poo/zh/examens/"><link rel="alternate" hreflang="zh-Hans" href="https://zhaoyang.fr/guides/java-poo/zh/examens/"><link rel="alternate" hreflang="fr" href="https://zhaoyang.fr/guides/java-poo/fr/examens/">
 <link rel="icon" href="/guides/favicon.svg" type="image/svg+xml">
 <script src="/guides/theme.js?v=20260924c"></script>
 <script>try{if(localStorage.getItem('gp-gloss')==='0')document.documentElement.classList.add('nogloss')}catch(e){}if(new URLSearchParams(location.search).get('rep')==='1')document.documentElement.classList.add('rep')</script>
-<link rel="stylesheet" href="/guides/java-poo/app.css?v=4ac892e1">
+<link rel="stylesheet" href="/guides/java-poo/app.css?v=33f468e7">
 <script>window.GP={"lang":"zh","ui":{"prev":"上一步","next":"下一步"}}</script>
 <script defer src="/guides/java-poo/app.js?v=065a44b3"></script>
 </head>
@@ -20,15 +20,25 @@
 <div class="tools"><button type="button" id="gloss-toggle" aria-pressed="false" data-hide="遮住中文" data-show="显示中文">遮住中文</button><div class="languages" role="group" aria-label="语言"><a href="/guides/java-poo/zh/examens/" lang="zh-CN" hreflang="zh-Hans" aria-current="true">中文</a><a href="/guides/java-poo/fr/examens/" lang="fr" hreflang="fr">FR</a></div><button type="button" id="theme-toggle" data-dark="深色" data-light="浅色" data-to-dark="切换为深色" data-to-light="切换为浅色">深色</button></div></div>
 <nav class="tabs" id="tabs"><a href="/guides/java-poo/zh/">总览</a><a href="/guides/java-poo/zh/paliers/">分档要求</a><a href="/guides/java-poo/zh/questions/">概念题</a><a href="/guides/java-poo/zh/classes/">类与封装</a><a href="/guides/java-poo/zh/genericite/">泛型与集合</a><a href="/guides/java-poo/zh/heritage/">继承与接口</a><a href="/guides/java-poo/zh/lambdas/">Lambda</a><a href="/guides/java-poo/zh/streams/">Stream</a><a href="/guides/java-poo/zh/algo/">编程题</a><a href="/guides/java-poo/zh/examens/" aria-current="page">卷子</a><a href="/guides/java-poo/zh/fiches/">背诵单</a></nav>
 </header>
-<div class="layout no-toc">
-
+<div class="layout">
+<nav class="toc" id="toc" aria-label="本页目录"><p class="toc-h">本页目录</p><ol><li class=""><a href="#comparaison"><span lang="fr">Les deux annales côte à côte</span> <span>两份真题放在一起看</span></a></li><li class=""><a href="#repetitions"><span lang="fr">Ce qui revient</span> <span>两年都出现的</span></a></li><li class=""><a href="#corrige"><span lang="fr">Ce que montre le corrigé</span> <span>原卷答案说明了什么</span></a></li><li class=""><a href="#pronostic"><span lang="fr">Pour cette année</span> <span>今年可能怎么考</span></a></li></ol></nav>
 <main id="main">
 <h1><span class="hf" lang="fr">Les sujets</span><span class="hz">卷子</span></h1>
-<p class="">三份卷子格式一样：2 小时，五道大题，和 2025 年卷同样的分值。题目法语原文，每句下面配中文；答案点「看答案」才出现，也可以一次全部展开。两份模拟卷是按去年的题型新出的题，不是往年真题。</p>
-<ul class="rows"><li><a href="/guides/java-poo/zh/examens/annale-2025/"><span class="r-t"><span lang="fr">Examen du 11 décembre 2025</span><span class="z">2025 年 12 月 11 日的期末卷</span></span><span class="r-m">2 小时 · 五道大题，4 + 5 + 4 + 3 + 4 = 20 分 · 原卷全文，逐句对照</span></a></li><li><a href="/guides/java-poo/zh/examens/blanc-1/"><span class="r-t"><span lang="fr">Sujet blanc n°1</span><span class="z">模拟卷一</span></span><span class="r-m">2 小时 · 五道大题，4 + 5 + 4 + 3 + 4 = 20 分 · 按 2025 年卷的题型新出的题</span></a></li><li><a href="/guides/java-poo/zh/examens/blanc-2/"><span class="r-t"><span lang="fr">Sujet blanc n°2</span><span class="z">模拟卷二</span></span><span class="r-m">2 小时 · 五道大题，4 + 5 + 4 + 3 + 4 = 20 分 · 按 2025 年卷的题型新出的题</span></a></li></ul>
-<p class="">做卷子的时候用纸笔，计时，不看页面。做完再对答案，按题目后面的档位标签看自己丢的是哪一档的分。</p><p class="next"><a href="/guides/java-poo/zh/fiches/">下一页<b>背诵单</b></a></p>
+<p class="">四份卷子都是 2 小时、五道大题、20 分。前两份是真题，原文照录，每句下面配中文；2024 年那份带原卷答案。两份模拟卷是按 2025 年的题型新出的题。答案点「看答案」才出现，也可以一次全部展开。</p>
+<ul class="rows"><li><a href="/guides/java-poo/zh/examens/annale-2025/"><span class="r-t"><span lang="fr">Examen du 11 décembre 2025</span><span class="z">2025 年 12 月 11 日的期末卷</span></span><span class="r-m">2 小时 · 五道大题，4 + 5 + 4 + 3 + 4 = 20 分 · 原卷全文，逐句对照</span></a></li><li><a href="/guides/java-poo/zh/examens/annale-2024/"><span class="r-t"><span lang="fr">Examen du 12 décembre 2024</span><span class="z">2024 年 12 月 12 日的期末卷</span></span><span class="r-m">2 小时 · 五道大题，5 + 4 + 4 + 4 + 3 = 20 分 · 原卷全文和原卷答案，逐句对照</span></a></li><li><a href="/guides/java-poo/zh/examens/blanc-1/"><span class="r-t"><span lang="fr">Sujet blanc n°1</span><span class="z">模拟卷一</span></span><span class="r-m">2 小时 · 五道大题，4 + 5 + 4 + 3 + 4 = 20 分 · 按 2025 年卷的题型新出的题</span></a></li><li><a href="/guides/java-poo/zh/examens/blanc-2/"><span class="r-t"><span lang="fr">Sujet blanc n°2</span><span class="z">模拟卷二</span></span><span class="r-m">2 小时 · 五道大题，4 + 5 + 4 + 3 + 4 = 20 分 · 按 2025 年卷的题型新出的题</span></a></li></ul>
+<p class="">做卷子的时候用纸笔，计时，不看页面。做完再对答案，按题目后面的档位标签看自己丢的是哪一档的分。</p>
+<h2 id="comparaison" data-anchor><span class="hf" lang="fr">Les deux annales côte à côte</span><span class="hz">两份真题放在一起看</span></h2>
+<p class="">同一位老师，同样的格式：2 小时，「Barème donné à titre indicatif」，五道大题，20 分。大题的顺序和分值变了，考的东西几乎是同一批。</p>
+<div class="tw"><table class=" rh stack"><thead><tr><th>考点</th><th>2024 年 12 月 12 日</th><th>2025 年 12 月 11 日</th></tr></thead><tbody><tr><th scope="row">概念题</th><td data-l="2024 年 12 月 12 日">9 问 5 分：前八问各 0.5 分，Stream 那问 1 分</td><td data-l="2025 年 12 月 11 日">8 问 4 分，各 0.5 分</td></tr><tr><th scope="row">编程：集合、泛型</th><td data-l="2024 年 12 月 12 日">两个骰子：<code>List&lt;Paire&lt;Integer&gt;&gt;</code>，再按和分组成 <code>Map</code>，4 分</td><td data-l="2025 年 12 月 11 日">字符串前后两半的公共字母；泛型方法 <code>groupBy</code>，5 分</td></tr><tr><th scope="row">继承建模</th><td data-l="2024 年 12 月 12 日">包裹：城市、法国、欧洲三种，4 分</td><td data-l="2025 年 12 月 11 日">房产：住宅、商用建筑，4 分</td></tr><tr><th scope="row">泛型类、接口</th><td data-l="2024 年 12 月 12 日">泛型二叉树，加上有序树的 <code>T extends Comparable&lt;T&gt;</code>，4 分</td><td data-l="2025 年 12 月 11 日">DAO 契约，一个泛型接口，4 分</td></tr><tr><th scope="row">lambda</th><td data-l="2024 年 12 月 12 日">五小题 3 分</td><td data-l="2025 年 12 月 11 日">五小题 3 分</td></tr><tr><th scope="row">Stream</th><td data-l="2024 年 12 月 12 日">概念题第 9 问，1 分</td><td data-l="2025 年 12 月 11 日">没有</td></tr></tbody></table></div>
+<p class="">两份卷子的原文和逐题答案：<a href="/guides/java-poo/zh/examens/annale-2024/">2024 年卷</a>、<a href="/guides/java-poo/zh/examens/annale-2025/">2025 年卷</a>。</p>
+<h2 id="repetitions" data-anchor><span class="hf" lang="fr">Ce qui revient</span><span class="hz">两年都出现的</span></h2>
+<ul class=""><li>原题再考：« Qu'apporte la relation d'héritage en programmation objet ? » 两年一字不差。2024 年的原卷答案是「Réutilisation / Spécialisation」，就是课件里继承的两个目的。</li><li>lambda 题两年问法相同：« Déclarez à l'aide des lambdas expressions : »，五小题，3 分。两年都有一个谓词、一个 <code>Function</code>、一个 <code>Comparator</code>；比较器比的都是本卷前面出现的类，2024 年是二叉树，2025 年是 <code>Couple</code>。</li><li>建模题两年都是「一个父类分成几种」，方法不写方法体，4 分。两年都有固定的数（0.75 的系数；固定运费、边境税），都有一种结果是 0 的情况（学校不纳税；自行车没有碳排放）。</li><li>泛型两年都占一整道大题：2024 年写泛型类，2025 年写泛型方法和泛型接口。</li><li>编程题都用课上的类（<code>Paire</code>、<code>Couple</code>）和 <code>List</code>、<code>Map</code>，不用新建类。2024 年第 11 题和 2025 年的 <code>groupBy</code> 都是「按键分组」。</li></ul>
+<h2 id="corrige" data-anchor><span class="hf" lang="fr">Ce que montre le corrigé</span><span class="hz">原卷答案说明了什么</span></h2>
+<ul class=""><li>概念题的答案很短，一句话甚至两个词：「Réutilisation / Spécialisation」「Tous sauf les constructeurs」。阅卷找的是关键词。这里的答法「一句定义加一个例子」已经够了，多写不加分。</li><li>编程题标着「1 pt spéci - 1 pt corps」：方法头 1 分，方法体 1 分。方法头写对就有一半的分，方法体不会写也要先把返回类型、方法名、参数写对。</li><li>建模题标着「1 pt par classe」：一个类 1 分。题目里分几种，就至少写几个类。</li><li>2024 年两道建模都要求「Justifier vos choix modélisation」。类后面写三四句法语理由，句子见 <a href="/guides/java-poo/zh/heritage/#justifier">继承与接口：说明理由</a>。</li><li>原卷答案自己也有错：<code>ch.length</code> 少了括号，<code>BiPredicate&lt;Integer,Integer&gt;</code> 后面少了变量名，<code>Tree&lt;_&gt;</code> 不是合法的 Java，<code>new Paire(i, j)</code> 是原始类型。照正确的写；阅卷对小错也许不严，这一点是推测。</li></ul>
+<h2 id="pronostic" data-anchor><span class="hf" lang="fr">Pour cette année</span><span class="hz">今年可能怎么考</span></h2>
+<ul class=""><li>这一节全是根据两份卷子的推测，没有任何官方说法。格式大概不变：2 小时，五道大题。概念题、lambda、继承建模两年都有，今年多半还有。</li><li>概念题可能有原题：两年已经重复了一题。两份卷子的 16 个问题都要会，<a href="/guides/java-poo/zh/questions/">概念题</a> 里标着「Examen 2024」「Examen 2025」。</li><li>泛型一定会用到。泛型类、泛型方法、泛型接口都考过；<code>&lt;T extends Comparable&lt;T&gt;&gt;</code> 这一行要会写。</li><li>Stream 今年讲到了。最可能出现在概念题（像 2024 年第 9 问）或 lambda 题的最后一小题（像 2024 年 e 的第二种写法）。</li></ul><p class="next"><a href="/guides/java-poo/zh/fiches/">下一页<b>背诵单</b></a></p>
 </main>
 </div>
-
-<footer class="foot"><p>法语答句、代码和课件术语保留原文。考试形式和评分以当次考试的说明为准。</p><p>第 2 版 · 2026 年 12 月 6 日 13:14（巴黎时间）</p></footer>
+<button type="button" id="toc-open" aria-controls="toc" aria-expanded="false">本页目录</button>
+<footer class="foot"><p>法语答句、代码和课件术语保留原文。考试形式和评分以当次考试的说明为准。</p><p>第 3 版 · 2026 年 12 月 9 日 16:18（巴黎时间）</p></footer>
 </body></html>
