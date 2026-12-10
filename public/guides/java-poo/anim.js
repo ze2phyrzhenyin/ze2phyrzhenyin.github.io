@@ -436,30 +436,30 @@ Etudiant d = new Etudiant();`;
   const A = {n: 'a', t: 'Etudiant', ref: 'o1'}, B = {n: 'b', t: 'Etudiant', ref: 'o1'};
   const steps = [
     {at: [0, 1, 2, 9], s: {statics: [cls], frames: [main([])], hi: ['S:Etudiant'] },
-      say: T('**类是模板**：它只说明每个 Etudiant 有一个 {nom} 和一个 {age}。现在内存里还没有任何对象。', '**La classe est un modèle** : elle dit seulement que chaque Etudiant a un {nom} et un {age}. Aucun objet n\'existe encore.')},
+      say: T('类是模板：它只说明每个 Etudiant 有一个 {nom} 和一个 {age}。现在内存里还没有任何对象。', 'La classe est un modèle : elle dit seulement que chaque Etudiant a un {nom} et un {age}. Aucun objet n\'existe encore.')},
     {at: 'Etudiant a = new', s: {statics: [cls], frames: [main([])], objs: [o1('null', 0)], hi: ['o1']},
-      say: T('{new} 先在堆里**分配一个新对象**，属性先放默认值：引用是 {null}，{int} 是 {0}。', '{new} **réserve un objet** dans le tas ; les propriétés ont d\'abord leur valeur par défaut : {null}, {0}.')},
+      say: T('{new} 先在堆里分配一个新对象，属性先放默认值：引用是 {null}，{int} 是 {0}。', '{new} réserve un objet dans le tas ; les propriétés ont d\'abord leur valeur par défaut : {null}, {0}.')},
     {at: 'this.nom = nom;', s: {statics: [cls], frames: [main([]), ctor('"Lina"', 20)], objs: [o1('"Lina"', 0)], hi: ['o1.nom', 'ctor.this']},
-      say: T('然后执行**构造器**。{this} 指向刚分配的那个对象；{this.nom = nom} 把参数抄进属性。', 'Puis le **constructeur** s\'exécute. {this} désigne l\'objet qui vient d\'être réservé ; {this.nom = nom} copie le paramètre dans la propriété.')},
+      say: T('然后执行构造器。{this} 指向刚分配的那个对象；{this.nom = nom} 把参数抄进属性。', 'Puis le constructeur s\'exécute. {this} désigne l\'objet qui vient d\'être réservé ; {this.nom = nom} copie le paramètre dans la propriété.')},
     {at: 6, s: {statics: [cls], frames: [main([]), ctor('"Lina"', 20)], objs: [o1('"Lina"', 20)], hi: ['o1.age']},
-      say: T('构造器的工作就是**初始化**：它没有返回类型，连 {void} 都不写。', 'Le constructeur **initialise** l\'objet : il n\'a pas de type de retour, pas même {void}.')},
+      say: T('构造器的工作就是初始化：它没有返回类型，连 {void} 都不写。', 'Le constructeur initialise l\'objet : il n\'a pas de type de retour, pas même {void}.')},
     {at: 'Etudiant a = new', s: {statics: [cls], frames: [main([A])], objs: [o1('"Lina"', 20)], hi: ['main.a']},
-      say: T('构造器结束，{new} 的结果是一个**引用**，存进变量 {a}。箭头就是引用：{a} 里放的不是对象本身。', 'Le constructeur a fini ; {new} rend une **référence**, rangée dans {a}. La flèche est la référence : {a} ne contient pas l\'objet.')},
+      say: T('构造器结束，{new} 的结果是一个引用，存进变量 {a}。箭头就是引用：{a} 里放的不是对象本身。', 'Le constructeur a fini ; {new} rend une référence, rangée dans {a}. La flèche est la référence : {a} ne contient pas l\'objet.')},
     {at: 'Etudiant b = a;', s: {statics: [cls], frames: [main([A, B])], objs: [o1('"Lina"', 20)], hi: ['main.b', 'o1']},
-      say: T('{b = a} 只复制**引用**：现在两支箭头指向**同一个对象**，堆里还是只有一个 Etudiant。', '{b = a} copie la **référence** : deux flèches vers **le même objet**. Il n\'y a toujours qu\'un Etudiant.')},
+      say: T('{b = a} 只复制引用：现在两支箭头指向同一个对象，堆里还是只有一个 Etudiant。', '{b = a} copie la référence : deux flèches vers le même objet. Il n\'y a toujours qu\'un Etudiant.')},
     {at: 'b.setAge(21);', s: {statics: [cls], frames: [main([A, B]), {id: 'set', name: 'setAge(…)', vars: [{n: 'this', ref: 'o1'}, {n: 'age', v: 21}]}], objs: [o1('"Lina"', 21)], hi: ['o1.age', 'set.this']},
       say: T('调用方法时，{this} 就是点号前面那个对象。通过 {b} 改了 {age}……', 'Dans une méthode, {this} est l\'objet avant le point. On change {age} en passant par {b}…')},
     {at: 'b.setAge(21);', s: {statics: [cls], frames: [main([A, B])], objs: [o1('"Lina"', 21)], hi: ['main.a', 'o1.age']},
       say: T('……从 {a} 看也是 21，因为 {a} 和 {b} 是同一个对象的两个名字。', '… et {a} voit aussi 21 : {a} et {b} sont deux noms du même objet.')},
     {at: 'Etudiant c = new', s: {statics: [cls], frames: [main([A, B, {n: 'c', t: 'Etudiant', ref: 'o2'}])], objs: [o1('"Lina"', 21), o2], hi: ['o2']},
-      say: T('又一个 {new}：**另一个对象**。内容和第一个完全一样，但它是第二个对象，{a == c} 是 {false}。', 'Un autre {new} : **un deuxième objet**. Même contenu, mais un autre objet : {a == c} vaut {false}.')},
+      say: T('又一个 {new}：另一个对象。内容和第一个完全一样，但它是第二个对象，{a == c} 是 {false}。', 'Un autre {new} : un deuxième objet. Même contenu, mais un autre objet : {a == c} vaut {false}.')},
     {at: 'a = null;', s: {statics: [cls], frames: [main([{n: 'a', t: 'Etudiant', ref: null}, B, {n: 'c', t: 'Etudiant', ref: 'o2'}])], objs: [o1('"Lina"', 21), o2], hi: ['main.a']},
       say: T('{a = null}：{a} 不再指向任何对象。这时再写 {a.setAge(3)}，运行时会抛 {NullPointerException}。对象还在，{b} 还指着它。', '{a = null} : {a} ne désigne plus rien ; {a.setAge(3)} lèverait {NullPointerException}. L\'objet existe toujours, {b} le désigne.')},
     {at: 'b = c;', s: {statics: [cls], frames: [main([{n: 'a', t: 'Etudiant', ref: null}, {n: 'b', t: 'Etudiant', ref: 'o2'}, {n: 'c', t: 'Etudiant', ref: 'o2'}])], objs: [o1('"Lina"', 21), o2], hi: ['main.b']},
-      say: T('{b = c} 之后，第一个对象**没有任何变量指向它**了：程序再也拿不到它，垃圾回收器会把它收走。', 'Après {b = c}, plus aucune variable ne désigne le premier objet : le **ramasse-miettes** le libérera.')},
+      say: T('{b = c} 之后，第一个对象没有任何变量指向它了：程序再也拿不到它，垃圾回收器会把它收走。', 'Après {b = c}, plus aucune variable ne désigne le premier objet : le ramasse-miettes le libérera.')},
     {at: 'Etudiant d = new Etudiant();', err: true, s: {statics: [cls], frames: [main([{n: 'a', t: 'Etudiant', ref: null}, {n: 'b', t: 'Etudiant', ref: 'o2'}, {n: 'c', t: 'Etudiant', ref: 'o2'}])], objs: [o2], hi: ['S:Etudiant']},
       ban: T('编译错误：没有 Etudiant() 这个构造器', 'Erreur de compilation : pas de constructeur Etudiant()'),
-      say: T('类里**写了**一个带参数的构造器，编译器就**不再提供默认构造器**，{new Etudiant()} 编译不过。只有一个构造器都没写时，编译器才补一个无参的默认构造器。', 'La classe **déclare** un constructeur avec paramètres : il n\'y a **plus de constructeur par défaut**, {new Etudiant()} ne compile pas. Java n\'en fournit un que si la classe n\'en déclare aucun.')},
+      say: T('类里写了一个带参数的构造器，编译器就不再提供默认构造器，{new Etudiant()} 编译不过。只有一个构造器都没写时，编译器才补一个无参的默认构造器。', 'La classe déclare un constructeur avec paramètres : il n\'y a plus de constructeur par défaut, {new Etudiant()} ne compile pas. Java n\'en fournit un que si la classe n\'en déclare aucun.')},
   ];
   const P = player(fig, steps, st => {
     cd.focus(st.at, st.err ? 'err' : 'on');
@@ -501,28 +501,28 @@ remplacer(lina);`;
   const fr = (id, name, vars) => ({id, name, vars});
   const steps = [
     {at: [11, 12], s: {frames: [main], objs: [lina(20)]},
-      say: T('两个变量：{x} 里直接放着数 5；{lina} 里放的是一个**引用**，指向堆里的对象。', 'Deux variables : {x} contient le nombre 5 ; {lina} contient une **référence** vers un objet du tas.')},
+      say: T('两个变量：{x} 里直接放着数 5；{lina} 里放的是一个引用，指向堆里的对象。', 'Deux variables : {x} contient le nombre 5 ; {lina} contient une référence vers un objet du tas.')},
     {at: 'changerInt(x);', s: {frames: [main, fr('f1', 'changerInt', [{n: 'n', t: 'int', v: 5}])], objs: [lina(20)], hi: ['main.x', 'f1.n']},
       ban: T('实参 x 的值被复制进形参 n', 'La valeur de l\'argument x est copiée dans le paramètre n'),
-      say: T('调用时，**实参** {x} 的**值**被复制进**形参** {n}。{n} 是方法自己的变量，和 {x} 是两个格子。', 'À l\'appel, la **valeur** de l\'**argument** {x} est copiée dans le **paramètre** {n}. {n} est une variable de la méthode, une autre case que {x}.')},
+      say: T('调用时，实参 {x} 的值被复制进形参 {n}。{n} 是方法自己的变量，和 {x} 是两个格子。', 'À l\'appel, la valeur de l\'argument {x} est copiée dans le paramètre {n}. {n} est une variable de la méthode, une autre case que {x}.')},
     {at: '    n = 99;', s: {frames: [main, fr('f1', 'changerInt', [{n: 'n', t: 'int', v: 99}])], objs: [lina(20)], hi: ['f1.n']},
       say: T('{n = 99} 只改了方法里的那一格。', '{n = 99} ne change que la case de la méthode.')},
     {at: 'changerInt(x);', s: {frames: [main], objs: [lina(20)], hi: ['main.x']},
-      say: T('方法返回，它的变量一起消失。{x} 还是 **5**。', 'La méthode se termine, ses variables disparaissent. {x} vaut toujours **5**.')},
+      say: T('方法返回，它的变量一起消失。{x} 还是 5。', 'La méthode se termine, ses variables disparaissent. {x} vaut toujours 5.')},
     {at: 'changerAge(lina);', s: {frames: [main, fr('f2', 'changerAge', [{n: 'e', t: 'Etudiant', ref: 'o1'}])], objs: [lina(20)], hi: ['f2.e', 'main.lina']},
-      ban: T('复制的是引用：两支箭头，一个对象', 'On copie la référence : deux flèches, un seul objet'),
-      say: T('这次实参是 {lina}。复制的还是**值**，只不过这个值是**引用**：{e} 和 {lina} 指向同一个对象。', 'Cette fois l\'argument est {lina}. On copie toujours la **valeur**, mais cette valeur est une **référence** : {e} et {lina} désignent le même objet.')},
+      ban: T('复制的是引用：两支箭头指向同一个对象', 'On copie la référence : deux flèches vers le même objet'),
+      say: T('这次实参是 {lina}。复制的还是值，只不过这个值是引用：{e} 和 {lina} 指向同一个对象。', 'Cette fois l\'argument est {lina}. On copie toujours la valeur, mais cette valeur est une référence : {e} et {lina} désignent le même objet.')},
     {at: '    e.setAge(99);', s: {frames: [main, fr('f2', 'changerAge', [{n: 'e', t: 'Etudiant', ref: 'o1'}])], objs: [lina(99)], hi: ['o1.age']},
-      say: T('{e.setAge(99)} 顺着箭头改了**对象**。', '{e.setAge(99)} suit la flèche et modifie **l\'objet**.')},
+      say: T('{e.setAge(99)} 顺着箭头改了对象。', '{e.setAge(99)} suit la flèche et modifie l\'objet.')},
     {at: 'changerAge(lina);', s: {frames: [main], objs: [lina(99)], hi: ['main.lina', 'o1.age']},
       say: T('方法返回后，从 {lina} 看过去 {age} 是 99：对象是共享的，方法能改它。', 'Après le retour, {lina} voit {age} à 99 : l\'objet est partagé, la méthode peut le modifier.')},
     {at: 'remplacer(lina);', s: {frames: [main, fr('f3', 'remplacer', [{n: 'e', t: 'Etudiant', ref: 'o1'}])], objs: [lina(99)], hi: ['f3.e']},
       say: T('第三个方法：{e} 又拿到一份引用的拷贝。', 'Troisième méthode : {e} reçoit à nouveau une copie de la référence.')},
     {at: '    e = new Etudiant("Max", 30);', s: {frames: [main, fr('f3', 'remplacer', [{n: 'e', t: 'Etudiant', ref: 'o2'}])], objs: [lina(99), max], hi: ['f3.e', 'main.lina']},
-      say: T('{e = new …} 让**形参** {e} 指向一个新对象。{lina} 的箭头一动不动。', '{e = new …} fait pointer le **paramètre** {e} vers un nouvel objet. La flèche de {lina} ne bouge pas.')},
+      say: T('{e = new …} 让形参 {e} 指向一个新对象。{lina} 的箭头一动不动。', '{e = new …} fait pointer le paramètre {e} vers un nouvel objet. La flèche de {lina} ne bouge pas.')},
     {at: 'remplacer(lina);', s: {frames: [main], objs: [lina(99), max], hi: ['main.lina']},
       ban: T('调用者的变量没变', 'La variable de l\'appelant n\'a pas changé'),
-      say: T('方法返回：{lina} 还指着 Lina，Max 没人引用了。**Java 只按值传递**：方法能改对象，改不了调用者的变量。', 'Retour : {lina} désigne toujours Lina, Max n\'est plus référencé. **Java passe tout par valeur** : une méthode peut modifier l\'objet, pas la variable de l\'appelant.')},
+      say: T('方法返回：{lina} 还指着 Lina，Max 没人引用了。Java 只按值传递：方法能改对象，改不了调用者的变量。', 'Retour : {lina} désigne toujours Lina, Max n\'est plus référencé. Java passe tout par valeur : une méthode peut modifier l\'objet, pas la variable de l\'appelant.')},
   ];
   const P = player(fig, steps, st => {
     cd.focus(st.at);
@@ -565,19 +565,19 @@ int n = Etudiant.getCompteur();`;
   const ctor = (nom, id) => ({id: 'ctor' + id, name: 'Etudiant(…)', vars: [{n: 'this', ref: id}, {n: 'nom', v: `"${nom}"`}]});
   const steps = [
     {at: 'private static int compteur = 0;', s: {statics: [S(0)], frames: [{id: 'main', name: 'main', vars: []}], hi: ['Etudiant.compteur']},
-      say: T('{static} 属性属于**类**：只有一份，第一个对象出现之前它就在了。', 'Une propriété {static} appartient à **la classe** : il n\'y en a qu\'une, elle existe avant le premier objet.')},
+      say: T('{static} 属性属于类：只有一份，第一个对象出现之前它就在了。', 'Une propriété {static} appartient à la classe : il n\'y en a qu\'une, elle existe avant le premier objet.')},
     {at: 'this.nom = nom;', s: {statics: [S(0)], frames: [{id: 'main', name: 'main', vars: []}, ctor('Lina', 'o1')], objs: [O('o1', 'Lina', 0)], hi: ['o1.nom']},
-      say: T('{new} 造出第一个对象。{nom} 和 {numero} 是**实例属性**：放在对象里面。', '{new} crée le premier objet. {nom} et {numero} sont des **propriétés d\'instance** : elles sont dans l\'objet.')},
+      say: T('{new} 造出第一个对象。{nom} 和 {numero} 是实例属性：放在对象里面。', '{new} crée le premier objet. {nom} et {numero} sont des propriétés d\'instance : elles sont dans l\'objet.')},
     {at: '        compteur++;', s: {statics: [S(1)], frames: [{id: 'main', name: 'main', vars: []}, ctor('Lina', 'o1')], objs: [O('o1', 'Lina', 0)], hi: ['Etudiant.compteur']},
-      say: T('{compteur++} 改的是类里那**唯一一份**。', '{compteur++} modifie **l\'unique** compteur de la classe.')},
+      say: T('{compteur++} 改的是类里那唯一一份。', '{compteur++} modifie l\'unique compteur de la classe.')},
     {at: 'this.numero = compteur;', s: {statics: [S(1)], frames: [{id: 'main', name: 'main', vars: [v('a', 'o1')]}], objs: [O('o1', 'Lina', 1)], hi: ['o1.numero']},
       say: T('对象记下自己的编号 1，变量 {a} 拿到引用。', 'L\'objet garde son numéro 1 ; {a} reçoit la référence.')},
     {at: 'Etudiant b = new', s: {statics: [S(2)], frames: [{id: 'main', name: 'main', vars: [v('a', 'o1'), v('b', 'o2')]}], objs: [O('o1', 'Lina', 1), O('o2', 'Max', 2)], hi: ['Etudiant.compteur', 'o2.numero']},
-      say: T('第二个对象有**自己的** {nom} 和 {numero}，计数器还是同一个，变成 2。', 'Le deuxième objet a **ses propres** {nom} et {numero} ; le compteur est le même, il passe à 2.')},
+      say: T('第二个对象有自己的 {nom} 和 {numero}，计数器还是同一个，变成 2。', 'Le deuxième objet a ses propres {nom} et {numero} ; le compteur est le même, il passe à 2.')},
     {at: 'Etudiant c = new', s: {statics: [S(3)], frames: [{id: 'main', name: 'main', vars: [v('a', 'o1'), v('b', 'o2'), v('c', 'o3')]}], objs: [O('o1', 'Lina', 1), O('o2', 'Max', 2), O('o3', 'Zoé', 3)], hi: ['Etudiant.compteur', 'o3.numero']},
       say: T('三个对象，三份 {nom}，三份 {numero}；{compteur} 只有一份，是 3。', 'Trois objets : trois {nom}, trois {numero} ; un seul {compteur}, qui vaut 3.')},
     {at: 'int n = Etudiant.getCompteur();', s: {statics: [S(3)], frames: [{id: 'main', name: 'main', vars: [v('a', 'o1'), v('b', 'o2'), v('c', 'o3'), {n: 'n', t: 'int', v: 3}]}, {id: 'gc', name: 'getCompteur()', vars: [{n: 'this', v: T('没有', 'aucun')}]}], objs: [O('o1', 'Lina', 1), O('o2', 'Max', 2), O('o3', 'Zoé', 3)], hi: ['Etudiant.compteur', 'main.n'], bad: ['gc.this']},
-      say: T('{static} 方法用**类名**调用：{Etudiant.getCompteur()}。调用时没有点号前面的对象，所以**没有 {this}**。', 'Une méthode {static} s\'appelle avec **le nom de la classe** : {Etudiant.getCompteur()}. Il n\'y a pas d\'objet devant le point, donc **pas de {this}**.')},
+      say: T('{static} 方法用类名调用：{Etudiant.getCompteur()}。调用时没有点号前面的对象，所以没有 {this}。', 'Une méthode {static} s\'appelle avec le nom de la classe : {Etudiant.getCompteur()}. Il n\'y a pas d\'objet devant le point, donc pas de {this}.')},
     {at: 'public static String getNom()', err: true, s: {statics: [S(3)], frames: [{id: 'main', name: 'main', vars: [v('a', 'o1'), v('b', 'o2'), v('c', 'o3'), {n: 'n', t: 'int', v: 3}]}], objs: [O('o1', 'Lina', 1), O('o2', 'Max', 2), O('o3', 'Zoé', 3)], hi: ['o1.nom', 'o2.nom', 'o3.nom']},
       ban: T('编译错误：static 方法里不能用 this', 'Erreur de compilation : pas de this dans une méthode static'),
       say: T('所以 {static} 方法里写 {this.nom} 编译不过：有三个 {nom}，它不知道要哪一个。', 'D\'où l\'erreur : {this.nom} dans une méthode {static} ne compile pas. Il y a trois {nom}, laquelle prendre ?')},
@@ -653,28 +653,28 @@ e.getNotes()[1] = 0;`;
   };
   const steps = [
     {at: 'final List<String> noms', s: () => ({frames: [main([NOMS])], objs: [list([])], hi: ['main.noms']}),
-      say: T('{noms} 是 {final}：这个**变量**只能赋值一次。它指向一个空列表。', '{noms} est {final} : cette **variable** ne peut être affectée qu\'une fois. Elle désigne une liste vide.')},
+      say: T('{noms} 是 {final}：这个变量只能赋值一次。它指向一个空列表。', '{noms} est {final} : cette variable ne peut être affectée qu\'une fois. Elle désigne une liste vide.')},
     {at: 'noms.add("Lina");', s: () => ({frames: [main([NOMS])], objs: [list(['Lina'])], hi: ['l1']}),
-      say: T('{add} 改的是**对象**，变量里的引用没动，{final} 不管这个。', '{add} modifie **l\'objet** ; la référence ne change pas, {final} ne l\'interdit pas.')},
+      say: T('{add} 改的是对象，变量里的引用没动，{final} 不管这个。', '{add} modifie l\'objet ; la référence ne change pas, {final} ne l\'interdit pas.')},
     {at: 'noms.add("Max");', s: () => ({frames: [main([NOMS])], objs: [list(['Lina', 'Max'])], hi: ['l1']}),
       say: T('列表照样变长。{final} 引用不等于不可变对象。', 'La liste grandit encore. Une référence {final} ne rend pas l\'objet immuable.')},
     {at: 3, err: true, ban: T('编译错误：final 变量不能再赋值', 'Erreur de compilation : variable final déjà affectée'),
       s: () => ({frames: [main([NOMS])], objs: [list(['Lina', 'Max'])], bad: ['main.noms']}),
-      say: T('想让 {noms} 指向**另一个**对象：这才是 {final} 拦住的事。', 'Faire désigner **un autre** objet à {noms} : c\'est cela que {final} interdit.')},
+      say: T('想让 {noms} 指向另一个对象：这才是 {final} 拦住的事。', 'Faire désigner un autre objet à {noms} : c\'est cela que {final} interdit.')},
     {at: 'int[] t = {12, 15};', part: 2, s: () => ({frames: [main([T_])], objs: [arr('a1', 12, 15)], hi: ['main.t']}),
       say: T('第二部分：类里有一个 {private final int[] notes}。先在外面建一个数组 {t}。', 'Deuxième partie : la classe a un {private final int[] notes}. On crée d\'abord un tableau {t} dehors.')},
     {at: 'Etudiant e = new Etudiant(t);', part: 2, s: m => two.ctor(m),
       sayBy: {
-        leak: T('构造器把**同一个数组**的引用存了进去：外面的 {t} 和对象里的 {notes} 指着同一个数组。', 'Le constructeur garde la référence du **même tableau** : {t} dehors et {notes} dedans désignent le même tableau.'),
-        copy: T('构造器存的是一份**拷贝**：{notes} 指向自己的数组，和 {t} 无关。', 'Le constructeur garde **une copie** : {notes} désigne son propre tableau, sans lien avec {t}.')}},
+        leak: T('构造器把同一个数组的引用存了进去：外面的 {t} 和对象里的 {notes} 指着同一个数组。', 'Le constructeur garde la référence du même tableau : {t} dehors et {notes} dedans désignent le même tableau.'),
+        copy: T('构造器存的是一份拷贝：{notes} 指向自己的数组，和 {t} 无关。', 'Le constructeur garde une copie : {notes} désigne son propre tableau, sans lien avec {t}.')}},
     {at: 't[0] = 0;', part: 2, s: m => two.t0(m),
       sayBy: {
         leak: T('外面改 {t[0]}，对象里面的成绩也跟着变了：{private} 没挡住。', 'On modifie {t[0]} dehors, et la note dans l\'objet change aussi : {private} n\'a rien protégé.'),
         copy: T('外面改 {t[0]}，对象里的数组不受影响。', 'On modifie {t[0]} dehors ; le tableau de l\'objet ne bouge pas.')}},
     {at: 'e.getNotes()[1] = 0;', part: 2, s: m => two.get(m),
       sayBy: {
-        leak: T('getter 把内部数组的引用交了出去，外面就能直接改：这叫**引用泄漏**。切换到「防御性拷贝」再看这一步。', 'Le getter livre la référence du tableau interne, on peut le modifier dehors : c\'est une **fuite de référence**. Passez en « Copie défensive » et revoyez cette étape.'),
-        copy: T('getter 交出去的是又一份拷贝，改的是拷贝，内部的 {notes} 还是 12 和 15。这就是**防御性拷贝**。', 'Le getter rend une autre copie ; on modifie la copie, {notes} garde 12 et 15. C\'est la **copie défensive**.')}},
+        leak: T('getter 把内部数组的引用交了出去，外面就能直接改：这叫引用泄漏。切换到「防御性拷贝」再看这一步。', 'Le getter livre la référence du tableau interne, on peut le modifier dehors : c\'est une fuite de référence. Passez en « Copie défensive » et revoyez cette étape.'),
+        copy: T('getter 交出去的是又一份拷贝，改的是拷贝，内部的 {notes} 还是 12 和 15。这叫防御性拷贝。', 'Le getter rend une autre copie ; on modifie la copie, {notes} garde 12 et 15. On appelle cela la copie défensive.')}},
   ];
   for (const st of steps) if (st.sayBy) st.say = {zh: '', fr: ''};
   const P = player(fig, steps, st => {
@@ -794,7 +794,7 @@ public class Voiture extends Vehicule {
       place(tagC, d, 0);
       boxes[d].classList.add('look');
       cd.focus(line[d]._);
-      sayIt(T(`**编译时**：编译器只看变量的**声明类型** {${d}}。`, `**À la compilation**, le compilateur ne regarde que le **type déclaré** {${d}}.`));
+      sayIt(T(`编译时：编译器只看变量的声明类型 {${d}}。`, `À la compilation, le compilateur ne regarde que le type déclaré {${d}}.`));
       await wait(900); if (!alive()) return;
       if (!isA(r, d)) {
         boxes[r].classList.add('bad'); stmt.classList.add('bad');
@@ -822,14 +822,14 @@ public class Voiture extends Vehicule {
         cd.focus(line[d]._, 'err');
         res.append(pill(T('编译不通过', 'Ne compile pas'), 'bad'));
         const also = methods[r].includes(m)
-          ? T(`对象其实是 ${r}，${r} 也确实有 {${m}()}，可编译器只认声明类型。要调用，得把声明类型写成 {${r}}，或者先强制转换。`, `L'objet est bien un ${r}, qui a {${m}()}, mais le compilateur ne connaît que le type déclaré. Il faut déclarer {${r} v} ou transtyper.`)
+          ? T(`对象是 ${r}，${r} 也有 {${m}()}，可编译器只认声明类型。要调用，得把声明类型写成 {${r}}，或者先强制转换。`, `L'objet est bien un ${r}, qui a {${m}()}, mais le compilateur ne connaît que le type déclaré. Il faut déclarer {${r} v} ou transtyper.`)
           : '';
         sayIt(T(`编译器在 {${d}} 和它的父类里都没找到 {${m}()}：编译错误。`, `Le compilateur ne trouve {${m}()} ni dans {${d}} ni dans ses classes parentes : erreur de compilation.`) + ' ' + also);
         return;
       }
       cd.focus(line[found][m]);
       res.append(pill(T('编译通过', 'Compile'), 'ok'));
-      sayIt(T(`编译器在 {${found}} 里找到了 {${m}()}：**编译通过**。至于运行哪一个方法体，编译器不决定。`, `Le compilateur trouve {${m}()} dans {${found}} : **ça compile**. Quel corps sera exécuté, il ne le décide pas.`));
+      sayIt(T(`编译器在 {${found}} 里找到了 {${m}()}：编译通过。至于运行哪一个方法体，编译器不决定。`, `Le compilateur trouve {${m}()} dans {${found}} : ça compile. Quel corps sera exécuté, il ne le décide pas.`));
       await wait(1300); if (!alive()) return;
       // run time: the JVM starts from the real class and climbs
       stmt.querySelector('.lz-d').classList.remove('lit');
@@ -851,10 +851,10 @@ public class Voiture extends Vehicule {
       stmt.classList.add('ok');
       res.append(pill(T(`运行：${k}.${m}()`, `Exécute : ${k}.${m}()`), 'acc'));
       let s;
-      if (path.length > 1) s = T(`运行时，JVM 从**实际类型** {${r}} 开始找。{${r}} 没有自己的 {${m}()}，就往上到父类 {${k}}：执行的是**继承来的**方法。`,
-        `À l'exécution, la JVM part du **type réel** {${r}}. {${r}} n'a pas sa propre {${m}()} : elle remonte à {${k}} et exécute la méthode **héritée**.`);
-      else if (r !== d) s = T(`运行时，JVM 从**实际类型** {${r}} 开始找，{${r}} 重写了 {${m}()}，执行的是 {${r}} 的版本。变量写的是 {${d}}，跑的却是 {${r}} 的代码：这就是**动态绑定**。`,
-        `À l'exécution, la JVM part du **type réel** {${r}}, qui redéfinit {${m}()} : c'est la version de {${r}} qui s'exécute, alors que la variable est déclarée {${d}}. C'est la **liaison dynamique**.`);
+      if (path.length > 1) s = T(`运行时，JVM 从实际类型 {${r}} 开始找。{${r}} 没有自己的 {${m}()}，就往上到父类 {${k}}：执行的是继承来的方法。`,
+        `À l'exécution, la JVM part du type réel {${r}}. {${r}} n'a pas sa propre {${m}()} : elle remonte à {${k}} et exécute la méthode héritée.`);
+      else if (r !== d) s = T(`运行时，JVM 从实际类型 {${r}} 开始找，{${r}} 重写了 {${m}()}，执行的是 {${r}} 的版本。变量写的是 {${d}}，跑的是 {${r}} 的代码。这叫动态绑定。`,
+        `À l'exécution, la JVM part du type réel {${r}}, qui redéfinit {${m}()} : c'est la version de {${r}} qui s'exécute, alors que la variable est déclarée {${d}}. C'est la liaison dynamique.`);
       else s = T(`声明类型和实际类型都是 {${r}}，JVM 直接在 {${r}} 里找到 {${m}()}。换成 {Vehicule v = new Bus(…)} 再看一次。`,
         `Type déclaré et type réel sont tous deux {${r}} : la JVM trouve {${m}()} dans {${r}}. Essayez {Vehicule v = new Bus(…)}.`);
       sayIt(s);
@@ -871,8 +871,8 @@ public class Voiture extends Vehicule {
       {d: 'Bus', r: 'Vehicule', m: 'calculerCharge'},
     ].map(x => ({...x, say: ''}));
     const P = player(h('div'), steps, s => { st.d = s.d; st.r = s.r; st.m = s.m; sync(); run(); }, {every: 5200});
-    modes.lab = {code: cd, stage, P, how: T('先看下面六个例子（点「下一步」），也可以自己选**声明类型**、**实际对象**和**调用**：橙色标签是编译器查找的地方，绿色标签是运行时 JVM 查找的地方。',
-      'Suivez les six exemples avec « Suivant », ou choisissez vous-même le **type déclaré**, l\'**objet réel** et l\'**appel** : l\'étiquette orange montre où cherche le compilateur, la verte où cherche la JVM à l\'exécution.'),
+    modes.lab = {code: cd, stage, P, how: T('先看下面六个例子（点「下一步」），也可以自己选声明类型、实际对象和调用：橙色标签是编译器查找的地方，绿色标签是运行时 JVM 查找的地方。',
+      'Suivez les six exemples avec « Suivant », ou choisissez vous-même le type déclaré, l\'objet réel et l\'appel : l\'étiquette orange montre où cherche le compilateur, la verte où cherche la JVM à l\'exécution.'),
     after: drawLines};
   }
 
@@ -938,10 +938,10 @@ static void afficher(String s) { System.out.println("texte " + s); }`;
       out.textContent = x.out;
     }
     const steps = args.map(x => ({...x, say: x.dup
-      ? T('**只改返回类型不算重载**：{int afficher(int x)} 和 {void afficher(int x)} 参数列表相同，编译器分不出来，编译错误。', '**Changer seulement le type de retour n\'est pas une surcharge** : {int afficher(int x)} et {void afficher(int x)} ont les mêmes paramètres, le compilateur refuse.')
-      : x.pick < 0 ? T(`三个 {afficher} 都不收 {${x.t}}：**编译时**就报错，程序根本跑不起来。`, `Aucune {afficher} ne prend un {${x.t}} : erreur **dès la compilation**.`)
-      : x.a === '5 + 2.5' ? T('表达式 {5 + 2.5} 的类型是 {double}，所以选 {afficher(double x)}。看的是**类型**，不是值。', 'L\'expression {5 + 2.5} est de type {double} : c\'est {afficher(double x)}. On regarde le **type**, pas la valeur.')
-      : T(`三个方法**同名**，**参数类型不同**：这是**重载**。实参 {${x.a}} 的类型是 {${x.t}}，编译器在**编译时**就选定了 {afficher(${x.t} …)}。`, `Trois méthodes de **même nom**, aux **paramètres différents** : c'est la **surcharge**. L'argument {${x.a}} est de type {${x.t}} : le compilateur choisit {afficher(${x.t} …)} **à la compilation**.`)}));
+      ? T('只改返回类型不算重载：{int afficher(int x)} 和 {void afficher(int x)} 参数列表相同，编译器分不出来，编译错误。', 'Changer seulement le type de retour n\'est pas une surcharge : {int afficher(int x)} et {void afficher(int x)} ont les mêmes paramètres, le compilateur refuse.')
+      : x.pick < 0 ? T(`三个 {afficher} 都不收 {${x.t}}：编译时就报错，程序跑不起来。`, `Aucune {afficher} ne prend un {${x.t}} : erreur dès la compilation.`)
+      : x.a === '5 + 2.5' ? T('表达式 {5 + 2.5} 的类型是 {double}，所以选 {afficher(double x)}。看的是类型，不是值。', 'L\'expression {5 + 2.5} est de type {double} : c\'est {afficher(double x)}. On regarde le type, pas la valeur.')
+      : T(`三个方法同名，参数类型不同：这是重载。实参 {${x.a}} 的类型是 {${x.t}}，编译器在编译时就选定了 {afficher(${x.t} …)}。`, `Trois méthodes de même nom, aux paramètres différents : c'est la surcharge. L'argument {${x.a}} est de type {${x.t}} : le compilateur choisit {afficher(${x.t} …)} à la compilation.`)}));
     const P = player(h('div'), steps, s => show(s), {every: 3600});
     modes.ov = {code: cd, stage, P, how: T('点「下一步」：每次换一个实参，看编译器挑哪一个 {afficher}。', 'Avancez avec « Suivant » : à chaque argument, le compilateur choisit une {afficher}.')};
   }
@@ -961,15 +961,15 @@ Voiture w = (Voiture) v;`;
     const V = {n: 'v', t: 'Vehicule', ref: 'o1'};
     const steps = [
       {at: 0, s: {frames: [{id: 'm', name: 'main', vars: [V]}], objs: [bus], hi: ['m.v']},
-        say: T('**向上转型**是自动的：Bus 是一种 Vehicule。变量 {v} 的**声明类型**是 {Vehicule}，它指向的对象的**实际类型**是 {Bus}。', 'Le **surclassement** est automatique : un Bus est un Vehicule. {v} a pour **type déclaré** {Vehicule} ; l\'objet a pour **type réel** {Bus}.')},
+        say: T('向上转型是自动的：Bus 是一种 Vehicule。变量 {v} 的声明类型是 {Vehicule}，它指向的对象的实际类型是 {Bus}。', 'Le surclassement est automatique : un Bus est un Vehicule. {v} a pour type déclaré {Vehicule} ; l\'objet a pour type réel {Bus}.')},
       {at: 1, err: true, ban: [T('编译错误：类型不兼容', 'Erreur de compilation : types incompatibles'), 'bad'], s: {frames: [{id: 'm', name: 'main', vars: [V]}], objs: [bus], bad: ['m.v']},
         say: T('编译器只知道 {v} 是 {Vehicule}，而一个 Vehicule 不一定是 Bus：反方向赋值编译不过，必须写强制转换。', 'Le compilateur sait seulement que {v} est un {Vehicule}, et un Vehicule n\'est pas forcément un Bus : il faut un transtypage.')},
       {at: 2, ban: [T('运行时检查通过：对象确实是 Bus', 'Vérifié à l\'exécution : l\'objet est bien un Bus'), 'ok'], s: {frames: [{id: 'm', name: 'main', vars: [V, {n: 'b', t: 'Bus', ref: 'o1'}]}], objs: [bus], hi: ['m.b']},
-        say: T('{(Bus) v} 是**向下转型**。编译通过；运行时 JVM 检查实际类型，确实是 Bus，于是 {b} 指向**同一个对象**。对象本身没变，变的只是看它的类型。', '{(Bus) v} est un **sous-classement** (cast). La JVM vérifie le type réel : c\'est bien un Bus, {b} désigne **le même objet**. Seul le type par lequel on le regarde change.')},
+        say: T('{(Bus) v} 是向下转型。编译通过；运行时 JVM 检查实际类型，确实是 Bus，于是 {b} 指向同一个对象。对象本身没变，变的只是看它的类型。', '{(Bus) v} est un sous-classement (cast). La JVM vérifie le type réel : c\'est bien un Bus, {b} désigne le même objet. Seul le type par lequel on le regarde change.')},
       {at: 3, s: {frames: [{id: 'm', name: 'main', vars: [V, {n: 'b', t: 'Bus', ref: 'o1'}, {n: 'n', t: 'int', v: 40}]}], objs: [bus], hi: ['m.n', 'o1.nbPassagers']},
         say: T('声明类型是 {Bus} 了，{getNbPassagers()} 编译通过，得到 40。', 'Avec le type déclaré {Bus}, {getNbPassagers()} compile et rend 40.')},
       {at: 4, err: true, ban: [T('运行时异常：ClassCastException', 'Exception à l\'exécution : ClassCastException'), 'bad'], s: {frames: [{id: 'm', name: 'main', vars: [V, {n: 'b', t: 'Bus', ref: 'o1'}, {n: 'n', t: 'int', v: 40}]}], objs: [bus], bad: ['o1']},
-        say: T('{(Voiture) v} **编译通过**：Voiture 是 Vehicule 的子类，编译器觉得有可能。**运行时** JVM 一查，对象是 Bus 不是 Voiture，抛出 {ClassCastException}。', '{(Voiture) v} **compile** : une Voiture est un Vehicule, c\'est possible. **À l\'exécution**, la JVM voit un Bus et lève {ClassCastException}.')},
+        say: T('{(Voiture) v} 编译通过：Voiture 是 Vehicule 的子类，编译器觉得有可能。运行时 JVM 一查，对象是 Bus 不是 Voiture，抛出 {ClassCastException}。', '{(Voiture) v} compile : une Voiture est un Vehicule, c\'est possible. À l\'exécution, la JVM voit un Bus et lève {ClassCastException}.')},
     ];
     const P = player(h('div'), steps, s => {
       cd.focus(s.at, s.err ? 'err' : 'on');
@@ -1153,44 +1153,44 @@ p.entrer(new Bus("B13", 9500, 52));`;
   const B = {n: 'b', ref: 1};
   const steps = [
     {p: 0, at: [0, 10], s: {plan: true, frames: [main([])]},
-      say: T('{Bus extends Vehicule}：Bus 继承 Vehicule 的属性和方法，**构造器除外**。右边是一个 Bus 对象将来的样子：它有两部分。', '{Bus extends Vehicule} : Bus hérite des propriétés et des méthodes de Vehicule, **sauf des constructeurs**. À droite, la forme d\'un futur objet Bus : deux parties.')},
+      say: T('{Bus extends Vehicule}：Bus 继承 Vehicule 的属性和方法，构造器除外。右边是一个 Bus 对象将来的样子：它有两部分。', '{Bus extends Vehicule} : Bus hérite des propriétés et des méthodes de Vehicule, sauf des constructeurs. À droite, la forme d\'un futur objet Bus : deux parties.')},
     {p: 0, at: 'Bus b = new Bus', s: {vals: V0, frames: [main([])], hi: ['veh', 'bus']},
-      say: T('{new Bus(…)} 只分配**一个**对象，里面既有 Vehicule 定义的属性，也有 Bus 定义的属性，先都是默认值。', '{new Bus(…)} réserve **un seul** objet, qui contient les propriétés définies dans Vehicule et celles de Bus, d\'abord à leur valeur par défaut.')},
+      say: T('{new Bus(…)} 只分配一个对象，里面既有 Vehicule 定义的属性，也有 Bus 定义的属性，先都是默认值。', '{new Bus(…)} réserve un seul objet, qui contient les propriétés définies dans Vehicule et celles de Bus, d\'abord à leur valeur par défaut.')},
     {p: 0, at: 'public Bus(String numero', s: {vals: V0, frames: [main([]), busF]},
-      say: T('开始执行 **Bus 的构造器**，{this} 指向这个新对象。', 'Le **constructeur de Bus** commence ; {this} désigne le nouvel objet.')},
+      say: T('开始执行 Bus 的构造器，{this} 指向这个新对象。', 'Le constructeur de Bus commence ; {this} désigne le nouvel objet.')},
     {p: 0, at: 'super(numero, poids);', s: {vals: V0, frames: [main([]), busF], hi: ['veh']},
-      say: T('构造器第一行是 {super(numero, poids)}：**先**让父类把它那一部分初始化好。Bus 不能自己写 {this.numero = …}，因为 {numero} 是 Vehicule 的 private 属性。', 'Première ligne : {super(numero, poids)}. La partie Vehicule est initialisée **d\'abord**. Bus ne peut pas écrire {this.numero = …} : {numero} est private dans Vehicule.')},
+      say: T('构造器第一行是 {super(numero, poids)}：先让父类把它那一部分初始化好。Bus 不能自己写 {this.numero = …}，因为 {numero} 是 Vehicule 的 private 属性。', 'Première ligne : {super(numero, poids)}. La partie Vehicule est initialisée d\'abord. Bus ne peut pas écrire {this.numero = …} : {numero} est private dans Vehicule.')},
     {p: 0, at: 'public Vehicule(String numero', s: {vals: V0, frames: [main([]), busF, vehF], hi: ['veh']},
-      say: T('{super(…)} 调用 **Vehicule 的构造器**。注意 {this} 还是**同一个对象**，没有另外造一个 Vehicule。', '{super(…)} appelle le **constructeur de Vehicule**. {this} est **le même objet** : aucun autre Vehicule n\'est créé.')},
+      say: T('{super(…)} 调用 Vehicule 的构造器。{this} 还是同一个对象，没有另外造一个 Vehicule。', '{super(…)} appelle le constructeur de Vehicule. {this} est le même objet : aucun autre Vehicule n\'est créé.')},
     {p: 0, at: 'this.numero = numero;', s: {vals: {...V0, numero: '"B12"'}, frames: [main([]), busF, vehF], hi: ['numero']},
       say: T('Vehicule 的构造器填自己的属性 {numero}……', 'Le constructeur de Vehicule remplit {numero}…')},
     {p: 0, at: 'this.poidsAVide = poids;', s: {vals: {...V0, numero: '"B12"', poidsAVide: '9000.0'}, frames: [main([]), busF, vehF], hi: ['poidsAVide']},
       say: T('……和 {poidsAVide}。父类那部分完成了。', '… et {poidsAVide}. La partie héritée est prête.')},
     {p: 0, at: 'this.nbPassagers = nb;', s: {vals: full, frames: [main([]), busF], hi: ['nbPassagers', 'bus']},
-      say: T('回到 Bus 的构造器，再初始化 **Bus 自己的**属性 {nbPassagers}。顺序永远是：先父类，后子类。', 'Retour dans le constructeur de Bus, qui initialise **sa propre** propriété {nbPassagers}. Toujours la classe parente d\'abord, puis la sous-classe.')},
+      say: T('回到 Bus 的构造器，再初始化 Bus 自己的属性 {nbPassagers}。父类的部分先初始化，子类的部分在后。', 'Retour dans le constructeur de Bus, qui initialise sa propre propriété {nbPassagers}. La partie parente est initialisée avant celle de la sous-classe.')},
     {p: 0, at: 'Bus b = new Bus', s: {vals: full, frames: [main([B])]},
-      say: T('构造结束，{b} 指向这个对象：**一个对象，两层**，没有一个单独的 Vehicule 对象。', 'Fin de la construction : {b} désigne l\'objet. **Un objet, deux parties** ; il n\'y a pas d\'objet Vehicule à part.')},
+      say: T('构造结束，{b} 指向这个对象。它有两层，没有单独的 Vehicule 对象。', 'Fin de la construction : {b} désigne l\'objet. Il a deux parties ; il n\'y a pas d\'objet Vehicule à part.')},
     {p: 0, at: 'return "Bus " + this.getNumero();', s: {vals: full, frames: [main([B]), fr('eti', 'etiquette()', [{n: 'this', ref: 1}])], bad: ['numero'], good: ['getNumero'], call: true,
       ban: [T('this.numero 在 Bus 里编译不过', 'this.numero ne compile pas dans Bus'), 'bad']},
-      say: T('{numero} **在**这个对象里，但它是 Vehicule 的 **private** 属性：Bus 的代码不能直接写 {this.numero}，要通过继承来的 public 方法 {getNumero()}。', '{numero} est **dans** l\'objet, mais il est **private** dans Vehicule : le code de Bus ne peut pas écrire {this.numero}, il passe par la méthode publique héritée {getNumero()}.')},
+      say: T('{numero} 在这个对象里，但它是 Vehicule 的 private 属性：Bus 的代码不能直接写 {this.numero}，要通过继承来的 public 方法 {getNumero()}。', '{numero} est dans l\'objet, mais il est private dans Vehicule : le code de Bus ne peut pas écrire {this.numero}, il passe par la méthode publique héritée {getNumero()}.')},
     {p: 0, at: 'Bus c = new Bus("B13", 9000);', err: true, s: {vals: full, frames: [main([B])],
       ban: [T('编译错误：Bus 没有 Bus(String, double)', 'Erreur de compilation : pas de Bus(String, double)'), 'bad']},
-      say: T('**构造器不继承**：Vehicule 有两个参数的构造器，Bus 并不因此就有。Bus 只有自己写的 {Bus(String, double, int)}。', '**Les constructeurs ne s\'héritent pas** : Vehicule a un constructeur à deux paramètres, Bus non. Bus n\'a que {Bus(String, double, int)}.')},
+      say: T('构造器不继承：Vehicule 有两个参数的构造器，Bus 并不因此就有。Bus 只有自己写的 {Bus(String, double, int)}。', 'Les constructeurs ne s\'héritent pas : Vehicule a un constructeur à deux paramètres, Bus non. Bus n\'a que {Bus(String, double, int)}.')},
     // part 2
     {p: 1, at: 'Parking p = new Parking();', s: {items: [], hiPk: true},
-      say: T('换一种关系：**组合**。Parking 不是一种 Vehicule，它**拥有**一个列表，列表里放的是对车辆的引用。', 'Autre relation : la **composition**. Un Parking n\'est pas un Vehicule ; il **possède** une liste de références vers des véhicules.')},
+      say: T('换一种关系：组合。Parking 不是一种 Vehicule，它拥有一个列表，列表里放的是对车辆的引用。', 'Autre relation : la composition. Un Parking n\'est pas un Vehicule ; il possède une liste de références vers des véhicules.')},
   ];
   const park = (items, extra = {}) => ({items, notes: extra.notes, hiCell: extra.hi, hiPk: extra.notes});
   const v1 = {id: 'b1', cls: 'Bus', num: 'B12'}, v2 = {id: 'v1', cls: 'Voiture', num: 'V7'}, v3 = {id: 'b2', cls: 'Bus', num: 'B13'};
   steps.push(
     {p: 1, at: 'p.entrer(new Bus("B12"', s: park([v1], {hi: 0}),
-      say: T('{entrer(Vehicule v)} 的参数类型是 {Vehicule}，传一个 Bus 没问题：Bus **是一种** Vehicule。', 'Le paramètre de {entrer} est un {Vehicule} : on peut donner un Bus, qui **est un** Vehicule.')},
+      say: T('{entrer(Vehicule v)} 的参数类型是 {Vehicule}，传一个 Bus 没问题：Bus 是一种 Vehicule。', 'Le paramètre de {entrer} est un {Vehicule} : on peut donner un Bus, qui est un Vehicule.')},
     {p: 1, at: 'p.entrer(new Voiture', s: park([v1, v2], {hi: 1}),
       say: T('Voiture 也是 Vehicule，放进同一个 {List<Vehicule>}。', 'Une Voiture aussi est un Vehicule : même {List<Vehicule>}.')},
     {p: 1, at: 'p.entrer(new Bus("B13"', s: park([v1, v2, v3], {hi: 2}),
-      say: T('列表里的每一项都只是一个**引用**，指向各自独立的对象。', 'Chaque case de la liste n\'est qu\'une **référence** vers un objet distinct.')},
+      say: T('列表里的每一项都只是一个引用，指向各自独立的对象。', 'Chaque case de la liste n\'est qu\'une référence vers un objet distinct.')},
     {p: 1, at: [8, 9, 10, 11], s: park([v1, v2, v3], {notes: true}),
-      say: T('两种关系放在一起看：**继承**是「是一种」（Bus 是一种 Vehicule，一个对象里有两层）；**组合**是「拥有」（Parking 有一个属性，指向别的对象）。', 'Les deux relations : l\'**héritage**, c\'est « **est un** » (un Bus est un Vehicule, un objet en deux parties) ; la **composition**, c\'est « **possède** » (une propriété du Parking désigne d\'autres objets).')},
+      say: T('两种关系放在一起看：继承是「是一种」（Bus 是一种 Vehicule，一个对象里有两层）；组合是「拥有」（Parking 有一个属性，指向别的对象）。', 'Les deux relations : l\'héritage, c\'est « est un » (un Bus est un Vehicule, un objet en deux parties) ; la composition, c\'est « possède » (une propriété du Parking désigne d\'autres objets).')},
   );
 
   const P = player(fig, steps, s => {
@@ -1227,15 +1227,15 @@ JA.register('abstrait', (fig, kit) => {
     {lab: T('实例属性', 'Propriétés d\'instance'),
       c: [Y(), N(), N()],
       p: [['private String nom;', 1], ['private double rayon;', 0], ['private double taux;', 0]],
-      say: T('抽象类可以有**实例属性**，比如每个教师的 {nom}。接口**没有实例属性**：接口里写的字段自动是 {public static final} 常量，必须当场赋值。', 'Une classe abstraite a des **propriétés d\'instance**, comme le {nom} de chaque enseignant. Une interface **n\'en a pas** : ses champs sont des constantes {public static final}, initialisées tout de suite.')},
+      say: T('抽象类可以有实例属性，比如每个教师的 {nom}。接口没有实例属性：接口里写的字段自动是 {public static final} 常量，必须当场赋值。', 'Une classe abstraite a des propriétés d\'instance, comme le {nom} de chaque enseignant. Une interface n\'en a pas : ses champs sont des constantes {public static final}, initialisées tout de suite.')},
     {lab: T('构造器', 'Constructeur'),
       c: [Y(), N(), N()],
       p: [['public Enseignant(String nom, int nbHeures) { … }', 1], ['public FormeGeometrique() { }', 0], ['public Convertisseur() { }', 0]],
-      say: T('抽象类**有构造器**，虽然不能 {new}：子类用 {super(nom, nbHeures)} 调它，初始化共同的属性。接口没有属性要初始化，也就**没有构造器**。', 'Une classe abstraite **a des constructeurs**, même sans {new} : les sous-classes l\'appellent par {super(nom, nbHeures)}. Une interface n\'a rien à initialiser : **pas de constructeur**.')},
+      say: T('抽象类有构造器，虽然不能 {new}：子类用 {super(nom, nbHeures)} 调它，初始化共同的属性。接口没有属性要初始化，也就没有构造器。', 'Une classe abstraite a des constructeurs, même sans {new} : les sous-classes l\'appellent par {super(nom, nbHeures)}. Une interface n\'a rien à initialiser : pas de constructeur.')},
     {lab: T('抽象方法', 'Méthodes abstraites'),
       c: [Y(T('可以有', 'oui'), 'oui'), Y(), M('正好一个', 'une seule')],
       p: [['public abstract double calculSalaireAnnuel();', 1], ['public double calculerSurface();', 1], ['public S convertir(E e);', 1]],
-      say: T('三者都能声明**没有方法体**的方法。接口里的方法不写 {abstract} 也是抽象的。函数式接口的定义就是：**正好一个**抽象方法。', 'Les trois peuvent déclarer des méthodes **sans corps**. Dans une interface, elles sont abstraites même sans {abstract}. Une interface fonctionnelle en a **exactement une**.')},
+      say: T('三者都能声明没有方法体的方法。接口里的方法不写 {abstract} 也是抽象的。函数式接口的定义就是：正好一个抽象方法。', 'Les trois peuvent déclarer des méthodes sans corps. Dans une interface, elles sont abstraites même sans {abstract}. Une interface fonctionnelle en a exactement une.')},
     {lab: T('带方法体的方法', 'Méthodes avec un corps'),
       c: [Y(), M('default、static', 'default, static'), M('default、static', 'default, static')],
       p: [['public String getNom() { return this.nom; }', 1], ['default double demiSurface() { return calculerSurface() / 2; }', 1], ['default void afficher(E e) { System.out.println(convertir(e)); }', 1]],
@@ -1243,19 +1243,19 @@ JA.register('abstrait', (fig, kit) => {
     {lab: T('直接 new', 'Instancier avec new'),
       c: [N(), N(), N()],
       p: [['new Enseignant("Ada", 192)', 0], ['new FormeGeometrique()', 0], ['new Convertisseur<Double,Double>()', 0]],
-      say: T('三者都**不能实例化**：它们都缺方法体。要有对象，得 {new} 一个具体的子类或实现类，比如 {new Vacataire(…)}、{new Cercle(2.0)}。', 'Aucune des trois ne **s\'instancie** : il manque des corps de méthode. On crée un objet d\'une classe concrète : {new Vacataire(…)}, {new Cercle(2.0)}.')},
+      say: T('三者都不能实例化：它们都缺方法体。要有对象，得 {new} 一个具体的子类或实现类，比如 {new Vacataire(…)}、{new Cercle(2.0)}。', 'Aucune des trois ne s\'instancie : il manque des corps de méthode. On crée un objet d\'une classe concrète : {new Vacataire(…)}, {new Cercle(2.0)}.')},
     {lab: T('一个类能用几个', 'Combien par classe'),
       c: [M('一个 extends', 'une, extends'), M('多个 implements', 'plusieurs'), M('多个 implements', 'plusieurs')],
       p: [['class Vacataire extends Enseignant', 1], ['class Cercle implements FormeGeometrique, Comparable<Cercle>', 1], ['class EurosEnDollars implements Convertisseur<Double,Double>', 1]],
-      say: T('一个类**只能继承一个类**（{extends}），却可以**实现多个接口**（{implements}，用逗号隔开）。所以接口用来给一个类加上好几种行为。', 'Une classe hérite d\'**une seule** classe ({extends}) mais implémente **plusieurs** interfaces ({implements}, séparées par des virgules). Les interfaces ajoutent des comportements.')},
+      say: T('一个类只能继承一个类（{extends}），却可以实现多个接口（{implements}，用逗号隔开）。所以接口用来给一个类加上好几种行为。', 'Une classe hérite d\'une seule classe ({extends}) mais implémente plusieurs interfaces ({implements}, séparées par des virgules). Les interfaces ajoutent des comportements.')},
     {lab: T('能写成 lambda', 'Cible d\'une lambda'),
       c: [N(), N(T('两个抽象方法', 'deux abstraites'), 'deux abstraites'), Y()],
       p: [['Enseignant e = () -> 0.0;', 0], ['FormeGeometrique f = () -> 3.0;', 0], ['Convertisseur<Double,Double> enDollars = e -> e * 1.08;', 1]],
-      say: T('lambda 只给**一个**方法写了方法体，所以只能赋给**函数式接口**。{FormeGeometrique} 有两个抽象方法，lambda 不知道实现哪一个；抽象类不行，因为它是类。', 'Une lambda donne le corps d\'**une seule** méthode : elle ne peut viser qu\'une **interface fonctionnelle**. {FormeGeometrique} a deux méthodes abstraites ; une classe abstraite n\'est pas une interface.')},
+      say: T('lambda 只给一个方法写了方法体，所以只能赋给函数式接口。{FormeGeometrique} 有两个抽象方法，lambda 不知道实现哪一个；抽象类不行，因为它是类。', 'Une lambda donne le corps d\'une seule méthode : elle ne peut viser qu\'une interface fonctionnelle. {FormeGeometrique} a deux méthodes abstraites ; une classe abstraite n\'est pas une interface.')},
     {lab: T('用来做什么', 'À quoi ça sert'),
       c: [M('共同的模型', 'un modèle commun'), M('一份契约', 'un contrat'), M('一个行为', 'un comportement')],
       p: [['public abstract class Enseignant { … }', 1], ['public interface FormeGeometrique { … }', 1], ['public interface Convertisseur<E,S> { … }', 1]],
-      say: T('抽象类把子类**共同的状态和代码**放在一起（教师都有 {nom}、{nbHeuresAn}）。接口是**契约**，只说能做什么。函数式接口是只有一个方法的契约，用 lambda 就能写出一个实现。', 'La classe abstraite regroupe l\'**état et le code communs** (tout enseignant a {nom} et {nbHeuresAn}). L\'interface est un **contrat** : ce que l\'objet sait faire. L\'interface fonctionnelle est un contrat d\'une seule méthode, qu\'une lambda réalise.')},
+      say: T('抽象类把子类共同的状态和代码放在一起（教师都有 {nom}、{nbHeuresAn}）。接口是契约，只说能做什么。函数式接口是只有一个方法的契约，用 lambda 就能写出一个实现。', 'La classe abstraite regroupe l\'état et le code communs (tout enseignant a {nom} et {nbHeuresAn}). L\'interface est un contrat : ce que l\'objet sait faire. L\'interface fonctionnelle est un contrat d\'une seule méthode, qu\'une lambda réalise.')},
   ];
 
   const grid = h('div.ab-grid', {role: 'table'});
@@ -1478,20 +1478,20 @@ JA.register('generique', (fig, {T, h, rich, java, player, layout, arrows, banner
   };
 
   const steps = [
-    {k: 'T', say: T('这是**泛型类** {Paire<T>}：尖括号里的 {T} 是**类型参数**，代表一个还没定下来的类型。属性、构造器、方法里的每个 {T} 都是它。点上面一个类型，或者把它拖进尖括号。',
-      'Voici une **classe générique** {Paire<T>} : {T} entre chevrons est le **paramètre de type**, un type pas encore fixé. Chaque {T} des propriétés, du constructeur et des méthodes le désigne. Cliquez sur un type ou faites-le glisser entre les chevrons.'),
+    {k: 'T', say: T('这是泛型类 {Paire<T>}：尖括号里的 {T} 是类型参数，代表一个还没定下来的类型。属性、构造器、方法里的每个 {T} 都是它。点上面一个类型，或者把它拖进尖括号。',
+      'Voici une classe générique {Paire<T>} : {T} entre chevrons est le paramètre de type, un type pas encore fixé. Chaque {T} des propriétés, du constructeur et des méthodes le désigne. Cliquez sur un type ou faites-le glisser entre les chevrons.'),
     run() { showCode(classLines('T'), [0]); drawDecl([{k: 'grp', kids: [{k: 'kw', t: 'class '}, {k: 'cls', t: 'Paire'}, '<', {k: 'slot', t: 'T', c: 'empty'}, '>']}], [lab.gen, lab.par]); drawCard(null); }},
-    {k: 'Integer', say: T('写 {Paire<Integer>}：{Integer} 是**类型实参**，整个 {Paire<Integer>} 叫**参数化类型**。编译器把每个 {T} 都当成 {Integer}，所以 {getFirst()} 直接返回 {Integer}，不用强制转换。',
-      'Dans {Paire<Integer>}, {Integer} est l\'**argument de type** et {Paire<Integer>} un **type paramétré**. Le compilateur lit chaque {T} comme {Integer} : {getFirst()} rend un {Integer}, sans transtypage.'),
+    {k: 'Integer', say: T('写 {Paire<Integer>}：{Integer} 是类型实参，整个 {Paire<Integer>} 叫参数化类型。编译器把每个 {T} 都当成 {Integer}，所以 {getFirst()} 直接返回 {Integer}，不用强制转换。',
+      'Dans {Paire<Integer>}, {Integer} est l\'argument de type et {Paire<Integer>} un type paramétré. Le compilateur lit chaque {T} comme {Integer} : {getFirst()} rend un {Integer}, sans transtypage.'),
     run() { S.Integer.code(); S.Integer.decl(); drawCard(S.Integer.card); }},
-    {k: 'String', say: T('换成 {String}：还是同一个类，代码只写了一次，现在每个 {T} 都是 {String}。泛型的用处就在这里：不用为每种类型各写一个 Paire。',
-      'Avec {String} : la même classe, écrite une seule fois ; chaque {T} vaut maintenant {String}. C\'est l\'intérêt de la généricité : pas une classe Paire par type.'),
+    {k: 'String', say: T('换成 {String}：还是同一个类，代码只写了一次，现在每个 {T} 都是 {String}。不用为每种类型各写一个 Paire。',
+      'Avec {String} : la même classe, écrite une seule fois ; chaque {T} vaut maintenant {String}. Il n\'y a pas une classe Paire par type.'),
     run() { S.String.code(); S.String.decl(); drawCard(S.String.card); }},
-    {k: 'Etudiant', say: T('自己写的类也可以：{Paire<Etudiant>} 装两个学生。类型实参可以是任何**对象类型**。',
-      'Une classe écrite par nous convient aussi : {Paire<Etudiant>} contient deux étudiants. L\'argument de type peut être n\'importe quel **type objet**.'),
+    {k: 'Etudiant', say: T('自己写的类也可以：{Paire<Etudiant>} 装两个学生。类型实参可以是任何对象类型。',
+      'Une classe écrite par nous convient aussi : {Paire<Etudiant>} contient deux étudiants. L\'argument de type peut être n\'importe quel type objet.'),
     run() { S.Etudiant.code(); S.Etudiant.decl(); drawCard(S.Etudiant.card); }},
-    {k: 'Integer', say: T('**类型安全**：{p} 是 {Paire<Integer>}，{setFirst} 要的是 {Integer}。传 {"x"} 在**编译时**就报错，用不着等到运行。',
-      '**Sécurité des types** : {p} est une {Paire<Integer>}, {setFirst} attend un {Integer}. {"x"} est refusé **dès la compilation**, sans attendre l\'exécution.'),
+    {k: 'Integer', say: T('类型安全：{p} 是 {Paire<Integer>}，{setFirst} 要的是 {Integer}。传 {"x"} 在编译时就报错，用不着等到运行。',
+      'Sécurité des types : {p} est une {Paire<Integer>}, {setFirst} attend un {Integer}. {"x"} est refusé dès la compilation, sans attendre l\'exécution.'),
     ban: [T('编译错误：要 Integer，给了 String', 'Ne compile pas : String au lieu d\'Integer'), 'bad'],
     run() {
       const c = classLines('Integer', 'T = Integer');
@@ -1499,8 +1499,8 @@ JA.register('generique', (fig, {T, h, rich, java, player, layout, arrows, banner
       drawDecl(typeDecl('Integer', ' p'), [lab.arg]);
       drawCard({title: 'Paire<Integer>', c: 'shake', rows: [{t: 'Integer', n: 'first', v: '"x" ?', bad: true}, {t: 'Integer', n: 'second', v: '7'}]});
     }},
-    {k: 'int', say: T('{int} 放不进去：类型实参只能是**对象类型**，{int}、{double} 这样的基本类型不行。要用**包装类** {Integer}；写 {new Paire<>(3, 7)} 时，{3} 会**自动装箱**成 {Integer}。',
-      '{int} est refusé : un argument de type est un **type objet**, jamais un type primitif comme {int} ou {double}. On prend la **classe enveloppe** {Integer} ; dans {new Paire<>(3, 7)}, {3} est **autoboxé** en {Integer}.'),
+    {k: 'int', say: T('{int} 放不进去：类型实参只能是对象类型，{int}、{double} 这样的基本类型不行。要用包装类 {Integer}；写 {new Paire<>(3, 7)} 时，{3} 会自动装箱成 {Integer}。',
+      '{int} est refusé : un argument de type est un type objet, jamais un type primitif comme {int} ou {double}. On prend la classe enveloppe {Integer} ; dans {new Paire<>(3, 7)}, {3} est autoboxé en {Integer}.'),
     ban: [T('编译错误：int 是基本类型', 'Ne compile pas : int est primitif'), 'bad'],
     run() {
       const c = classLines('int', 'T = int ?');
@@ -1508,8 +1508,8 @@ JA.register('generique', (fig, {T, h, rich, java, player, layout, arrows, banner
       drawDecl(typeDecl('int', ' p', 'bad'), [{t: T('基本类型：不行', 'type primitif : refusé'), to: 'slot', c: 'bad'}], 'shake');
       drawCard({title: T('改用 Paire<Integer>', 'Avec Paire<Integer>'), rows: [{t: 'Integer', n: 'first', v: '3'}, {t: 'Integer', n: 'second', v: '7'}], note: T('3 和 7 自动装箱成 Integer', '3 et 7 autoboxés en Integer')});
     }},
-    {k: 'raw', say: T('尖括号整个不写，{Paire} 就是**原始类型**：编译器只给一个警告，每个 {T} 都当成 {Object}。什么都能放进去，取出来要自己强制转换，类型不对要到运行时才抛 {ClassCastException}。',
-      'Sans chevrons, {Paire} est un **type brut** : un simple avertissement, et chaque {T} devient {Object}. On peut y mettre n\'importe quoi, mais il faut transtyper à la lecture, et une erreur de type n\'apparaît qu\'à l\'exécution ({ClassCastException}).'),
+    {k: 'raw', say: T('尖括号整个不写，{Paire} 就是原始类型：编译器只给一个警告，每个 {T} 都当成 {Object}。什么都能放进去，取出来要自己强制转换，类型不对要到运行时才抛 {ClassCastException}。',
+      'Sans chevrons, {Paire} est un type brut : un simple avertissement, et chaque {T} devient {Object}. On peut y mettre n\'importe quoi, mais il faut transtyper à la lecture, et une erreur de type n\'apparaît qu\'à l\'exécution ({ClassCastException}).'),
     ban: [T('警告：使用了原始类型', 'Avertissement : type brut'), 'amb'],
     run() {
       const c = classLines('Object', 'T = Object');
@@ -1517,15 +1517,15 @@ JA.register('generique', (fig, {T, h, rich, java, player, layout, arrows, banner
       drawDecl([{k: 'grp', kids: [{k: 'cls', t: 'Paire'}]}, ' p'], [{t: T('原始类型', 'type brut'), to: 'grp', c: 'amb'}]);
       drawCard({title: 'Paire', c: 'raw', rows: [{t: 'Object', n: 'first', v: '3'}, {t: 'Object', n: 'second', v: '"x"', bad: true}], note: T('一个 Integer，一个 String：编译器拦不住', 'Un Integer et un String : le compilateur ne dit rien')});
     }},
-    {k: 'er', say: T('**类型擦除**：类型实参只在编译时检查。运行时 {Paire<String>} 和 {Paire<Integer>} 用的是**同一个** {Paire} 类，{T} 换成了 {Object}，所以 {p1.getClass() == p2.getClass()} 是 {true}。不能写 {new T()}，原因也在这里：运行时已经不知道 {T} 是什么。',
-      '**Effacement des types** : les arguments de type ne servent qu\'à la compilation. À l\'exécution, {Paire<String>} et {Paire<Integer>} sont **la même** classe {Paire}, où {T} est devenu {Object} : {p1.getClass() == p2.getClass()} vaut {true}. D\'où l\'interdiction de {new T()} : à l\'exécution, {T} n\'est plus connu.'),
+    {k: 'er', say: T('类型擦除：类型实参只在编译时检查。运行时 {Paire<String>} 和 {Paire<Integer>} 用的是同一个 {Paire} 类，{T} 换成了 {Object}，所以 {p1.getClass() == p2.getClass()} 是 {true}。不能写 {new T()}，原因也在这里：运行时已经不知道 {T} 是什么。',
+      'Effacement des types : les arguments de type ne servent qu\'à la compilation. À l\'exécution, {Paire<String>} et {Paire<Integer>} sont la même classe {Paire}, où {T} est devenu {Object} : {p1.getClass() == p2.getClass()} vaut {true}. D\'où l\'interdiction de {new T()} : à l\'exécution, {T} n\'est plus connu.'),
     run() {
       showCode([...classLines('Object', 'après effacement'), '', 'Paire<String> p1 = new Paire<>("Lina", "Max");', 'Paire<Integer> p2 = new Paire<>(3, 7);', 'p1.getClass() == p2.getClass()     // true'], [13], [], 'raw');
       drawDecl([{k: 'grp', kids: [{k: 'cls', t: 'Paire'}, '<', {k: 'slot', t: 'T', c: 'empty'}, '>']}], [{t: T('运行时 T 被擦掉', 'T effacé à l\'exécution'), to: 'slot', c: 'mut'}]);
       drawCard(null);
     }},
-    {k: 'm', say: T('**泛型方法**自己声明类型参数，{<T>} 写在返回类型前面。{extends Comparable<T>} 是**上界**：{T} 必须能用 {compareTo} 比较。调用时不用写类型，编译器从实参推出来：{max(3, 7)} 里 {T} 是 {Integer}。',
-      'Une **méthode générique** déclare son propre paramètre de type, {<T>} avant le type de retour. {extends Comparable<T>} est une **borne supérieure** : {T} doit savoir se comparer avec {compareTo}. À l\'appel, le compilateur déduit {T} des arguments : dans {max(3, 7)}, {T} vaut {Integer}.'),
+    {k: 'm', say: T('泛型方法自己声明类型参数，{<T>} 写在返回类型前面。{extends Comparable<T>} 是上界：{T} 必须能用 {compareTo} 比较。调用时不用写类型，编译器从实参推出来：{max(3, 7)} 里 {T} 是 {Integer}。',
+      'Une méthode générique déclare son propre paramètre de type, {<T>} avant le type de retour. {extends Comparable<T>} est une borne supérieure : {T} doit savoir se comparer avec {compareTo}. À l\'appel, le compilateur déduit {T} des arguments : dans {max(3, 7)}, {T} vaut {Integer}.'),
     run() {
       showCode(['public static <«T» extends Comparable<T>> T max(T a, T b) {', '    return a.compareTo(b) >= 0 ? a : b;', '}', '', 'String s = max("Lina", "Max");    // T = String', 'Integer n = max(3, 7);            // T = Integer'], [0, 4, 5]);
       drawDecl(['static ', {k: 'grp', kids: ['<', {k: 'slot', t: 'T'}, {k: 'bound', t: ' extends Comparable<T>'}, '>']}, ' T max(T a, T b)'],
@@ -1548,7 +1548,7 @@ JA.register('generique', (fig, {T, h, rich, java, player, layout, arrows, banner
 // Collections: the same names fed into List, Set, Map, a Deque used as a queue (FIFO) and as a stack (LIFO),
 // the circular array of TP3 (FileAttente), and a four-question guide to pick a structure.
 JA.register('collections', (fig, {T, h, rich, code, player, layout, measure, flip, restart, reduce}) => {
-  const L = layout(fig, {code: true, how: T('先选一种结构，再点「下一步」看同一串名字放进去会怎样；最后一项「怎么选」用四个问题帮你挑结构。', 'Choisissez une structure, puis « Suivant » pour y ranger les mêmes noms ; « Lequel choisir » donne la structure en quatre questions.')});
+  const L = layout(fig, {code: true, how: T('先选一种结构，再点「下一步」看同一串名字放进去会怎样；最后一项「怎么选」用四个问题挑结构。', 'Choisissez une structure, puis « Suivant » pour y ranger les mêmes noms ; « Lequel choisir » donne la structure en quatre questions.')});
   fig.classList.add('c-fig');
 
   // ---- stage: incoming lane, the structure, the value returned, what came out
@@ -1637,13 +1637,13 @@ liste.add("Zoé");
 liste.get(2);               // "Lina"
 liste.remove(0);            // les suivants avancent`,
       steps: [
-        {at: 0, s: {in: [a], items: []}, say: T('{ArrayList} 是 {List} 最常用的实现。列表里的元素**有位置**，下标从 {0} 开始。', '{ArrayList} est l\'implémentation de {List} la plus courante. Chaque élément a une **position**, à partir de l\'indice {0}.')},
+        {at: 0, s: {in: [a], items: []}, say: T('{ArrayList} 是 {List} 最常用的实现。列表里的元素有位置，下标从 {0} 开始。', '{ArrayList} est l\'implémentation de {List} la plus courante. Chaque élément a une position, à partir de l\'indice {0}.')},
         {at: 1, s: {in: [b], items: [a], ret: 'add("Lina")  true'}, say: T('{add} 放到末尾：下标 {0}。', '{add} ajoute à la fin : indice {0}.')},
         {at: 2, s: {in: [c], items: [a, b], ret: 'add("Max")  true'}, say: T('下一个排在后面：下标 {1}。', 'Le suivant se range derrière : indice {1}.')},
-        {at: 3, s: {in: [d], items: [a, b, c], dup: ['e1', 'e3'], ret: 'add("Lina")  true'}, say: T('又来一个 {"Lina"}：List **允许重复**，照样收下，下标 {2}。', 'Encore {"Lina"} : une liste **accepte les doublons**, il va à l\'indice {2}.')},
+        {at: 3, s: {in: [d], items: [a, b, c], dup: ['e1', 'e3'], ret: 'add("Lina")  true'}, say: T('又来一个 {"Lina"}：List 允许重复，照样收下，下标 {2}。', 'Encore {"Lina"} : une liste accepte les doublons, il va à l\'indice {2}.')},
         {at: 4, s: {items: [a, b, c, d], ret: 'add("Zoé")  true'}, say: T('四个元素，顺序就是加入的顺序。', 'Quatre éléments, dans l\'ordre d\'ajout.')},
-        {at: 5, s: {items: [a, b, c, d], hi: ['e3'], ret: 'get(2)  "Lina"'}, say: T('{get(2)} 按**下标**直接取：第三个元素 {"Lina"}。', '{get(2)} lit par **indice** : le troisième élément, {"Lina"}.')},
-        {at: 6, s: {items: [b, c, d], out: [a], ret: 'remove(0)  "Lina"'}, say: T('{remove(0)} 拿走第一个，后面的元素都往前挪一格，**下标跟着变**。', '{remove(0)} retire le premier ; les suivants avancent d\'une case et **changent d\'indice**.')},
+        {at: 5, s: {items: [a, b, c, d], hi: ['e3'], ret: 'get(2)  "Lina"'}, say: T('{get(2)} 按下标直接取：第三个元素 {"Lina"}。', '{get(2)} lit par indice : le troisième élément, {"Lina"}.')},
+        {at: 6, s: {items: [b, c, d], out: [a], ret: 'remove(0)  "Lina"'}, say: T('{remove(0)} 拿走第一个，后面的元素都往前挪一格，下标跟着变。', '{remove(0)} retire le premier ; les suivants avancent d\'une case et changent d\'indice.')},
       ],
     },
     set: {
@@ -1655,12 +1655,12 @@ ens.add("Lina");            // false : déjà présent
 ens.add("Zoé");             // true
 ens.contains("Max");        // true`,
       steps: [
-        {at: 0, s: {in: [a], items: []}, say: T('{HashSet} 是 {Set} 的常用实现。集合**不保存重复元素**，也没有下标。', '{HashSet} est l\'implémentation courante de {Set}. Un ensemble **ne garde pas de doublons** et n\'a pas d\'indices.')},
+        {at: 0, s: {in: [a], items: []}, say: T('{HashSet} 是 {Set} 的常用实现。集合不保存重复元素，也没有下标。', '{HashSet} est l\'implémentation courante de {Set}. Un ensemble ne garde pas de doublons et n\'a pas d\'indices.')},
         {at: 1, s: {in: [b], items: [a], ret: 'add("Lina")  true'}, say: T('{add("Lina")} 返回 {true}：加进去了。', '{add("Lina")} renvoie {true} : l\'élément est ajouté.')},
         {at: 2, s: {in: [c], items: [a, b], ret: 'add("Max")  true'}, say: T('{"Max"} 也加进去。', '{"Max"} est ajouté aussi.')},
         {at: 3, s: {in: [{...c, rej: true}], items: [a, b], hi: ['e1'], ret: 'add("Lina")  false'}, say: T('第二个 {"Lina"} 被弹回：集合里已经有一个和它 {equals} 的元素，{add} 返回 {false}。', 'Le second {"Lina"} est refusé : l\'ensemble contient déjà un élément égal au sens d\'{equals}, {add} renvoie {false}.')},
         {at: 4, s: {items: [a, b, d], ret: 'add("Zoé")  true'}, say: T('最后剩三个元素。{HashSet} 不保证顺序，打印出来的顺序可能和加入的顺序不一样。', 'Il reste trois éléments. {HashSet} ne garantit aucun ordre : l\'affichage peut différer de l\'ordre d\'ajout.')},
-        {at: 5, s: {items: [a, b, d], hi: ['e2'], ret: 'contains("Max")  true'}, say: T('集合最擅长回答「在不在里面」：{contains("Max")} 是 {true}。', 'Un ensemble sert surtout à savoir si un élément est dedans : {contains("Max")} vaut {true}.')},
+        {at: 5, s: {items: [a, b, d], hi: ['e2'], ret: 'contains("Max")  true'}, say: T('集合常用来查「在不在里面」：{contains("Max")} 是 {true}。', 'On se sert d\'un ensemble pour savoir si un élément est dedans : {contains("Max")} vaut {true}.')},
       ],
     },
     map: {
@@ -1675,12 +1675,12 @@ notes.get("Lina");          // 17`,
         const ka = {id: 'k1', v: 'Lina'}, kb = {id: 'k2', v: 'Max'}, kd = {id: 'k4', v: 'Zoé'};
         const inc = (id, v, n) => [{id, v: `${v}, ${n}`}];
         return [
-          {at: 0, s: {in: inc('m1', 'Lina', 12), items: []}, say: T('{Map<K,V>} 把**键**和**值**配成一对：这里键是名字（{String}），值是分数（{Integer}）。', '{Map<K,V>} associe une **clé** à une **valeur** : ici la clé est un nom ({String}), la valeur une note ({Integer}).')},
+          {at: 0, s: {in: inc('m1', 'Lina', 12), items: []}, say: T('{Map<K,V>} 把键和值配成一对：这里键是名字（{String}），值是分数（{Integer}）。', '{Map<K,V>} associe une clé à une valeur : ici la clé est un nom ({String}), la valeur une note ({Integer}).')},
           {at: 1, s: {in: inc('m2', 'Max', 15), items: [{...ka, n: 12}], ret: 'put("Lina", 12)  null'}, say: T('{put("Lina", 12)}：新键，存进去，返回 {null}，因为以前没有值。', '{put("Lina", 12)} : nouvelle clé ; renvoie {null}, il n\'y avait pas de valeur.')},
           {at: 2, s: {in: inc('m3', 'Lina', 17), items: [{...ka, n: 12}, {...kb, n: 15}], ret: 'put("Max", 15)  null'}, say: T('{"Max"} 对应 {15}。', '{"Max"} donne {15}.')},
-          {at: 3, s: {in: inc('m4', 'Zoé', 9), items: [{...ka, n: 17}, {...kb, n: 15}], hi: ['k1'], ret: 'put("Lina", 17)  12'}, say: T('同一个键 {"Lina"} 再 {put} 一次：**不会多出一行**，旧值 {12} 换成 {17}，{put} 返回旧值 {12}。键不能重复，值可以重复。', 'Même clé {"Lina"} : **pas de nouvelle ligne**, la valeur {12} est remplacée par {17} et {put} renvoie {12}. Les clés sont uniques, les valeurs non.')},
+          {at: 3, s: {in: inc('m4', 'Zoé', 9), items: [{...ka, n: 17}, {...kb, n: 15}], hi: ['k1'], ret: 'put("Lina", 17)  12'}, say: T('同一个键 {"Lina"} 再 {put} 一次：不会多出一行，旧值 {12} 换成 {17}，{put} 返回旧值 {12}。键不能重复，值可以重复。', 'Même clé {"Lina"} : pas de nouvelle ligne, la valeur {12} est remplacée par {17} et {put} renvoie {12}. Les clés sont uniques, les valeurs non.')},
           {at: 4, s: {items: [{...ka, n: 17}, {...kb, n: 15}, {...kd, n: 9}], ret: 'put("Zoé", 9)  null'}, say: T('{"Zoé"} 对应 {9}。一共三个键。', '{"Zoé"} donne {9}. Trois clés en tout.')},
-          {at: 5, s: {items: [{...ka, n: 17}, {...kb, n: 15}, {...kd, n: 9}], hi: ['k1'], ret: 'get("Lina")  17'}, say: T('{get("Lina")} **按键查值**，得到 {17}。', '{get("Lina")} **cherche par clé** : {17}.')},
+          {at: 5, s: {items: [{...ka, n: 17}, {...kb, n: 15}, {...kd, n: 9}], hi: ['k1'], ret: 'get("Lina")  17'}, say: T('{get("Lina")} 按键查值，得到 {17}。', '{get("Lina")} cherche par clé : {17}.')},
         ];
       })(),
     },
@@ -1694,12 +1694,12 @@ file.offer("Zoé");
 file.poll();                // "Lina" : premier entré
 file.poll();                // "Max"`,
       steps: [
-        {at: 0, s: {in: [a], items: []}, say: T('{ArrayDeque} 两头都能进出。当**队列**用：从尾部 {offer} 进，从头部 {poll} 出。', '{ArrayDeque} s\'utilise par les deux bouts. En **file** : on entre en queue avec {offer}, on sort en tête avec {poll}.')},
+        {at: 0, s: {in: [a], items: []}, say: T('{ArrayDeque} 两头都能进出。当队列用：从尾部 {offer} 进，从头部 {poll} 出。', '{ArrayDeque} s\'utilise par les deux bouts. En file : on entre en queue avec {offer}, on sort en tête avec {poll}.')},
         {at: 1, s: {in: [b], items: [a]}, say: T('{"Lina"} 排进队尾。', '{"Lina"} se place en queue.')},
         {at: 2, s: {in: [c], items: [a, b]}, say: T('{"Max"} 排在后面。', '{"Max"} se place derrière.')},
         {at: 3, s: {in: [d], items: [a, b, c]}, say: T('{"Lina"} 再来也照样排队：队列允许重复。', '{"Lina"} revient : une file accepte les doublons.')},
         {at: 4, s: {items: [a, b, c, d]}, say: T('{"Zoé"} 排在最后。', '{"Zoé"} ferme la marche.')},
-        {at: 5, s: {items: [b, c, d], out: [a], ret: 'poll()  "Lina"'}, say: T('{poll()} 从头部取出**最先来的** {"Lina"}：**先进先出**，FIFO。', '{poll()} sort la tête, **le premier arrivé**, {"Lina"} : **premier entré, premier sorti** (FIFO).')},
+        {at: 5, s: {items: [b, c, d], out: [a], ret: 'poll()  "Lina"'}, say: T('{poll()} 从头部取出最先来的 {"Lina"}：先进先出，FIFO。', '{poll()} sort la tête, le premier arrivé, {"Lina"} : premier entré, premier sorti (FIFO).')},
         {at: 6, s: {items: [c, d], out: [a, b], ret: 'poll()  "Max"'}, say: T('再 {poll()} 一次，出来的是 {"Max"}。', 'Un autre {poll()} : {"Max"}.')},
       ],
     },
@@ -1713,12 +1713,12 @@ pile.push("Zoé");
 pile.pop();                 // "Zoé" : dernier entré
 pile.pop();                 // "Lina"`,
       steps: [
-        {at: 0, s: {in: [a], items: []}, say: T('同一个 {ArrayDeque} 当**栈**用：{push} 放到顶上，{pop} 从顶上拿。', 'La même {ArrayDeque} en **pile** : {push} pose au sommet, {pop} retire du sommet.')},
+        {at: 0, s: {in: [a], items: []}, say: T('同一个 {ArrayDeque} 当栈用：{push} 放到顶上，{pop} 从顶上拿。', 'La même {ArrayDeque} en pile : {push} pose au sommet, {pop} retire du sommet.')},
         {at: 1, s: {in: [b], items: [a]}, say: T('{"Lina"} 在最底下。', '{"Lina"} est en bas.')},
         {at: 2, s: {in: [c], items: [a, b]}, say: T('{"Max"} 压在上面。', '{"Max"} se pose dessus.')},
         {at: 3, s: {in: [d], items: [a, b, c]}, say: T('{"Lina"} 再压一层。', '{"Lina"} encore par-dessus.')},
         {at: 4, s: {items: [a, b, c, d]}, say: T('{"Zoé"} 在最顶上。', '{"Zoé"} est au sommet.')},
-        {at: 5, s: {items: [a, b, c], out: [d], ret: 'pop()  "Zoé"'}, say: T('{pop()} 拿走**最后放上去的** {"Zoé"}：**后进先出**，LIFO。', '{pop()} retire **le dernier posé**, {"Zoé"} : **dernier entré, premier sorti** (LIFO).')},
+        {at: 5, s: {items: [a, b, c], out: [d], ret: 'pop()  "Zoé"'}, say: T('{pop()} 拿走最后放上去的 {"Zoé"}：后进先出，LIFO。', '{pop()} retire le dernier posé, {"Zoé"} : dernier entré, premier sorti (LIFO).')},
         {at: 6, s: {items: [a, b], out: [d, c], ret: 'pop()  "Lina"'}, say: T('再 {pop()}，出来的是第二个 {"Lina"}；最先放进去的 {"Lina"} 要到最后才出来。', 'Puis {pop()} donne le second {"Lina"} ; le premier posé sortira en dernier.')},
       ],
     },
@@ -1744,9 +1744,9 @@ f.mettreEnLigne();          // "Max"`,
           {at: [0, 4], s: {in: [b], items: [A], tete: 0, nb: 1, ret: 'ajouter("Lina")  true'}, say: T('{ajouter} 写到 {(tete + nb) % 4}，也就是 {0}。', '{ajouter} écrit en {(tete + nb) % 4}, soit {0}.')},
           {at: [0, 5], s: {in: [c], items: [A, B], tete: 0, nb: 2, ret: 'ajouter("Max")  true'}, say: T('下一个写到 {1}。', 'Le suivant va en {1}.')},
           {at: [0, 6], s: {in: [e], items: [A, B, C], tete: 0, nb: 3, ret: 'ajouter("Lina")  true'}, say: T('再一个写到 {2}。', 'Puis en {2}.')},
-          {at: [1, 7], s: {in: [e], items: [B, C], out: [a], tete: 1, nb: 2, ret: 'mettreEnLigne()  "Lina"'}, say: T('{mettreEnLigne} 取出 {tete} 处的 {"Lina"}。**其他元素一个都不挪**，只是 {tete} 往前走一格，变成 {1}。', '{mettreEnLigne} sort {"Lina"}, à l\'indice {tete}. **Rien ne se décale** : seul {tete} avance, il vaut {1}.')},
+          {at: [1, 7], s: {in: [e], items: [B, C], out: [a], tete: 1, nb: 2, ret: 'mettreEnLigne()  "Lina"'}, say: T('{mettreEnLigne} 取出 {tete} 处的 {"Lina"}。其他元素一个都不挪，只是 {tete} 往前走一格，变成 {1}。', '{mettreEnLigne} sort {"Lina"}, à l\'indice {tete}. Rien ne se décale : seul {tete} avance, il vaut {1}.')},
           {at: [0, 8], s: {in: [p], items: [B, C, E], out: [a], tete: 1, nb: 3, ret: 'ajouter("Zoé")  true'}, say: T('{"Zoé"} 写到 {(1 + 2) % 4}，也就是 {3}，数组的最后一格。', '{"Zoé"} va en {(1 + 2) % 4}, soit {3}, la dernière case.')},
-          {at: [0, 9], s: {in: [an], items: [P, B, C, E], out: [a], tete: 1, nb: 4, wrap: true, hi: ['r6'], ret: 'ajouter("Paul")  true'}, say: T('{"Paul"}：{(1 + 3) % 4} 等于 {0}，**绕回数组开头**，用上刚空出来的格子。这就是循环数组。', '{"Paul"} : {(1 + 3) % 4} vaut {0}, **retour au début** du tableau, dans la case libérée. C\'est le tableau circulaire.')},
+          {at: [0, 9], s: {in: [an], items: [P, B, C, E], out: [a], tete: 1, nb: 4, wrap: true, hi: ['r6'], ret: 'ajouter("Paul")  true'}, say: T('{"Paul"}：{(1 + 3) % 4} 等于 {0}，绕回数组开头，用上刚空出来的格子。这叫循环数组。', '{"Paul"} : {(1 + 3) % 4} vaut {0}, retour au début du tableau, dans la case libérée. On appelle cela un tableau circulaire.')},
           {at: 10, s: {in: [{...an, rej: true}], items: [P, B, C, E], out: [a], tete: 1, nb: 4, ret: 'ajouter("Ana")  false'}, say: T('{nb} 等于 {4}，满了：{ajouter("Ana")} 返回 {false}，什么都不写。', '{nb} vaut {4}, la file est pleine : {ajouter("Ana")} renvoie {false} sans rien écrire.')},
           {at: [1, 11], s: {items: [P, C, E], out: [a, b], tete: 2, nb: 3, ret: 'mettreEnLigne()  "Max"'}, say: T('再 {mettreEnLigne}：出来的是 {"Max"}，{tete} 变成 {2}。先来的人还是先出去。', 'Nouveau {mettreEnLigne} : {"Max"} sort, {tete} vaut {2}. Le premier arrivé sort toujours le premier.')},
         ];
@@ -1757,10 +1757,10 @@ f.mettreEnLigne();          // "Max"`,
   // ---- choosing: four questions
   const quiz = h('div.c-quiz');
   const Q = {
-    q1: {q: T('要用一个**键**去找一个值吗？比如用名字查分数。', 'Faut-il retrouver une valeur à partir d\'une **clé** ? Un nom donne une note, par exemple.'), yes: 'map', no: 'q2'},
-    q2: {q: T('只从**某一头**放进去、取出来吗？', 'Entre-t-on et sort-on seulement **par un bout** ?'), yes: 'q3', no: 'q4'},
-    q3: {q: T('**先来的先出去**吗？', 'Le **premier arrivé** sort-il le premier ?'), yes: 'file', no: 'pile'},
-    q4: {q: T('允许**重复**、要按**下标**取吗？', 'Doublons permis, accès par **indice** ?'), yes: 'list', no: 'set'},
+    q1: {q: T('要用一个键去找一个值吗？比如用名字查分数。', 'Faut-il retrouver une valeur à partir d\'une clé ? Un nom donne une note, par exemple.'), yes: 'map', no: 'q2'},
+    q2: {q: T('只从某一头放进去、取出来吗？', 'Entre-t-on et sort-on seulement par un bout ?'), yes: 'q3', no: 'q4'},
+    q3: {q: T('先来的先出去吗？', 'Le premier arrivé sort-il le premier ?'), yes: 'file', no: 'pile'},
+    q4: {q: T('允许重复、要按下标取吗？', 'Doublons permis, accès par indice ?'), yes: 'list', no: 'set'},
   };
   const R = {
     map: [`Map<String, Integer> m = new HashMap<>();`, T('键不重复；对同一个键再 {put}，旧值被替换。', 'Clés uniques ; un {put} sur une clé déjà présente remplace la valeur.')],
@@ -1909,37 +1909,37 @@ JA.register('egalite', (fig, {T, h, rich, code, player, memory, layout, measure,
     {at: 'Point p2 = new', m: () => pts([P1, P2]), say: () => T('又一个 {new}：第二个对象，坐标一样。', 'Un autre {new} : un deuxième objet, mêmes coordonnées.')},
     {at: 'Point p3 = p1;', m: () => pts(all), hi: ['main.p3'], say: () => T('{p3 = p1} 只复制引用：{p3} 和 {p1} 指向同一个盒子。', '{p3 = p1} copie la référence : {p3} et {p1} désignent la même boîte.')},
     {at: 'boolean b1', m: () => pts(all), hi: ['main.p1', 'main.p3', 'o1'], ex: ['p1 == p3', true],
-      say: () => T('{==} 只看**两支箭头是不是落在同一个盒子上**。{p1} 和 {p3} 是同一个对象：{true}。', '{==} regarde seulement **si les deux flèches arrivent sur la même boîte**. {p1} et {p3} : même objet, {true}.')},
+      say: () => T('{==} 只看两支箭头是不是落在同一个盒子上。{p1} 和 {p3} 是同一个对象：{true}。', '{==} regarde seulement si les deux flèches arrivent sur la même boîte. {p1} et {p3} : même objet, {true}.')},
     {at: 'boolean b2', m: () => pts(all), hi: ['main.p1', 'main.p2'], bad: ['main.p2'], ex: ['p1 == p2', false],
-      say: () => T('{p1} 和 {p2} 内容一样，但是**两个盒子**：{p1 == p2} 是 {false}。', '{p1} et {p2} ont le même contenu mais ce sont **deux boîtes** : {p1 == p2} vaut {false}.')},
+      say: () => T('{p1} 和 {p2} 内容一样，但是两个盒子：{p1 == p2} 是 {false}。', '{p1} et {p2} ont le même contenu mais ce sont deux boîtes : {p1 == p2} vaut {false}.')},
     {at: 'boolean b3', m: () => pts(all), hi: ['o1', 'o2'], ex: () => ['p1.equals(p2)', eq],
       say: () => (eq
         ? T('重写了 {equals()}：按 {x} 和 {y} 比，两个点相等，{true}。', '{equals()} redéfinie : on compare {x} et {y}, les deux points sont égaux, {true}.')
         : T('没重写 {equals()}，用的是 {Object} 的版本，它就是 {==}：{false}。打开上面「重写 {equals()}」试试。', '{equals()} n\'est pas redéfinie : celle d\'{Object} fait comme {==}, {false}. Activez « Redéfinir {equals()} » ci-dessus.'))},
     {at: 'Set<Point> set', m: () => pts(all), set: 0,
-      say: () => T('{HashSet} 把元素分到一排**桶**里。放一个元素：先用 {hashCode()} 算出桶号，再只在这个桶里用 {equals()} 找有没有相等的。', 'Un {HashSet} range ses éléments dans des **cases**. Pour ajouter : {hashCode()} donne la case, puis {equals()} cherche un élément égal dans cette case seulement.')},
+      say: () => T('{HashSet} 把元素分到一排桶里。放一个元素：先用 {hashCode()} 算出桶号，再只在这个桶里用 {equals()} 找有没有相等的。', 'Un {HashSet} range ses éléments dans des cases. Pour ajouter : {hashCode()} donne la case, puis {equals()} cherche un élément égal dans cette case seulement.')},
     {at: 'set.add(p1);', m: () => pts(all), hi: ['main.p1'], set: 1, fly: 1,
       say: () => (hc
         ? T('{p1.hashCode()} 按坐标算：{31 * 2 + 3 = 65}，{65 % 8 = 1}，放进 1 号桶。', '{p1.hashCode()} se calcule avec les coordonnées : {31 * 2 + 3 = 65}, {65 % 8 = 1}, case 1.')
         : T('没重写 {hashCode()}：JVM 给每个对象一个自己的数，{p1} 落进 {' + bk('p1') + '} 号桶。', '{hashCode()} non redéfinie : chaque objet a son propre nombre, {p1} tombe dans la case {' + bk('p1') + '}.'))},
     {at: 'set.add(p2);', m: () => pts(all), hi: ['main.p2'], set: 2, fly: 2,
       say: () => (!hc
-        ? T('{p2} 是另一个对象，它的 {hashCode()} 是另一个数，落进 {' + bk('p2') + '} 号桶。这个桶是空的，{equals()} 根本没被调用，{p2} 被加进去。', '{p2} est un autre objet, son {hashCode()} est un autre nombre : case {' + bk('p2') + '}. La case est vide, {equals()} n\'est même pas appelée, {p2} est ajouté.')
+        ? T('{p2} 是另一个对象，它的 {hashCode()} 是另一个数，落进 {' + bk('p2') + '} 号桶。这个桶是空的，{equals()} 没被调用，{p2} 被加进去。', '{p2} est un autre objet, son {hashCode()} est un autre nombre : case {' + bk('p2') + '}. La case est vide, {equals()} n\'est même pas appelée, {p2} est ajouté.')
         : eq
-          ? T('{p2} 也算出 65，同一个 1 号桶。桶里已有 {p1}，{p2.equals(p1)} 是 {true}：**不加入**，{add} 返回 {false}。', '{p2} donne aussi 65 : même case 1. Elle contient {p1} et {p2.equals(p1)} vaut {true} : **refusé**, {add} renvoie {false}.')
+          ? T('{p2} 也算出 65，同一个 1 号桶。桶里已有 {p1}，{p2.equals(p1)} 是 {true}：不加入，{add} 返回 {false}。', '{p2} donne aussi 65 : même case 1. Elle contient {p1} et {p2.equals(p1)} vaut {true} : refusé, {add} renvoie {false}.')
           : T('同一个 1 号桶，但 {equals()} 没重写，{p2.equals(p1)} 是 {false}：两个都留在桶里。', 'Même case 1, mais {equals()} n\'est pas redéfinie : {p2.equals(p1)} vaut {false}, les deux restent dans la case.'))},
     {at: 'int n = set.size();', m: () => pts(all), set: 2, ex: () => ['set.size()', verdictSize()],
       say: () => (eq && hc
-        ? T('两个都重写了：相等的点只存一次，{size()} 是 1。这就是规则：**{equals()} 相等的两个对象，{hashCode()} 必须相同**。', 'Les deux redéfinies : un point égal n\'est rangé qu\'une fois, {size()} vaut 1. La règle : **deux objets égaux pour {equals()} ont le même {hashCode()}**.')
+        ? T('两个都重写了：相等的点只存一次，{size()} 是 1。规则是：{equals()} 相等的两个对象，{hashCode()} 必须相同。', 'Les deux redéfinies : un point égal n\'est rangé qu\'une fois, {size()} vaut 1. La règle : deux objets égaux pour {equals()} ont le même {hashCode()}.')
         : eq
-          ? T('**这就是那个错误**：{p1.equals(p2)} 是 {true}，集合里却有两个。只重写 {equals()} 不重写 {hashCode()}，相等的对象落进不同的桶，{equals()} 根本用不上。', '**Voilà l\'erreur** : {p1.equals(p2)} vaut {true} et l\'ensemble en garde deux. {equals()} sans {hashCode()} : deux objets égaux tombent dans des cases différentes et {equals()} ne sert jamais.')
+          ? T('{p1.equals(p2)} 是 {true}，集合里却有两个。只重写 {equals()} 不重写 {hashCode()}，相等的对象落进不同的桶，{equals()} 用不上。', '{p1.equals(p2)} vaut {true} et l\'ensemble en garde deux. {equals()} sans {hashCode()} : deux objets égaux tombent dans des cases différentes et {equals()} ne sert jamais.')
           : hc
             ? T('只重写 {hashCode()}：两个点进了同一个桶，但 {equals()} 还是 {==}，所以还是两个。', 'Seulement {hashCode()} : même case, mais {equals()} reste {==}, donc deux éléments.')
             : T('都没重写：{p1} 和 {p2} 被当成两个不同的对象，{size()} 是 2，和 {equals()} 的结果一致。打开两个开关再看一遍。', 'Rien de redéfini : {p1} et {p2} sont deux objets différents, {size()} vaut 2, comme le dit {equals()}. Activez les deux interrupteurs et regardez à nouveau.'))},
     {at: 'String s2', m: () => strs, set: 2,
       say: () => T('{String} 也一样：字面量 {"abc"} 和 {new String("abc")} 是两个对象。', 'Même chose pour {String} : le littéral {"abc"} et {new String("abc")} sont deux objets.')},
     {at: 'boolean b4', m: () => strs, hi: ['main.s1', 'main.s2'], bad: ['main.s2'], ex: ['s1 == s2', false], set: 2,
-      say: () => T('{s1 == s2} 比的是引用：{false}。所以比较字符串**不要用 {==}**。', '{s1 == s2} compare les références : {false}. On ne compare donc **jamais** deux chaînes avec {==}.')},
+      say: () => T('{s1 == s2} 比的是引用：{false}。所以比较字符串不要用 {==}。', '{s1 == s2} compare les références : {false}. On ne compare donc jamais deux chaînes avec {==}.')},
     {at: 'boolean b5', m: () => strs, hi: ['sa', 'sb'], ex: ['s1.equals(s2)', true], set: 2,
       say: () => T('{String} 重写了 {equals()}（和 {hashCode()}），按字符比：{true}。', '{String} redéfinit {equals()} (et {hashCode()}) : on compare les caractères, {true}.')},
   ];
@@ -2064,19 +2064,19 @@ Collections.sort(liste);`,
       decl: [0, 5, 6], body: 'return this.nom', sort: 'Collections.sort',
       cmp: (a, b) => jstr(a.nom, b.nom), call: (a, b) => `${a.v}.compareTo(${b.v})`,
       why: (a, b) => { const i = firstDiff(a.nom, b.nom); return i < Math.min(a.nom.length, b.nom.length) ? `'${a.nom[i]}' - '${b.nom[i]}' = ${jstr(a.nom, b.nom)}` : ''; },
-      intro: T('{Etudiant implements Comparable<Etudiant>}：比较规则写在**类里面**，方法是 {compareTo(Etudiant autre)}，拿当前对象 {this} 和另一个比。一个类只有这**一种**自然顺序，{Collections.sort(liste)} 用的就是它。这里按名字排。',
-        '{Etudiant implements Comparable<Etudiant>} : la règle est **dans la classe**, méthode {compareTo(Etudiant autre)}, qui compare {this} à un autre. Une classe n\'a qu\'**un** ordre naturel ; {Collections.sort(liste)} l\'utilise. Ici, par nom.')},
+      intro: T('{Etudiant implements Comparable<Etudiant>}：比较规则写在类里面，方法是 {compareTo(Etudiant autre)}，拿当前对象 {this} 和另一个比。一个类只有这一种自然顺序，{Collections.sort(liste)} 用的就是它。这里按名字排。',
+        '{Etudiant implements Comparable<Etudiant>} : la règle est dans la classe, méthode {compareTo(Etudiant autre)}, qui compare {this} à un autre. Une classe n\'a qu\'un ordre naturel ; {Collections.sort(liste)} l\'utilise. Ici, par nom.')},
     age: {label: T('按年龄', 'Âge'), keys: ['age'],
       src: `// la classe Etudiant ne change pas
 
 Comparator<Etudiant> parAge =
-    (a, b) -> a.getAge() - b.getAge();
+    (a, b) -> Integer.compare(a.getAge(), b.getAge());
 
 liste.sort(parAge);`,
       decl: [2, 3], body: '(a, b) ->', sort: 'liste.sort',
-      cmp: (a, b) => a.age - b.age, call: (a, b) => `parAge.compare(${a.v}, ${b.v})`, why: (a, b) => `${a.age} - ${b.age} = ${a.age - b.age}`,
-      intro: T('{Comparator} 写在**类外面**，{Etudiant} 一行都不用改。这个 lambda 就是一个比较器，方法是 {compare(a, b)}，两个对象都从参数进来。想要几种顺序，就写几个比较器。',
-        'Un {Comparator} s\'écrit **en dehors de la classe** : {Etudiant} ne change pas. Cette lambda est un comparateur, méthode {compare(a, b)}, les deux objets arrivent en paramètres. Autant d\'ordres que de comparateurs.')},
+      cmp: (a, b) => Math.sign(a.age - b.age), call: (a, b) => `parAge.compare(${a.v}, ${b.v})`, why: (a, b) => `Integer.compare(${a.age}, ${b.age}) = ${Math.sign(a.age - b.age)}`,
+      intro: T('{Comparator} 写在类外面，{Etudiant} 一行都不用改。这个 lambda 就是一个比较器，方法是 {compare(a, b)}，两个对象都从参数进来。想要几种顺序，就写几个比较器。比较整数写 {Integer.compare}，结果是 -1、0 或 1；写成 {a.getAge() - b.getAge()}，数很大时会溢出。',
+        'Un {Comparator} s\'écrit en dehors de la classe : {Etudiant} ne change pas. Cette lambda est un comparateur, méthode {compare(a, b)}, les deux objets arrivent en paramètres. Un comparateur par ordre voulu. Pour des entiers, {Integer.compare} rend -1, 0 ou 1 ; {a.getAge() - b.getAge()} peut déborder sur de grands nombres.')},
     moy: {label: T('平均分从高到低', 'Moyenne décroissante'), keys: ['moy'],
       src: `// b avant a : ordre décroissant
 Comparator<Etudiant> parMoyenne =
@@ -2087,7 +2087,7 @@ liste.sort(parMoyenne);`,
       cmp: (a, b) => icmp(b.moy, a.moy), call: (a, b) => `parMoyenne.compare(${a.v}, ${b.v})`, why: (a, b) => `Double.compare(${f1(b.moy)}, ${f1(a.moy)}) = ${icmp(b.moy, a.moy)}`,
       intro: T('从高到低：把 {b} 写在 {a} 前面，{Double.compare(b.moyenne(), a.moyenne())}。平均分是 {double}，不能直接相减当结果，因为 {compare} 要返回 {int}。',
         'Du plus grand au plus petit : on écrit {b} avant {a}, {Double.compare(b.moyenne(), a.moyenne())}. La moyenne est un {double} : pas de soustraction, {compare} doit rendre un {int}.')},
-    ageNom: {label: T('年龄，再按名字', 'Âge puis nom'), keys: ['age', 'nom'],
+    ageNom: {label: T('按年龄和名字', 'Âge puis nom'), keys: ['age', 'nom'],
       src: `Comparator<Etudiant> parAgeNom =
     Comparator.comparing(Etudiant::getAge)
               .thenComparing(Etudiant::getNom);
@@ -2105,8 +2105,8 @@ liste.sort(parAgeNom);`,
 liste.sort(parAgeDesc);`,
       decl: [0, 1], body: '.reversed()', sort: 'liste.sort',
       cmp: (a, b) => icmp(b.age, a.age), call: (a, b) => `parAgeDesc.compare(${a.v}, ${b.v})`, why: (a, b) => `-Integer.compare(${a.age}, ${b.age}) = ${icmp(b.age, a.age)}`,
-      intro: T('{reversed()} 把比较器的结果**反个号**：原来是负数的变成正数，于是年龄从大到小。',
-        '{reversed()} **change le signe** du résultat : ce qui était négatif devient positif, donc les âges vont du plus grand au plus petit.')},
+      intro: T('{reversed()} 把比较器的结果反个号：原来是负数的变成正数，于是年龄从大到小。',
+        '{reversed()} change le signe du résultat : ce qui était négatif devient positif, donc les âges vont du plus grand au plus petit.')},
   };
   let rule = 'nat';
   const pick = seg(Object.entries(R).map(([k, r]) => ({k, label: r.label})), rule, k => { rule = k; setup(); }, T('排序规则', 'Ordre'));
@@ -2114,8 +2114,8 @@ liste.sort(parAgeDesc);`,
 
   // stage: which interface, the cards, the comparison
   const legend = h('div.tr-leg');
-  const lc = h('div.tr-lc', null, h('b', {text: 'Comparable<T>'}), h('span', {html: rich(T('写在类**里面**', '**dans** la classe'))}), h('code', {text: 'int compareTo(T autre)'}), h('span', {text: T('一种自然顺序', 'un seul ordre naturel')}));
-  const lr = h('div.tr-lc', null, h('b', {text: 'Comparator<T>'}), h('span', {html: rich(T('写在类**外面**', '**en dehors** de la classe'))}), h('code', {text: 'int compare(T a, T b)'}), h('span', {text: T('想要几种写几种', 'autant d\'ordres qu\'on veut')}));
+  const lc = h('div.tr-lc', null, h('b', {text: 'Comparable<T>'}), h('span', {html: rich(T('写在类里面', 'dans la classe'))}), h('code', {text: 'int compareTo(T autre)'}), h('span', {text: T('一种自然顺序', 'un seul ordre naturel')}));
+  const lr = h('div.tr-lc', null, h('b', {text: 'Comparator<T>'}), h('span', {html: rich(T('写在类外面', 'en dehors de la classe'))}), h('code', {text: 'int compare(T a, T b)'}), h('span', {text: T('想要几种写几种', 'autant d\'ordres qu\'on veut')}));
   legend.append(lc, lr);
   const row = h('div.tr-row');
   const cards = new Map();
@@ -2182,17 +2182,17 @@ liste.sort(parAgeDesc);`,
         h('p.tr-why', null, h('code', {text: r.why(a, b)})),
         h('p.tr-mean.' + s, {text: meaning}));
       say = v > 0
-        ? T(`返回 {${v}}，是**正数**：${a.nom} 应该排在 ${b.nom} 后面，两张卡片交换。`, `Résultat {${v}}, **positif** : ${a.nom} doit passer après ${b.nom}, les deux cartes s'échangent.`)
+        ? T(`返回 {${v}}，是正数：${a.nom} 应该排在 ${b.nom} 后面，两张卡片交换。`, `Résultat {${v}}, positif : ${a.nom} doit passer après ${b.nom}, les deux cartes s'échangent.`)
         : v < 0
-          ? T(`返回 {${v}}，是**负数**：${a.nom} 已经在 ${b.nom} 前面，不动。这张卡片插好了。`, `Résultat {${v}}, **négatif** : ${a.nom} est déjà avant ${b.nom}, rien ne bouge. Cette carte est à sa place.`)
-          : T(`返回 {0}：按这个规则两人**一样**，不动。{List.sort} 是稳定的，原来的先后保留。`, `Résultat {0} : pour cet ordre, ils sont **à égalité**, rien ne bouge. {List.sort} est stable : l'ordre de départ est gardé.`);
+          ? T(`返回 {${v}}，是负数：${a.nom} 已经在 ${b.nom} 前面，不动。这张卡片插好了。`, `Résultat {${v}}, négatif : ${a.nom} est déjà avant ${b.nom}, rien ne bouge. Cette carte est à sa place.`)
+          : T(`返回 {0}：按这个规则两人一样，不动。{List.sort} 是稳定的，原来的先后保留。`, `Résultat {0} : pour cet ordre, ils sont à égalité, rien ne bouge. {List.sort} est stable : l'ordre de départ est gardé.`);
       if (v > 0) {
         setTimeout(() => { if (my !== token) return; cards.get(a.v).classList.replace('a', 'swap'); cards.get(b.v).classList.replace('b', 'swap'); arrange(st.after, true); }, reduce ? 0 : 650);
       }
     } else {
       cards.forEach(c => c.classList.add('done'));
       const names = st.before.map(p => p.nom).join(', ');
-      say = T(`排好了：${names}。记住：{compare} 和 {compareTo} 返回的是 {int}，只看正负号，不是 {boolean}。`, `Trié : ${names}. À retenir : {compare} et {compareTo} rendent un {int}, seul le signe compte ; pas un {boolean}.`);
+      say = T(`排好了：${names}。{compare} 和 {compareTo} 返回的是 {int}，只看正负号，不是 {boolean}。`, `Trié : ${names}. {compare} et {compareTo} rendent un {int}, seul le signe compte ; pas un {boolean}.`);
       out.append(h('p.tr-hint', {html: rich(T('{< 0} 前面，{0} 并列，{> 0} 后面。', '{< 0} avant, {0} à égalité, {> 0} après.'))}));
     }
     P.say.innerHTML = rich(say);
@@ -2230,31 +2230,31 @@ JA.register('fonctions', (fig, {T, h, rich, code, player, layout, seg, banner, r
   const M = [
     {k: 'Predicate', decl: 'Predicate<Integer> positif = n -> n > 0;', sig: 'boolean test(T t)', name: 'positif', m: 'test',
       ins: ['Integer'], out: 'boolean', kind: 'lamp', samples: [[-3], [0], [5]], f: n => n > 0,
-      say: T('{Predicate<T>}：**一个输入，返回 boolean**。调用的方法是 {test}。用来做判断、过滤。', '{Predicate<T>} : **une entrée, un boolean en sortie**. La méthode s\'appelle {test}. Sert à tester, à filtrer.')},
+      say: T('{Predicate<T>}：一个输入，返回 boolean。调用的方法是 {test}。用来做判断、过滤。', '{Predicate<T>} : une entrée, un boolean en sortie. La méthode s\'appelle {test}. Sert à tester, à filtrer.')},
     {k: 'Function', decl: 'Function<String,Integer> longueur = s -> s.length();', sig: 'R apply(T t)', name: 'longueur', m: 'apply',
       ins: ['String'], out: 'Integer', samples: [['java'], ['lambda'], ['']], f: s => s.length, fmtIn: q,
-      say: T('{Function<T,R>}：**一个输入，一个输出，类型可以变**：进去 {String}，出来 {Integer}。方法是 {apply}。', '{Function<T,R>} : **une entrée, une sortie, le type peut changer** : un {String} entre, un {Integer} sort. Méthode {apply}.')},
+      say: T('{Function<T,R>}：一个输入，一个输出，类型可以变：进去 {String}，出来 {Integer}。方法是 {apply}。', '{Function<T,R>} : une entrée, une sortie, le type peut changer : un {String} entre, un {Integer} sort. Méthode {apply}.')},
     {k: 'Consumer', decl: 'Consumer<String> affiche = s -> System.out.println(s);', sig: 'void accept(T t)', name: 'affiche', m: 'accept',
       ins: ['String'], out: 'void', kind: 'void', samples: [['bonjour'], ['java']], f: s => s, fmtIn: q,
-      say: T('{Consumer<T>}：**吃进一个值，什么都不返回**（{void}），只产生效果，比如打印。方法是 {accept}。', '{Consumer<T>} : **consomme une valeur et ne rend rien** ({void}) ; il produit un effet, ici un affichage. Méthode {accept}.')},
+      say: T('{Consumer<T>}：吃进一个值，什么都不返回（{void}），只产生效果，比如打印。方法是 {accept}。', '{Consumer<T>} : consomme une valeur et ne rend rien ({void}) ; il produit un effet, ici un affichage. Méthode {accept}.')},
     {k: 'Supplier', decl: 'Supplier<Integer> de = () -> (int) (Math.random() * 6) + 1;', sig: 'T get()', name: 'de', m: 'get',
       ins: [], out: 'Integer', samples: [[]], f: () => 1 + Math.floor(Math.random() * 6),
-      say: T('{Supplier<T>}：**没有输入，交出一个值**。lambda 写成 {() -> …}，方法是 {get}。再点一次「调用」，骰子换一个数。', '{Supplier<T>} : **aucune entrée, il fournit une valeur**. La lambda commence par {() ->}, la méthode est {get}. Rappelez-le : le dé change.')},
+      say: T('{Supplier<T>}：没有输入，交出一个值。lambda 写成 {() -> …}，方法是 {get}。再点一次「调用」，骰子换一个数。', '{Supplier<T>} : aucune entrée, il fournit une valeur. La lambda commence par {() ->}, la méthode est {get}. Rappelez-le : le dé change.')},
     {k: 'BiPredicate', decl: 'BiPredicate<Integer,Integer> divise = (a, b) -> b % a == 0;', sig: 'boolean test(T t, U u)', name: 'divise', m: 'test',
       ins: ['Integer', 'Integer'], out: 'boolean', kind: 'lamp', samples: [[3, 12], [5, 12], [4, 20]], f: (a, b) => b % a === 0,
-      say: T('前缀 {Bi} 就是**两个输入**。{BiPredicate<T,U>}：两个输入，返回 boolean，方法还是 {test}。', 'Le préfixe {Bi} veut dire **deux entrées**. {BiPredicate<T,U>} : deux entrées, un boolean, toujours {test}.')},
+      say: T('前缀 {Bi} 就是两个输入。{BiPredicate<T,U>}：两个输入，返回 boolean，方法还是 {test}。', 'Le préfixe {Bi} veut dire deux entrées. {BiPredicate<T,U>} : deux entrées, un boolean, toujours {test}.')},
     {k: 'BiFunction', decl: 'BiFunction<String,Integer,String> repete = (s, n) -> s.repeat(n);', sig: 'R apply(T t, U u)', name: 'repete', m: 'apply',
       ins: ['String', 'Integer'], out: 'String', samples: [['ab', 3], ['ha', 2]], f: (s, n) => s.repeat(n), fmtIn: (v, i) => (i === 0 ? q(v) : v), fmtOut: q,
-      say: T('{BiFunction<T,U,R>}：两个输入，一个输出。尖括号里**最后一个类型是返回类型**。', '{BiFunction<T,U,R>} : deux entrées, une sortie. Entre les chevrons, **le dernier type est celui du résultat**.')},
+      say: T('{BiFunction<T,U,R>}：两个输入，一个输出。尖括号里最后一个类型是返回类型。', '{BiFunction<T,U,R>} : deux entrées, une sortie. Entre les chevrons, le dernier type est celui du résultat.')},
     {k: 'UnaryOperator', decl: 'UnaryOperator<String> maj = s -> s.toUpperCase();', sig: 'T apply(T t)', name: 'maj', m: 'apply',
       ins: ['String'], out: 'String', samples: [['java'], ['objet']], f: s => s.toUpperCase(), fmtIn: q, fmtOut: q,
-      say: T('{UnaryOperator<T>} 是**输入输出同一个类型**的 {Function<T,T>}。只写一个类型参数。', '{UnaryOperator<T>} est une {Function<T,T>} : **entrée et sortie du même type**. Un seul paramètre de type.')},
+      say: T('{UnaryOperator<T>} 是输入输出同一个类型的 {Function<T,T>}。只写一个类型参数。', '{UnaryOperator<T>} est une {Function<T,T>} : entrée et sortie du même type. Un seul paramètre de type.')},
     {k: 'BinaryOperator', decl: 'BinaryOperator<Integer> max = (a, b) -> a > b ? a : b;', sig: 'T apply(T t1, T t2)', name: 'max', m: 'apply',
       ins: ['Integer', 'Integer'], out: 'Integer', samples: [[4, 9], [7, 2]], f: (a, b) => (a > b ? a : b),
-      say: T('{BinaryOperator<T>}：**两个同类型的输入，返回同一类型**，就是 {BiFunction<T,T,T>}。{reduce} 要的就是它。', '{BinaryOperator<T>} : **deux entrées du même type, une sortie de ce type**, c\'est une {BiFunction<T,T,T>}. C\'est ce que demande {reduce}.')},
-    {k: 'Comparator', decl: 'Comparator<String> parLongueur = (s1, s2) -> s1.length() - s2.length();', sig: 'int compare(T o1, T o2)', name: 'parLongueur', m: 'compare',
-      ins: ['String', 'String'], out: 'int', kind: 'cmp', samples: [['ab', 'abc'], ['java', 'ab'], ['abc', 'xyz']], f: (a, b) => a.length - b.length, fmtIn: q,
-      say: T('{Comparator<T>} 也是函数式接口：**两个输入，返回 int**。负数：第一个排前；0：一样；正数：第一个排后。', '{Comparator<T>} est aussi une interface fonctionnelle : **deux entrées, un int**. Négatif : le premier avant ; 0 : égaux ; positif : le premier après.')},
+      say: T('{BinaryOperator<T>}：两个同类型的输入，返回同一类型，就是 {BiFunction<T,T,T>}。{reduce} 要的就是它。', '{BinaryOperator<T>} : deux entrées du même type, une sortie de ce type, c\'est une {BiFunction<T,T,T>}. C\'est ce que demande {reduce}.')},
+    {k: 'Comparator', decl: 'Comparator<String> parLongueur = (s1, s2) -> Integer.compare(s1.length(), s2.length());', sig: 'int compare(T o1, T o2)', name: 'parLongueur', m: 'compare',
+      ins: ['String', 'String'], out: 'int', kind: 'cmp', samples: [['ab', 'abc'], ['java', 'ab'], ['abc', 'xyz']], f: (a, b) => Math.sign(a.length - b.length), fmtIn: q,
+      say: T('{Comparator<T>} 也是函数式接口：两个输入，返回 int。负数：第一个排前；0：一样；正数：第一个排后。', '{Comparator<T>} est aussi une interface fonctionnelle : deux entrées, un int. Négatif : le premier avant ; 0 : égaux ; positif : le premier après.')},
   ];
   const fmtIn = (m, v, i) => (m.fmtIn ? m.fmtIn(v, i) : String(v));
   const fmtOut = (m, v) => (m.fmtOut ? m.fmtOut(v) : String(v));
@@ -2354,8 +2354,8 @@ JA.register('fonctions', (fig, {T, h, rich, code, player, layout, seg, banner, r
   // the guided tour of part 1: one step per machine, then the rule
   const order = ['Predicate', 'Function', 'Consumer', 'Supplier', 'BiPredicate', 'BiFunction', 'UnaryOperator', 'BinaryOperator', 'Comparator'];
   const steps = order.map(k => ({k, say: M.find(m => m.k === k).say}));
-  steps.push({k: 'Function', end: true, say: T('选接口只看两件事：**几个输入**（0、1、2），**返回什么**（boolean、另一个类型、同一个类型、int、什么都不返回）。下面的小测就是练这个。',
-    'Pour choisir l\'interface, deux questions : **combien d\'entrées** (0, 1, 2) et **quelle sortie** (boolean, un autre type, le même type, int, rien). Le quiz ci-dessous entraîne à cela.')});
+  steps.push({k: 'Function', end: true, say: T('选接口只看两件事：几个输入（0、1、2），返回什么（boolean、另一个类型、同一个类型、int、什么都不返回）。',
+    'Pour choisir l\'interface, deux questions : combien d\'entrées (0, 1, 2) et quelle sortie (boolean, un autre type, le même type, int, rien).')});
   segBox.append(seg(M.map(m => ({k: m.k, label: m.k})), M[cur].k, k => { P.stop(); const i = steps.findIndex(s => s.k === k && !s.end); P.go(i); }, T('接口', 'Interface')));
   const P = player(fig, steps, st => {
     cur = M.findIndex(m => m.k === st.k);
@@ -2369,13 +2369,13 @@ JA.register('fonctions', (fig, {T, h, rich, code, player, layout, seg, banner, r
   // ---- part 2: the quiz
   const Q = [
     {zh: '接收一个整数列表，返回它们的总和', fr: 'Reçoit une liste d\'entiers et rend leur somme', ok: ['Function'], ans: 'Function<List<Integer>,Integer>', m: 'apply',
-      why: T('输入：一个 {List<Integer>}，一个列表也只算**一个输入**。输出：{Integer}，类型变了。', 'Entrée : une {List<Integer>}, une liste reste **une seule entrée**. Sortie : un {Integer}, un autre type.')},
+      why: T('输入：一个 {List<Integer>}，一个列表也只算一个输入。输出：{Integer}，类型变了。', 'Entrée : une {List<Integer>}, une liste reste une seule entrée. Sortie : un {Integer}, un autre type.')},
     {zh: '判断一个学生是否及格（note >= 10）', fr: 'Dit si un étudiant a la moyenne (note >= 10)', ok: ['Predicate'], ans: 'Predicate<Etudiant>', m: 'test',
       why: T('一个输入 {Etudiant}，输出 {boolean}。', 'Une entrée, un {Etudiant} ; sortie : un {boolean}.')},
     {zh: '把一个字符串打印出来', fr: 'Affiche une chaîne', ok: ['Consumer'], ans: 'Consumer<String>', m: 'accept',
-      why: T('一个输入，**不返回**，只打印。', 'Une entrée, **rien en retour**, seulement un affichage.')},
+      why: T('一个输入，不返回，只打印。', 'Une entrée, rien en retour, seulement un affichage.')},
     {zh: '每次调用给出一个 1 到 6 的随机整数', fr: 'Donne un entier au hasard entre 1 et 6 à chaque appel', ok: ['Supplier'], ans: 'Supplier<Integer>', m: 'get',
-      why: T('**没有输入**，交出一个 {Integer}。', '**Aucune entrée**, il fournit un {Integer}.')},
+      why: T('没有输入，交出一个 {Integer}。', 'Aucune entrée, il fournit un {Integer}.')},
     {zh: '两个整数，返回较大的那个', fr: 'Deux entiers, rend le plus grand', ok: ['BinaryOperator', 'BiFunction'], ans: 'BinaryOperator<Integer>', m: 'apply',
       why: T('两个输入、输出都是 {Integer}：{BinaryOperator<Integer>}；写成 {BiFunction<Integer,Integer,Integer>} 也对。', 'Deux entrées et la sortie sont des {Integer} : {BinaryOperator<Integer>} ; {BiFunction<Integer,Integer,Integer>} est juste aussi.')},
     {zh: '把一个字符串变成大写', fr: 'Met une chaîne en majuscules', ok: ['UnaryOperator', 'Function'], ans: 'UnaryOperator<String>', m: 'apply',
@@ -2408,13 +2408,13 @@ JA.register('fonctions', (fig, {T, h, rich, code, player, layout, seg, banner, r
         if (!good) qOpts.querySelectorAll('.fx-o').forEach(b => { if (b.textContent === x.ok[0]) b.classList.add('ok'); });
         qFb.className = `fx-fb show ${good ? 'ok' : 'no'}`;
         qFb.innerHTML = rich(lang === 'fr'
-          ? `**${good ? 'Juste' : 'Non'}.** ${x.why} On écrit {${x.ans}}, méthode {${x.m}}.`
-          : `**${good ? '对' : '不对'}。**${x.why}写成 {${x.ans}}，调用 {${x.m}}。`);
+          ? `${good ? 'Juste' : 'Non'}. ${x.why} On écrit {${x.ans}}, méthode {${x.m}}.`
+          : `${good ? '对' : '不对'}。${x.why}写成 {${x.ans}}，调用 {${x.m}}。`);
         qScore.textContent = `${score} / ${qi + 1}`;
       }}));
     }
     qFb.className = 'fx-fb';
-    qFb.textContent = T('先数输入个数，再看输出类型。', 'Comptez d\'abord les entrées, puis regardez la sortie.');
+    qFb.textContent = T('数一数输入有几个，看输出是什么类型。', 'Comptez d\'abord les entrées, puis regardez la sortie.');
     qNext.textContent = qi === Q.length - 1 ? T('再来一遍', 'Recommencer') : T('下一题', 'Question suivante');
   }
   qNext.onclick = () => { if (qi === Q.length - 1) { qi = 0; score = 0; qScore.textContent = ''; } else qi++; paintQ(); };
@@ -2437,7 +2437,7 @@ JA.register('fonctions', (fig, {T, h, rich, code, player, layout, seg, banner, r
     chainCode.innerHTML = '';
     chainCode.append(code(`Function<Integer,Integer> f = x -> x + 1;\nFunction<Integer,Integer> g = x -> x * 2;\nint r = f.${mode}(g).apply(3);`).el);
     const o = cOut.querySelector('.fx-tok'); o.textContent = '?'; o.classList.add('empty');
-    chainLine.innerHTML = rich(mode === 'andThen' ? T('{f.andThen(g)}：**先 f，再 g**，即 {g(f(x))}。', '{f.andThen(g)} : **f d\'abord, puis g**, soit {g(f(x))}.') : T('{f.compose(g)}：**先 g，再 f**，即 {f(g(x))}。', '{f.compose(g)} : **g d\'abord, puis f**, soit {f(g(x))}.'));
+    chainLine.innerHTML = rich(mode === 'andThen' ? T('{f.andThen(g)}：先 f，再 g，即 {g(f(x))}。', '{f.andThen(g)} : f d\'abord, puis g, soit {g(f(x))}.') : T('{f.compose(g)}：先 g，再 f，即 {f(g(x))}。', '{f.compose(g)} : g d\'abord, puis f, soit {f(g(x))}.'));
     fBox.classList.remove('run', 'done'); gBox.classList.remove('run', 'done');
   }
   async function hop(text, from, to) {
@@ -2496,7 +2496,7 @@ JA.register('fonctions', (fig, {T, h, rich, code, player, layout, seg, banner, r
     if (capMode === 'bad') { c.focus(['x -> x > seuil', 'seuil = 20;'], 'err'); capBan.show(T('编译错误：seuil 必须是 final 或事实上的 final', 'Erreur de compilation : seuil doit être final ou effectivement final'), 'bad'); }
     else { c.focus('x -> x > seuil', 'ok'); capBan.hide(); }
     capSay.innerHTML = rich(capMode === 'ok'
-      ? T('lambda 可以用外面的局部变量 {seuil}（叫**捕获**），只要它赋值以后不再改。', 'Une lambda peut utiliser la variable locale {seuil} (**capture**), si elle ne change plus après son affectation.')
+      ? T('lambda 可以用外面的局部变量 {seuil}（叫捕获），只要它赋值以后不再改。', 'Une lambda peut utiliser la variable locale {seuil} (capture), si elle ne change plus après son affectation.')
       : T('后面再改一次 {seuil}，它就不是「事实上的 final」了，lambda 那一行编译不过。', 'Si {seuil} est réaffectée plus loin, elle n\'est plus « effectivement final » : la ligne de la lambda ne compile pas.'));
   }
   p4.append(h('p.fx-lab', {text: T('lambda 用外面的变量', 'Une lambda et une variable locale')}),
@@ -2522,8 +2522,8 @@ JA.register('stream', (fig, {T, h, rich, code, player, layout, seg, banner, redu
     anyMatch: {line: 'boolean b = s.anyMatch(x -> x > 50);', lab: '.anyMatch(x > 50)', v: 'b'},
   };
   let term = 'collect';
-  const L = layout(fig, {code: true, how: T('先选一个终端操作，再点「下一步」：看元素怎样**一个一个**走完整条流水线。',
-    'Choisissez une opération terminale, puis « Suivant » : les éléments traversent le pipeline **un par un**.')});
+  const L = layout(fig, {code: true, how: T('先选一个终端操作，再点「下一步」：看元素怎样一个一个走完整条流水线。',
+    'Choisissez une opération terminale, puis « Suivant » : les éléments traversent le pipeline un par un.')});
   const segBox = h('div.st-seg');
   L.how.after(segBox);
   const ban = banner(L.stage);
@@ -2601,12 +2601,12 @@ JA.register('stream', (fig, {T, h, rich, code, player, layout, seg, banner, redu
     const ev = trace();
     steps.length = 0;
     steps.push({k: 'src', at: 0, say: T('数据源是一个普通的 {List}：五个整数。', 'La source est une simple {List} de cinq entiers.')});
-    steps.push({k: 'build', at: [1, 2, 3, 4], say: T('{stream()}、{filter}、{map} 只是**搭好流水线**：中间操作返回一个新的流，**是惰性的**，到这里一个元素都还没动。', '{stream()}, {filter} et {map} **montent le pipeline** : une opération intermédiaire rend un nouveau flux ; elle est **paresseuse**, aucun élément n\'a encore bougé.')});
+    steps.push({k: 'build', at: [1, 2, 3, 4], say: T('{stream()}、{filter}、{map} 只是搭好流水线：中间操作返回一个新的流，是惰性的，到这里一个元素都还没动。', '{stream()}, {filter} et {map} montent le pipeline : une opération intermédiaire rend un nouveau flux ; elle est paresseuse, aucun élément n\'a encore bougé.')});
     const ran = ev.filter(e => !e.skip);
     ran.forEach((e, i) => {
       const idx = ev.indexOf(e);
       let zh, fr;
-      if (!e.pass) { zh = `{${e.v}} 是奇数，被 {filter} 拦下，后面的 {map} 根本看不到它。`; fr = `{${e.v}} est impair : {filter} l'arrête, {map} ne le voit jamais.`; }
+      if (!e.pass) { zh = `{${e.v}} 是奇数，被 {filter} 拦下，后面的 {map} 看不到它。`; fr = `{${e.v}} est impair : {filter} l'arrête, {map} ne le voit jamais.`; }
       else {
         const tail = {
           collect: [`放进结果列表 {r}`, `il entre dans la liste {r}`],
@@ -2624,16 +2624,16 @@ JA.register('stream', (fig, {T, h, rich, code, player, layout, seg, banner, redu
     });
     const stopped = ev.find(e => e.stop);
     if (stopped) steps.push({k: 'short', ev, say: term === 'findFirst'
-      ? T('找到了第一个结果，流水线**马上停**：后面的 {5}、{4}、{6} 从来没有被取出来。这叫短路。', 'Le premier résultat est trouvé, le pipeline **s\'arrête** : {5}, {4} et {6} ne sont jamais lus. C\'est un court-circuit.')
+      ? T('找到了第一个结果，流水线马上停：后面的 {5}、{4}、{6} 从来没有被取出来。这叫短路。', 'Le premier résultat est trouvé, le pipeline s\'arrête : {5}, {4} et {6} ne sont jamais lus. C\'est un court-circuit.')
       : T('答案已经是 {true}，不用再看后面的元素：{5}、{4}、{6} 从来没有被取出来。这叫短路。', 'La réponse est déjà {true}, inutile de lire la suite : {5}, {4} et {6} ne sont jamais lus. C\'est un court-circuit.')});
     else steps.push({k: 'done', ev, say: {
-      collect: T('结果是一个**新的**列表 {[80, 40, 60]}。', 'Le résultat est une **nouvelle** liste {[80, 40, 60]}.'),
+      collect: T('结果是一个新的列表 {[80, 40, 60]}。', 'Le résultat est une nouvelle liste {[80, 40, 60]}.'),
       count: T('{count()} 返回 {long}：通过的元素有 {3} 个。', '{count()} rend un {long} : {3} éléments sont passés.'),
-      forEach: T('{forEach} 只产生效果（打印），**不返回**任何东西。', '{forEach} produit un effet (l\'affichage) et **ne rend rien**.'),
+      forEach: T('{forEach} 只产生效果（打印），不返回任何东西。', '{forEach} produit un effet (l\'affichage) et ne rend rien.'),
       reduce: T('{reduce(0, (a, b) -> a + b)} 从 {0} 开始，一个一个加：{180}。', '{reduce(0, (a, b) -> a + b)} part de {0} et ajoute un par un : {180}.'),
     }[term]});
-    steps.push({k: 'source', ev, at: 0, say: T('数据源**没有被改动**：{liste} 还是 {[3, 8, 5, 4, 6]}。', 'La source **n\'est pas modifiée** : {liste} vaut toujours {[3, 8, 5, 4, 6]}.')});
-    steps.push({k: 'again', ev, at: 6, say: T('终端操作之后，这个流就**用完了**。再对 {s} 调一次终端操作，运行时抛 {IllegalStateException}。要再算一次，就重新 {liste.stream()}。', 'Après l\'opération terminale, le flux est **consommé**. Une deuxième opération terminale sur {s} lève {IllegalStateException} : il faut repartir de {liste.stream()}.')});
+    steps.push({k: 'source', ev, at: 0, say: T('数据源没有被改动：{liste} 还是 {[3, 8, 5, 4, 6]}。', 'La source n\'est pas modifiée : {liste} vaut toujours {[3, 8, 5, 4, 6]}.')});
+    steps.push({k: 'again', ev, at: 6, say: T('终端操作之后，这个流就用完了。再对 {s} 调一次终端操作，运行时抛 {IllegalStateException}。要再算一次，就重新 {liste.stream()}。', 'Après l\'opération terminale, le flux est consommé. Une deuxième opération terminale sur {s} lève {IllegalStateException} : il faut repartir de {liste.stream()}.')});
   }
 
   // ---- drawing a state, and the trip of one element
@@ -2769,14 +2769,14 @@ int r = sommeR(4);`,
   const stepsBase = [
     {at: 'int r = sommeR(4);', f: [], r: '?', say: T('{main} 要算 {sommeR(4)}，先调用它。', '{main} appelle {sommeR(4)}.')},
     {at: 'if (n == 1)', f: [F(4, '')], say: T('第一层：{n = 4}，不是 1，不停。', 'Premier appel : {n = 4}, ce n\'est pas 1, on continue.')},
-    {at: 'return sommeR(n - 1) + n;', f: [F(4, 'sommeR(3) + 4'), F(3, '')], say: T('要算 {sommeR(3) + 4}，得先等 {sommeR(3)}：新的一层压到栈顶，{n = 4} 这一层**停在半路等着**。', 'Pour calculer {sommeR(3) + 4}, il faut d\'abord {sommeR(3)} : un nouvel appel s\'empile, celui de {n = 4} **attend**.')},
-    {at: 'return sommeR(n - 1) + n;', f: [F(4, 'sommeR(3) + 4'), F(3, 'sommeR(2) + 3'), F(2, '')], say: T('每一层有**自己的** {n}。问题一层比一层小。', 'Chaque appel a **son propre** {n}. Le problème devient plus petit à chaque appel.')},
+    {at: 'return sommeR(n - 1) + n;', f: [F(4, 'sommeR(3) + 4'), F(3, '')], say: T('要算 {sommeR(3) + 4}，得先等 {sommeR(3)}：新的一层压到栈顶，{n = 4} 这一层停在半路等着。', 'Pour calculer {sommeR(3) + 4}, il faut d\'abord {sommeR(3)} : un nouvel appel s\'empile, celui de {n = 4} attend.')},
+    {at: 'return sommeR(n - 1) + n;', f: [F(4, 'sommeR(3) + 4'), F(3, 'sommeR(2) + 3'), F(2, '')], say: T('每一层有自己的 {n}。问题一层比一层小。', 'Chaque appel a son propre {n}. Le problème devient plus petit à chaque appel.')},
     {at: 'return sommeR(n - 1) + n;', f: [F(4, 'sommeR(3) + 4'), F(3, 'sommeR(2) + 3'), F(2, 'sommeR(1) + 2'), F(1, '')], say: T('压到 {n = 1}。', 'On arrive à {n = 1}.')},
-    {at: '        return 1;', f: [F(4, 'sommeR(3) + 4'), F(3, 'sommeR(2) + 3'), F(2, 'sommeR(1) + 2'), F(1, '1', true)], say: T('**终止情况**：{n == 1}，直接返回 1，不再调用自己。', '**Cas terminal** : {n == 1}, on renvoie 1 sans nouvel appel.')},
+    {at: '        return 1;', f: [F(4, 'sommeR(3) + 4'), F(3, 'sommeR(2) + 3'), F(2, 'sommeR(1) + 2'), F(1, '1', true)], say: T('终止情况：{n == 1}，直接返回 1，不再调用自己。', 'Cas terminal : {n == 1}, on renvoie 1 sans nouvel appel.')},
     {at: 'return sommeR(n - 1) + n;', f: [F(4, 'sommeR(3) + 4'), F(3, 'sommeR(2) + 3'), F(2, '1 + 2 = 3', true)], say: T('这一层结束，结果 1 交回下面那层：{1 + 2 = 3}。', 'Cet appel se termine, 1 revient à l\'appel du dessous : {1 + 2 = 3}.')},
     {at: 'return sommeR(n - 1) + n;', f: [F(4, 'sommeR(3) + 4'), F(3, '3 + 3 = 6', true)], say: T('一层层往回返：{3 + 3 = 6}。', 'Les résultats remontent : {3 + 3 = 6}.')},
     {at: 'return sommeR(n - 1) + n;', f: [F(4, '6 + 4 = 10', true)], say: T('{6 + 4 = 10}。', '{6 + 4 = 10}.')},
-    {at: 'int r = sommeR(4);', f: [], r: 10, ok: T('r = 10，栈空了', 'r = 10, la pile est vide'), say: T('{r = 10}。规则：**一个终止情况**让调用停下，**每次调用把问题变小**，结果在返回时一层层合起来。', '{r = 10}. Il faut **un cas terminal** qui arrête les appels, **un problème plus petit** à chaque appel ; les résultats se combinent au retour.')},
+    {at: 'int r = sommeR(4);', f: [], r: 10, ok: T('r = 10，栈空了', 'r = 10, la pile est vide'), say: T('{r = 10}。规则：一个终止情况让调用停下，每次调用把问题变小，结果在返回时一层层合起来。', '{r = 10}. Il faut un cas terminal qui arrête les appels, un problème plus petit à chaque appel ; les résultats se combinent au retour.')},
   ];
   const stepsNone = [
     {at: 'int r = sommeR(4);', f: [], r: '?', say: T('同样的调用，只是方法里没有终止情况。', 'Même appel, mais la méthode n\'a pas de cas terminal.')},
@@ -2784,7 +2784,7 @@ int r = sommeR(4);`,
     {at: 'return sommeR(n - 1) + n;', f: [F(4, 'sommeR(3) + 4'), F(3, 'sommeR(2) + 3'), F(2, 'sommeR(1) + 2'), F(1, '')], say: T('……一直到 {n = 1}，可是没有人让它停。', '… jusqu\'à {n = 1}, mais rien ne l\'arrête.')},
     {at: 'return sommeR(n - 1) + n;', f: [F(4, 'sommeR(3) + 4'), F(3, 'sommeR(2) + 3'), F(2, 'sommeR(1) + 2'), F(1, 'sommeR(0) + 1'), F(0, 'sommeR(-1) + 0'), F(-1, 'sommeR(-2) - 1'), F(-2, '')], say: T('{n} 变成 0、-1、-2……问题没有变小到一个终点。', '{n} passe à 0, -1, -2… le problème ne se rapproche d\'aucun cas terminal.')},
     {at: 'return sommeR(n - 1) + n;', boom: true, f: [F(4, 'sommeR(3) + 4'), F(3, 'sommeR(2) + 3'), F(2, 'sommeR(1) + 2'), F(1, 'sommeR(0) + 1'), F(0, 'sommeR(-1) + 0'), F(-1, 'sommeR(-2) - 1'), F(-2, 'sommeR(-3) - 2'), F('…', ''), F(-9999, '')],
-      say: T('栈的空间用完，程序在运行时抛出 {StackOverflowError}。这能编译，是**运行时**的错误。', 'La pile est pleine : à l\'exécution, Java lève {StackOverflowError}. Le code compile ; l\'erreur arrive **à l\'exécution**.')},
+      say: T('栈的空间用完，程序在运行时抛出 {StackOverflowError}。这能编译，是运行时的错误。', 'La pile est pleine : à l\'exécution, Java lève {StackOverflowError}. Le code compile ; l\'erreur arrive à l\'exécution.')},
   ];
   let P = null;
   function render(st) {
