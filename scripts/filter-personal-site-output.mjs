@@ -26,8 +26,8 @@ export const zhaoyangOnlyRoutes = [
 ];
 
 // The other way round: zhauyoung.com-only pages, removed from the zhaoyang.fr build.
-// `intro` is the ThesisForma invitation with the zhauyoung.com contact person; the
-// zhaoyang.fr copy stays at /thesisforma/.
+// `intro` is the zhauyoung.com copy of the ThesisForma invitation (same contact as
+// /thesisforma/ since 2026-12-10); the zhaoyang.fr copy stays at /thesisforma/.
 export const zhauyoungOnlyRoutes = [
   'intro',
 ];
