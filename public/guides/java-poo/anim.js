@@ -2075,8 +2075,8 @@ Comparator<Etudiant> parAge =
 liste.sort(parAge);`,
       decl: [2, 3], body: '(a, b) ->', sort: 'liste.sort',
       cmp: (a, b) => Math.sign(a.age - b.age), call: (a, b) => `parAge.compare(${a.v}, ${b.v})`, why: (a, b) => `Integer.compare(${a.age}, ${b.age}) = ${Math.sign(a.age - b.age)}`,
-      intro: T('{Comparator} 写在类外面，{Etudiant} 一行都不用改。这个 lambda 就是一个比较器，方法是 {compare(a, b)}，两个对象都从参数进来。想要几种顺序，就写几个比较器。比较整数写 {Integer.compare}，结果是 -1、0 或 1；写成 {a.getAge() - b.getAge()}，数很大时会溢出。',
-        'Un {Comparator} s\'écrit en dehors de la classe : {Etudiant} ne change pas. Cette lambda est un comparateur, méthode {compare(a, b)}, les deux objets arrivent en paramètres. Un comparateur par ordre voulu. Pour des entiers, {Integer.compare} rend -1, 0 ou 1 ; {a.getAge() - b.getAge()} peut déborder sur de grands nombres.')},
+      intro: T('{Comparator} 写在类外面，{Etudiant} 一行都不用改。这个 lambda 就是一个比较器，方法是 {compare(a, b)}，两个对象都从参数进来。想要几种顺序，就写几个比较器。比较整数写 {Integer.compare}，结果是负数、0 或正数（现在的 JDK 给出 -1、0、1）；写成 {a.getAge() - b.getAge()}，数很大时会溢出。',
+        'Un {Comparator} s\'écrit en dehors de la classe : {Etudiant} ne change pas. Cette lambda est un comparateur, méthode {compare(a, b)}, les deux objets arrivent en paramètres. Un comparateur par ordre voulu. Pour des entiers, {Integer.compare} rend un négatif, 0 ou un positif (le JDK actuel donne -1, 0, 1) ; {a.getAge() - b.getAge()} peut déborder sur de grands nombres.')},
     moy: {label: T('平均分从高到低', 'Moyenne décroissante'), keys: ['moy'],
       src: `// b avant a : ordre décroissant
 Comparator<Etudiant> parMoyenne =
