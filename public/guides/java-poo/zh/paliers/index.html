@@ -43,7 +43,7 @@
 <ol class=""><li>写出 <code>groupBy</code>，用题目的例子走一遍，结果顺序要和题目一样。</li><li>写一个泛型方法 <code>&lt;T&gt; int compte(List&lt;T&gt; l, Predicate&lt;T&gt; p)</code>。</li><li>写一个 <code>Supplier&lt;Integer&gt;</code>：1 到 6 之间的随机整数（掷骰子）。</li><li>写一个 <code>Comparator&lt;String&gt;</code>：按长度从长到短。</li></ol>
 <h2 id="p20" data-anchor><span class="hf" lang="fr">Palier 20</span><span class="hz">满分：20 分</span><span class="tier t20">满分</span></h2>
 <p class="">满分没有新的大块内容，要的是每个细节都对：泛型语法、类型、边界情况、写法干净。再加上 Stream，以防今年考。</p>
-<ul class=""><li>编程：考虑空字符串、奇数长度、找不到的情况，在注释里写明；泛型方法第二种写法（<code>LinkedHashMap</code>）也会。</li><li>lambda：每个 lambda 的类型写全（<code>BiPredicate&lt;Integer,Integer&gt;</code> 而不是 <code>BiPredicate</code>）；<code>Consumer</code> 发现 <code>Couple</code> 没有 setter 时，打印新值，不去改对象。</li><li>建模：常量 <code>public static final</code>，不变的属性 <code>private final</code>，子类需要读的写 <code>getter</code>；不写题目说「不要建模」的类。</li><li>Stream：<code>filter</code>、<code>map</code>、<code>collect(Collectors.toList())</code>、<code>groupingBy</code>；懂中间操作和终端操作，懂「惰性」。</li><li>概念题：定义用课件原句，再补一句「为什么」。</li></ul>
+<ul class=""><li>编程：考虑空字符串、奇数长度、找不到的情况，在注释里写明；泛型方法第二种写法（<code>LinkedHashMap</code>）也会。</li><li>lambda：每个 lambda 的类型写全（<code>BiPredicate&lt;Integer,Integer&gt;</code> 而不是 <code>BiPredicate</code>）；<code>Consumer</code> 发现 <code>Couple</code> 没有 setter 时，打印新值，不去改对象。</li><li>建模：不变的属性 <code>private final</code>；固定的数值可以写成常量 <code>public static final</code>，也可以写在方法后面的注释里；getter 题目没要求就不写；不写题目说「不要建模」的类。</li><li>Stream：<code>filter</code>、<code>map</code>、<code>collect(Collectors.toList())</code>、<code>groupingBy</code>；懂中间操作和终端操作，懂「惰性」。</li><li>概念题：定义用课件原句，再补一句「为什么」。</li></ul>
 <h3><span class="hf" lang="fr">Test</span><span class="hz">自测</span></h3>
 <ol class=""><li>计时 2 小时，做 <a href="/guides/java-poo/zh/examens/blanc-2/">模拟卷二</a>，对照答案扣分。</li><li>用 Stream 重写 <code>groupBy</code>。</li><li>解释 Stream 为什么是惰性的，用 TP10 的 <code>facteur</code> 例子。</li></ol>
 <h2 id="temps" data-anchor><span class="hf" lang="fr">Le temps</span><span class="hz">考场上的时间</span></h2>
@@ -52,5 +52,5 @@
 </main>
 </div>
 <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false">本页目录</button>
-<footer class="foot"><p>法语答句、代码和课件术语保留原文。考试形式和评分以当次考试的说明为准。</p><p>第 7 版 · 2026 年 12 月 10 日 06:18（巴黎时间）</p></footer>
+<footer class="foot"><p>法语答句、代码和课件术语保留原文。考试形式和评分以当次考试的说明为准。</p><p>第 7 版 · 2026 年 12 月 10 日 15:06（巴黎时间）</p></footer>
 </body></html>
