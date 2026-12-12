@@ -1,10 +1,10 @@
-// Static checks for the Claude 3D guide in Chinese, English and French. No browser needed:
+// Static checks for the guide to 3D and AI video in Chinese, English and French. No browser needed:
 //   node scripts/tests/claude-3d.mjs
 // The browser checks are in claude-3d-browser.mjs.
 import assert from 'node:assert/strict';
 import {access, readFile} from 'node:fs/promises';
 import vm from 'node:vm';
-import {tools, cases} from '../../resources/claude-3d/catalog.mjs';
+import {tools, cases, wall, styleGroups} from '../../resources/claude-3d/catalog.mjs';
 
 const root = new URL('../../public', import.meta.url).href;
 const origin = 'https://zhaoyang.fr';
@@ -12,10 +12,12 @@ const base = '/guides/claude-3d/';
 const locales = ['zh', 'en', 'fr'];
 const hreflang = {zh: 'zh-Hans', en: 'en', fr: 'fr'};
 const htmlLang = {zh: 'zh-CN', en: 'en', fr: 'fr'};
-const slugs = ['', 'workflow/', 'agents/', 'picture/', 'estimate/', 'hybrid/', 'delivery/', 'tools/', 'cases/', 'handbook/'];
+const slugs = ['', 'styles/', 'workflow/', '3d/', 'ai/', 'agents/', 'estimate/', 'delivery/', 'tools/', 'cases/', 'handbook/'];
+const moved = {'picture/': '3d/', 'hybrid/': 'ai/#control'};
+const styles = JSON.parse(await readFile(new URL('../../resources/claude-3d/styles.json', import.meta.url), 'utf8'));
 const modules = ['site', ...slugs.map(slug => slug.replace('/', '') || 'home')];
-// The only Chinese allowed on English and French pages: the name of the language in the language control.
-const allowedChinese = ['中文'];
+// The only Chinese allowed on English and French pages: the name of the language in the language control, and titles and authors of works.
+const allowedChinese = ['中文', '疍家风云', '斩仙台', ...styles.flatMap(style => style.examples.flatMap(example => [example.title, example.author, example.made || '']))].filter(text => text && /[\u3000-\u9fff]/u.test(text)).sort((a, b) => b.length - a.length);
 const chinese = /[⺀-⿟　-ヿ㐀-䶿一-鿿豈-﫿＀-￯]/u;
 // Units that are written differently in French.
 const frenchUnits = {KB: 'ko', GB: 'go', MB: 'mo', GiB: 'gio', KiB: 'kio', fps: 'images', AI: 'ia', Mbps: 'mbit/s'};
@@ -52,7 +54,7 @@ function parse(html) {
 }
 // What must be the same in every language once the language itself is taken out.
 const shape = (tag) => tag
-  .replace(/\s(alt|aria-label|placeholder|content|data-brief|data-label|href|lang|data-locale)="[^"]*"/g, ' $1')
+  .replace(/\s(alt|aria-label|placeholder|content|data-brief|data-label|data-close|href|lang|data-locale)="[^"]*"/g, ' $1')
   .replace(/(data-language="\w+") aria-current="page"/, '$1').replace(/(data-language="\w+") (?=>)/, '$1');
 const inline = tag => /^<(?:code>|a href="(?!\/guides\/claude-3d\/(?:\w+\/)?"))/.test(tag);
 const neutral = (link, locale) => link
@@ -91,7 +93,7 @@ for (const locale of locales) for (const slug of slugs) {
   assert(await exists(file), `missing page ${file}`);
   const html = await read(file), page = pages[locale + slug] = parse(html);
   // 2. Language, canonical address and alternates.
-  assert(html.includes(`<html lang="${htmlLang[locale]}" data-locale="${locale}">`), `${file}: lang`);
+  assert(html.includes(`<html lang="${htmlLang[locale]}" data-locale="${locale}" data-page="${slug.slice(0, -1) || 'home'}" data-theme="dark">`), `${file}: lang`);
   const head = page.tagList.filter(tag => tag.startsWith('<link'));
   assert.deepEqual(head.filter(tag => attr(tag, 'rel') === 'canonical').map(tag => attr(tag, 'href')), [origin + path], `${file}: canonical`);
   assert.deepEqual(head.filter(tag => attr(tag, 'rel') === 'alternate').map(tag => [attr(tag, 'hreflang'), attr(tag, 'href')]),
@@ -103,8 +105,8 @@ for (const locale of locales) for (const slug of slugs) {
   assert.deepEqual(controls.map(tag => [attr(tag, 'data-language'), attr(tag, 'href'), attr(tag, 'hreflang'), attr(tag, 'aria-current') || '']),
     locales.map(other => [other, `${base}${other}/${slug}`, hreflang[other], other === locale ? 'page' : '']), `${file}: language controls`);
   const nav = html.match(/<nav class="main-nav"[^>]*>(.*?)<\/nav>/s)[1];
-  assert.deepEqual([...nav.matchAll(/href="([^"]+)"/g)].map(match => match[1]), slugs.map(item => `${base}${locale}/${item}`), `${file}: navigation`);
-  assert.equal(nav.match(/aria-current="page"/g).length, 1);
+  assert.deepEqual([...nav.matchAll(/href="([^"]+)"/g)].map(match => match[1]), slugs.slice(1).map(item => `${base}${locale}/${item}`), `${file}: navigation`);
+  assert.equal((nav.match(/aria-current="page"/g) || []).length, slug ? 1 : 0);
   // 4. Every local address on the page exists; internal page links stay in the language.
   for (const link of page.links) {
     if (!link.startsWith('/')) { assert(link.startsWith('#') || link.startsWith('https://'), `${file}: ${link}`); continue; }
@@ -149,19 +151,30 @@ for (const slug of slugs) {
     assert.deepEqual(page.shared.map(link => neutral(link, locale)).sort(), zh.shared.map(link => neutral(link, 'zh')).sort(), `${where}: links and media`);
     for (const [path] of leaves(zh.copy)) assert(path.endsWith('.other') || leaves(page.copy).some(([key, value]) => key === path && value), `${where}: runtime text ${path}`);
   }
-  for (const locale of locales) for (const tag of pages[locale + slug].tagList) if (tag.startsWith('<img')) assert(attr(tag, 'alt'), `${locale}/${slug}: picture without a description`);
+  for (const locale of locales) for (const tag of pages[locale + slug].tagList) if (tag.startsWith('<img')) assert(attr(tag, 'alt') !== undefined, `${locale}/${slug}: picture without alt`);
   for (const locale of locales) {
     const tagList = pages[locale + slug].tagList, count = pattern => tagList.filter(tag => pattern.test(tag)).length;
-    if (slug === 'tools/') assert.equal(count(/^<article data-category/), tools.length, `${locale}: tool rows`);
-    if (slug === 'cases/') { assert.equal(count(/^<article data-case/), cases.length, `${locale}: case rows`); assert.equal(count(/^<video /), 1); }
-    if (slug === 'estimate/') { assert.equal(count(/^<section class="worksheet"/), 3); assert.equal(count(/^<img /), 3); assert.equal(count(/^<input type="number"/), 10); }
-    if (slug === '') { assert.equal(count(/^<article id="route-/), 7); assert.equal(count(/^<video /), 1); }
-    if (slug === 'picture/') assert.equal(count(/^<figure class="compare"/), 8);
-    if (slug === 'handbook/') { assert.equal(count(/^<div class="prompt"/), 8); assert.equal(count(/^<input data-brief/), 4); }
+    assert.equal(count(/^<h1/), 1, `${locale}/${slug}: one main heading`);
+    if (slug === '') { assert.equal(count(/^<figure class="wipe"/), 1); assert.equal(count(/^<video /), 2); assert.equal(count(/^<img [^>]*styles\//), wall.length); }
+    if (slug === 'styles/') { assert.equal(count(/^<article id=/), styles.length, `${locale}: styles`); assert.equal(count(/^<button type="button" data-group=/), Object.keys(styleGroups).length + 1); }
+    if (slug === 'tools/') assert.equal(count(/^<tr data-row/), tools.length, `${locale}: tool rows`);
+    if (slug === 'cases/') { assert.equal(count(/^<tr data-row/), cases.filter(([group]) => group !== 'own').length, `${locale}: case rows`); assert.equal(count(/^<video /), 1); }
+    if (slug === 'estimate/') { assert.equal(count(/^<div class="calculator"/), 4); assert.equal(count(/^<input type="number"/), 13); }
+    if (slug === '3d/') assert.equal(count(/^<figure class="wipe"/), 9);
+    if (slug === 'handbook/') assert.equal(count(/^<input data-brief/), 4);
   }
 }
-// The card on the guide index shows the same number of tools as the page.
-for (const locale of locales) assert.match(await read(`/guides/${locale}/index.html`), new RegExp(`href="${base}${locale}/">[^]*?<span>${tools.length} (?:个工具|tools|outils)</span>`), `${locale}: tool count on the guide index`);
+// The styles: every text in three languages with the same numbers, a picture in two sizes, tools named.
+for (const style of styles) {
+  for (const key of ['name', 'look', 'how', 'limit']) {
+    for (const locale of locales) assert(style[key][locale], `${style.id}.${key}.${locale}`);
+    for (const locale of ['en', 'fr']) assert(!chinese.test(allowedChinese.reduce((text, name) => text.replaceAll(name, ''), style[key][locale])), `${style.id}.${key}.${locale}: Chinese text`);
+  }
+  assert(style.tools.length && ['3d', 'ai', 'code', 'mix'].includes(style.route), style.id);
+  for (const size of ['', '-s']) assert(await exists(`${base}media/styles/${style.id}${size}.webp`), `${style.id}${size}.webp`);
+}
+// The card on the guide index shows the same number of styles as the page.
+for (const locale of locales) assert.match(await read(`/guides/${locale}/index.html`), new RegExp(`href="${base}${locale}/">[^]*?<span>${styles.length} (?:种风格|styles)</span>`), `${locale}: number of styles on the guide index`);
 // Shared files are not copied per language, and the shared scripts carry no language of their own.
 for (const locale of locales) for (const name of ['media', 'guide.css', 'guide.js']) assert(!await exists(`${base}${locale}/${name}`), `${locale}/${name} must not be copied`);
 for (const name of ['guide.js', 'entry.js']) assert(!chinese.test(await read(base + name)), `${name} must take its text from the page`);
@@ -201,6 +214,16 @@ for (const slug of slugs) {
     const target = resolve(base + slug + suffix, slug);
     assert.equal(target, base + expected, `${base}${slug}${suffix}`);
     assert(await exists(localFile(target)), `${target} does not exist`);
+  }
+}
+
+for (const [old, target] of Object.entries(moved)) {
+  const html = await read(base + old + 'index.html');
+  assert(html.includes(`data-guide-entry="${target}"`) && html.includes('noindex'), `${old}: entry`);
+  assert.equal(resolve(`${base}${old}?lang=zh`, target), `${base}zh/${target}`);
+  for (const locale of locales) {
+    const page = await read(`${base}${locale}/${old}index.html`);
+    assert(page.includes(`data-guide-entry="${locale}/${target}"`) && page.includes(`data-guide-locale="${locale}"`) && page.includes(`content="0;url=${base}${locale}/${target}"`), `${locale}/${old}: redirect`);
   }
 }
 

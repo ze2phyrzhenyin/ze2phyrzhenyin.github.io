@@ -4,7 +4,6 @@ export default {
   heroAlt: '三部短片的画面：瓷砖、巴别塔、一滴水',
   all: '全部',
   columns: ['作品', '作者', '看什么'],
-  types: {'3d': '3D', ai: 'AI 生成', code: '代码', mix: '混合'},
   ownTitle: '我们做的',
   worksTitle: '别人的项目',
   testsTitle: '对照测试',
@@ -12,7 +11,7 @@ export default {
   studyTitle: '双镜头相机习作',
   videoLabel: '双镜头相机环绕镜头，无声，3 秒',
   studyText: '这份攻略第一版的样片，3 秒，72 帧，工程是一个 `.blend` 文件。适合在 Blender 界面里练手：移动左前方的面光源，看镜片上的反光怎么走。',
-  openVideo: '打开视频', download: '下载 Blender 工程',
+  download: '下载 Blender 工程',
   entries: [
     ['1200°', '一块瓷砖从矿物颗粒到进窑。看特写之间靠什么接起来：颜色和运动方向。全部用脚本在 Blender 里做。'],
     ['Le dernier carreau', '巴别塔，从雾里一直走到井底，再退回 Bruegel 的画里。看三维场景怎么对上一幅画的视点。'],

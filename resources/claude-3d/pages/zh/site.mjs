@@ -7,7 +7,7 @@ export default {
   descriptionJoin: '。',
   chrome: {
     skip: '跳到正文', hub: '攻略总览', brand: '3D 和 AI 视频制作指南', nav: '指南栏目', menu: '目录', closeMenu: '关闭目录', languages: '语言',
-    references: '资料来源', next: '下一页', index: '本页内容', pair: '两种做法'
+    references: '资料来源', next: '下一页', index: '本页内容'
   },
   common: {
     copy: '复制', codeLabel: '代码', kilobytes: 'KB', wipe: '拖动分界线，比较两张图', compareLabel: '左边显示哪一张',

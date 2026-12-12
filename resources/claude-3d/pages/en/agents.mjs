@@ -1,6 +1,7 @@
 export default {
   nav: 'Agents',
-  title: 'Dividing the work between Claude Code and Codex',
+  title: 'Agents',
+  heroAlt: 'Object mask of the same frame, with one colour for each object',
   sections: [
     {id: 'senses', title: 'What each can see', blocks: [
       {table: {head: ['', 'Claude Code', 'Codex'], rows: [
@@ -15,10 +16,10 @@ export default {
       'Sources: [Claude on images](claudeVision), [Codex on video](codexVideo), [AGENTS.md](agentsMd), [CLAUDE.md](claudeMemory). Checked on 12 December 2026.',
       'Astra also watches video as extracted frames. OpenAI states that it may miss very short events, fast movement and small text. Ask “does the left foot slide between 10 and 12 seconds”. Do not ask “what do you think of this film”.',
       'A single still cannot be used to judge movement. CodingVBench pairs a normal clip with one where the movement stops. Given only the middle frame, GPT-6.1 Sol judged both clips correctly in 20% of the pairs, and in 90% when given eight frames ([paper](codingvbench)). To show Claude a movement, give it at least eight frames, with a few more around the contact.',
-      'Use a script to find flicker: compute the brightness of every frame and compare neighbouring frames. The models on both sides are unreliable at this.'
+      "Use a script to find flicker: compute the brightness of every frame and compare neighbouring frames. Neither company's models are reliable at this."
     ]},
     {id: 'roles', title: 'Who does what', blocks: [
-      "Over the 100 tasks of FrontierVideo, Claude Opus 5.5 scored 60.9 overall and GPT-6.1 Sol 51.4. For 3D camera moves the order is reversed: GPT-6.1 Sol scored 62.5 and Opus 60.7 ([paper](frontiervideo)). GPT-6.3 Astra was not tested. Divide the work by which one can see it and whose quota is sufficient.",
+      "Over the 100 tasks of FrontierVideo, Claude Opus 5.5 scored 60.9 overall and GPT-6.1 Sol 51.4. For 3D camera moves the order is reversed: GPT-6.1 Sol scored 62.5 and Opus 60.7 ([paper](frontiervideo)). GPT-6.3 Astra was not tested. Divide the work by who can see it and who has enough quota.",
       {table: {head: ['Work', 'Who does it', 'Who checks'], rows: [
         ['Brief, shot list', 'Either one drafts', 'A person'],
         ['Scene and animation of one shot', 'One agent from start to finish', 'The other only comments and changes no files'],
@@ -69,7 +70,7 @@ export default {
         ['Claude', 'The reflection on the table starts some distance from the contact point, and the orange seems to float', 'Not changed. Near the contact point the table reflects the shaded underside of the orange, which is dark anyway. The lowest point was measured and is on the table']
       ]}},
       'None of the seven was raised by both. The last one sounded reasonable, but the contact point measured correctly, so nothing was changed. Verify review notes before acting on them.',
-      'After the changes we had a second round. Both reviewers pointed at frame 110 and said that a bright line still showed between the two oranges. Enlarged, it was 3 pixels wide: we had measured the outermost point of each orange, and those two points are at different heights. Now rays from one peel to the other measure the distance, the peels touch in every frame after contact, and the point passed.'
+      'After the changes we had a second round. Both reviewers pointed at frame 110 and said that a bright line still showed between the two oranges. Enlarged, it was 3 pixels wide: we had measured the outermost point of each orange, and those two points are at different heights. Now rays from one peel to the other measure the distance, the peels touch in every frame after contact, and this point passed.'
     ]},
     {id: 'jobs', title: 'Long renders', blocks: [
       {list: [
@@ -84,7 +85,7 @@ export default {
       {list: [
         'Only one agent writes to a file at any time. A `.blend` file is binary and two versions cannot be merged, so the scripts are the source.',
         'Reading and looking are suited to parallel work: ten shots, ten reviews. For writing one scene, keep to one agent.',
-        'Use one folder per shot, and let one side make all changes to shared materials and lights.',
+        'Use one folder per shot, and let one agent make all changes to shared materials and lights.',
         '`claude --worktree` and the Codex worktree do not bring along files that git ignores. Textures and caches are often among them, and the scene then opens pink. List them in `.worktreeinclude`, or keep the assets in a shared folder and use absolute paths.',
         'Cloud tasks cannot see your local Blender, textures or rendered frames. They are suited only to changing scripts and writing documentation.'
       ]}
@@ -96,7 +97,7 @@ export default {
         ['Describing differences between pictures, reading logs', 'Haiku 5.5', 'GPT-6 Luna'],
         ['Watching video, listening to sound', 'None', 'GPT-6.3 Astra']
       ]}},
-      'Try one shot first, note the quota it used and multiply by the number of shots. The [Rendering](#estimate/quota) page has a calculator. The quota of a Claude subscription is shared between the web app and Claude Code, and no message count is published. On Codex Plus the number of messages per 5 hours varies widely between models. The official estimate is 18 to 150 for Astra, 350 to 3000 for Luna ([pricing page](codexPricing), 12 December 2026).',
+      'Try one shot first, note the quota it used and multiply by the number of shots. The [Costs](#estimate/quota) page has a calculator. The quota of a Claude subscription is shared between the web app and Claude Code, and no message count is published. On Codex Plus the number of messages per 5 hours varies widely between models. The official estimate is 18 to 150 for Astra, 350 to 3000 for Luna ([pricing page](codexPricing), 12 December 2026).',
       'Pictures use quota too. A 1920 × 1080 picture is about 2691 tokens for Claude. Combining four into one contact sheet saves most of the tokens, but details need separate crops.',
       'Published costs: one 34-second film in agent-demos cost $44.40 in API fees and took 670 minutes to make ([record](agentDemosCrash)). One creature by Gekkode came to $22.35 at API prices ([article](gekkode)).'
     ]},

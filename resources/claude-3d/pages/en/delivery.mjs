@@ -1,6 +1,7 @@
 export default {
   nav: 'Delivery',
-  title: 'Sound, encoding and publishing',
+  title: 'Delivery',
+  heroAlt: 'The same frame with the outlines of a landscape, a square and a portrait format drawn on it',
   sections: [
     {id: 'sound', title: 'Sound', blocks: [
       'Add a sound column to the shot list: what is heard, from which side, at which frame. Put a rough soundtrack on the greybox, then fix the length of the shots. Someone who recorded the narration at the very end had 11.7 seconds of narration and only 9.5 seconds of picture ([lessons file](shorts)).',

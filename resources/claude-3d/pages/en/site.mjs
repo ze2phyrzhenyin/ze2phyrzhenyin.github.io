@@ -1,23 +1,28 @@
 // English text. Same entries as ../zh/site.mjs. Straight apostrophes are fine: build.mjs sets the typographic ones.
 export default {
   htmlLang: 'en',
-  title: 'Making 3D video with Claude and Codex',
-  description: 'Short 3D films with Claude Code, Codex and Blender: shot list, greybox, light and materials, review, render costs, video models, sound and publishing labels, with a sample project you can run.',
+  title: '3D and AI video guide',
+  description: 'Short films with Claude Code, Codex, Blender and video models: when to use 3D, when to generate with AI and how to combine them, one workflow for both, the tools for each style, prompts, costs, sound and publishing labels, with a sample project you can run.',
   titleJoin: ' | ',
   descriptionJoin: '. ',
   chrome: {
-    skip: 'Skip to content', hub: 'All guides', brand: '3D video guide', nav: 'Guide sections', languages: 'Language',
-    theme: 'Switch colour theme', themeLabel: 'Theme', references: 'Sources', next: 'Next page', index: 'On this page'
+    skip: 'Skip to content', hub: 'All guides', brand: '3D and AI video guide', nav: 'Guide sections', menu: 'Menu', closeMenu: 'Close menu', languages: 'Language',
+    references: 'Sources', next: 'Next page', index: 'On this page'
   },
   common: {
-    copy: 'Copy', copied: 'Copied', copyFailed: 'Selected, use system copy', codeLabel: 'Code', compareLabel: 'Switch picture', kilobytes: 'KB',
-    gate: ['Hand over', 'Passes when', 'Common mistake']
+    copy: 'Copy', codeLabel: 'Code', kilobytes: 'KB', wipe: 'Drag the divider to compare the two pictures', compareLabel: 'Picture on the left',
+    gate: ['Hand over', 'Passes when', 'Common mistake'], split: ['3D animation', 'AI generation'],
+    routes: {'3d': '3D', ai: 'AI', code: 'Code', mix: 'Mixed'}
   },
   calculators: {
     pricePlaceholder: 'Unit price',
     render: {
       fields: {seconds: 'Duration (seconds)', fps: 'Frame rate (fps)', per: 'Time per frame (seconds)'},
       note: 'The frame count is rounded up, then multiplied by the time per frame. The result assumes one machine rendering without a break.', source: 'Blender animation output'
+    },
+    generate: {
+      fields: {length: 'Length of the film (seconds)', rate: 'Price per second ($)', takes: 'Average takes per shot'},
+      note: 'Seconds × price × takes. Reference video such as a greybox is billed separately, and the cost of image models is not included.', source: 'Runway price list'
     },
     quota: {
       intro: 'Record the difference in usage before and after one trial, within the same limit window.',
@@ -32,26 +37,15 @@ export default {
   },
   // Strings guide.js needs after the page has loaded.
   runtime: {
-    common: {
-      theme: {light: 'Light', dark: 'Dark', toLight: 'Switch to light mode', toDark: 'Switch to dark mode'},
-      copied: 'Copied', copyFailed: 'Selected, use system copy'
-    },
-    home: {}, workflow: {}, agents: {}, picture: {}, hybrid: {}, delivery: {}, cases: {},
-    tools: {
-      found: {one: '{n} tool shown', other: '{n} tools shown'},
-      picked: ' ({n})',
-      chosen: {other: '{n} of three selected.'},
-      shortcut: 'Compare selected tools ({n})',
-      tableLabel: 'Use, limits and setup of the selected tools',
-      tool: 'Tool',
-      remove: 'Remove',
-      removeAria: 'Remove {name}',
-      rows: ['Use', 'Limits', 'Setup']
-    },
+    common: {theme: {toLight: 'Switch to light mode', toDark: 'Switch to dark mode'}, copied: 'Copied', copyFailed: 'Selected, use system copy'},
+    tools: {found: {one: '{n} tool', other: '{n} tools'}},
+    cases: {found: {one: '{n} project', other: '{n} projects'}},
+    styles: {found: {one: '{n} style', other: '{n} styles'}},
     estimate: {
       frames: {one: '{n} frame', other: '{n} frames'},
       minutes: {one: 'about {n} minute', other: 'about {n} minutes'},
       renderJoin: ', ',
+      generated: '{n} seconds generated, about ${cost}',
       quota: 'About {n}% of that limit window',
       cost: '${n}',
       invalid: '{label}: enter a valid number.',

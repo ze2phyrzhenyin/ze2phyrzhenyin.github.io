@@ -1,9 +1,24 @@
 export default {
   nav: '3D',
-  title: '3D',
+  title: 'Vidéo 3D',
+  heroAlt: 'Gros plan sur les trois oranges, on voit les pores de la peau',
   sections: [
-    //FIT,
-    {id: 'default', group: 'Image', title: 'Deux traitements de la même scène', blocks: [
+    {id: 'fit', group: 'Image', title: 'Dans quels cas', blocks: [
+      "L'agent écrit du Python et Blender rend image par image en arrière-plan. Tout ce que montre l'image dépend de nombres : si vous en changez un, le reste ne bouge pas.",
+      {table: {head: ['Plan', 'En 3D', 'Autre méthode'], rows: [
+        ["Produit, logo, texte à l'écran", 'Cotes, couleurs et polices exactes', ''],
+        ['Architecture, intérieur, carte, machine', "Modèle construit d'après les plans, caméra placée où l'on veut", ''],
+        ['Nature morte, paysage, image abstraite', 'Une personne et un agent suffisent', ''],
+        ['Un même film en de nombreuses versions', 'Changer un paramètre et relancer le rendu', ''],
+        ["Visage et jeu d'acteur", "Scan et capture de mouvement, trop chers pour une petite équipe", '[Vidéo IA](#ai/acting)'],
+        ['Poils, tissu, eau et feu de près', 'Possible, mais la simulation et le rendu sont longs', '[Vidéo IA](#ai), ou essayer les deux'],
+        ["Écran rempli de texte, de graphiques ou d'interfaces", 'Possible, mais une page web se modifie plus vite', '[Remotion](remotion) ou [HyperFrames](hyper)'],
+        ['Grand monde, film long, projet qui doit aussi être jouable', 'Temps de rendu trop long', '[Unreal Engine](unreal)'],
+        ["Objet que le spectateur fait tourner lui-même", '', '[Three.js](three), avec le même code pour la vidéo et la page web']
+      ]}},
+      {styles: 'glassproduct lowpoly physics keynote', caption: 'Images générées avec GPT Image 2.6 pour illustrer le style. Ouvrez-en une pour voir la méthode et des exemples ; [tous les styles](#styles) sont sur une page à part.'}
+    ]},
+    {id: 'default', title: 'Première version et film fini', blocks: [
       {compare: 'default', alt: 'Le bol et les trois oranges, même caméra', labels: ['Éclairé de partout', "Film d'exemple"], caption: "Image 110. Les objets, la caméra et le numéro d'image sont les mêmes."},
       "La première version d'un agent ressemble souvent à « Éclairé de partout » : des lampes tout autour, une seule rugosité par matériau, des arêtes sans chanfrein, des couleurs sorties telles quelles. Les différences sont reprises plus bas une par une, avec un seul changement à chaque fois. Toutes les images viennent du [projet d'exemple](#handbook/kit) ; `--variant` permet de les refaire."
     ]},
@@ -73,6 +88,29 @@ export default {
       "Dans l'ordre : rendre en EXR linéaire, composer la brume et les couches en linéaire, appliquer AgX, étalonner, ajouter le logo et le titre, enregistrer en PNG 16 bits, puis encoder avec les métadonnées BT.709. La conversion ne s'applique qu'une fois ; appliquée deux fois, elle grise l'image.",
       "Valeurs mesurées dans Blender 5.2.3 sur une pastille de couleur émissive. Le logo et le titre ne passent pas par AgX : ajoutez-les une fois la 3D convertie. Étalonnez avec une table fixe. Un calcul automatique d'après la luminosité de chaque image ferait alterner clair et sombre."
     ]},
+    {id: 'grey', group: 'Mouvement', title: 'Contrôles de la maquette grise', blocks: [
+      {list: [
+        "Pour chaque objet posé, la distance entre son point le plus bas et le sol, calculée sur le maillage réel après rotation et non d'après le rayon.",
+        "Entre deux objets voisins, un jour ou une interpénétration. Contrôlez aussi les accessoires : tank_ai a dû retirer un film et le remettre en ligne parce qu'une plante en pot traversait une étagère ([récit](tankai)).",
+        "La place du sujet dans le cadre. `world_to_camera_view` peut l'afficher directement.",
+        "La distance parcourue par la caméra à chaque image, et les accélérations brusques.",
+        "Les deux images de part et d'autre d'une coupe, côte à côte. Si la caméra franchit la ligne entre deux sujets, la gauche et la droite s'inversent et le spectateur est perdu."
+      ]}
+    ]},
+    {id: 'motion', title: 'Animation', blocks: [
+      "Écrivez tout mouvement comme une fonction du numéro d'image. L'image 110 rendue seule doit être identique à l'image 110 rendue à la suite des autres. On peut alors reprendre un rendu interrompu, le répartir sur plusieurs machines ou ne refaire que les images abîmées. Ne lisez pas l'horloge du système et donnez une graine à chaque tirage aléatoire.",
+      {table: {head: ['À vérifier', 'Comment faire'], rows: [
+        ['Départ et arrêt', 'Adoucir les deux extrémités. La vitesse constante est pour les machines et les tapis roulants.'],
+        ['Poids', "Un objet lourd démarre lentement et s'arrête lentement. Le rebond dépend de la matière : une pierre ne rebondit presque pas, un ballon beaucoup."],
+        ['Roulement', "La distance parcourue est égale à la longueur de l'arc de rotation."],
+        ['Contact', "Écrire dans le découpage le numéro de l'image de contact ; le son utilise le même."],
+        ['Objets entraînés', "Lier par parentage ce qui est tenu en main ou posé dans un véhicule, et mesurer la distance à chaque image."],
+        ['Coupe', "Entre la dernière image d'un plan et la première du suivant, la position des objets et la lumière doivent raccorder."],
+        ['Fin', 'Garder au moins 12 images presque immobiles, utiles au montage.']
+      ]}},
+      "Dans la première version du film d'exemple, on ne voyait pas l'orange tourner : l'attache du pédoncule était exactement sur l'axe de rotation et restait au centre du fruit pendant tout le trajet. Après la remarque du relecteur, elle a été décalée à côté de l'axe et la rotation est devenue visible.",
+      "Une simulation physique non précalculée ne bouge pas dans un rendu en arrière-plan lancé par `blender -b` ; les développeurs de Blender ont confirmé qu'il faut la précalculer d'abord ([ticket](bakeIssue)). Nous l'avons essayé en 5.2.3 : un cube qui devait monter et un corps rigide qui devait tomber sont restés 30 images à leur point de départ. Dans l'interface, la prévisualisation est normale, et l'erreur est donc facile à manquer."
+    ]},
     {id: 'camera', title: 'Caméra et coupes', blocks: [
       {table: {head: ['Mouvement', 'Valeurs de départ', 'Sert à'], rows: [
         ['Panoramique', "Au moins 7 secondes pour parcourir une largeur d'image ; en 1920 de large à 24 images/s, environ 11 pixels par image", "Faire sentir l'espace. Plus vite, ajouter du flou ou passer franchement au filé"],
@@ -92,7 +130,7 @@ export default {
         "Un plan-séquence se fabrique par morceaux. De part et d'autre de la jonction, la caméra, la vitesse, la focale et la lumière doivent être identiques. Essayez d'abord la jonction en basse résolution."
       ]}
     ]},
-    {id: 'scale', group: 'Scènes', title: 'Échelle', blocks: [
+    {id: 'scale', title: 'Échelle', blocks: [
       "Le spectateur juge la taille d'après le temps. Un objet qui tombe de sa propre hauteur et une tour qui s'écroule ne mettent pas du tout le même temps :",
       {table: {head: ['Hauteur', "Chute jusqu'au sol"], rows: [['2 m', '0,64 seconde'], ['20 m', '2,0 secondes'], ['200 m', '6,4 secondes']]}},
       "Un éboulement, une vague géante ou un immeuble qui s'écroule trop vite ressemble à une maquette. Pour qu'un objet paraisse 25 fois plus grand, sa chute doit être 5 fois plus lente, soit la racine carrée du rapport de taille ([formule pour filmer les miniatures](miniature)). Pour l'eau, il faut aussi des gouttes et une mousse plus fines ; ralentir ne suffit pas.",

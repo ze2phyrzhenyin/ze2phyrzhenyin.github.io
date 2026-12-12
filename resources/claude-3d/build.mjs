@@ -38,8 +38,8 @@ const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;'
 const src = name => base + 'media/' + name;
 const pagePath = (locale,slug) => base + locale + '/' + (slug ? slug + '/' : '');
 const fill = (template,values) => template.replace(/\{(\w+)\}/g, (match,key) => values[key] ?? match);
-// A wide picture in three sizes. On a phone it is cropped to the right half, so it needs more pixels than the screen is wide.
-const picture = (name,alt,{eager,sizes = '(max-width: 760px) 140vw, 100vw'} = {}) => `<img src="${src(`h-${name}-1600.webp`)}" srcset="${[900,1600,2400].map(width => `${src(`h-${name}-${width}.webp`)} ${width}w`).join(', ')}" sizes="${sizes}" width="2400" height="1350" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
+// A wide picture in three sizes. On a phone it is cropped to the right half, so it needs a few more pixels than the screen is wide.
+const picture = (name,alt,{eager,sizes = '(max-width: 760px) 120vw, 100vw'} = {}) => `<img src="${src(`h-${name}-1600.webp`)}" srcset="${[900,1600,2400].map(width => `${src(`h-${name}-${width}.webp`)} ${width}w`).join(', ')}" sizes="${sizes}" width="2400" height="1350" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
 
 // Typography applied to the written text, so the page files can be typed with plain spaces and apostrophes.
 // Code between backticks stays as typed.
@@ -147,7 +147,7 @@ function writer(locale) {
     .replace(/`([^`]+)`/g, '<code>$1</code>')
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (match,label,key) => `<a href="${esc(address(key))}">${label}</a>`);
   const copyButton = `<button type="button" class="copy only-js" data-copy>${esc(c.copy)}</button>`;
-  const cell = (text,head) => `<td${head ? ` data-label="${esc(head)}"` : ''}${text ? '' : ' class="empty"'}>${inline(text)}</td>`;
+  const cell = (text,head) => `<td${head ? ` data-label="${esc(head)}"` : ''}${text ? '' : ' class="empty"'}><div>${inline(text)}</div></td>`;
   const table = ({head,rows},kind = '') => `<div class="table"><table class="cols-${head.length}${kind}"><thead><tr>${head.map(item => item ? `<th scope="col">${inline(item)}</th>` : '<td></td>').join('')}</tr></thead><tbody>${
     rows.map(([first,...rest]) => `<tr><th scope="row">${inline(first)}</th>${rest.map((text,i) => cell(text,head[i + 1])).join('')}</tr>`).join('')}</tbody></table></div>`;
   // Two pictures in one frame, with a border the reader drags. With several choices for the left side, buttons swap it.
@@ -200,7 +200,7 @@ function hero(w,name) {
   const page = w.t.pages[name], [file,bar = 'light',ink = 'light'] = heroes[name];
   const pair = {'3d': 'ai', ai: '3d'}[name];
   const title = `<h1>${esc(page.title)}</h1>`, other = pair && `<a href="${w.path(pair)}">${esc(w.t.pages[pair].title)}</a>`;
-  return `<header class="hero ink-${ink} bar-${bar}">${picture(file,page.heroAlt,{eager:true})}<div class="hero-title">${pair ? (name === '3d' ? title + other : other + title) : title}</div></header>`;
+  return `<header class="hero ink-${ink} bar-${bar}">${picture(file,page.heroAlt,{eager:true,...name === 'styles' && {sizes:'(max-width: 760px) 75vw, 100vw'}})}<div class="hero-title">${pair ? (name === '3d' ? title + other : other + title) : title}</div></header>`;
 }
 const sectionIndex = (w,items) => `<nav class="section-index" aria-label="${esc(w.t.site.chrome.index)}">${items.map(([id,title,group]) => `${group ? `<b>${esc(group)}</b>` : ''}<a href="#${id}">${esc(title)}</a>`).join('')}</nav>`;
 
@@ -249,13 +249,13 @@ function toolsPage(w) {
   const c = w.t.pages.tools, [first,...columns] = c.columns;
   return `${hero(w,'tools')}<div class="desk">${sectionIndex(w,categories.map(key => [key,c.categories[key]]))}<div class="reading"><div class="filters inline only-js"><label class="search"><span class="hidden">${esc(c.search)}</span><input type="search" id="search" placeholder="${esc(c.searchPlaceholder)}"></label><p id="found" role="status"></p></div>
   ${categories.map(key => `<section id="${key}"><h2>${esc(c.categories[key])}</h2><div class="table"><table class="cols-4 fixed"><thead><tr><th scope="col">${esc(first)}</th>${columns.map(label => `<th scope="col">${esc(label)}</th>`).join('')}</tr></thead><tbody>${tools.filter(([,category]) => category === key).map(([name,,link]) =>
-    `<tr data-row><th scope="row"><a href="${esc(w.address(link))}">${esc(name)}</a></th>${c.entries[name].map((text,i) => `<td data-label="${esc(columns[i])}">${w.inline(text)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`).join('\n')}
+    `<tr data-row><th scope="row"><a href="${esc(w.address(link))}">${esc(name)}</a></th>${c.entries[name].map((text,i) => `<td data-label="${esc(columns[i])}"><div>${w.inline(text)}</div></td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`).join('\n')}
   <div id="none" class="none" hidden><p>${esc(c.none)}</p><button type="button" class="button quiet" id="reset">${esc(c.reset)}</button></div></div></div>`;
 }
 function casesPage(w) {
   const c = w.t.pages.cases, own = ['1200','babel','eau'];
   const entry = cases.map(([group,route,author,key],i) => ({group,route,author,url:w.address(key),name:c.entries[i][0],text:c.entries[i][1]}));
-  const list = group => `<div class="table"><table class="cols-4 works"><thead><tr><th scope="col">${esc(c.columns[0])}</th><td></td><th scope="col">${esc(c.columns[1])}</th><th scope="col">${esc(c.columns[2])}</th></tr></thead><tbody>${entry.filter(item => item.group === group).map(item => `<tr data-row data-route="${item.route}"><th scope="row"><a href="${esc(item.url)}">${esc(item.name)}</a></th><td>${esc(w.c.routes[item.route])}</td><td data-label="${esc(c.columns[1])}">${esc(item.author)}</td><td data-label="${esc(c.columns[2])}">${w.inline(item.text)}</td></tr>`).join('')}</tbody></table></div>`;
+  const list = group => `<div class="table"><table class="cols-4 works"><thead><tr><th scope="col">${esc(c.columns[0])}</th><td></td><th scope="col">${esc(c.columns[1])}</th><th scope="col">${esc(c.columns[2])}</th></tr></thead><tbody>${entry.filter(item => item.group === group).map(item => `<tr data-row data-route="${item.route}"><th scope="row"><a href="${esc(item.url)}">${esc(item.name)}</a></th><td>${esc(w.c.routes[item.route])}</td><td data-label="${esc(c.columns[1])}"><div>${esc(item.author)}</div></td><td data-label="${esc(c.columns[2])}"><div>${w.inline(item.text)}</div></td></tr>`).join('')}</tbody></table></div>`;
   return `${hero(w,'cases')}<div class="desk">${sectionIndex(w,[['own',c.ownTitle],['works',c.worksTitle],['tests',c.testsTitle],['studio',c.studyTitle]])}<div class="reading">
   <section id="own"><h2>${esc(c.ownTitle)}</h2><div class="own">${entry.filter(item => item.group === 'own').map((item,i) => `<a href="${esc(item.url)}"><img src="${src(`own-${own[i]}.webp`)}" width="600" height="750" loading="lazy" decoding="async" alt=""><h3>${esc(item.name)}</h3><p>${w.inline(item.text)}</p></a>`).join('')}</div></section>
   <section id="works"><h2>${esc(c.worksTitle)}</h2><div class="filters inline only-js"><div class="chips" role="group" data-routes><button type="button" data-route="all" aria-pressed="true">${esc(c.all)}</button>${routes.map(key => `<button type="button" data-route="${key}" aria-pressed="false">${esc(w.c.routes[key])}</button>`).join('')}</div><p id="found" role="status"></p></div>${list('work')}<p class="small">${esc(c.note)}</p></section>

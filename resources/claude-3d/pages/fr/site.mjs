@@ -1,23 +1,28 @@
 // Same entries as ../zh/site.mjs. Typed with plain spaces and straight apostrophes: build.mjs sets the French typography.
 export default {
   htmlLang: 'fr',
-  title: 'Réaliser des vidéos 3D avec Claude et Codex',
-  description: "Faire un court film 3D avec Claude Code, Codex et Blender : découpage, maquette grise, lumière et matériaux, relecture, coût du rendu, modèles vidéo, son, mention IA à la publication. Avec un projet d'exemple prêt à lancer.",
+  title: 'Guide vidéo 3D et IA',
+  description: "Faire un court film avec Claude Code, Codex, Blender et des modèles vidéo : choisir entre la 3D et l'IA ou les combiner, suivre les mêmes étapes, trouver les outils de chaque style, les prompts, les coûts, le son et la mention IA à la publication. Avec un projet d'exemple prêt à lancer.",
   titleJoin: ' | ',
   descriptionJoin: '. ',
   chrome: {
-    skip: 'Aller au contenu', hub: 'Tous les guides', brand: 'Guide vidéo 3D', nav: 'Rubriques du guide', languages: 'Langue',
-    theme: 'Changer de thème', themeLabel: 'Thème', references: 'Sources', next: 'Page suivante', index: 'Sur cette page'
+    skip: 'Aller au contenu', hub: 'Tous les guides', brand: 'Guide vidéo 3D et IA', nav: 'Rubriques du guide', menu: 'Menu', closeMenu: 'Fermer le menu', languages: 'Langue',
+    references: 'Sources', next: 'Page suivante', index: 'Sur cette page'
   },
   common: {
-    copy: 'Copier', copied: 'Copié', copyFailed: 'Sélectionné, utilisez la copie du système', codeLabel: 'Code', compareLabel: "Changer d'image à comparer", kilobytes: 'Ko',
-    gate: ['Livrable', 'Critère', 'Erreur fréquente']
+    copy: 'Copier', codeLabel: 'Code', kilobytes: 'Ko', wipe: 'Déplacer la séparation pour comparer les deux images', compareLabel: 'Image affichée à gauche',
+    gate: ['Livrable', 'Critère', 'Erreur fréquente'], split: ['Vidéo 3D', 'Vidéo IA'],
+    routes: {'3d': '3D', ai: 'IA', code: 'Code', mix: 'Mixte'}
   },
   calculators: {
     pricePlaceholder: 'Prix unitaire',
     render: {
       fields: {seconds: 'Durée (secondes)', fps: 'Cadence (images/s)', per: 'Temps par image (secondes)'},
       note: "Le nombre d'images est arrondi à l'entier supérieur, puis multiplié par le temps par image. Le résultat suppose une seule machine qui rend sans interruption.", source: "Sortie d'animation dans Blender"
+    },
+    generate: {
+      fields: {length: 'Durée du film (secondes)', rate: 'Prix par seconde (dollars)', takes: 'Prises par plan, en moyenne'},
+      note: "Secondes × prix × prises. Les vidéos de référence, comme une maquette grise, sont facturées en plus, et le coût des modèles d'image n'est pas compté.", source: 'Grille tarifaire de Runway'
     },
     quota: {
       intro: "Relevez l'écart d'usage avant et après un essai, dans une même fenêtre de quota.",
@@ -32,26 +37,15 @@ export default {
   },
   // Strings guide.js needs after the page has loaded.
   runtime: {
-    common: {
-      theme: {light: 'Clair', dark: 'Sombre', toLight: 'Passer au mode clair', toDark: 'Passer au mode sombre'},
-      copied: 'Copié', copyFailed: 'Sélectionné, utilisez la copie du système'
-    },
-    home: {}, workflow: {}, agents: {}, picture: {}, hybrid: {}, delivery: {}, cases: {},
-    tools: {
-      found: {one: '{n} outil affiché', other: '{n} outils affichés'},
-      picked: ' ({n})',
-      chosen: {one: '{n} outil sélectionné sur trois possibles.', other: '{n} outils sélectionnés sur trois possibles.'},
-      shortcut: 'Comparer la sélection ({n})',
-      tableLabel: 'Usage, limites et mise en œuvre des outils sélectionnés',
-      tool: 'Outil',
-      remove: 'Retirer',
-      removeAria: 'Retirer {name}',
-      rows: ['Usage', 'Limites', 'Mise en œuvre']
-    },
+    common: {theme: {toLight: 'Passer au mode clair', toDark: 'Passer au mode sombre'}, copied: 'Copié', copyFailed: 'Sélectionné, utilisez la copie du système'},
+    tools: {found: {one: '{n} outil', other: '{n} outils'}},
+    cases: {found: {one: '{n} projet', other: '{n} projets'}},
+    styles: {found: {one: '{n} style', other: '{n} styles'}},
     estimate: {
       frames: {one: '{n} image', other: '{n} images'},
       minutes: {one: 'environ {n} minute', other: 'environ {n} minutes'},
       renderJoin: ', ',
+      generated: '{n} s à générer, environ {cost} $',
       quota: 'Environ {n} % de cette fenêtre de quota',
       cost: '{n} $',
       invalid: '{label} : saisissez un nombre valide.',

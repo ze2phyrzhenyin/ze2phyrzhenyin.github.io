@@ -113,11 +113,11 @@ function setupCopyButtons() {
 }
 
 function setupCover() {
-  // The last orange rolls in once the page is ready. The picture below is the last frame of this clip.
+  // Once the page is ready its first picture fades to the start of a clip, the last orange rolls in, and the clip ends on that same picture.
   const roll = byId('roll'), saving = navigator.connection && (navigator.connection.saveData || /2g|3g/.test(navigator.connection.effectiveType));
   if (!saving && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const start = () => {
-      roll.addEventListener('canplaythrough', () => roll.play().then(() => roll.classList.add('on')).catch(() => {}), {once: true});
+      roll.addEventListener('canplaythrough', () => { roll.classList.add('on'); setTimeout(() => roll.play().catch(() => roll.classList.remove('on')), 900); }, {once: true});
       roll.addEventListener('ended', () => roll.classList.remove('on'));
       roll.preload = 'auto';
       roll.src = roll.dataset.src;
@@ -127,6 +127,7 @@ function setupCover() {
   const dialog = byId('film'), film = byId('study'), views = all('[data-view]');
   function load(name) {
     const time = film.currentTime, playing = !film.paused;
+    film.preload = 'auto';                                             // otherwise a paused film would stay at its poster
     film.poster = `${base}media/${name}.webp`;
     film.src = `${base}media/${name}.mp4`;
     if (time) film.addEventListener('loadedmetadata', () => { film.currentTime = time; }, {once: true});
@@ -205,8 +206,8 @@ function setupStyles() {
     const [facts, prompt] = article.querySelector('.detail').cloneNode(true).children;
     body.replaceChildren(facts);
     dialog.querySelector('.style-prompt').replaceChildren(prompt);
-    pane.scrollTop = dialog.scrollTop = 0;
     if (!dialog.open) dialog.showModal();
+    pane.scrollTop = dialog.scrollTop = 0;                              // the focus on the first button scrolls past the picture on a phone
   }
   // The address names the open style, so it can be shared and the back button closes it.
   function go(article, first) {

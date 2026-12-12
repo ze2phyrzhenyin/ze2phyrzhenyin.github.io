@@ -1,6 +1,7 @@
 export default {
   nav: 'Rôles',
-  title: 'Répartition entre Claude Code et Codex',
+  title: 'Rôles',
+  heroAlt: 'Masque des objets de la même image, une couleur par objet',
   sections: [
     {id: 'senses', title: 'Ce que chacun perçoit', blocks: [
       {table: {head: ['', 'Claude Code', 'Codex'], rows: [
@@ -96,7 +97,7 @@ export default {
         ["Décrire l'écart entre deux images, lire les journaux", 'Haiku 5.5', 'GPT-6 Luna'],
         ['Regarder une vidéo, écouter le son', 'Aucun', 'GPT-6.3 Astra']
       ]}},
-      "Essayez d'abord sur un plan, notez le quota consommé et multipliez par le nombre de plans ; le calcul est à la page [Rendu](#estimate/quota). Le quota d'abonnement de Claude est commun au site et à Claude Code, et le nombre de messages n'est pas publié. Avec Codex Plus, le nombre de messages par période de 5 heures varie beaucoup selon le modèle. L'estimation officielle est de 18 à 150 pour Astra, 350 à 3 000 pour Luna ([tarifs](codexPricing), 12 décembre 2026).",
+      "Essayez d'abord sur un plan, notez le quota consommé et multipliez par le nombre de plans ; le calcul est à la page [Coûts](#estimate/quota). Le quota d'abonnement de Claude est commun au site et à Claude Code, et le nombre de messages n'est pas publié. Avec Codex Plus, le nombre de messages par période de 5 heures varie beaucoup selon le modèle. L'estimation officielle est de 18 à 150 pour Astra, 350 à 3 000 pour Luna ([tarifs](codexPricing), 12 décembre 2026).",
       "Les images consomment aussi du quota. Une image de 1920 × 1080 coûte environ 2 691 tokens à Claude. Quatre images réunies sur une planche en économisent plus de la moitié, mais les détails demandent des recadrages séparés.",
       "Dépenses publiées : un film de 34 secondes d'agent-demos, 44,40 $ d'API et 670 minutes de production ([relevé](agentDemosCrash)) ; un monstre chez Gekkode, 22,35 $ au tarif de l'API ([article](gekkode))."
     ]},

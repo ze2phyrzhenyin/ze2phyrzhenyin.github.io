@@ -1,11 +1,24 @@
 export default {
   nav: 'Coûts',
   title: 'Coûts',
+  heroAlt: 'La même image en quatre bandes : 1, 8 et 64 échantillons par pixel, puis après débruitage',
   sections: [
-    {id: 'render', calculator: 'render', title: 'Temps de rendu', blocks: [
+    {id: 'render', calculator: 'render', title: 'Temps de rendu 3D', blocks: [
       "Ne comptez pas la première image, qui comprend la compilation des shaders. Faites la moyenne de trois images à partir de la deuxième, dont l'une est la plus lourde du film. Multipliez ensuite l'estimation par 2 pour garder de quoi refaire des rendus : le film de 20 secondes de manfye a pris 2 heures 12 minutes de rendu pur et 4 heures 40 minutes avec les reprises ([relevé](manfye))."
     ]},
-    //GENERATE,
+    {id: 'generate', calculator: 'generate', title: 'Coût de la génération IA', blocks: [
+      "Un calcul sur la seule durée du film est loin du compte, parce que les prises écartées se paient aussi. D'après les chiffres publiés, « 疍家风云 » (La saga des Tanka) a demandé environ 43 prises par plan en moyenne ([article](danjia)), et le court film sur Don Quichotte environ 10 ([entretien](quixote)). Comptez les prises dans le budget.",
+      {table: {head: ['Modèle', '480p', '720p', '1080p', '4K'], rows: [
+        ['Seedance 2.5', '0,20 $', '0,30 $', '0,68 $', '1,10 $'],
+        ['Seedance 2.5 Flash', '0,13 $', '0,20 $', '', ''],
+        ['Kling 4.0', '', '0,157 $', '0,235 $', '0,549 $'],
+        ['Wan 3.0, HappyWan', '0,05 $', '0,10 $', '0,20 $', ''],
+        ['MiniMax H3', '', '0,10 $, en 768p', '', ''],
+        ['Gemini Omni 1.2 Flash', '', '0,07 $', '0,10 $', '0,21 $'],
+        ["Aleph 2.0, modification d'une prise de vues", '', '0,28 $', '', '']
+      ]}},
+      "Prix par seconde, en dollars. Ils viennent de la [page des tarifs](runwayPricing) de Runway, sauf ceux de Kling 4.0, tirés de sa propre [grille](klingPrice), le 12 décembre 2026. Les secondes de vidéo de référence sont le plus souvent facturées en plus. Les applications décomptent des crédits d'abonnement, qui ne correspondent pas à ces chiffres."
+    ]},
     {id: 'quota', calculator: 'quota', title: "Quota d'abonnement", blocks: []},
     {id: 'api', calculator: 'api', title: "Coût de l'API", blocks: []},
     {id: 'gpu', title: 'Louer une carte graphique', blocks: [

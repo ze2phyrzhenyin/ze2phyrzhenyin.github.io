@@ -1,6 +1,7 @@
 export default {
   nav: 'Livraison',
-  title: 'Son, encodage et publication',
+  title: 'Livraison',
+  heroAlt: 'Les cadres horizontal, carré et vertical tracés sur la même image',
   sections: [
     {id: 'sound', title: 'Son', blocks: [
       "Ajoutez au découpage une colonne pour le son : ce qu'on entend, de quel côté, à quelle image. Regardez la maquette grise avec un son sommaire avant de fixer la durée des plans. Quelqu'un a enregistré la voix off tout à la fin : elle durait 11,7 secondes et l'image 9,5 secondes ([fichier de leçons](shorts)).",

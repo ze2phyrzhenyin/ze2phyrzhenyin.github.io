@@ -1,11 +1,24 @@
 export default {
   nav: 'Costs',
   title: 'Costs',
+  heroAlt: 'One frame in four strips: 1, 8 and 64 samples per pixel, and the denoised result',
   sections: [
-    {id: 'render', calculator: 'render', title: 'Render time', blocks: [
+    {id: 'render', calculator: 'render', title: '3D render time', blocks: [
       "Leave out the first frame, which includes the time for compiling shaders. Take the average of three frames from the second one on, one of them the heaviest in the film. Multiply the estimate by 2 to allow for renders that have to be repeated: manfye's 20-second film took 2 hours 12 minutes of pure rendering, and 4 hours 40 minutes with rework ([record](manfye))."
     ]},
-    //GENERATE,
+    {id: 'generate', calculator: 'generate', title: 'Cost of AI generation', blocks: [
+      'Counting only the seconds of the finished film gives a figure that is far too low, because the takes you do not use are paid for too. In published records, the animated feature 疍家风云 needed about 43 takes per shot on average ([report](danjia)), and the Don Quixote short about 10 ([interview](quixote)). Put the number of takes into the budget.',
+      {table: {head: ['Model', '480p', '720p', '1080p', '4K'], rows: [
+        ['Seedance 2.5', '$0.20', '$0.30', '$0.68', '$1.10'],
+        ['Seedance 2.5 Flash', '$0.13', '$0.20', '', ''],
+        ['Kling 4.0', '', '$0.157', '$0.235', '$0.549'],
+        ['Wan 3.0, HappyWan', '$0.05', '$0.10', '$0.20', ''],
+        ['MiniMax H3', '', '$0.10, 768p', '', ''],
+        ['Gemini Omni 1.2 Flash', '', '$0.07', '$0.10', '$0.21'],
+        ['Aleph 2.0, editing live action', '', '$0.28', '', '']
+      ]}},
+      "US dollars per second of video, on 12 December 2026. The figures come from Runway's [price page](runwayPricing), and those for Kling 4.0 from its own [price list](klingPrice). Most services charge extra for the seconds of reference video. The apps deduct membership credits, which do not match these figures."
+    ]},
     {id: 'quota', calculator: 'quota', title: 'Subscription quota', blocks: []},
     {id: 'api', calculator: 'api', title: 'API cost', blocks: []},
     {id: 'gpu', title: 'Renting graphics cards', blocks: [
