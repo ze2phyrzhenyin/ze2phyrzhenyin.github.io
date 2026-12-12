@@ -1,0 +1,12 @@
+{
+  "grey":  {"scale": 0.5, "samples": 16,  "threshold": 0.10,  "min_samples": 8,  "motion_blur": false, "materials": false},
+  "look":  {"scale": 0.5, "samples": 96,  "threshold": 0.05,  "min_samples": 24, "motion_blur": true,  "materials": true},
+  "final": {"scale": 1.0, "samples": 128, "threshold": 0.03,  "min_samples": 32, "motion_blur": true,  "materials": true},
+
+  "bounces": {"total": 10, "diffuse": 4, "glossy": 4, "transmission": 8, "volume": 0, "transparent": 8},
+  "clamp_indirect": 8.0,
+  "shutter": 0.5,
+  "view_transform": "AgX",
+  "look_name": "AgX - Medium High Contrast",
+  "grade": {"exposure": 0.0, "bloom_threshold": 1.6, "bloom_strength": 0.22, "bloom_size": 0.5, "vignette": 0.16}
+}

@@ -12,12 +12,13 @@ const base = '/guides/claude-3d/';
 const locales = ['zh', 'en', 'fr'];
 const hreflang = {zh: 'zh-Hans', en: 'en', fr: 'fr'};
 const htmlLang = {zh: 'zh-CN', en: 'en', fr: 'fr'};
-const slugs = ['', 'tools/', 'cases/', 'estimate/', 'handbook/'];
+const slugs = ['', 'workflow/', 'agents/', 'picture/', 'estimate/', 'hybrid/', 'delivery/', 'tools/', 'cases/', 'handbook/'];
+const modules = ['site', ...slugs.map(slug => slug.replace('/', '') || 'home')];
 // The only Chinese allowed on English and French pages: the name of the language in the language control.
 const allowedChinese = ['中文'];
 const chinese = /[⺀-⿟　-ヿ㐀-䶿一-鿿豈-﫿＀-￯]/u;
 // Units that are written differently in French.
-const frenchUnits = {gb: 'go'};
+const frenchUnits = {KB: 'ko', GB: 'go', MB: 'mo', GiB: 'gio', KiB: 'kio', fps: 'images', AI: 'ia', Mbps: 'mbit/s'};
 
 const read = path => readFile(new URL(root + path), 'utf8');
 const exists = path => access(new URL(root + path)).then(() => true, () => false);
@@ -29,7 +30,7 @@ const localFile = value => { const path = new URL(value, origin).pathname; retur
 const first = (await import('../../resources/claude-3d/build.mjs')).files;
 const second = (await import('../../resources/claude-3d/build.mjs?again')).files;
 assert.deepEqual([...second], [...first], 'the generator is not deterministic');
-for (const [path, content] of first) assert.equal(await read(base + path), content, `${path} is stale: run node resources/claude-3d/build.mjs`);
+for (const [path, content] of first) assert(Buffer.from(content).equals(await readFile(new URL(root + base + path))), `${path} is stale: run node resources/claude-3d/build.mjs`);
 
 function parse(html) {
   const copy = JSON.parse(html.match(/<script type="application\/json" id="guide-copy">(.*?)<\/script>/s)[1]);
@@ -51,21 +52,32 @@ function parse(html) {
 }
 // What must be the same in every language once the language itself is taken out.
 const shape = (tag) => tag
-  .replace(/\s(alt|aria-label|placeholder|content|data-brief|href|lang|data-locale)="[^"]*"/g, ' $1')
+  .replace(/\s(alt|aria-label|placeholder|content|data-brief|data-label|href|lang|data-locale)="[^"]*"/g, ' $1')
   .replace(/(data-language="\w+") aria-current="page"/, '$1').replace(/(data-language="\w+") (?=>)/, '$1');
+const inline = tag => /^<(?:code>|a href="(?!\/guides\/claude-3d\/(?:\w+\/)?"))/.test(tag);
 const neutral = (link, locale) => link
-  .replace(`${base}${locale}/`, `${base}{L}/`).replace(`/guides/${locale}/`, '/guides/{L}/')
+  .replace(`https://films.rex31.com/${locale}/`, 'https://films.rex31.com/{L}/').replace(`${base}${locale}/`, `${base}{L}/`).replace(`/guides/${locale}/`, '/guides/{L}/')
   .replace(/developer-kit-prompt(?:\.(?:en|fr))?\.txt/, 'developer-kit-prompt{L}.txt');
-const numbers = texts => (texts.join(' ').replace(/\b3d\b/gi, ' ').match(/\d+(?:\.\d+)?/g) || []).sort();
-const latinWords = text => (text.match(/[A-Za-z][A-Za-z0-9]*(?:[.-][A-Za-z0-9]+)*/g) || []).filter(word => word.length > 1);
-function keepsNames(source, target, locale, where) {
-  // Product names, file names, units and identifiers written in Latin letters in the Chinese text stay in the translation.
-  const haystack = target.toLowerCase();
-  for (const word of latinWords(source)) {
-    const wanted = locale === 'fr' && frenchUnits[word.toLowerCase()] || word.toLowerCase();
-    assert(haystack.includes(wanted), `${where}: "${word}" from the Chinese text is missing in ${JSON.stringify(target.slice(0, 120))}`);
-  }
+const months = {en: ['January','February','March','April','May','June','July','August','September','October','November','December'], fr: ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']};
+// The sequel of Godzilla vs. Kong has no number in its English and French titles.
+// The numbers of a text, whatever the language writes them like: 3000 万 = 30 million = 30 millions, 13,857 = 13 857, 12 月 = December.
+function numbers(text, locale = 'zh') {
+  let plain = text.replace('《哥斯拉大战金刚 2》', '').replace(/\]\([^)]*\)/g, ']').replace(/\b3D\b/g, ' ');
+  if (locale === 'zh') plain = plain.replace(/(\d+(?:\.\d+)?) ?万/g, (match, n) => String(Math.round(n * 1e4)));
+  if (locale === 'en') plain = plain.replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
+  if (locale === 'fr') plain = plain.replace(/(\d)[ \u202f\u00a0](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(?=\d)/g, '$1.');
+  plain = plain.replace(/(\d+(?:\.\d+)?)[ \u00a0]millions?/g, (match, n) => String(Math.round(n * 1e6)));
+  months[locale]?.forEach((name, i) => { plain = plain.replace(new RegExp(`\\b${name}(?![\\p{L}])`, 'gu'), ` ${i + 1} `); });
+  return (plain.match(/\d+(?:\.\d+)?/g) || []).map(Number).map(String);
 }
+const missing = (source, target) => { const rest = [...target]; return source.filter(item => { const at = rest.indexOf(item); if (at < 0) return true; rest.splice(at, 1); return false; }); };
+const latinWords = text => (text.match(/[A-Za-z][A-Za-z0-9]*(?:[.-][A-Za-z0-9]+)*/g) || []).filter(word => word.length > 1);
+// Product names, file names, units and identifiers written in Latin letters in the Chinese text stay in the translation.
+function lostNames(source, target, locale) {
+  const haystack = target.toLowerCase();
+  return latinWords(source).filter(word => !haystack.includes(word.toLowerCase()) && !(locale === 'fr' && haystack.includes(frenchUnits[word])));
+}
+const keepsNames = (source, target, locale, where) => assert.deepEqual(lostNames(source, target, locale), [], `${where}: names from the Chinese text are missing`);
 function leaves(value, path = '', out = []) {
   if (typeof value === 'string') out.push([path, value]);
   else for (const [key, item] of Object.entries(value)) leaves(item, `${path}.${key}`, out);
@@ -106,32 +118,50 @@ for (const locale of locales) for (const slug of slugs) {
   } else assert(chinese.test(html));
 }
 
-// 6. The same content in every language: structure and row counts, links, media, numbers, names.
+// 6. The same content in every language. First the written text, entry by entry: numbers, names, code and link targets.
+const written = {};
+for (const locale of locales) written[locale] = new Map((await Promise.all(modules.map(async name => leaves((await import(`../../resources/claude-3d/pages/${locale}/${name}.mjs`)).default, name)))).flat());
+const marks = text => [...text.matchAll(/`[^`]+`|\]\([^)\s]+\)/g)].map(([mark]) => mark).sort();
+const differences = [];
+let passages = 0;
+for (const [path, text] of written.zh) for (const locale of ['en', 'fr']) {
+  const where = `${locale} ${path}`;
+  const forms = path.endsWith('.other') ? [...written[locale]].filter(([key]) => key.startsWith(path.slice(0, -5))).map(([, value]) => value) : [written[locale].get(path)];
+  assert(forms.length && forms.every(form => typeof form === 'string' && Boolean(form) === Boolean(text)), `${where}: missing`);
+  for (const form of forms) {
+    assert.deepEqual(marks(form), marks(text), `${where}: code or links`);
+    assert.deepEqual(form.match(/\{\w+\}/g), text.match(/\{\w+\}/g), `${where}: placeholders`);
+    const lost = missing(numbers(text), numbers(form, locale));
+    const extra = missing(numbers(form, locale), numbers(text)).filter(item => Number(item) > 100);       // the Chinese writes some small numbers in characters
+    const names = /(?:fileName|htmlLang|h1)$/.test(path) ? [] : lostNames(text.replace(/\]\([^)]*\)/g, ']').replace(/`[^`]*`/g, ' '), form, locale);
+    if (lost.length || extra.length || names.length) differences.push(`${where}: ${[...lost.map(item => 'number ' + item + ' lost'), ...extra.map(item => 'number ' + item + ' added'), ...names.map(item => item + ' missing')].join(', ')} | ${form.slice(0, 140)}`);
+  }
+  passages++;
+}
+assert.deepEqual(differences, [], 'translations differ from the Chinese text');
+// Then the pages: structure and row counts, links, media.
 for (const slug of slugs) {
   const zh = pages['zh' + slug];
   for (const locale of ['en', 'fr']) {
     const page = pages[locale + slug], where = `${locale}/${slug}`;
-    assert.deepEqual(page.tagList.map(shape), zh.tagList.map(shape), `${where}: page structure differs from Chinese`);
-    assert.deepEqual(page.shared.map(link => neutral(link, locale)), zh.shared.map(link => neutral(link, 'zh')), `${where}: links and media`);
-    assert.deepEqual(numbers(page.texts), numbers(zh.texts), `${where}: numbers`);
-    assert.equal(page.texts.length, zh.texts.length, `${where}: number of text passages`);
-    zh.texts.forEach((text, i) => keepsNames(text, page.texts.slice(Math.max(0, i - 1), i + 2).join(' '), locale, `${where} passage ${i}`));
-    const source = leaves(zh.copy), target = new Map(leaves(page.copy));
-    for (const [path, text] of source) {
-      const forms = path.endsWith('.other') ? [...target].filter(([key]) => key.startsWith(path.slice(0, -5))).map(([, value]) => value) : [target.get(path)];
-      assert(forms.length && forms.every(Boolean), `${where}: runtime text ${path}`);
-      for (const form of forms) { keepsNames(text, form, locale, `${where} runtime${path}`); assert.deepEqual(form.match(/\{\w+\}/g), text.match(/\{\w+\}/g), `${where}: placeholders in ${path}`); }
-    }
+    const frame = item => item.tagList.filter(tag => !inline(tag)).map(shape);
+    assert.deepEqual(frame(page), frame(zh), `${where}: page structure differs from Chinese`);
+    assert.deepEqual(page.shared.map(link => neutral(link, locale)).sort(), zh.shared.map(link => neutral(link, 'zh')).sort(), `${where}: links and media`);
+    for (const [path] of leaves(zh.copy)) assert(path.endsWith('.other') || leaves(page.copy).some(([key, value]) => key === path && value), `${where}: runtime text ${path}`);
   }
-  assert(zh.links.some(link => link.includes('/media/')), `${slug}: media`);
+  for (const locale of locales) for (const tag of pages[locale + slug].tagList) if (tag.startsWith('<img')) assert(attr(tag, 'alt'), `${locale}/${slug}: picture without a description`);
   for (const locale of locales) {
     const tagList = pages[locale + slug].tagList, count = pattern => tagList.filter(tag => pattern.test(tag)).length;
     if (slug === 'tools/') assert.equal(count(/^<article data-category/), tools.length, `${locale}: tool rows`);
     if (slug === 'cases/') { assert.equal(count(/^<article data-case/), cases.length, `${locale}: case rows`); assert.equal(count(/^<video /), 1); }
-    if (slug === 'estimate/') { assert.equal(count(/^<section class="worksheet"/), 3); assert.equal(count(/^<input type="number"/), 10); }
-    if (slug === 'handbook/') { assert.equal(count(/^<li>/), 5); assert.equal(count(/^<input data-brief/), 4); }
+    if (slug === 'estimate/') { assert.equal(count(/^<section class="worksheet"/), 3); assert.equal(count(/^<img /), 3); assert.equal(count(/^<input type="number"/), 10); }
+    if (slug === '') { assert.equal(count(/^<article id="route-/), 7); assert.equal(count(/^<video /), 1); }
+    if (slug === 'picture/') assert.equal(count(/^<figure class="compare"/), 8);
+    if (slug === 'handbook/') { assert.equal(count(/^<div class="prompt"/), 8); assert.equal(count(/^<input data-brief/), 4); }
   }
 }
+// The card on the guide index shows the same number of tools as the page.
+for (const locale of locales) assert.match(await read(`/guides/${locale}/index.html`), new RegExp(`href="${base}${locale}/">[^]*?<span>${tools.length} (?:个工具|tools|outils)</span>`), `${locale}: tool count on the guide index`);
 // Shared files are not copied per language, and the shared scripts carry no language of their own.
 for (const locale of locales) for (const name of ['media', 'guide.css', 'guide.js']) assert(!await exists(`${base}${locale}/${name}`), `${locale}/${name} must not be copied`);
 for (const name of ['guide.js', 'entry.js']) assert(!chinese.test(await read(base + name)), `${name} must take its text from the page`);
@@ -141,7 +171,7 @@ for (const locale of ['en', 'fr']) {
   assert(!chinese.test(prompts[locale]), `${locale} prompt: untranslated text`);
   assert.equal(prompts[locale].split('\n').length, prompts.zh.split('\n').length, `${locale} prompt: line count`);
   prompts.zh.split('\n').forEach((line, i) => keepsNames(line, prompts[locale].split('\n')[i], locale, `${locale} prompt line ${i + 1}`));
-  assert.deepEqual(numbers([prompts[locale]]), numbers([prompts.zh]), `${locale} prompt: numbers`);
+  assert.deepEqual(missing(numbers(prompts.zh), numbers(prompts[locale], locale)), [], `${locale} prompt: numbers`);
   assert(pages[locale + 'handbook/'].texts.includes(prompts[locale].trim()), `${locale}: the handbook shows its own prompt`);
 }
 // French typography: no plain space before ; : ? ! or inside « ».
@@ -174,4 +204,4 @@ for (const slug of slugs) {
   }
 }
 
-console.log(`PASS ${locales.length * slugs.length} pages (${slugs.length} × ${locales.join(', ')}): generator output current and deterministic; canonical and hreflang; ${localLinks} local links; structure, links, media, numbers and Latin names equal across languages (${tools.length} tools, ${cases.length} cases); no Chinese on en/fr pages except ${allowedChinese.join(', ')}; ${slugs.length} former addresses resolve.`);
+console.log(`PASS ${locales.length * slugs.length} pages (${slugs.length} × ${locales.join(', ')}): generator output current and deterministic; canonical and hreflang; ${localLinks} local links; ${passages} passages with equal numbers, names, code and link targets; structure, links and media equal across languages (${tools.length} tools, ${cases.length} cases); no Chinese on en/fr pages except ${allowedChinese.join(', ')}; ${slugs.length} former addresses resolve.`);

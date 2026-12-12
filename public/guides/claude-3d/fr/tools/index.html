@@ -1,125 +1,256 @@
 <!doctype html>
-<html lang="fr" data-locale="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Comparatif des outils | Réaliser une vidéo 3D avec Claude</title>
-<meta name="description" content="Comparatif des outils. Apprendre à construire un plan 3D à partir d’un fichier Blender d’appareil photo, et consulter des outils, des exemples et des estimations de rendu."><link rel="canonical" href="https://zhaoyang.fr/guides/claude-3d/fr/tools/">
+<html lang="fr" data-locale="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Outils | Réaliser des vidéos 3D avec Claude et Codex</title>
+<meta name="description" content="Outils. Faire un court film 3D avec Claude Code, Codex et Blender : découpage, maquette grise, lumière et matériaux, relecture, coût du rendu, modèles vidéo, son, mention IA à la publication. Avec un projet d’exemple prêt à lancer."><link rel="canonical" href="https://zhaoyang.fr/guides/claude-3d/fr/tools/">
 <link rel="alternate" hreflang="zh-Hans" href="https://zhaoyang.fr/guides/claude-3d/zh/tools/"><link rel="alternate" hreflang="en" href="https://zhaoyang.fr/guides/claude-3d/en/tools/"><link rel="alternate" hreflang="fr" href="https://zhaoyang.fr/guides/claude-3d/fr/tools/"><link rel="alternate" hreflang="x-default" href="https://zhaoyang.fr/guides/claude-3d/en/tools/">
-<link rel="icon" href="/guides/claude-3d/media/studio.webp" type="image/webp"><meta property="og:title" content="Comparatif des outils | Réaliser une vidéo 3D avec Claude"><meta property="og:image" content="https://zhaoyang.fr/guides/claude-3d/media/studio.webp">
-<script src="/guides/theme.js?v=20260924c"></script><link rel="stylesheet" href="/guides/claude-3d/guide.css?v=2"><script defer src="/guides/claude-3d/guide.js?v=2"></script></head>
-<body><a class="skip" href="#main">Aller au contenu</a><header class="mast"><div class="mast-inner"><div class="identity"><a id="all-guides" href="/guides/fr/"><span class="hub-arrow" aria-hidden="true">←</span><span class="hub-label">Tous les guides</span></a><span aria-hidden="true">/</span><a class="brand" href="/guides/claude-3d/fr/">Manuel vidéo</a></div><nav class="main-nav" aria-label="Rubriques du guide"><a href="/guides/claude-3d/fr/" >Méthodes</a><a href="/guides/claude-3d/fr/tools/" aria-current="page">Outils</a><a href="/guides/claude-3d/fr/cases/" >Exemples</a><a href="/guides/claude-3d/fr/estimate/" >Estimations</a><a href="/guides/claude-3d/fr/handbook/" >Manuel</a></nav>
-<div class="mast-tools"><div class="languages" aria-label="Langue"><a href="/guides/claude-3d/zh/tools/" lang="zh" hreflang="zh-Hans" data-language="zh" >中文</a><a href="/guides/claude-3d/en/tools/" lang="en" hreflang="en" data-language="en" >EN</a><a href="/guides/claude-3d/fr/tools/" lang="fr" hreflang="fr" data-language="fr" aria-current="page">FR</a></div><button id="theme" class="only-js" type="button" aria-label="Changer de thème"><span aria-hidden="true" class="theme-symbol"></span><span id="theme-label">Thème</span></button></div></div></header>
-<main id="main" class="shell"><header class="page-title"><h1>Comparatif des outils</h1></header>
+<link rel="icon" href="/guides/claude-3d/media/icon.webp" type="image/webp"><meta property="og:title" content="Outils | Réaliser des vidéos 3D avec Claude et Codex"><meta property="og:image" content="https://zhaoyang.fr/guides/claude-3d/media/film.webp">
+<script src="/guides/theme.js?v=20260924c"></script><link rel="stylesheet" href="/guides/claude-3d/guide.css?v=3"><script defer src="/guides/claude-3d/guide.js?v=3"></script></head>
+<body><a class="skip" href="#main">Aller au contenu</a><header class="mast"><div class="mast-inner"><div class="identity"><a id="all-guides" href="/guides/fr/"><span class="hub-arrow" aria-hidden="true">←</span><span class="hub-label">Tous les guides</span></a><span aria-hidden="true">/</span><a class="brand" href="/guides/claude-3d/fr/">Guide vidéo 3D</a></div>
+<div class="mast-tools"><div class="languages" aria-label="Langue"><a href="/guides/claude-3d/zh/tools/" lang="zh" hreflang="zh-Hans" data-language="zh" >中文</a><a href="/guides/claude-3d/en/tools/" lang="en" hreflang="en" data-language="en" >EN</a><a href="/guides/claude-3d/fr/tools/" lang="fr" hreflang="fr" data-language="fr" aria-current="page">FR</a></div><button id="theme" class="only-js" type="button" aria-label="Changer de thème"><span aria-hidden="true" class="theme-symbol"></span><span id="theme-label">Thème</span></button></div>
+<nav class="main-nav" aria-label="Rubriques du guide"><a href="/guides/claude-3d/fr/" >Accueil</a><a href="/guides/claude-3d/fr/workflow/" >Étapes</a><a href="/guides/claude-3d/fr/agents/" >Rôles</a><a href="/guides/claude-3d/fr/picture/" >Image</a><a href="/guides/claude-3d/fr/estimate/" >Rendu</a><a href="/guides/claude-3d/fr/hybrid/" >Hybride</a><a href="/guides/claude-3d/fr/delivery/" >Livraison</a><a href="/guides/claude-3d/fr/tools/" aria-current="page">Outils</a><a href="/guides/claude-3d/fr/cases/" >Exemples</a><a href="/guides/claude-3d/fr/handbook/" >Manuel</a></nav></div></header>
+<main id="main" class="shell"><header class="page-title"><h1>Outils</h1></header>
   <div class="toolbar only-js"><label>Rechercher un outil<input type="search" id="search" placeholder="Nom, usage ou mise en œuvre"></label>
-  <label>Catégorie<select id="category"><option value="all">Toutes les catégories</option><option value="native">Logiciels 3D et connecteurs</option><option value="code">Animation par le code</option><option value="skill">Skills de production</option><option value="asset">Ressources et sortie</option><option value="video">Vidéo générée</option></select></label><a class="button" href="#comparison">Voir le comparatif<span id="picked"></span></a></div>
+  <label>Catégorie<select id="category"><option value="all">Toutes les catégories</option><option value="native">Logiciels 3D</option><option value="agent">Connecteurs et skills</option><option value="code">Animation par le code</option><option value="asset">Ressources</option><option value="video">Modèles vidéo</option><option value="sound">Son</option><option value="render">Rendu et sortie</option></select></label><a class="button" href="#comparison">Voir le comparatif<span id="picked"></span></a></div>
   <p id="found" class="status only-js" role="status"></p>
   <div id="tools-list" class="catalog">
     <article data-category="native" data-tool="blender">
-      <div class="tool-description"><h2><a href="https://docs.blender.org/manual/en/latest/">Blender</a></h2><p>Modélisation, éclairage et rendu, avec à la livraison un fichier .blend qui reste modifiable.</p></div><span class="type">Logiciels 3D et connecteurs</span>
+      <div class="tool-description"><h2><a href="https://docs.blender.org/manual/en/latest/">Blender</a></h2><p>Modélisation, animation et rendu, le tout scriptable en Python.</p></div><span class="type">Logiciels 3D</span>
       <label class="compare-choice only-js"><input type="checkbox" value="blender" aria-label="Comparer Blender">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Le temps de rendu par image dépend de la scène, de l’échantillonnage et du matériel.</dd><dt>Mise en œuvre</dt><dd data-setup>Régler les caméras et les images clés en Python, puis sortir une séquence d’images.</dd></dl></details>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Version stable 5.3.1 ; version à support long 5.2, jusqu’en juillet 2028. Beaucoup de scripts trouvés en ligne suivent encore la syntaxe des 4.x.</dd><dt>Mise en œuvre</dt><dd data-setup><code>blender -b -P scene.py</code> en arrière-plan, sortie en séquence d’images.</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="blender-mcp">
-      <div class="tool-description"><h2><a href="https://www.blender.org/lab/mcp-server/">Blender MCP</a></h2><p>Inspecter ou modifier depuis Claude la scène Blender ouverte.</p></div><span class="type">Logiciels 3D et connecteurs</span>
+    <article data-category="native" data-tool="unreal-engine">
+      <div class="tool-description"><h2><a href="https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274">Unreal Engine</a></h2><p>Grands mondes, MetaHuman, une même scène à sortir en de nombreuses versions.</p></div><span class="type">Logiciels 3D</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="unreal-engine" aria-label="Comparer Unreal Engine">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>5.9, sortie le 10 décembre 2026, demande une bonne carte graphique ; les différences entre deux versions d’un projet sont plus difficiles à comparer que dans un script.</dd><dt>Mise en œuvre</dt><dd data-setup>Plans dans Sequencer, sortie avec Movie Render Graph.</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="cinema-4d">
+      <div class="tool-description"><h2><a href="https://www.maxon.net/en/cinema-4d/features/mcp-server">Cinema 4D</a></h2><p>Équipes de motion design qui l’utilisent déjà.</p></div><span class="type">Logiciels 3D</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="cinema-4d" aria-label="Comparer Cinema 4D">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Par abonnement uniquement. Le MCP de la 2026.4 est désactivé par défaut et indisponible en rendu par ligne de commande.</dd><dt>Mise en œuvre</dt><dd data-setup>Activer le MCP et faire modifier un projet existant par l’agent.</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="houdini">
+      <div class="tool-description"><h2><a href="https://www.sidefx.com/products/compare/">Houdini</a></h2><p>Plans dont le sujet même est le bris, le sable, un fluide ou une grande foule.</p></div><span class="type">Logiciels 3D</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="houdini" aria-label="Comparer Houdini">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>La version gratuite met un filigrane, se limite à 1920 × 1080 et exclut l’usage commercial. Indie coûte 299 $ par an.</dd><dt>Mise en œuvre</dt><dd data-setup>Calculer, exporter en Alembic, USD ou VDB, rendre dans Blender.</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="godot">
+      <div class="tool-description"><h2><a href="https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html">Godot</a></h2><p>Films tirés d’un jeu ou d’une œuvre interactive faits avec Godot.</p></div><span class="type">Logiciels 3D</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="godot" aria-label="Comparer Godot">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Rendu en temps réel, avec une lumière et des ombres en général moins fines que dans Cycles.</dd><dt>Mise en œuvre</dt><dd data-setup><code>--write-movie</code> avec <code>--fixed-fps</code> pour sortir image par image.</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="touchdesigner">
+      <div class="tool-description"><h2><a href="https://derivative.ca/community-post/derivative-tdmcp-mcp-server-touchdesigner-beta/75406">TouchDesigner</a></h2><p>Spectacle, projection, images qui suivent le son.</p></div><span class="type">Logiciels 3D</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="touchdesigner" aria-label="Comparer TouchDesigner">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Version gratuite limitée à 1280 × 1280 et exclue des travaux payés.</dd><dt>Mise en œuvre</dt><dd data-setup>MCP officiel en bêta depuis septembre 2026.</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="blender-mcp">
+      <div class="tool-description"><h2><a href="https://projects.blender.org/lab/blender_mcp">Blender MCP</a></h2><p>Connecteur officiel du Blender Lab ; l’agent peut voir la scène et consulter le manuel et l’API.</p></div><span class="type">Connecteurs et skills</span>
       <label class="compare-choice only-js"><input type="checkbox" value="blender-mcp" aria-label="Comparer Blender MCP">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>La conception des plans et les réglages de rendu doivent quand même être inscrits dans le fichier.</dd><dt>Mise en œuvre</dt><dd data-setup>Activer l’extension correspondante dans Blender, puis connecter un client MCP.</dd></dl></details>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Demande Blender 5.1 ou plus récent. Un appel en arrière-plan s’arrête au bout de 120 secondes ; ne pas y faire passer un long rendu.</dd><dt>Mise en œuvre</dt><dd data-setup>S’en servir pour essayer une mise en place, écrire la version définitive dans un script.</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="mcp-for-blender">
-      <div class="tool-description"><h2><a href="https://github.com/ahujasid/mcp-for-blender">mcp-for-blender</a></h2><p>Connecteur Blender maintenu par la communauté, avec des exemples d’intégration de modèles et de ressources d’environnement.</p></div><span class="type">Logiciels 3D et connecteurs</span>
+    <article data-category="agent" data-tool="mcp-for-blender">
+      <div class="tool-description"><h2><a href="https://github.com/ahujasid/mcp-for-blender">mcp-for-blender</a></h2><p>Connecteur de la communauté, anciennement blender-mcp, avec accès direct à Poly Haven et à d’autres ressources.</p></div><span class="type">Connecteurs et skills</span>
       <label class="compare-choice only-js"><input type="checkbox" value="mcp-for-blender" aria-label="Comparer mcp-for-blender">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Le connecteur peut exécuter du code. Vérifier les permissions des outils avant de s’en servir.</dd><dt>Mise en œuvre</dt><dd data-setup>Associer l’add-on communautaire au serveur qui lui correspond.</dd></dl></details>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Utilise par défaut le même port 9876 que l’extension officielle : n’en ouvrir qu’un. Peut exécuter n’importe quel code.</dd><dt>Mise en œuvre</dt><dd data-setup>Installer l’extension et le serveur correspondant, travailler sur une copie du projet.</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="cinema-4d-mcp">
-      <div class="tool-description"><h2><a href="https://www.maxon.net/en/cinema-4d/features/mcp-server">Cinema 4D MCP</a></h2><p>Ajuster des objets et du motion design dans un projet Cinema 4D existant.</p></div><span class="type">Logiciels 3D et connecteurs</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="cinema-4d-mcp" aria-label="Comparer Cinema 4D MCP">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Le poste de production doit disposer d’un Cinema 4D en état de marche.</dd><dt>Mise en œuvre</dt><dd data-setup>Reprendre les réglages MoGraph et de rendu déjà présents dans le projet.</dd></dl></details>
+    <article data-category="agent" data-tool="unreal-mcp">
+      <div class="tool-description"><h2><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor">Unreal MCP</a></h2><p>L’agent regarde la vue, appelle les outils de l’éditeur et rend la scène.</p></div><span class="type">Connecteurs et skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="unreal-mcp" aria-label="Comparer Unreal MCP">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Toujours marqué Experimental, sans authentification ; à n’ouvrir que sur la machine locale.</dd><dt>Mise en œuvre</dt><dd data-setup>Lancer les longs rendus en ligne de commande.</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="unreal-engine-mcp">
-      <div class="tool-description"><h2><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor">Unreal Engine MCP</a></h2><p>Appeler les outils de l’éditeur et consulter la scène dans Unreal Editor.</p></div><span class="type">Logiciels 3D et connecteurs</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="unreal-engine-mcp" aria-label="Comparer Unreal Engine MCP">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les capacités du plugin dépendent de la version du moteur utilisée par le projet.</dd><dt>Mise en œuvre</dt><dd data-setup>Gérer les plans dans Sequencer et sortir avec Movie Render Queue.</dd></dl></details>
+    <article data-category="agent" data-tool="codex-plugin-cc">
+      <div class="tool-description"><h2><a href="https://github.com/openai/codex-plugin-cc">codex-plugin-cc</a></h2><p>Appeler Codex depuis Claude Code pour une relecture ou pour reprendre une tâche.</p></div><span class="type">Connecteurs et skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="codex-plugin-cc" aria-label="Comparer codex-plugin-cc">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Consomme le quota de Codex. L’option de relecture automatique à chaque tour en dépense beaucoup.</dd><dt>Mise en œuvre</dt><dd data-setup>L’appeler une fois sur la maquette grise, une fois sur l’animation, une fois sur le film fini.</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="el4cteo-blender-skills">
+      <div class="tool-description"><h2><a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO / blender-skills</a></h2><p>Consignes par tâche pour la modélisation, les UV, les matériaux, le rigging et le précalcul.</p></div><span class="type">Connecteurs et skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="el4cteo-blender-skills" aria-label="Comparer EL4CTEO / blender-skills">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>2.0.0 publiée le 11 décembre 2026 ; lire ce qui a changé avant de l’utiliser.</dd><dt>Mise en œuvre</dt><dd data-setup>N’installer que ce dont le plan en cours a besoin.</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="claude-blender-skills">
+      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">claude-blender-skills</a></h2><p>Méthode complète et scripts de trois films : vol de nuit sur une ville, forêt, voiture par une nuit de neige.</p></div><span class="type">Connecteurs et skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="claude-blender-skills" aria-label="Comparer claude-blender-skills">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les modèles ne sont pas dans le dépôt ; la voiture est en CC BY 4.0.</dd><dt>Mise en œuvre</dt><dd data-setup>Précalculer d’abord la chute de neige : chez l’auteur, une image est passée de 158 à 6 secondes.</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="cook">
+      <div class="tool-description"><h2><a href="https://github.com/Leonxlnx/cook">cook</a></h2><p>Méthode de relecture qui valide d’abord les images fixes, puis les fait noter par une nouvelle session. Surtout de la documentation.</p></div><span class="type">Connecteurs et skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="cook" aria-label="Comparer cook">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Ne regarde que l’image, ni le son ni le mouvement.</dd><dt>Mise en œuvre</dt><dd data-setup>En reprendre la validation des images fixes et les règles de relecture.</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="make-short">
+      <div class="tool-description"><h2><a href="https://github.com/nocodehack/make-short">make-short</a></h2><p>Méthode pour film court, avec un journal des échecs.</p></div><span class="type">Connecteurs et skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="make-short" aria-label="Comparer make-short">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>D’après le journal de l’auteur, au-delà de 450 000 tokens dans la session, les cinq mêmes gags n’étaient toujours pas corrigés après deux tours.</dd><dt>Mise en œuvre</dt><dd data-setup>Une session par scène, taille des personnages figée d’abord.</dd></dl></details>
     </article>
     <article data-category="code" data-tool="remotion">
-      <div class="tool-description"><h2><a href="https://www.remotion.dev/docs/ai/claude-code-plugin">Remotion</a></h2><p>Agencer les plans, les sous-titres et les pistes audio avec React.</p></div><span class="type">Animation par le code</span>
+      <div class="tool-description"><h2><a href="https://www.remotion.dev/docs/agents/claude-code-plugin">Remotion</a></h2><p>Sous-titres, graphiques, versions en plusieurs langues et formats pour les réseaux, écrits en React.</p></div><span class="type">Animation par le code</span>
       <label class="compare-choice only-js"><input type="checkbox" value="remotion" aria-label="Comparer Remotion">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les scènes 3D complexes demandent des composants de rendu supplémentaires.</dd><dt>Mise en œuvre</dt><dd data-setup>Changer par paramètres le nom du produit, la langue ou le format d’image.</dd></dl></details>
-    </article>
-    <article data-category="code" data-tool="react-three-fiber">
-      <div class="tool-description"><h2><a href="https://www.remotion.dev/templates/three">React Three Fiber</a></h2><p>Écrire des scènes Three.js sous forme de composants React.</p></div><span class="type">Animation par le code</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="react-three-fiber" aria-label="Comparer React Three Fiber">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>À l’export vidéo, l’animation doit redonner le même résultat chaque fois qu’une image donnée est calculée.</dd><dt>Mise en œuvre</dt><dd data-setup>Rendre dans le ThreeCanvas de Remotion.</dd></dl></details>
-    </article>
-    <article data-category="code" data-tool="three-js">
-      <div class="tool-description"><h2><a href="https://threejs.org/">Three.js</a></h2><p>Piloter les modèles, les matériaux, les caméras et l’éclairage dans le navigateur.</p></div><span class="type">Animation par le code</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="three-js" aria-label="Comparer Three.js">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>L’enregistrement audio, la timeline et l’encodage vidéo sont à prévoir séparément.</dd><dt>Mise en œuvre</dt><dd data-setup>À associer à Remotion ou à un outil d’export image par image.</dd></dl></details>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Licence payante pour une société à but lucratif de plus de 3 personnes.</dd><dt>Mise en œuvre</dt><dd data-setup>3D avec <code>ThreeCanvas</code>, animation calculée d’après le numéro d’image, sans <code>useFrame</code>.</dd></dl></details>
     </article>
     <article data-category="code" data-tool="hyperframes">
-      <div class="tool-description"><h2><a href="https://github.com/heygen-com/hyperframes">HyperFrames</a></h2><p>Mettre en scène des démos d’interface, du texte et des médias avec des éléments web.</p></div><span class="type">Animation par le code</span>
+      <div class="tool-description"><h2><a href="https://github.com/heygen-com/hyperframes">HyperFrames</a></h2><p>Titres, données et démonstrations d’interface en page web, capturés image par image.</p></div><span class="type">Animation par le code</span>
       <label class="compare-choice only-js"><input type="checkbox" value="hyperframes" aria-label="Comparer HyperFrames">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les plans qui demandent des modèles et de l’éclairage nécessitent une scène 3D à part.</dd><dt>Mise en œuvre</dt><dd data-setup>Placer les animations web existantes et les captures vidéo d’écran sur une même timeline.</dd></dl></details>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Convient quand l’image est surtout du texte ; la lumière n’égale pas celle de Blender.</dd><dt>Mise en œuvre</dt><dd data-setup>Images 3D rendues dans Blender, texte ajouté par-dessus.</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="blender-film">
-      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">blender-film</a></h2><p>Traversée d’une ville de nuit, avec les scripts de trajectoire de vol, d’éclairage et de son.</p></div><span class="type">Skills de production</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="blender-film" aria-label="Comparer blender-film">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>La vitesse de vol et les positions de caméra sont à ajuster à l’échelle de la scène.</dd><dt>Mise en œuvre</dt><dd data-setup>À utiliser avec Blender. Voir le film terminé de l’auteur, le vol de nuit en ville.</dd></dl></details>
+    <article data-category="code" data-tool="three-js">
+      <div class="tool-description"><h2><a href="https://threejs.org/">Three.js</a></h2><p>Le film est aussi une page web, que le spectateur peut faire tourner.</p></div><span class="type">Animation par le code</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="three-js" aria-label="Comparer Three.js">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Ombres douces et verre moins bons que dans Cycles.</dd><dt>Mise en œuvre</dt><dd data-setup>Exporter image par image à pas de temps fixe, sans enregistrer l’écran.</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="blender-forest">
-      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">blender-forest</a></h2><p>Décompose un décor de forêt, la dispersion de la végétation et le mouvement d’une voiture.</p></div><span class="type">Skills de production</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="blender-forest" aria-label="Comparer blender-forest">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>La densité des arbres et les matériaux pèsent sur la mémoire vidéo.</dd><dt>Mise en œuvre</dt><dd data-setup>Contrôler la végétation, les reflets de carrosserie et les ombres portées sur des images représentatives.</dd></dl></details>
+    <article data-category="code" data-tool="react-three-fiber">
+      <div class="tool-description"><h2><a href="https://www.remotion.dev/templates/three">React Three Fiber</a></h2><p>Écrire des scènes Three.js en composants React.</p></div><span class="type">Animation par le code</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="react-three-fiber" aria-label="Comparer React Three Fiber">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>L’animation doit pouvoir se recalculer à n’importe quelle image.</dd><dt>Mise en œuvre</dt><dd data-setup>Rendre dans le ThreeCanvas de Remotion.</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="blender-car-film">
-      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">blender-car-film</a></h2><p>Storyboard, chute de neige et scripts multicaméras d’un court métrage de voiture par nuit de neige.</p></div><span class="type">Skills de production</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="blender-car-film" aria-label="Comparer blender-car-film">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Le modèle du véhicule et les ressources externes sont à remplacer selon le projet.</dd><dt>Mise en œuvre</dt><dd data-setup>Les plans partagent le même jeu d’assets. Les sortir séparément, puis monter.</dd></dl></details>
+    <article data-category="code" data-tool="threejs-skills">
+      <div class="tool-description"><h2><a href="https://github.com/CloudAI-X/threejs-skills">threejs-skills</a></h2><p>Consignes Three.js pour l’animation, les shaders et les performances.</p></div><span class="type">Animation par le code</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="threejs-skills" aria-label="Comparer threejs-skills">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Ni timeline ni export.</dd><dt>Mise en œuvre</dt><dd data-setup>Avec Three.js ou R3F.</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="el4cteo-blender-skills">
-      <div class="tool-description"><h2><a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO / blender-skills</a></h2><p>Consignes classées par tâche : modélisation, UV, matériaux, rigging et précalcul.</p></div><span class="type">Skills de production</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="el4cteo-blender-skills" aria-label="Comparer EL4CTEO / blender-skills">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>La version de Blender requise peut varier d’un skill à l’autre.</dd><dt>Mise en œuvre</dt><dd data-setup>Choisir le skill dont le plan en cours a besoin.</dd></dl></details>
+    <article data-category="code" data-tool="cpp-3d-styles">
+      <div class="tool-description"><h2><a href="https://github.com/petergpt/cpp-3d-styles">cpp-3d-styles</a></h2><p>630 styles, chacun avec un extrait de 6 secondes et son code source.</p></div><span class="type">Animation par le code</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="cpp-3d-styles" aria-label="Comparer cpp-3d-styles">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Moteurs de rendu écrits en C++, sans passerelle avec un projet Blender.</dd><dt>Mise en œuvre</dt><dd data-setup>Choisir une direction, faire un film court stylisé.</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="claude-3d-harness">
-      <div class="tool-description"><h2><a href="https://github.com/MAX-786/claude-3d-harness">claude-3d-harness</a></h2><p>Gère les étapes de production, les versions des skills et les fichiers intermédiaires.</p></div><span class="type">Skills de production</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="claude-3d-harness" aria-label="Comparer claude-3d-harness">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Vérifier ses conventions de dossiers avant de lui confier un projet existant.</dd><dt>Mise en œuvre</dt><dd data-setup>Suivre les étapes de scène et les points de contrôle du dépôt.</dd></dl></details>
-    </article>
-    <article data-category="skill" data-tool="cloudai-x-threejs-skills">
-      <div class="tool-description"><h2><a href="https://github.com/CloudAI-X/threejs-skills">CloudAI-X / threejs-skills</a></h2><p>Exemples Three.js d’animation, de shaders et de performance.</p></div><span class="type">Skills de production</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="cloudai-x-threejs-skills" aria-label="Comparer CloudAI-X / threejs-skills">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>La timeline vidéo et l’export restent à développer à part.</dd><dt>Mise en œuvre</dt><dd data-setup>À utiliser avec des scènes Three.js ou des composants R3F.</dd></dl></details>
-    </article>
-    <article data-category="skill" data-tool="cinematic-3d-video">
-      <div class="tool-description"><h2><a href="https://github.com/cumalibilgic/cinematic-3d-video">cinematic-3d-video</a></h2><p>Produit des films courts à partir d’une scène Three.js, de captures du navigateur et de FFmpeg.</p></div><span class="type">Skills de production</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="cinematic-3d-video" aria-label="Comparer cinematic-3d-video">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Vérifier d’abord la sortie image par image du gabarit dans le navigateur cible.</dd><dt>Mise en œuvre</dt><dd data-setup>Convient aux génériques et aux animations de logo que des primitives géométriques suffisent à décrire.</dd></dl></details>
-    </article>
-    <article data-category="asset" data-tool="meshy-3d-agent">
-      <div class="tool-description"><h2><a href="https://github.com/meshy-dev/meshy-3d-agent">Meshy 3D Agent</a></h2><p>Générer un modèle à partir d’un texte ou d’une image de référence, puis l’importer dans la scène.</p></div><span class="type">Ressources et sortie</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="meshy-3d-agent" aria-label="Comparer Meshy 3D Agent">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les dimensions, la topologie et les contours du modèle sont à vérifier à la main.</dd><dt>Mise en œuvre</dt><dd data-setup>Après import dans Blender, comparer avec les images de référence du produit.</dd></dl></details>
+    <article data-category="code" data-tool="lemo-opuscar">
+      <div class="tool-description"><h2><a href="https://github.com/lemomo-ai/lemo-opuscar">Lemo-Opuscar</a></h2><p>99 styles par le code, pour des films de 30 à 60 secondes.</p></div><span class="type">Animation par le code</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="lemo-opuscar" aria-label="Comparer Lemo-Opuscar">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Code MIT ; la documentation ne peut pas être reprise à des fins commerciales.</dd><dt>Mise en œuvre</dt><dd data-setup>L’installer comme skill, choisir un style, puis écrire le script.</dd></dl></details>
     </article>
     <article data-category="asset" data-tool="poly-haven">
-      <div class="tool-description"><h2><a href="https://polyhaven.com/license">Poly Haven</a></h2><p>Chercher des HDRI, des textures et des modèles sous licence CC0.</p></div><span class="type">Ressources et sortie</span>
+      <div class="tool-description"><h2><a href="https://polyhaven.com/license">Poly Haven</a></h2><p>Éclairages HDRI, textures et modèles, CC0.</p></div><span class="type">Ressources</span>
       <label class="compare-choice only-js"><input type="checkbox" value="poly-haven" aria-label="Comparer Poly Haven">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>La résolution téléchargée joue sur la taille du projet et la mémoire de rendu.</dd><dt>Mise en œuvre</dt><dd data-setup>Éclairer avec une HDRI et choisir les textures selon la taille réelle de l’image.</dd></dl></details>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Une texture 8K occupe environ 256 Mo de mémoire vidéo.</dd><dt>Mise en œuvre</dt><dd data-setup>Choisir de 1K à 4K selon la taille réelle à l’image.</dd></dl></details>
     </article>
-    <article data-category="asset" data-tool="ffmpeg">
-      <div class="tool-description"><h2><a href="https://ffmpeg.org/ffmpeg-formats.html#image2">FFmpeg</a></h2><p>Assembler des images consécutives en vidéo, encoder et multiplexer la piste audio.</p></div><span class="type">Ressources et sortie</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="ffmpeg" aria-label="Comparer FFmpeg">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>La numérotation de la séquence et la fréquence d’images en entrée doivent correspondre aux réglages de rendu.</dd><dt>Mise en œuvre</dt><dd data-setup>Lit les séquences d’images exportées par Blender ou par un navigateur.</dd></dl></details>
+    <article data-category="asset" data-tool="ambientcg">
+      <div class="tool-description"><h2><a href="https://docs.ambientcg.com/license/">ambientCG</a></h2><p>Matériaux et éclairages HDRI, CC0.</p></div><span class="type">Ressources</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="ambientcg" aria-label="Comparer ambientCG">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Pour les matériaux scannés, l’échelle est à indiquer soi-même.</dd><dt>Mise en œuvre</dt><dd data-setup>Téléchargement par script ; le partage avec le projet est permis.</dd></dl></details>
     </article>
-    <article data-category="video" data-tool="runway-mcp">
-      <div class="tool-description"><h2><a href="https://runway.com/mcp/claude">Runway MCP</a></h2><p>Appeler depuis Claude les outils d’image et de vidéo de Runway.</p></div><span class="type">Vidéo générée</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="runway-mcp" aria-label="Comparer Runway MCP">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Un compte Runway est nécessaire. L’usage de génération est compté à part.</dd><dt>Mise en œuvre</dt><dd data-setup>Générer des clips candidats à partir du storyboard et des images du sujet, puis monter.</dd></dl></details>
+    <article data-category="asset" data-tool="blendkit">
+      <div class="tool-description"><h2><a href="https://www.blenderkit.com/docs/licenses/">Blendkit</a></h2><p>Recherche de modèles et de matériaux directement dans Blender, anciennement BlenderKit.</p></div><span class="type">Ressources</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="blendkit" aria-label="Comparer Blendkit">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Deux licences ; un élément Royalty Free ne peut pas être revendu comme ressource.</dd><dt>Mise en œuvre</dt><dd data-setup>L’utiliser dans le film, ne pas le transmettre avec le projet.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="fab">
+      <div class="tool-description"><h2><a href="https://www.fab.com/eula">Fab</a></h2><p>Modèles prêts à l’emploi, dans la boutique d’Epic.</p></div><span class="type">Ressources</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="fab" aria-label="Comparer Fab">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Licence personnelle jusqu’à 100 000 $ de revenus sur les 12 derniers mois ; attribution pour le CC BY.</dd><dt>Mise en œuvre</dt><dd data-setup>Avant de télécharger, faire noter la licence par l’agent.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="meshy">
+      <div class="tool-description"><h2><a href="https://github.com/meshy-dev/meshy-3d-agent">Meshy</a></h2><p>Modèles générés d’après un texte ou une image, T3 sort des quads.</p></div><span class="type">Ressources</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="meshy" aria-label="Comparer Meshy">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>La version gratuite impose une attribution CC BY 4.0. Le mode prime de Text to Motion n’est pas proposé dans l’Union européenne.</dd><dt>Mise en œuvre</dt><dd data-setup>Ligne de commande et MCP : un seul script peut générer, importer et mettre à l’échelle.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="tripo">
+      <div class="tool-description"><h2><a href="https://developers.tripo3d.ai/en/pricing">Tripo</a></h2><p>Modèle d’après une image.</p></div><span class="type">Ressources</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="tripo" aria-label="Comparer Tripo">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Pour des quads, prendre P2 ou H3.1 ; H3.5 ne les prend pas en charge.</dd><dt>Mise en œuvre</dt><dd data-setup>Après génération, rendre un tour complet pour voir l’arrière.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="trellis-2">
+      <div class="tool-description"><h2><a href="https://github.com/microsoft/TRELLIS.2">TRELLIS.2</a></h2><p>Modèle d’après une image, open source, licence MIT, avec matériaux PBR.</p></div><span class="type">Ressources</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="trellis-2" aria-label="Comparer TRELLIS.2">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Demande Linux et une carte NVIDIA avec 24 Go de mémoire vidéo.</dd><dt>Mise en œuvre</dt><dd data-setup>Louer une carte pendant une heure et faire tous les accessoires d’un coup.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="mixamo">
+      <div class="tool-description"><h2><a href="https://community.adobe.com/questions-696/mixamo-faq-licensing-royalties-ownership-eula-and-tos-589400">Mixamo</a></h2><p>Mouvements de personnages et rigging automatique, gratuits, usage commercial permis dans un film.</p></div><span class="type">Ressources</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="mixamo" aria-label="Comparer Mixamo">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les fichiers de mouvement d’origine ne se redistribuent pas.</dd><dt>Mise en œuvre</dt><dd data-setup>Retirer ces fichiers avant de publier le projet.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="rokoko">
+      <div class="tool-description"><h2><a href="https://www.rokoko.com/pricing">Rokoko</a></h2><p>Filmer avec un téléphone et convertir en mouvement.</p></div><span class="type">Ressources</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="rokoko" aria-label="Comparer Rokoko">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>30 secondes par mois dans la version gratuite.</dd><dt>Mise en œuvre</dt><dd data-setup>Jouer soi-même l’action importante, exporter en FBX, puis corriger les pieds.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="paris-mus-es">
+      <div class="tool-description"><h2><a href="https://parismusees.paris.fr/en/news/open-content-150000-works-from-the-museum-collections-of-the-city-of-paris-freely-available">Paris Musées</a></h2><p>Tableaux du domaine public des musées de la Ville de Paris, CC0, usage commercial permis.</p></div><span class="type">Ressources</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="paris-mus-es" aria-label="Comparer Paris Musées">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Grand côté de 3000 pixels ; en 1080p, on peut zoomer d’un facteur d’environ 1,5.</dd><dt>Mise en œuvre</dt><dd data-setup>Au générique : auteur, titre, date, musée.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="lxgw-wenkai">
+      <div class="tool-description"><h2><a href="https://github.com/lxgw/LxgwWenKai">LXGW WenKai</a></h2><p>Police chinoise sous licence OFL, utilisable pour les titres et les vers.</p></div><span class="type">Ressources</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="lxgw-wenkai" aria-label="Comparer LXGW WenKai">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Un caractère absent est remplacé sans avertissement par une autre police.</dd><dt>Mise en œuvre</dt><dd data-setup>Rendre tous les caractères utilisés et les regarder ; Noto Serif CJK et Smiley Sans sont du même genre.</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="seedance-2-5">
+      <div class="tool-description"><h2><a href="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5">Seedance 2.5</a></h2><p>30 secondes au plus, accepte la vidéo d’une maquette grise comme référence.</p></div><span class="type">Modèles vidéo</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="seedance-2-5" aria-label="Comparer Seedance 2.5">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Certaines plateformes ajoutent un filigrane et refusent les visages réels.</dd><dt>Mise en œuvre</dt><dd data-setup>Dire dans le prompt quel fichier commande la caméra et lequel donne l’apparence.</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="kling-4-0">
+      <div class="tool-description"><h2><a href="https://kling.ai/quickstart/kling-4-model-user-guide">Kling 4.0</a></h2><p>Une maquette ou une vidéo de profondeur donne le mouvement, 10 images clés au plus, sortie possible en 4K.</p></div><span class="type">Modèles vidéo</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="kling-4-0" aria-label="Comparer Kling 4.0">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les conditions commerciales de l’application et de l’API diffèrent.</dd><dt>Mise en œuvre</dt><dd data-setup>MCP et ligne de commande officiels ; comptes séparés en Chine et à l’étranger.</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="ltx-2-5">
+      <div class="tool-description"><h2><a href="https://docs.ltx.io/open-source-model/vfx-post-production/layout-to-render.md">LTX-2.5</a></h2><p>Adaptateur Layout to Render, fait pour les maquettes grises de Blender.</p></div><span class="type">Modèles vidéo</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="ltx-2-5" aria-label="Comparer LTX-2.5">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Poids d’environ 66 Gio ; licence payante à partir de 10 millions de dollars de revenus annuels.</dd><dt>Mise en œuvre</dt><dd data-setup>24 images/s, 1920 × 1088, première image à mettre en couleur d’abord.</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="luma-ray3-2">
+      <div class="tool-description"><h2><a href="https://lumalabs.ai/llm-info">Luma Ray3.2</a></h2><p>16 images clés au plus, sortie possible en HDR 16 bits et en EXR.</p></div><span class="type">Modèles vidéo</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="luma-ray3-2" aria-label="Comparer Luma Ray3.2">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>20 secondes au plus pour modifier une vidéo.</dd><dt>Mise en œuvre</dt><dd data-setup>Lui donner dans l’ordre les images clés déjà rendues.</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="runway">
+      <div class="tool-description"><h2><a href="https://runway.com/mcp/claude">Runway</a></h2><p>Une seule API pour Seedance, Kling, Veo et les modèles de Runway.</p></div><span class="type">Modèles vidéo</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="runway" aria-label="Comparer Runway">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>La vidéo de référence est facturée aussi.</dd><dt>Mise en œuvre</dt><dd data-setup>Essayer la même maquette chez trois fournisseurs, puis choisir.</dd></dl></details>
     </article>
     <article data-category="video" data-tool="google-flow">
-      <div class="tool-description"><h2><a href="https://labs.google/fx/tools/flow">Google Flow</a></h2><p>Générer et agencer des plans vidéo à partir d’éléments de référence.</p></div><span class="type">Vidéo générée</span>
+      <div class="tool-description"><h2><a href="https://flow.google.com/">Google Flow</a></h2><p>Composer des plans avec des images de référence, 50 crédits gratuits par jour.</p></div><span class="type">Modèles vidéo</span>
       <label class="compare-choice only-js"><input type="checkbox" value="google-flow" aria-label="Comparer Google Flow">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les modèles disponibles et les types d’entrée dépendent des réglages actuels du produit.</dd><dt>Mise en œuvre</dt><dd data-setup>Comparer d’abord l’apparence d’un même sujet dans des plans voisins.</dd></dl></details>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Toutes les images portent la marque invisible SynthID.</dd><dt>Mise en œuvre</dt><dd data-setup>Avant l’export, vérifier le réglage du filigrane visible.</dd></dl></details>
     </article>
-    <article data-category="video" data-tool="kling-ai">
-      <div class="tool-description"><h2><a href="https://kling.ai/quickstart/kling-4-model-user-guide">Kling AI</a></h2><p>Générer des plans avec les images de référence, les prompts et les images clés de Kling.</p></div><span class="type">Vidéo générée</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="kling-ai" aria-label="Comparer Kling AI">Comparer</label>
-      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les dimensions géométriques locales se spécifient difficilement une à une.</dd><dt>Mise en œuvre</dt><dd data-setup>Conserver les images de référence et les paramètres de génération, et vérifier les raccords au montage.</dd></dl></details>
+    <article data-category="sound" data-tool="freesound">
+      <div class="tool-description"><h2><a href="https://freesound.org/help/faq/">Freesound</a></h2><p>Vrais enregistrements, à filtrer par licence.</p></div><span class="type">Son</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="freesound" aria-label="Comparer Freesound">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Un son CC BY-NC ne peut pas servir dans un film qui rapporte de l’argent.</dd><dt>Mise en œuvre</dt><dd data-setup>Filtrer d’abord sur CC0 et noter l’attribution dans la liste des ressources dès le téléchargement.</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="sonniss-gdc">
+      <div class="tool-description"><h2><a href="https://gdc.sonniss.com/">Sonniss GDC</a></h2><p>Lots de bruitages professionnels, libres de redevances, sans attribution. Le lot 2026 pèse 7,47 Go.</p></div><span class="type">Son</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="sonniss-gdc" aria-label="Comparer Sonniss GDC">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Interdits pour l’entraînement de modèles.</dd><dt>Mise en œuvre</dt><dd data-setup>Pour les pas, les portes, le vent et les machines, chercher d’abord ici.</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="stable-audio-3">
+      <div class="tool-description"><h2><a href="https://stability.ai/license">Stable Audio 3</a></h2><p>Génère des ambiances et des bruitages sur votre propre ordinateur.</p></div><span class="type">Son</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="stable-audio-3" aria-label="Comparer Stable Audio 3">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Gratuit en dessous de 1 million de dollars de revenus annuels.</dd><dt>Mise en œuvre</dt><dd data-setup>Poser d’abord l’ambiance, puis les enregistrements.</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="elevenlabs">
+      <div class="tool-description"><h2><a href="https://elevenlabs.io/music-terms">ElevenLabs</a></h2><p>Bruitages d’après un texte, 30 secondes au plus.</p></div><span class="type">Son</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="elevenlabs" aria-label="Comparer ElevenLabs">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les conditions musicales excluent le cinéma, la télévision et la radio, sauf pour la formule Enterprise complète.</dd><dt>Mise en œuvre</dt><dd data-setup>Un fichier par bruitage, placé d’après le numéro d’image.</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="suno">
+      <div class="tool-description"><h2><a href="https://suno.com/blog/suno-updates-tos">Suno</a></h2><p>Musique avec voix.</p></div><span class="type">Son</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="suno" aria-label="Comparer Suno">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Seuls les morceaux téléchargés pendant la période payante ont un usage commercial ; 20 par mois avec Pro.</dd><dt>Mise en œuvre</dt><dd data-setup>Télécharger les pistes séparées, garder le reçu.</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="runpod">
+      <div class="tool-description"><h2><a href="https://www.runpod.io/pricing">RunPod</a></h2><p>Location de cartes graphiques, par le site, l’API ou la ligne de commande.</p></div><span class="type">Rendu et sortie</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="runpod" aria-label="Comparer RunPod">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Le disque d’une machine arrêtée reste facturé.</dd><dt>Mise en œuvre</dt><dd data-setup>Supprimer la machine après le rendu ; images sur un volume réseau ou copiées pendant le rendu.</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="vast-ai">
+      <div class="tool-description"><h2><a href="https://docs.vast.ai/guides/instances/pricing">Vast.ai</a></h2><p>Place de marché moins chère pour les cartes graphiques.</p></div><span class="type">Rendu et sortie</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="vast-ai" aria-label="Comparer Vast.ai">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Les hôtes sont des particuliers, les versions de pilote varient.</dd><dt>Mise en œuvre</dt><dd data-setup>Ne pas y mettre un produit que le client n’a pas annoncé.</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="rebusfarm">
+      <div class="tool-description"><h2><a href="https://rebusfarm.net/buy/products">RebusFarm</a></h2><p>On envoie le projet, de nombreuses machines le rendent ensemble.</p></div><span class="type">Rendu et sortie</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="rebusfarm" aria-label="Comparer RebusFarm">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Plus cher que de louer soi-même une carte.</dd><dt>Mise en œuvre</dt><dd data-setup>Précalculer, empaqueter, puis envoyer une image en test.</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="sheepit">
+      <div class="tool-description"><h2><a href="https://www.sheepit-renderfarm.com">SheepIt</a></h2><p>Les membres rendent les projets les uns des autres, gratuitement.</p></div><span class="type">Rendu et sortie</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="sheepit" aria-label="Comparer SheepIt">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Par défaut, n’importe quel membre peut rendre votre projet.</dd><dt>Mise en œuvre</dt><dd data-setup>Pour les œuvres personnelles seulement.</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="ffmpeg">
+      <div class="tool-description"><h2><a href="https://ffmpeg.org/ffmpeg-formats.html#image2">FFmpeg</a></h2><p>Assembler la vidéo, encoder, mesurer le niveau sonore, extraire des images.</p></div><span class="type">Rendu et sortie</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="ffmpeg" aria-label="Comparer FFmpeg">Comparer</label>
+      <details><summary>Limites et mise en œuvre</summary><dl><dt>Limites</dt><dd data-limit>Sans matrice de couleur indiquée, le rouge tire vers l’orange.</dd><dt>Mise en œuvre</dt><dd data-setup>Commandes à la page <a href="/guides/claude-3d/fr/delivery/#encode">Livraison</a>.</dd></dl></details>
     </article></div><div id="no-tools" hidden><p>Aucun outil ne correspond à ces filtres.</p><button id="reset-filter" type="button">Effacer les filtres</button></div>
-  <section class="section only-js" id="comparison" tabindex="-1"><div class="section-head"><h2>Outils sélectionnés</h2><button type="button" class="quiet" id="clear" hidden>Vider le comparatif</button></div><p class="status" id="compare-hint">Cochez des outils dans la liste pour en comparer jusqu’à trois.</p><div id="compare-table"></div></section><a href="#comparison" id="compare-shortcut" class="button primary" hidden>Voir le comparatif</a></main><footer class="shell foot"><a href="/guides/claude-3d/fr/">Réaliser une vidéo 3D avec Claude</a><a href="/guides/claude-3d/fr/handbook/#sources">Références</a></footer>
-<script type="application/json" id="guide-copy">{"theme":{"light":"Clair","dark":"Sombre","toLight":"Passer au mode clair","toDark":"Passer au mode sombre"},"found":{"one":"{n} outil affiché","other":"{n} outils affichés"},"picked":" ({n})","chosen":{"one":"{n} outil sélectionné sur trois.","other":"{n} outils sélectionnés sur trois."},"shortcut":"Comparer la sélection ({n})","tableLabel":"Usage, limites et mise en œuvre des outils sélectionnés","tool":"Outil","remove":"Retirer","removeAria":"Retirer {name}","rows":["Usage","Limites","Mise en œuvre"]}</script></body></html>
+  <section class="section only-js" id="comparison" tabindex="-1"><div class="section-head"><h2>Outils sélectionnés</h2><button type="button" class="quiet" id="clear" hidden>Vider le comparatif</button></div><p class="status" id="compare-hint">Cochez des outils dans la liste pour en comparer jusqu’à trois.</p><div id="compare-table"></div></section><a href="#comparison" id="compare-shortcut" class="button primary" hidden>Voir le comparatif</a></main><footer class="shell foot"><a href="/guides/claude-3d/fr/handbook/#sources">Sources</a><a href="/guides/claude-3d/fr/cases/">Page suivante <span>Exemples</span></a></footer>
+<script type="application/json" id="guide-copy">{"theme":{"light":"Clair","dark":"Sombre","toLight":"Passer au mode clair","toDark":"Passer au mode sombre"},"copied":"Copié","copyFailed":"Sélectionné, utilisez la copie du système","found":{"one":"{n} outil affiché","other":"{n} outils affichés"},"picked":" ({n})","chosen":{"one":"{n} outil sélectionné sur trois possibles.","other":"{n} outils sélectionnés sur trois possibles."},"shortcut":"Comparer la sélection ({n})","tableLabel":"Usage, limites et mise en œuvre des outils sélectionnés","tool":"Outil","remove":"Retirer","removeAria":"Retirer {name}","rows":["Usage","Limites","Mise en œuvre"]}</script></body></html>

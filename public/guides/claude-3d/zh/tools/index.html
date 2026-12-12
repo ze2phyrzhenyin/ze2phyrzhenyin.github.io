@@ -1,125 +1,256 @@
 <!doctype html>
-<html lang="zh-CN" data-locale="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>工具比较 | Claude 3D 视频制作指南</title>
-<meta name="description" content="工具比较。用 Blender 相机工程学习三维镜头制作，查阅工具、案例与渲染估算。"><link rel="canonical" href="https://zhaoyang.fr/guides/claude-3d/zh/tools/">
+<html lang="zh-CN" data-locale="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>工具 | Claude 与 Codex 3D 视频制作指南</title>
+<meta name="description" content="工具。用 Claude Code、Codex 和 Blender 做三维短片：镜头表、灰模、光和材质、审片、渲染费用、视频模型、声音、发布标识，附可以运行的样片工程。"><link rel="canonical" href="https://zhaoyang.fr/guides/claude-3d/zh/tools/">
 <link rel="alternate" hreflang="zh-Hans" href="https://zhaoyang.fr/guides/claude-3d/zh/tools/"><link rel="alternate" hreflang="en" href="https://zhaoyang.fr/guides/claude-3d/en/tools/"><link rel="alternate" hreflang="fr" href="https://zhaoyang.fr/guides/claude-3d/fr/tools/"><link rel="alternate" hreflang="x-default" href="https://zhaoyang.fr/guides/claude-3d/en/tools/">
-<link rel="icon" href="/guides/claude-3d/media/studio.webp" type="image/webp"><meta property="og:title" content="工具比较 | Claude 3D 视频制作指南"><meta property="og:image" content="https://zhaoyang.fr/guides/claude-3d/media/studio.webp">
-<script src="/guides/theme.js?v=20260924c"></script><link rel="stylesheet" href="/guides/claude-3d/guide.css?v=2"><script defer src="/guides/claude-3d/guide.js?v=2"></script></head>
-<body><a class="skip" href="#main">跳到正文</a><header class="mast"><div class="mast-inner"><div class="identity"><a id="all-guides" href="/guides/zh/"><span class="hub-arrow" aria-hidden="true">←</span><span class="hub-label">攻略总览</span></a><span aria-hidden="true">/</span><a class="brand" href="/guides/claude-3d/zh/">影像制作手册</a></div><nav class="main-nav" aria-label="指南栏目"><a href="/guides/claude-3d/zh/" >制作路线</a><a href="/guides/claude-3d/zh/tools/" aria-current="page">工具比较</a><a href="/guides/claude-3d/zh/cases/" >案例库</a><a href="/guides/claude-3d/zh/estimate/" >用量估算</a><a href="/guides/claude-3d/zh/handbook/" >项目手册</a></nav>
-<div class="mast-tools"><div class="languages" aria-label="语言"><a href="/guides/claude-3d/zh/tools/" lang="zh" hreflang="zh-Hans" data-language="zh" aria-current="page">中文</a><a href="/guides/claude-3d/en/tools/" lang="en" hreflang="en" data-language="en" >EN</a><a href="/guides/claude-3d/fr/tools/" lang="fr" hreflang="fr" data-language="fr" >FR</a></div><button id="theme" class="only-js" type="button" aria-label="切换配色"><span aria-hidden="true" class="theme-symbol"></span><span id="theme-label">配色</span></button></div></div></header>
-<main id="main" class="shell"><header class="page-title"><h1>工具比较</h1></header>
+<link rel="icon" href="/guides/claude-3d/media/icon.webp" type="image/webp"><meta property="og:title" content="工具 | Claude 与 Codex 3D 视频制作指南"><meta property="og:image" content="https://zhaoyang.fr/guides/claude-3d/media/film.webp">
+<script src="/guides/theme.js?v=20260924c"></script><link rel="stylesheet" href="/guides/claude-3d/guide.css?v=3"><script defer src="/guides/claude-3d/guide.js?v=3"></script></head>
+<body><a class="skip" href="#main">跳到正文</a><header class="mast"><div class="mast-inner"><div class="identity"><a id="all-guides" href="/guides/zh/"><span class="hub-arrow" aria-hidden="true">←</span><span class="hub-label">攻略总览</span></a><span aria-hidden="true">/</span><a class="brand" href="/guides/claude-3d/zh/">3D 视频制作指南</a></div>
+<div class="mast-tools"><div class="languages" aria-label="语言"><a href="/guides/claude-3d/zh/tools/" lang="zh" hreflang="zh-Hans" data-language="zh" aria-current="page">中文</a><a href="/guides/claude-3d/en/tools/" lang="en" hreflang="en" data-language="en" >EN</a><a href="/guides/claude-3d/fr/tools/" lang="fr" hreflang="fr" data-language="fr" >FR</a></div><button id="theme" class="only-js" type="button" aria-label="切换配色"><span aria-hidden="true" class="theme-symbol"></span><span id="theme-label">配色</span></button></div>
+<nav class="main-nav" aria-label="指南栏目"><a href="/guides/claude-3d/zh/" >总览</a><a href="/guides/claude-3d/zh/workflow/" >流程</a><a href="/guides/claude-3d/zh/agents/" >分工</a><a href="/guides/claude-3d/zh/picture/" >画面</a><a href="/guides/claude-3d/zh/estimate/" >渲染</a><a href="/guides/claude-3d/zh/hybrid/" >混合</a><a href="/guides/claude-3d/zh/delivery/" >交付</a><a href="/guides/claude-3d/zh/tools/" aria-current="page">工具</a><a href="/guides/claude-3d/zh/cases/" >案例</a><a href="/guides/claude-3d/zh/handbook/" >手册</a></nav></div></header>
+<main id="main" class="shell"><header class="page-title"><h1>工具</h1></header>
   <div class="toolbar only-js"><label>搜索工具<input type="search" id="search" placeholder="名称、用途或搭配"></label>
-  <label>类别<select id="category"><option value="all">全部类别</option><option value="native">三维软件与连接器</option><option value="code">代码动画</option><option value="skill">制作 Skills</option><option value="asset">素材与输出</option><option value="video">生成视频</option></select></label><a class="button" href="#comparison">查看对比<span id="picked"></span></a></div>
+  <label>类别<select id="category"><option value="all">全部类别</option><option value="native">三维软件</option><option value="agent">连接器和技能</option><option value="code">代码动画</option><option value="asset">素材</option><option value="video">视频模型</option><option value="sound">声音</option><option value="render">渲染和输出</option></select></label><a class="button" href="#comparison">查看对比<span id="picked"></span></a></div>
   <p id="found" class="status only-js" role="status"></p>
   <div id="tools-list" class="catalog">
     <article data-category="native" data-tool="blender">
-      <div class="tool-description"><h2><a href="https://docs.blender.org/manual/en/latest/">Blender</a></h2><p>建模、布光和渲染，交付可继续修改的 .blend 文件。</p></div><span class="type">三维软件与连接器</span>
+      <div class="tool-description"><h2><a href="https://docs.blender.org/manual/en/latest/">Blender</a></h2><p>建模、动画、渲染，全部能用 Python 写。</p></div><span class="type">三维软件</span>
       <label class="compare-choice only-js"><input type="checkbox" value="blender" aria-label="对比 Blender">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>逐帧渲染耗时取决于场景、采样和设备。</dd><dt>搭配方式</dt><dd data-setup>用 Python 设置相机和关键帧，输出图像序列。</dd></dl></details>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>稳定版 5.3.1，长期支持版 5.2 到 2028 年 7 月。网上的脚本很多还是 4.x 的写法。</dd><dt>怎么接</dt><dd data-setup><code>blender -b -P scene.py</code> 后台运行，输出图像序列。</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="blender-mcp">
-      <div class="tool-description"><h2><a href="https://www.blender.org/lab/mcp-server/">Blender MCP</a></h2><p>从 Claude 检查或修改打开的 Blender 场景。</p></div><span class="type">三维软件与连接器</span>
+    <article data-category="native" data-tool="unreal-engine">
+      <div class="tool-description"><h2><a href="https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274">Unreal Engine</a></h2><p>大世界、MetaHuman、同一个场景要出很多版本。</p></div><span class="type">三维软件</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="unreal-engine" aria-label="对比 Unreal Engine">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>5.9 在 2026 年 12 月 10 日发布，需要好显卡，工程比脚本难比较差别。</dd><dt>怎么接</dt><dd data-setup>Sequencer 排镜头，Movie Render Graph 出图。</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="cinema-4d">
+      <div class="tool-description"><h2><a href="https://www.maxon.net/en/cinema-4d/features/mcp-server">Cinema 4D</a></h2><p>已经在用它的动态图形团队。</p></div><span class="type">三维软件</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="cinema-4d" aria-label="对比 Cinema 4D">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>只能租用。2026.4 的 MCP 默认关闭，命令行渲染时不可用。</dd><dt>怎么接</dt><dd data-setup>打开 MCP，让 agent 改现有工程。</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="houdini">
+      <div class="tool-description"><h2><a href="https://www.sidefx.com/products/compare/">Houdini</a></h2><p>破碎、沙、流体、大群体本身就是主角的镜头。</p></div><span class="type">三维软件</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="houdini" aria-label="对比 Houdini">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>免费版有水印、限 1920 × 1080、不能商用。Indie 一年 299 美元。</dd><dt>怎么接</dt><dd data-setup>算好导出 Alembic、USD 或 VDB，回 Blender 渲。</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="godot">
+      <div class="tool-description"><h2><a href="https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html">Godot</a></h2><p>片子来自 Godot 做的游戏或互动作品。</p></div><span class="type">三维软件</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="godot" aria-label="对比 Godot">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>实时渲染，光影一般不如 Cycles 细。</dd><dt>怎么接</dt><dd data-setup><code>--write-movie</code> 加 <code>--fixed-fps</code> 逐帧输出。</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="touchdesigner">
+      <div class="tool-description"><h2><a href="https://derivative.ca/community-post/derivative-tdmcp-mcp-server-touchdesigner-beta/75406">TouchDesigner</a></h2><p>演出、投影、跟着声音动的画面。</p></div><span class="type">三维软件</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="touchdesigner" aria-label="对比 TouchDesigner">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>免费版最大 1280 × 1280，不能接付费工作。</dd><dt>怎么接</dt><dd data-setup>2026 年 9 月有了官方 MCP 测试版。</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="blender-mcp">
+      <div class="tool-description"><h2><a href="https://projects.blender.org/lab/blender_mcp">Blender MCP</a></h2><p>Blender Lab 的官方连接器，agent 能看场景、查手册和接口。</p></div><span class="type">连接器和技能</span>
       <label class="compare-choice only-js"><input type="checkbox" value="blender-mcp" aria-label="对比 Blender MCP">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>镜头设计和渲染参数仍要写进工程。</dd><dt>搭配方式</dt><dd data-setup>在 Blender 中启用对应扩展，再连接 MCP 客户端。</dd></dl></details>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>要 Blender 5.1 以上。后台调用 120 秒就停，长渲染不要走它。</dd><dt>怎么接</dt><dd data-setup>用来试布局，正式的东西写进脚本。</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="mcp-for-blender">
-      <div class="tool-description"><h2><a href="https://github.com/ahujasid/mcp-for-blender">mcp-for-blender</a></h2><p>社区维护的 Blender 连接器，含模型和环境素材的接入示例。</p></div><span class="type">三维软件与连接器</span>
+    <article data-category="agent" data-tool="mcp-for-blender">
+      <div class="tool-description"><h2><a href="https://github.com/ahujasid/mcp-for-blender">mcp-for-blender</a></h2><p>社区的连接器，原名 blender-mcp，能直接取 Poly Haven 等素材。</p></div><span class="type">连接器和技能</span>
       <label class="compare-choice only-js"><input type="checkbox" value="mcp-for-blender" aria-label="对比 mcp-for-blender">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>连接器可以执行代码，使用前要核对工具权限。</dd><dt>搭配方式</dt><dd data-setup>将社区插件与它对应的服务端配对使用。</dd></dl></details>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>和官方插件默认都用 9876 端口，只开一个。它能执行任意代码。</dd><dt>怎么接</dt><dd data-setup>装插件和对应的服务端，在工程副本上用。</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="cinema-4d-mcp">
-      <div class="tool-description"><h2><a href="https://www.maxon.net/en/cinema-4d/features/mcp-server">Cinema 4D MCP</a></h2><p>在已有的 Cinema 4D 工程中调整对象和动态图形。</p></div><span class="type">三维软件与连接器</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="cinema-4d-mcp" aria-label="对比 Cinema 4D MCP">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>制作端需要可用的 Cinema 4D 环境。</dd><dt>搭配方式</dt><dd data-setup>沿用项目已有的 MoGraph 和渲染设置。</dd></dl></details>
+    <article data-category="agent" data-tool="unreal-mcp">
+      <div class="tool-description"><h2><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor">Unreal MCP</a></h2><p>让 agent 看视口、调编辑器工具、渲场景。</p></div><span class="type">连接器和技能</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="unreal-mcp" aria-label="对比 Unreal MCP">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>仍标为 Experimental，没有登录验证，只在本机开。</dd><dt>怎么接</dt><dd data-setup>长渲染从命令行启动。</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="unreal-engine-mcp">
-      <div class="tool-description"><h2><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor">Unreal Engine MCP</a></h2><p>在 Unreal Editor 中调用编辑器工具、查看场景。</p></div><span class="type">三维软件与连接器</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="unreal-engine-mcp" aria-label="对比 Unreal Engine MCP">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>插件能力和项目使用的引擎版本有关。</dd><dt>搭配方式</dt><dd data-setup>在 Sequencer 中管理镜头，使用 Movie Render Queue 输出。</dd></dl></details>
+    <article data-category="agent" data-tool="codex-plugin-cc">
+      <div class="tool-description"><h2><a href="https://github.com/openai/codex-plugin-cc">codex-plugin-cc</a></h2><p>在 Claude Code 里叫 Codex 审查或接手任务。</p></div><span class="type">连接器和技能</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="codex-plugin-cc" aria-label="对比 codex-plugin-cc">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>用掉的是 Codex 的额度。每轮自动审查的开关会很费。</dd><dt>怎么接</dt><dd data-setup>灰模、动画、成片三处各叫一次。</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="el4cteo-blender-skills">
+      <div class="tool-description"><h2><a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO / blender-skills</a></h2><p>按任务查建模、UV、材质、绑定、烘焙的写法。</p></div><span class="type">连接器和技能</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="el4cteo-blender-skills" aria-label="对比 EL4CTEO / blender-skills">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>2.0.0 在 2026 年 12 月 11 日发布，用前看改了什么。</dd><dt>怎么接</dt><dd data-setup>只装当前镜头用得到的几项。</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="claude-blender-skills">
+      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">claude-blender-skills</a></h2><p>城市夜航、森林、雪夜汽车三条片子的完整做法，附脚本。</p></div><span class="type">连接器和技能</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="claude-blender-skills" aria-label="对比 claude-blender-skills">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>模型不在仓库里，汽车是 CC BY 4.0。</dd><dt>怎么接</dt><dd data-setup>把降雪先烘焙：作者的一帧从 158 秒降到 6 秒。</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="cook">
+      <div class="tool-description"><h2><a href="https://github.com/Leonxlnx/cook">cook</a></h2><p>先定静帧、再由新会话打分的审片方法，主要是文档。</p></div><span class="type">连接器和技能</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="cook" aria-label="对比 cook">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>只看图，不管声音和运动。</dd><dt>怎么接</dt><dd data-setup>拿它的静帧关卡和审片规则。</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="make-short">
+      <div class="tool-description"><h2><a href="https://github.com/nocodehack/make-short">make-short</a></h2><p>短片流程，附一份失败记录。</p></div><span class="type">连接器和技能</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="make-short" aria-label="对比 make-short">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>作者自己的记录：会话超过 45 万 token 以后，同样五个笑点连着两轮都没改好。</dd><dt>怎么接</dt><dd data-setup>一场戏开一个会话，角色大小先冻结。</dd></dl></details>
     </article>
     <article data-category="code" data-tool="remotion">
-      <div class="tool-description"><h2><a href="https://www.remotion.dev/docs/ai/claude-code-plugin">Remotion</a></h2><p>用 React 排列镜头、字幕与音轨。</p></div><span class="type">代码动画</span>
+      <div class="tool-description"><h2><a href="https://www.remotion.dev/docs/agents/claude-code-plugin">Remotion</a></h2><p>字幕、图表、多语言版本、社交尺寸，用 React 写。</p></div><span class="type">代码动画</span>
       <label class="compare-choice only-js"><input type="checkbox" value="remotion" aria-label="对比 Remotion">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>复杂三维场景需要额外的渲染组件。</dd><dt>搭配方式</dt><dd data-setup>用参数替换产品名称、语言或画幅。</dd></dl></details>
-    </article>
-    <article data-category="code" data-tool="react-three-fiber">
-      <div class="tool-description"><h2><a href="https://www.remotion.dev/templates/three">React Three Fiber</a></h2><p>把 Three.js 场景写成 React 组件。</p></div><span class="type">代码动画</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="react-three-fiber" aria-label="对比 React Three Fiber">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>导出视频时，动画应当能按指定帧重复计算。</dd><dt>搭配方式</dt><dd data-setup>在 Remotion 的 ThreeCanvas 中渲染。</dd></dl></details>
-    </article>
-    <article data-category="code" data-tool="three-js">
-      <div class="tool-description"><h2><a href="https://threejs.org/">Three.js</a></h2><p>在浏览器里控制模型、材质、相机和光照。</p></div><span class="type">代码动画</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="three-js" aria-label="对比 Three.js">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>录音、时间线和视频编码需要另行安排。</dd><dt>搭配方式</dt><dd data-setup>配合 Remotion 或逐帧导出工具。</dd></dl></details>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>超过 3 人的营利公司要买授权。</dd><dt>怎么接</dt><dd data-setup>三维用 <code>ThreeCanvas</code>，动画按帧号算，不用 <code>useFrame</code>。</dd></dl></details>
     </article>
     <article data-category="code" data-tool="hyperframes">
-      <div class="tool-description"><h2><a href="https://github.com/heygen-com/hyperframes">HyperFrames</a></h2><p>用网页元素编排界面演示、文字和媒体。</p></div><span class="type">代码动画</span>
+      <div class="tool-description"><h2><a href="https://github.com/heygen-com/hyperframes">HyperFrames</a></h2><p>用网页做片头、数据、界面演示，逐帧截图。</p></div><span class="type">代码动画</span>
       <label class="compare-choice only-js"><input type="checkbox" value="hyperframes" aria-label="对比 HyperFrames">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>需要模型和灯光的镜头要另做三维场景。</dd><dt>搭配方式</dt><dd data-setup>把已有网页动效与录屏放进同一条时间线。</dd></dl></details>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>画面主体是字的时候合适，光影比不上 Blender。</dd><dt>怎么接</dt><dd data-setup>三维帧来自 Blender，文字由它叠。</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="blender-film">
-      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">blender-film</a></h2><p>夜间城市穿越镜头，附飞行路径、灯光和声音制作脚本。</p></div><span class="type">制作 Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="blender-film" aria-label="对比 blender-film">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>飞行速度和机位需要按场景比例调整。</dd><dt>搭配方式</dt><dd data-setup>配合 Blender，参看作者的城市夜航成片。</dd></dl></details>
+    <article data-category="code" data-tool="three-js">
+      <div class="tool-description"><h2><a href="https://threejs.org/">Three.js</a></h2><p>成片同时也是网页，观众能转动。</p></div><span class="type">代码动画</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="three-js" aria-label="对比 Three.js">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>软阴影和玻璃不如 Cycles。</dd><dt>怎么接</dt><dd data-setup>按固定时间步逐帧导出，不要录屏。</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="blender-forest">
-      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">blender-forest</a></h2><p>拆解森林布景、植被散布和汽车运动。</p></div><span class="type">制作 Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="blender-forest" aria-label="对比 blender-forest">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>树木密度和材质会影响显存占用。</dd><dt>搭配方式</dt><dd data-setup>用代表帧检查植被、车身反射和投影。</dd></dl></details>
+    <article data-category="code" data-tool="react-three-fiber">
+      <div class="tool-description"><h2><a href="https://www.remotion.dev/templates/three">React Three Fiber</a></h2><p>用 React 组件写 Three.js 场景。</p></div><span class="type">代码动画</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="react-three-fiber" aria-label="对比 React Three Fiber">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>动画要能按任意一帧重算。</dd><dt>怎么接</dt><dd data-setup>放在 Remotion 的 ThreeCanvas 里渲。</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="blender-car-film">
-      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">blender-car-film</a></h2><p>雪夜汽车短片的分镜、降雪与多机位制作脚本。</p></div><span class="type">制作 Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="blender-car-film" aria-label="对比 blender-car-film">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>车辆模型及外部素材要按项目替换。</dd><dt>搭配方式</dt><dd data-setup>分镜使用同一套资产，分别输出再剪辑。</dd></dl></details>
+    <article data-category="code" data-tool="threejs-skills">
+      <div class="tool-description"><h2><a href="https://github.com/CloudAI-X/threejs-skills">threejs-skills</a></h2><p>查 Three.js 的动画、着色器、性能写法。</p></div><span class="type">代码动画</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="threejs-skills" aria-label="对比 threejs-skills">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>没有时间线和导出。</dd><dt>怎么接</dt><dd data-setup>配合 Three.js 或 R3F。</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="el4cteo-blender-skills">
-      <div class="tool-description"><h2><a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO / blender-skills</a></h2><p>按任务查找建模、UV、材质、绑定和烘焙说明。</p></div><span class="type">制作 Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="el4cteo-blender-skills" aria-label="对比 EL4CTEO / blender-skills">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>每项技能对 Blender 版本的要求可能不同。</dd><dt>搭配方式</dt><dd data-setup>按当前镜头需要选用对应技能。</dd></dl></details>
+    <article data-category="code" data-tool="cpp-3d-styles">
+      <div class="tool-description"><h2><a href="https://github.com/petergpt/cpp-3d-styles">cpp-3d-styles</a></h2><p>630 种画风，每种 6 秒样片和源码。</p></div><span class="type">代码动画</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="cpp-3d-styles" aria-label="对比 cpp-3d-styles">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>用 C++ 写的渲染器，和 Blender 工程不通用。</dd><dt>怎么接</dt><dd data-setup>选方向、做风格化短片。</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="claude-3d-harness">
-      <div class="tool-description"><h2><a href="https://github.com/MAX-786/claude-3d-harness">claude-3d-harness</a></h2><p>管理制作阶段、技能版本和中间产物。</p></div><span class="type">制作 Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="claude-3d-harness" aria-label="对比 claude-3d-harness">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>接管已有工程前要核对其目录约定。</dd><dt>搭配方式</dt><dd data-setup>对照仓库中的场景阶段和检查点使用。</dd></dl></details>
-    </article>
-    <article data-category="skill" data-tool="cloudai-x-threejs-skills">
-      <div class="tool-description"><h2><a href="https://github.com/CloudAI-X/threejs-skills">CloudAI-X / threejs-skills</a></h2><p>查阅 Three.js 的动画、着色器和性能示例。</p></div><span class="type">制作 Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="cloudai-x-threejs-skills" aria-label="对比 CloudAI-X / threejs-skills">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>视频时间线和导出需要另外实现。</dd><dt>搭配方式</dt><dd data-setup>配合 Three.js 场景或 R3F 组件。</dd></dl></details>
-    </article>
-    <article data-category="skill" data-tool="cinematic-3d-video">
-      <div class="tool-description"><h2><a href="https://github.com/cumalibilgic/cinematic-3d-video">cinematic-3d-video</a></h2><p>以 Three.js 场景、浏览器截图和 FFmpeg 制作短片。</p></div><span class="type">制作 Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="cinematic-3d-video" aria-label="对比 cinematic-3d-video">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>先检查模板在目标浏览器中的逐帧输出。</dd><dt>搭配方式</dt><dd data-setup>适合可用几何体描述的片头或标志动画。</dd></dl></details>
-    </article>
-    <article data-category="asset" data-tool="meshy-3d-agent">
-      <div class="tool-description"><h2><a href="https://github.com/meshy-dev/meshy-3d-agent">Meshy 3D Agent</a></h2><p>从文字或参考图生成模型，再导入场景。</p></div><span class="type">素材与输出</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="meshy-3d-agent" aria-label="对比 Meshy 3D Agent">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>模型尺寸、拓扑和轮廓需要人工核对。</dd><dt>搭配方式</dt><dd data-setup>导入 Blender 后对照产品参考图检查。</dd></dl></details>
+    <article data-category="code" data-tool="lemo-opuscar">
+      <div class="tool-description"><h2><a href="https://github.com/lemomo-ai/lemo-opuscar">Lemo-Opuscar</a></h2><p>99 种代码画风，30 到 60 秒的短片。</p></div><span class="type">代码动画</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="lemo-opuscar" aria-label="对比 Lemo-Opuscar">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>代码 MIT，说明文档不能商用转载。</dd><dt>怎么接</dt><dd data-setup>装成技能，选一种风格再写脚本。</dd></dl></details>
     </article>
     <article data-category="asset" data-tool="poly-haven">
-      <div class="tool-description"><h2><a href="https://polyhaven.com/license">Poly Haven</a></h2><p>检索 CC0 环境光贴图、纹理和模型。</p></div><span class="type">素材与输出</span>
+      <div class="tool-description"><h2><a href="https://polyhaven.com/license">Poly Haven</a></h2><p>环境光（HDRI）、纹理、模型，CC0。</p></div><span class="type">素材</span>
       <label class="compare-choice only-js"><input type="checkbox" value="poly-haven" aria-label="对比 Poly Haven">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>下载分辨率影响工程大小和渲染内存。</dd><dt>搭配方式</dt><dd data-setup>用 HDRI 布光，按实际画面尺寸选择纹理。</dd></dl></details>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>8K 贴图一张约占 256 MB 显存。</dd><dt>怎么接</dt><dd data-setup>按画面里的实际大小选 1K 到 4K。</dd></dl></details>
     </article>
-    <article data-category="asset" data-tool="ffmpeg">
-      <div class="tool-description"><h2><a href="https://ffmpeg.org/ffmpeg-formats.html#image2">FFmpeg</a></h2><p>把连续帧合成视频，编码并封装音轨。</p></div><span class="type">素材与输出</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="ffmpeg" aria-label="对比 FFmpeg">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>序列编号和输入帧率要与渲染设置一致。</dd><dt>搭配方式</dt><dd data-setup>读取 Blender 或浏览器导出的帧序列。</dd></dl></details>
+    <article data-category="asset" data-tool="ambientcg">
+      <div class="tool-description"><h2><a href="https://docs.ambientcg.com/license/">ambientCG</a></h2><p>材质和环境光（HDRI），CC0。</p></div><span class="type">素材</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="ambientcg" aria-label="对比 ambientCG">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>扫描材质的尺寸要自己标。</dd><dt>怎么接</dt><dd data-setup>脚本下载，连工程一起分享也可以。</dd></dl></details>
     </article>
-    <article data-category="video" data-tool="runway-mcp">
-      <div class="tool-description"><h2><a href="https://runway.com/mcp/claude">Runway MCP</a></h2><p>从 Claude 调用 Runway 的图像和视频工具。</p></div><span class="type">生成视频</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="runway-mcp" aria-label="对比 Runway MCP">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>需要 Runway 账号，生成用量单独核算。</dd><dt>搭配方式</dt><dd data-setup>用分镜和主体图生成候选片段，再剪辑。</dd></dl></details>
+    <article data-category="asset" data-tool="blendkit">
+      <div class="tool-description"><h2><a href="https://www.blenderkit.com/docs/licenses/">Blendkit</a></h2><p>Blender 里直接搜模型和材质，原名 BlenderKit。</p></div><span class="type">素材</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="blendkit" aria-label="对比 Blendkit">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>有两种许可，Royalty Free 的不能当素材再卖。</dd><dt>怎么接</dt><dd data-setup>用在成片里，不随工程转交。</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="fab">
+      <div class="tool-description"><h2><a href="https://www.fab.com/eula">Fab</a></h2><p>买成品模型，Epic 的商店。</p></div><span class="type">素材</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="fab" aria-label="对比 Fab">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>个人档限过去 12 个月收入 10 万美元以内，CC BY 的要署名。</dd><dt>怎么接</dt><dd data-setup>下载前让 agent 记下许可那一栏。</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="meshy">
+      <div class="tool-description"><h2><a href="https://github.com/meshy-dev/meshy-3d-agent">Meshy</a></h2><p>文字或图片生成模型，T3 出四边面。</p></div><span class="type">素材</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="meshy" aria-label="对比 Meshy">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>免费版要署名 CC BY 4.0。Text to Motion 的 prime 模式不在欧盟提供。</dd><dt>怎么接</dt><dd data-setup>有命令行和 MCP，生成、导入、定比例可以一个脚本做完。</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="tripo">
+      <div class="tool-description"><h2><a href="https://developers.tripo3d.ai/en/pricing">Tripo</a></h2><p>图片转模型。</p></div><span class="type">素材</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="tripo" aria-label="对比 Tripo">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>要四边面选 P2 或 H3.1，H3.5 不支持。</dd><dt>怎么接</dt><dd data-setup>生成后转一圈渲出来看背面。</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="trellis-2">
+      <div class="tool-description"><h2><a href="https://github.com/microsoft/TRELLIS.2">TRELLIS.2</a></h2><p>开源的图片转模型，MIT 许可，带 PBR 材质。</p></div><span class="type">素材</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="trellis-2" aria-label="对比 TRELLIS.2">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>要 Linux 和 24 GB 显存的 NVIDIA 卡。</dd><dt>怎么接</dt><dd data-setup>租一小时显卡，把道具一次做完。</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="mixamo">
+      <div class="tool-description"><h2><a href="https://community.adobe.com/questions-696/mixamo-faq-licensing-royalties-ownership-eula-and-tos-589400">Mixamo</a></h2><p>人形动作和自动绑定，免费，成片可商用。</p></div><span class="type">素材</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="mixamo" aria-label="对比 Mixamo">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>不能转发原始动作文件。</dd><dt>怎么接</dt><dd data-setup>公开工程前把动作文件拿掉。</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="rokoko">
+      <div class="tool-description"><h2><a href="https://www.rokoko.com/pricing">Rokoko</a></h2><p>手机拍一段，转成动作。</p></div><span class="type">素材</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="rokoko" aria-label="对比 Rokoko">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>免费版每月 30 秒。</dd><dt>怎么接</dt><dd data-setup>自己演关键的一个动作，导出 FBX 后修脚。</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="paris-mus-es">
+      <div class="tool-description"><h2><a href="https://parismusees.paris.fr/en/news/open-content-150000-works-from-the-museum-collections-of-the-city-of-paris-freely-available">Paris Musées</a></h2><p>巴黎各市立博物馆的公有领域画作，CC0，可商用。</p></div><span class="type">素材</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="paris-mus-es" aria-label="对比 Paris Musées">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>长边 3000 像素，1080p 里大约能推近 1.5 倍。</dd><dt>怎么接</dt><dd data-setup>片尾写作者、题名、年代、馆名。</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="lxgw-wenkai">
+      <div class="tool-description"><h2><a href="https://github.com/lxgw/LxgwWenKai">LXGW WenKai</a></h2><p>霞鹜文楷，OFL 许可，片名和诗句可用。</p></div><span class="type">素材</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="lxgw-wenkai" aria-label="对比 LXGW WenKai">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>缺字会悄悄换成别的字体。</dd><dt>怎么接</dt><dd data-setup>把要用的字全渲一遍看，同类还有 Noto Serif CJK 和 Smiley Sans。</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="seedance-2-5">
+      <div class="tool-description"><h2><a href="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5">Seedance 2.5</a></h2><p>最长 30 秒，灰模视频可以当参考。</p></div><span class="type">视频模型</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="seedance-2-5" aria-label="对比 Seedance 2.5">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>部分平台加水印、不收真人脸。</dd><dt>怎么接</dt><dd data-setup>提示词里点名哪个文件管机位，哪个管外观。</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="kling-4-0">
+      <div class="tool-description"><h2><a href="https://kling.ai/quickstart/kling-4-model-user-guide">Kling 4.0</a></h2><p>白模或深度视频带动作，最多 10 张关键帧，能出 4K。</p></div><span class="type">视频模型</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="kling-4-0" aria-label="对比 Kling 4.0">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>应用和接口的商用条款说法不同。</dd><dt>怎么接</dt><dd data-setup>有官方 MCP 和命令行，国内外账号分开。</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="ltx-2-5">
+      <div class="tool-description"><h2><a href="https://docs.ltx.io/open-source-model/vfx-post-production/layout-to-render.md">LTX-2.5</a></h2><p>Layout to Render 适配器，专门吃 Blender 灰模。</p></div><span class="type">视频模型</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="ltx-2-5" aria-label="对比 LTX-2.5">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>权重约 66 GiB，年收入到 1000 万美元要付费授权。</dd><dt>怎么接</dt><dd data-setup>24 fps，1920 × 1088，先给第一帧上色。</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="luma-ray3-2">
+      <div class="tool-description"><h2><a href="https://lumalabs.ai/llm-info">Luma Ray3.2</a></h2><p>最多 16 张关键帧，能输出 16 位 HDR 和 EXR。</p></div><span class="type">视频模型</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="luma-ray3-2" aria-label="对比 Luma Ray3.2">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>改视频最长 20 秒。</dd><dt>怎么接</dt><dd data-setup>把渲好的关键帧按顺序给它。</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="runway">
+      <div class="tool-description"><h2><a href="https://runway.com/mcp/claude">Runway</a></h2><p>一个接口调 Seedance、Kling、Veo 和自家的模型。</p></div><span class="type">视频模型</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="runway" aria-label="对比 Runway">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>参考视频也算钱。</dd><dt>怎么接</dt><dd data-setup>同一段灰模试三家，再定用哪个。</dd></dl></details>
     </article>
     <article data-category="video" data-tool="google-flow">
-      <div class="tool-description"><h2><a href="https://labs.google/fx/tools/flow">Google Flow</a></h2><p>以参考素材生成和编排视频镜头。</p></div><span class="type">生成视频</span>
+      <div class="tool-description"><h2><a href="https://flow.google.com/">Google Flow</a></h2><p>用参考图编排镜头，免费额度每天 50 点。</p></div><span class="type">视频模型</span>
       <label class="compare-choice only-js"><input type="checkbox" value="google-flow" aria-label="对比 Google Flow">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>可用模型与输入形式取决于当前产品设置。</dd><dt>搭配方式</dt><dd data-setup>先比较同一主体在相邻镜头中的外观。</dd></dl></details>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>所有画面带看不见的 SynthID 标记。</dd><dt>怎么接</dt><dd data-setup>导出前看一眼可见水印的开关。</dd></dl></details>
     </article>
-    <article data-category="video" data-tool="kling-ai">
-      <div class="tool-description"><h2><a href="https://kling.ai/quickstart/kling-4-model-user-guide">Kling AI</a></h2><p>用可灵的参考图、提示词和关键帧控制生成镜头。</p></div><span class="type">生成视频</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="kling-ai" aria-label="对比 Kling AI">对比</label>
-      <details><summary>使用条件</summary><dl><dt>使用限制</dt><dd data-limit>局部几何尺寸难以逐项指定。</dd><dt>搭配方式</dt><dd data-setup>保留参考图和生成参数，剪辑时检查连续性。</dd></dl></details>
+    <article data-category="sound" data-tool="freesound">
+      <div class="tool-description"><h2><a href="https://freesound.org/help/faq/">Freesound</a></h2><p>真实录音，按许可筛选。</p></div><span class="type">声音</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="freesound" aria-label="对比 Freesound">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>CC BY-NC 的不能用在赚钱的片子里。</dd><dt>怎么接</dt><dd data-setup>先筛 CC0，下载时就把署名写进素材表。</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="sonniss-gdc">
+      <div class="tool-description"><h2><a href="https://gdc.sonniss.com/">Sonniss GDC</a></h2><p>专业音效包，免版税，不用署名。2026 年的包 7.47 GB。</p></div><span class="type">声音</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="sonniss-gdc" aria-label="对比 Sonniss GDC">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>不能拿去训练模型。</dd><dt>怎么接</dt><dd data-setup>脚步、门、风、机器先在这里找。</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="stable-audio-3">
+      <div class="tool-description"><h2><a href="https://stability.ai/license">Stable Audio 3</a></h2><p>在自己的电脑上生成环境声和音效。</p></div><span class="type">声音</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="stable-audio-3" aria-label="对比 Stable Audio 3">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>年收入 100 万美元以下免费。</dd><dt>怎么接</dt><dd data-setup>先铺底噪，再放录音。</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="elevenlabs">
+      <div class="tool-description"><h2><a href="https://elevenlabs.io/music-terms">ElevenLabs</a></h2><p>按文字生成音效，最长 30 秒。</p></div><span class="type">声音</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="elevenlabs" aria-label="对比 ElevenLabs">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>音乐条款把电影、电视、广播排除在外，只有完整的企业版例外。</dd><dt>怎么接</dt><dd data-setup>一个音效生成一个文件，按帧号摆。</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="suno">
+      <div class="tool-description"><h2><a href="https://suno.com/blog/suno-updates-tos">Suno</a></h2><p>带人声的配乐。</p></div><span class="type">声音</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="suno" aria-label="对比 Suno">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>付费期间下载的歌才能商用，Pro 每月 20 次。</dd><dt>怎么接</dt><dd data-setup>下载分轨，留收据。</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="runpod">
+      <div class="tool-description"><h2><a href="https://www.runpod.io/pricing">RunPod</a></h2><p>租显卡，有网页、接口和命令行。</p></div><span class="type">渲染和输出</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="runpod" aria-label="对比 RunPod">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>停机的硬盘照样收费。</dd><dt>怎么接</dt><dd data-setup>渲完就删，帧放在网络盘或边渲边拷。</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="vast-ai">
+      <div class="tool-description"><h2><a href="https://docs.vast.ai/guides/instances/pricing">Vast.ai</a></h2><p>更便宜的显卡市场。</p></div><span class="type">渲染和输出</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="vast-ai" aria-label="对比 Vast.ai">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>主机是私人的，驱动版本不一。</dd><dt>怎么接</dt><dd data-setup>不放没公开的客户产品。</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="rebusfarm">
+      <div class="tool-description"><h2><a href="https://rebusfarm.net/buy/products">RebusFarm</a></h2><p>上传工程，很多台一起渲。</p></div><span class="type">渲染和输出</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="rebusfarm" aria-label="对比 RebusFarm">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>比自己租卡贵。</dd><dt>怎么接</dt><dd data-setup>先烘焙、打包，交一帧试渲。</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="sheepit">
+      <div class="tool-description"><h2><a href="https://www.sheepit-renderfarm.com">SheepIt</a></h2><p>会员互相渲，免费。</p></div><span class="type">渲染和输出</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="sheepit" aria-label="对比 SheepIt">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>默认谁都能渲到你的工程。</dd><dt>怎么接</dt><dd data-setup>只放个人作品。</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="ffmpeg">
+      <div class="tool-description"><h2><a href="https://ffmpeg.org/ffmpeg-formats.html#image2">FFmpeg</a></h2><p>合成视频、编码、量响度、抽帧。</p></div><span class="type">渲染和输出</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="ffmpeg" aria-label="对比 FFmpeg">对比</label>
+      <details><summary>使用条件</summary><dl><dt>限制</dt><dd data-limit>不写明颜色矩阵，红色会偏橙。</dd><dt>怎么接</dt><dd data-setup>命令在<a href="/guides/claude-3d/zh/delivery/#encode">交付</a>一页。</dd></dl></details>
     </article></div><div id="no-tools" hidden><p>没有找到符合条件的工具。</p><button id="reset-filter" type="button">清除筛选</button></div>
-  <section class="section only-js" id="comparison" tabindex="-1"><div class="section-head"><h2>已选工具</h2><button type="button" class="quiet" id="clear" hidden>清空对比</button></div><p class="status" id="compare-hint">勾选列表中的工具，最多可比较三项。</p><div id="compare-table"></div></section><a href="#comparison" id="compare-shortcut" class="button primary" hidden>查看对比</a></main><footer class="shell foot"><a href="/guides/claude-3d/zh/">Claude 3D 视频制作指南</a><a href="/guides/claude-3d/zh/handbook/#sources">参考资料</a></footer>
-<script type="application/json" id="guide-copy">{"theme":{"light":"浅色","dark":"深色","toLight":"切换为浅色模式","toDark":"切换为深色模式"},"found":{"other":"显示 {n} 项工具"},"picked":"（{n}）","chosen":{"other":"已选 {n} 项，共可选三项。"},"shortcut":"对比已选工具（{n}）","tableLabel":"所选工具的用途、限制和搭配","tool":"工具","remove":"移除","removeAria":"移除 {name}","rows":["用途","使用限制","搭配方式"]}</script></body></html>
+  <section class="section only-js" id="comparison" tabindex="-1"><div class="section-head"><h2>已选工具</h2><button type="button" class="quiet" id="clear" hidden>清空对比</button></div><p class="status" id="compare-hint">勾选列表中的工具，最多可比较三项。</p><div id="compare-table"></div></section><a href="#comparison" id="compare-shortcut" class="button primary" hidden>查看对比</a></main><footer class="shell foot"><a href="/guides/claude-3d/zh/handbook/#sources">资料来源</a><a href="/guides/claude-3d/zh/cases/">下一页 <span>案例</span></a></footer>
+<script type="application/json" id="guide-copy">{"theme":{"light":"浅色","dark":"深色","toLight":"切换为浅色模式","toDark":"切换为深色模式"},"copied":"已复制","copyFailed":"已选中，请用系统复制命令","found":{"other":"显示 {n} 项工具"},"picked":"（{n}）","chosen":{"other":"已选 {n} 项，共可选三项。"},"shortcut":"对比已选工具（{n}）","tableLabel":"所选工具的用途、限制和接法","tool":"工具","remove":"移除","removeAria":"移除 {name}","rows":["用途","限制","怎么接"]}</script></body></html>

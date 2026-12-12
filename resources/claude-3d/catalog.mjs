@@ -1,59 +1,158 @@
-// Each tool lists a practical use, a constraint and its place in a production setup.
-export const categories = {native:'三维软件与连接器', code:'代码动画', skill:'制作 Skills', asset:'素材与输出', video:'生成视频'};
+// Everything that is the same in every language: addresses, tool and case order, categories, code.
+// Text links point here by key: [label](key). {L} is the language of the page. Checked on 2026-12-12.
+const arxiv = id => 'https://arxiv.org/abs/' + id;
+const gh = path => 'https://github.com/' + path;
+const manual = path => 'https://docs.blender.org/manual/en/latest/' + path;
+const demos = path => gh('RezAIT00/agent-demos/') + path;
+
 export const urls = {
-  blender:'https://docs.blender.org/manual/en/latest/', blenderMcp:'https://www.blender.org/lab/mcp-server/',
-  community:'https://github.com/ahujasid/mcp-for-blender', film:'https://github.com/mromidev/claude-blender-skills',
-  skills:'https://github.com/EL4CTEO/blender-skills', harness:'https://github.com/MAX-786/claude-3d-harness',
-  remotion:'https://www.remotion.dev/docs/ai/claude-code-plugin', r3f:'https://www.remotion.dev/templates/three',
-  three:'https://threejs.org/', threeSkills:'https://github.com/CloudAI-X/threejs-skills',
-  hyper:'https://github.com/heygen-com/hyperframes', cinematic:'https://github.com/cumalibilgic/cinematic-3d-video',
-  c4d:'https://www.maxon.net/en/cinema-4d/features/mcp-server',
-  unreal:'https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor',
-  meshy:'https://github.com/meshy-dev/meshy-3d-agent', poly:'https://polyhaven.com/license',
-  runway:'https://runway.com/mcp/claude',
-  flow:'https://labs.google/fx/tools/flow', kling:'https://kling.ai/quickstart/kling-4-model-user-guide',
-  ffmpeg:'https://ffmpeg.org/ffmpeg-formats.html#image2', frames:'https://docs.blender.org/manual/en/latest/render/output/animation.html',
-  threeCanvas:'https://www.remotion.dev/docs/three-canvas', pricing:'https://platform.claude.com/docs/en/about-claude/pricing',
-  limits:'https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work'
+  // agents
+  astraLaunch: 'https://openai.com/index/introducing-gpt-6-3-astra/',
+  codexVideo: 'https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding',
+  codexSandbox: 'https://learn.chatgpt.com/docs/sandboxing',
+  codexRules: 'https://learn.chatgpt.com/docs/agent-configuration/rules',
+  codexWin: gh('openai/codex/issues/60629'),
+  codexExec: 'https://learn.chatgpt.com/docs/non-interactive-mode',
+  codexPlugin: gh('openai/codex-plugin-cc'),
+  codexPricing: 'https://learn.chatgpt.com/docs/pricing',
+  agentsMd: 'https://learn.chatgpt.com/docs/agent-configuration/agents-md',
+  openaiSvg3d: 'https://learn.chatgpt.com/guides/svg-3d-design',
+  openaiArch: 'https://developers.openai.com/blog/architectural-visualization-with-astra',
+  claudeVision: 'https://platform.claude.com/docs/en/build-with-claude/vision',
+  claudeMemory: 'https://code.claude.com/docs/en/memory',
+  claudeHeadless: 'https://code.claude.com/docs/en/headless',
+  claudeInteractive: 'https://code.claude.com/docs/en/interactive-mode',
+  claudeModels: 'https://platform.claude.com/docs/en/models/overview',
+  pricing: 'https://platform.claude.com/docs/en/about-claude/pricing',
+  limits: 'https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work',
+  anthropicHarness: 'https://www.anthropic.com/research/harness-design-long-running-apps',
+  // papers
+  vibeprevis: arxiv('2611.15789'), codeedit: arxiv('2610.38231'), goldibench: arxiv('2611.31590'), codingvbench: arxiv('2611.36927'),
+  previsworld: arxiv('2612.02018'), frontiervideo: arxiv('2611.39988'), claybench: arxiv('2611.40848'), vista: arxiv('2605.17312'),
+  // Blender and other 3D software
+  blender: manual(''), frames: manual('render/output/animation.html'), noise: manual('render/cycles/optimizations/reducing_noise.html'),
+  eevee: manual('render/eevee/limitations/limitations.html'), motionBlur: manual('render/cycles/render_settings/motion_blur.html'),
+  commandLine: manual('advanced/command_line/arguments.html'), colourManagement: manual('render/color_management/displays_views.html'),
+  blenderReleases: 'https://developer.blender.org/docs/release_notes/',
+  bakeIssue: 'https://projects.blender.org/blender/blender/issues/154889',
+  blenderMcpRepo: 'https://projects.blender.org/lab/blender_mcp',
+  oidn: gh('RenderKit/oidn'), openData: 'https://opendata.blender.org/benchmarks/query/',
+  community: gh('ahujasid/mcp-for-blender'),
+  unrealMcp: 'https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor',
+  unreal: 'https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274',
+  c4d: 'https://www.maxon.net/en/cinema-4d/features/mcp-server', houdini: 'https://www.sidefx.com/products/compare/',
+  godot: 'https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html',
+  touchdesigner: 'https://derivative.ca/community-post/derivative-tdmcp-mcp-server-touchdesigner-beta/75406',
+  // code animation
+  remotion: 'https://www.remotion.dev/docs/agents/claude-code-plugin', threeCanvas: 'https://www.remotion.dev/docs/three-canvas',
+  r3f: 'https://www.remotion.dev/templates/three', three: 'https://threejs.org/', hyper: gh('heygen-com/hyperframes'),
+  hyperExamples: 'https://hyperframes.heygen.com/examples', threeSkills: gh('CloudAI-X/threejs-skills'),
+  cppStyles: gh('petergpt/cpp-3d-styles'), lemo: gh('lemomo-ai/lemo-opuscar'),
+  // skills
+  skills: gh('EL4CTEO/blender-skills'), film: gh('mromidev/claude-blender-skills'), cook: gh('Leonxlnx/cook'), makeShort: gh('nocodehack/make-short'),
+  varg: gh('vargHQ/skills'), shorts: gh('mguzelsoy36/blender-shorts-toolkit'),
+  // video models
+  seedance: 'https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5',
+  kling: 'https://kling.ai/quickstart/kling-4-model-user-guide', klingApi: 'https://kling.ai/document-api/api/video/4-0/video-omni/create-omni-video.md',
+  klingPaid: 'https://kling.ai/document-api/guides/protocols/paid-service.md',
+  ltxLayout: 'https://docs.ltx.io/open-source-model/vfx-post-production/layout-to-render.md',
+  ltxLicence: 'https://raw.githubusercontent.com/Lightricks/LTX-2/HEAD/LICENSE-2_x',
+  luma: 'https://lumalabs.ai/llm-info', runway: 'https://runway.com/mcp/claude', runwayApi: 'https://docs.dev.runwayml.com/guides/models/',
+  runwayPricing: 'https://docs.dev.runwayml.com/guides/pricing/', flow: 'https://flow.google.com/',
+  sora: 'https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-app-discontinuation',
+  omni: 'https://ai.google.dev/gemini-api/docs/omni.md.txt',
+  minimax: 'https://huggingface.co/MiniMaxAI/MiniMax-H3/raw/main/LICENSE',
+  hunyuan: 'https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan3D-2.1/HEAD/LICENSE',
+  // assets
+  poly: 'https://polyhaven.com/license', ambient: 'https://docs.ambientcg.com/license/', blendkit: 'https://www.blenderkit.com/docs/licenses/',
+  fab: 'https://www.fab.com/eula', meshy: gh('meshy-dev/meshy-3d-agent'), meshyChangelog: 'https://docs.meshy.ai/en/api/changelog',
+  tripo: 'https://developers.tripo3d.ai/en/pricing', trellis: gh('microsoft/TRELLIS.2'),
+  mixamo: 'https://community.adobe.com/questions-696/mixamo-faq-licensing-royalties-ownership-eula-and-tos-589400',
+  rokoko: 'https://www.rokoko.com/pricing', paris: 'https://parismusees.paris.fr/en/news/open-content-150000-works-from-the-museum-collections-of-the-city-of-paris-freely-available',
+  chicago: 'https://www.artic.edu/image-licensing', ofl: 'https://openfontlicense.org/ofl-faq/', lxgw: gh('lxgw/LxgwWenKai'),
+  // sound
+  freesound: 'https://freesound.org/help/faq/', sonniss: 'https://gdc.sonniss.com/', stableAudio: 'https://stability.ai/license',
+  eleven: 'https://elevenlabs.io/music-terms', suno: 'https://suno.com/blog/suno-updates-tos',
+  // rendering and output
+  runpod: 'https://www.runpod.io/pricing', runpodStorage: 'https://docs.runpod.io/pods/pricing', vast: 'https://docs.vast.ai/guides/instances/pricing',
+  rebus: 'https://rebusfarm.net/buy/products', sheepit: 'https://www.sheepit-renderfarm.com',
+  ffmpeg: 'https://ffmpeg.org/ffmpeg-formats.html#image2', ffmpegFilters: 'https://ffmpeg.org/ffmpeg-filters.html',
+  // sound, delivery, labels, rights
+  ituSync: 'https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1359-1-199811-I!!PDF-E.pdf', ituFlash: 'https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1702-3-202311-I!!PDF-E.pdf',
+  ebuLoudness: 'https://tech.ebu.ch/docs/r/r128.pdf', netflixTiming: 'https://partnerhelp.netflixstudios.com/hc/en-us/articles/215986007',
+  netflixEn: 'https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977', netflixFr: 'https://partnerhelp.netflixstudios.com/hc/en-us/articles/217351577',
+  netflixGeneral: 'https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617', iris: 'https://github.com/electronicarts/IRIS',
+  ttMusic: 'https://ads.tiktok.com/help/article/commercial-music-library',
+  ytUpload: 'https://support.google.com/youtube/answer/1722171?hl=en', ytShorts: 'https://support.google.com/youtube/answer/15424877?hl=en',
+  ytLength: 'https://support.google.com/youtube/answer/16559651?hl=en', ytDisclose: 'https://support.google.com/youtube/answer/14328491?hl=en',
+  igReels: 'https://help.instagram.com/225190788256708', igLabel: 'https://help.instagram.com/761121959519495', igRanking: 'https://transparency.meta.com/features/explaining-ranking/ig-reels-chaining/',
+  metaSafe: 'https://www.facebook.com/business/help/980593475366490', ttSpecs: 'https://developers.tiktok.com/docs/en/content-posting-api-media-transfer-guide',
+  ttLabel: 'https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content', douyin: 'https://95152.douyin.com/article/15381',
+  euGuidelines: 'https://eur-lex.europa.eu/eli/C/2026/6005/oj/eng', cnTags: 'https://www.news.cn/politics/20260512/47dcf4bcb62145758e861226529c77d5/c.html',
+  cnLabel: 'https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm', cnCourt: 'https://www.court.gov.cn/zixun/xiangqing/511101.html',
+  usCopyright: 'https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf',
+  cspla: 'https://www.culture.gouv.fr/nous-connaitre/organisation-du-ministere/conseil-superieur-de-la-propriete-litteraire-et-artistique-cspla/travaux-et-publications-du-cspla/rapports-de-mission/mission-sur-le-statut-des-productions-de-l-intelligence-artificielle',
+  // film craft
+  redPan: 'https://www.red.com/red-101/camera-panning-speed', colourScript: 'https://studio.blender.org/blog/color-scripting/',
+  shotLength: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3485803/', matchCut: 'https://ualresearchonline.arts.ac.uk/id/eprint/21152/2/4592cb6f-bad6-4ef9-a488-be3cb33fee43.pdf',
+  miniature: 'https://cinematography.net/edited-pages/MiniatureFormula.htm', miniatureBlur: 'https://escholarship.org/content/qt3ts0x35k/qt3ts0x35k.pdf',
+  godzilla: 'https://beforesandafters.com/2024/05/01/for-godzillas-walk-we-put-a-speedometer-on-his-feet-just-to-see-how-fast-they-go/',
+  shinyMotion: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3246380/', lasseter: 'https://courses.cs.washington.edu/courses/cse557/08wi/projects/animator/linkedItems/lasseter.pdf',
+  // cases
+  kingy: 'https://kingy.ai/blog/gpt-6-3-astra-blender-portrait-shot-test/', qiita: 'https://qiita.com/tomoki-miso/items/e20d6992ca6c783a6019',
+  tankai: 'https://note.com/tank_ai/n/n20d065a3d1dd', tankai2: 'https://note.com/tank_ai/n/n5e208c49c4d4',
+  agentDemosGrand: demos('blob/main/prompts/grand/generations/sonnet-5.5-claude-code/NOTES.md'),
+  agentDemosCrash: demos('tree/main/prompts/crash-test'), agentDemosUnreal: demos('tree/main/prompts/new-york-unreal'),
+  sunwood: gh('Sunwood-ai-labs/blender-pv-production/blob/main/docs/case.md'), codeCinema: 'https://www.ellquartz.com/projects/code-cinema',
+  castle: gh('Leonxlnx/castle-cinematic/blob/main/docs/STATUS.md'), escapement: gh('Leonxlnx/escapement'),
+  openshanshui: gh('flowith-ai/OpenShanshui'), gekkode: 'https://www.gekkode.com/en/intelligence-artificielle/claude-blender-3d-creature-test/',
+  manfye: gh('manfye/blender-film-making'), minahk: 'https://nicolasminahk.com/articulos/corto-animado-con-claude/',
+  leartist: 'https://www.le-artist.cz/en/blog/blender-ai-claude-mcp', afterglow: gh('Leonxlnx/afterglow'),
+  watershed: gh('Leonxlnx/watershed/blob/main/docs/production.md'), riley: 'https://agentnative.inc/resources/blender-video-process',
+  launchFilm: 'https://x.com/dkundel/status/2131522632688291959', tdHarness: gh('chickensintrees/touchdesigner-harness'),
+  cityFlight: 'https://www.youtube.com/watch?v=ZN-Ugd-4HDM', forestCar: 'https://www.youtube.com/watch?v=Udahf4a0UwQ', snowCar: 'https://www.youtube.com/watch?v=BagZ55ac4xs',
+  films: 'https://films.rex31.com/{L}/', film1200: 'https://films.rex31.com/{L}/1200/', filmEau: 'https://films.rex31.com/{L}/eau/', filmBabel: 'https://films.rex31.com/{L}/babel/'
 };
+
+export const categories = ['native', 'agent', 'code', 'asset', 'video', 'sound', 'render'];
+// name, category, address. The use, limit and set-up of each tool are in pages/<language>/tools.mjs.
 export const tools = [
-  ['Blender','native','blender','建模、布光和渲染，交付可继续修改的 .blend 文件。','逐帧渲染耗时取决于场景、采样和设备。','用 Python 设置相机和关键帧，输出图像序列。'],
-  ['Blender MCP','native','blenderMcp','从 Claude 检查或修改打开的 Blender 场景。','镜头设计和渲染参数仍要写进工程。','在 Blender 中启用对应扩展，再连接 MCP 客户端。'],
-  ['mcp-for-blender','native','community','社区维护的 Blender 连接器，含模型和环境素材的接入示例。','连接器可以执行代码，使用前要核对工具权限。','将社区插件与它对应的服务端配对使用。'],
-  ['Cinema 4D MCP','native','c4d','在已有的 Cinema 4D 工程中调整对象和动态图形。','制作端需要可用的 Cinema 4D 环境。','沿用项目已有的 MoGraph 和渲染设置。'],
-  ['Unreal Engine MCP','native','unreal','在 Unreal Editor 中调用编辑器工具、查看场景。','插件能力和项目使用的引擎版本有关。','在 Sequencer 中管理镜头，使用 Movie Render Queue 输出。'],
-  ['Remotion','code','remotion','用 React 排列镜头、字幕与音轨。','复杂三维场景需要额外的渲染组件。','用参数替换产品名称、语言或画幅。'],
-  ['React Three Fiber','code','r3f','把 Three.js 场景写成 React 组件。','导出视频时，动画应当能按指定帧重复计算。','在 Remotion 的 ThreeCanvas 中渲染。'],
-  ['Three.js','code','three','在浏览器里控制模型、材质、相机和光照。','录音、时间线和视频编码需要另行安排。','配合 Remotion 或逐帧导出工具。'],
-  ['HyperFrames','code','hyper','用网页元素编排界面演示、文字和媒体。','需要模型和灯光的镜头要另做三维场景。','把已有网页动效与录屏放进同一条时间线。'],
-  ['blender-film','skill','film','夜间城市穿越镜头，附飞行路径、灯光和声音制作脚本。','飞行速度和机位需要按场景比例调整。','配合 Blender，参看作者的城市夜航成片。'],
-  ['blender-forest','skill','film','拆解森林布景、植被散布和汽车运动。','树木密度和材质会影响显存占用。','用代表帧检查植被、车身反射和投影。'],
-  ['blender-car-film','skill','film','雪夜汽车短片的分镜、降雪与多机位制作脚本。','车辆模型及外部素材要按项目替换。','分镜使用同一套资产，分别输出再剪辑。'],
-  ['EL4CTEO / blender-skills','skill','skills','按任务查找建模、UV、材质、绑定和烘焙说明。','每项技能对 Blender 版本的要求可能不同。','按当前镜头需要选用对应技能。'],
-  ['claude-3d-harness','skill','harness','管理制作阶段、技能版本和中间产物。','接管已有工程前要核对其目录约定。','对照仓库中的场景阶段和检查点使用。'],
-  ['CloudAI-X / threejs-skills','skill','threeSkills','查阅 Three.js 的动画、着色器和性能示例。','视频时间线和导出需要另外实现。','配合 Three.js 场景或 R3F 组件。'],
-  ['cinematic-3d-video','skill','cinematic','以 Three.js 场景、浏览器截图和 FFmpeg 制作短片。','先检查模板在目标浏览器中的逐帧输出。','适合可用几何体描述的片头或标志动画。'],
-  ['Meshy 3D Agent','asset','meshy','从文字或参考图生成模型，再导入场景。','模型尺寸、拓扑和轮廓需要人工核对。','导入 Blender 后对照产品参考图检查。'],
-  ['Poly Haven','asset','poly','检索 CC0 环境光贴图、纹理和模型。','下载分辨率影响工程大小和渲染内存。','用 HDRI 布光，按实际画面尺寸选择纹理。'],
-  ['FFmpeg','asset','ffmpeg','把连续帧合成视频，编码并封装音轨。','序列编号和输入帧率要与渲染设置一致。','读取 Blender 或浏览器导出的帧序列。'],
-  ['Runway MCP','video','runway','从 Claude 调用 Runway 的图像和视频工具。','需要 Runway 账号，生成用量单独核算。','用分镜和主体图生成候选片段，再剪辑。'],
-  ['Google Flow','video','flow','以参考素材生成和编排视频镜头。','可用模型与输入形式取决于当前产品设置。','先比较同一主体在相邻镜头中的外观。'],
-  ['Kling AI','video','kling','用可灵的参考图、提示词和关键帧控制生成镜头。','局部几何尺寸难以逐项指定。','保留参考图和生成参数，剪辑时检查连续性。']
+  ['Blender', 'native', 'blender'], ['Unreal Engine', 'native', 'unreal'], ['Cinema 4D', 'native', 'c4d'], ['Houdini', 'native', 'houdini'],
+  ['Godot', 'native', 'godot'], ['TouchDesigner', 'native', 'touchdesigner'],
+  ['Blender MCP', 'agent', 'blenderMcpRepo'], ['mcp-for-blender', 'agent', 'community'], ['Unreal MCP', 'agent', 'unrealMcp'],
+  ['codex-plugin-cc', 'agent', 'codexPlugin'], ['EL4CTEO / blender-skills', 'agent', 'skills'], ['claude-blender-skills', 'agent', 'film'],
+  ['cook', 'agent', 'cook'], ['make-short', 'agent', 'makeShort'],
+  ['Remotion', 'code', 'remotion'], ['HyperFrames', 'code', 'hyper'], ['Three.js', 'code', 'three'], ['React Three Fiber', 'code', 'r3f'],
+  ['threejs-skills', 'code', 'threeSkills'], ['cpp-3d-styles', 'code', 'cppStyles'], ['Lemo-Opuscar', 'code', 'lemo'],
+  ['Poly Haven', 'asset', 'poly'], ['ambientCG', 'asset', 'ambient'], ['Blendkit', 'asset', 'blendkit'], ['Fab', 'asset', 'fab'],
+  ['Meshy', 'asset', 'meshy'], ['Tripo', 'asset', 'tripo'], ['TRELLIS.2', 'asset', 'trellis'], ['Mixamo', 'asset', 'mixamo'], ['Rokoko', 'asset', 'rokoko'],
+  ['Paris Musées', 'asset', 'paris'], ['LXGW WenKai', 'asset', 'lxgw'],
+  ['Seedance 2.5', 'video', 'seedance'], ['Kling 4.0', 'video', 'kling'], ['LTX-2.5', 'video', 'ltxLayout'], ['Luma Ray3.2', 'video', 'luma'],
+  ['Runway', 'video', 'runway'], ['Google Flow', 'video', 'flow'],
+  ['Freesound', 'sound', 'freesound'], ['Sonniss GDC', 'sound', 'sonniss'], ['Stable Audio 3', 'sound', 'stableAudio'], ['ElevenLabs', 'sound', 'eleven'], ['Suno', 'sound', 'suno'],
+  ['RunPod', 'render', 'runpod'], ['Vast.ai', 'render', 'vast'], ['RebusFarm', 'render', 'rebus'], ['SheepIt', 'render', 'sheepit'], ['FFmpeg', 'render', 'ffmpeg']
 ];
-export const caseTypes = {film:'作者成片',template:'模板与样例',demo:'技术演示'};
+
+export const caseTypes = ['film', 'process', 'test'];
+// key, type, author, address. The name and what to look at are in pages/<language>/cases.mjs, in this order.
 export const cases = [
-  ['城市夜航','film','mromidev / Blender','10 秒第一人称飞行。对照相机路径，观察近景建筑掠过画面时的速度。','https://www.youtube.com/watch?v=ZN-Ugd-4HDM'],
-  ['林间行车','film','mromidev / Blender','车辆经过密林。留意树木重复的间距和车身反射的变化。','https://www.youtube.com/watch?v=Udahf4a0UwQ'],
-  ['雪夜汽车短片','film','mromidev / Blender','20 秒、六个机位。观察切换机位后，车灯、雪和汽车方向如何衔接。','https://www.youtube.com/watch?v=BagZ55ac4xs'],
-  ['教室场景与 Blender MCP','demo','Blender Lab','查看官方连接器如何读取场景、调用 Blender 工具。',urls.blenderMcp],
-  ['社区插件的场景示例','demo','ahujasid','作者展示建模指令与外部素材导入，仓库附插件源码。',urls.community],
-  ['雨夜屋顶房间','demo','claude-3d-harness','对照灰模和成图，辨认哪些细节来自几何、材质和后期。',urls.harness],
-  ['三维手机模板','template','Remotion / React Three Fiber','打开 Studio 预览，按帧拖动，再对照模板里的相机和产品模型。',urls.r3f],
-  ['网页动效与发布片','template','HeyGen / HyperFrames','查看不同模板如何安排标题、界面录屏和转场。','https://hyperframes.heygen.com/examples'],
-  ['Cinema 4D 场景编辑','demo','Maxon','查看官方演示中的对象选择和场景修改操作。',urls.c4d],
-  ['Unreal 编辑器连接示例','demo','Epic Games','查阅插件启用条件、连接方法和编辑器内可调用的工具。',urls.unreal],
-  ['三维道具生成','demo','Meshy','查看模型生成、贴图、绑定和资产导出的示例。',urls.meshy],
-  ['在 Claude 中调用 Runway','demo','Runway','官方连接示例说明了如何在对话中请求图像或视频。',urls.runway],
-  ['Flow TV 作品选','template','Google Flow','按频道观看短片，对照镜头之间的主体一致性。','https://labs.google/flow/tv/channels'],
-  ['参考图与关键帧','template','Kling AI','从官方示例比较参考图、动作描述和输出片段。',urls.kling]
+  ['film', 'REX', 'film1200'], ['film', 'REX', 'filmBabel'], ['film', 'REX', 'filmEau'],
+  ['film', 'flowith-ai', 'openshanshui'], ['film', 'Leonxlnx', 'escapement'], ['film', 'Leonxlnx', 'afterglow'], ['film', 'Leonxlnx', 'watershed'],
+  ['film', 'mromidev', 'cityFlight'], ['film', 'mromidev', 'forestCar'], ['film', 'mromidev', 'snowCar'],
+  ['process', 'tank_ai', 'tankai'], ['process', 'Riley Brown', 'riley'], ['process', 'OpenAI', 'openaiArch'], ['process', 'OpenAI', 'launchFilm'],
+  ['process', 'Nicolás Minahk', 'minahk'], ['process', 'manfye', 'manfye'], ['process', 'mguzelsoy36', 'shorts'], ['process', 'Ellquartz', 'codeCinema'],
+  ['process', 'vargHQ', 'varg'], ['process', 'chickensintrees', 'tdHarness'],
+  ['test', 'RezAIT00', 'agentDemosCrash'], ['test', 'RezAIT00', 'agentDemosUnreal'], ['test', 'Gekkode', 'gekkode'], ['test', 'Kingy AI', 'kingy'],
+  ['test', 'Le Artist', 'leartist'], ['test', 'Sunwood', 'sunwood']
 ];
+
+// The list at the end of the handbook. Names stay in the language of the source.
+export const sources = {
+  agents: [['OpenAI, GPT-6.3 Astra', 'astraLaunch'], ['OpenAI, video understanding', 'codexVideo'], ['Codex sandboxing', 'codexSandbox'], ['Codex rules', 'codexRules'], ['Codex non-interactive mode', 'codexExec'], ['Codex pricing', 'codexPricing'],
+    ['AGENTS.md', 'agentsMd'], ['Claude vision', 'claudeVision'], ['Claude Code memory', 'claudeMemory'], ['Claude Code headless', 'claudeHeadless'], ['Claude models', 'claudeModels'], ['Claude API pricing', 'pricing'], ['Anthropic, harness design for long-running apps', 'anthropicHarness'], ['OpenAI, architectural visualization with Astra', 'openaiArch']],
+  papers: [['VibePrevisBench', 'vibeprevis'], ['3DCodeEdit', 'codeedit'], ['GoldiBench', 'goldibench'], ['CodingVBench', 'codingvbench'], ['PrevisWorld', 'previsworld'], ['FrontierVideo', 'frontiervideo'], ['ClayBench', 'claybench'], ['VISTA', 'vista'],
+    ['Lasseter 1987, Principles of Traditional Animation Applied to 3D', 'lasseter']],
+  blender: [['Blender release notes', 'blenderReleases'], ['Blender manual, animation output', 'frames'], ['Blender manual, command line', 'commandLine'], ['Blender manual, reducing noise', 'noise'], ['Blender manual, colour management', 'colourManagement'], ['Blender issue 154889', 'bakeIssue'], ['Blender Open Data', 'openData'], ['OpenImageDenoise', 'oidn'], ['Remotion, ThreeCanvas', 'threeCanvas']],
+  video: [['Seedance 2.5', 'seedance'], ['Kling 4.0 API', 'klingApi'], ['LTX-2.5 Layout to Render', 'ltxLayout'], ['Runway API models', 'runwayApi'], ['Runway API pricing', 'runwayPricing']],
+  delivery: [['FFmpeg image sequences', 'ffmpeg'], ['FFmpeg filters', 'ffmpegFilters'], ['YouTube upload settings', 'ytUpload'], ['EBU R 128', 'ebuLoudness'], ['EU guidelines on Article 50', 'euGuidelines'], ['CAC labelling measures', 'cnLabel'], ['Poly Haven licence', 'poly']]
+};

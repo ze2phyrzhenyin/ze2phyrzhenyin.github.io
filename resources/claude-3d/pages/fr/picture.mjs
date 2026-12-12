@@ -1,0 +1,134 @@
+export default {
+  nav: 'Image',
+  title: 'Image',
+  sections: [
+    {id: 'default', title: 'Deux traitements de la même scène', blocks: [
+      {compare: 'default', alt: 'Le bol et les trois oranges, même caméra', labels: ['Éclairé de partout', "Film d'exemple"], caption: "Image 110. Les objets, la caméra et le numéro d'image sont les mêmes."},
+      "La première version d'un agent ressemble souvent à « Éclairé de partout » : des lampes tout autour, une seule rugosité par matériau, des arêtes sans chanfrein, des couleurs sorties telles quelles. Les différences sont reprises plus bas une par une, avec un seul changement à chaque fois. Toutes les images viennent du [projet d'exemple](#handbook/kit) ; `--variant` permet de les refaire."
+    ]},
+    {id: 'light', title: 'Lumière', blocks: [
+      {compare: 'light', alt: 'La même nature morte sous deux éclairages', labels: ['Uniforme', 'Une fenêtre'], caption: 'Seules les lumières ont changé.'},
+      {list: [
+        "Un éclairage principal dont on sait dire d'où il vient. Placé de côté ou de trois quarts arrière, il donne à l'objet une face claire, une face sombre et une ombre.",
+        "Plus la source est grande et proche, plus l'ombre est douce. Le soleil d'un ciel dégagé donne une ombre dure ; un ciel couvert ou une grande fenêtre, une ombre douce.",
+        'Avec un soleil un peu chaud et une lumière du ciel un peu bleue, les ombres ne sont pas bouchées.',
+        "Éteignez d'abord tous les appoints, puis rallumez-les un par un. Dans le court film d'architecture d'OpenAI, Astra a supprimé les appoints cachés qui aplatissaient les pièces, et chaque source correspond à un luminaire visible ([journal de production](openaiArch)).",
+        "L'émail, le métal et le verre se voient par ce qu'ils reflètent. Donnez-leur une fenêtre ou un panneau lumineux ; sans rien à refléter, ils paraissent gris.",
+        "Réglez l'exposition sur trois images, la plus claire, la plus sombre et la plus ordinaire, avant de passer aux autres plans."
+      ]}
+    ]},
+    {id: 'material', title: 'Matériaux', blocks: [
+      {compare: 'material', alt: 'La même nature morte avec deux niveaux de détail des matériaux', labels: ['Rugosité unique', 'Avec détails'], caption: "Les lumières et la caméra n'ont pas bougé."},
+      {list: [
+        "Modélisez à la taille réelle, en mètres. La translucidité, la profondeur de champ et les simulations dépendent des dimensions. Si elles sont fausses, aucun réglage de matériau ne donnera un bon résultat.",
+        "Chanfreinez les arêtes vives. Sur un bord de table, 2 à 3 millimètres suffisent pour accrocher un reflet.",
+        "Faites varier la rugosité : la surface est plus brillante là où on l'a frottée, plus mate là où on la touche. Ajouter du bruit à la seule couleur ne suffit pas.",
+        "Le relief a trois échelles : la forme visible, les ondulations de quelques millimètres, les creux fins qui ne se voient que de près. Sans gros plan, laissez la plus fine de côté.",
+        "La couleur de base ne doit pas dépasser 0,8, selon le manuel de Blender : une surface trop claire fait rebondir la lumière et ajoute du bruit ([manuel](noise)).",
+        "Le jade, la cire, la pulpe de fruit et la peau sont translucides. Utilisez Random Walk, un maillage fermé et une lumière de dos ou de côté.",
+        "Faites au moins trois variantes d'un même objet. Une texture qui se répète ou deux taches identiques se repèrent au premier coup d'œil.",
+        "C'est au reflet qui bouge que l'on distingue une surface brillante d'une surface mate ([étude](shinyMotion)). Dans un plan qui montre une matière, faites bouger lentement la lumière ou la caméra pendant 2 à 3 secondes, et relisez ce plan en mouvement."
+      ]}
+    ]},
+    {id: 'lens', title: 'Focale et distance', blocks: [
+      {compare: 'lens', alt: 'La même nature morte avec deux focales', labels: ['24 mm, de près', '62 mm, de loin'], caption: 'Le sujet a presque la même taille dans le cadre.'},
+      "Fixez d'abord la distance, puis la focale. À 24 millimètres, de près, l'orange la plus proche est déformée et l'écart de taille entre l'avant et l'arrière est fort. À 62 millimètres avec du recul, les formes sont justes et l'arrière-plan reste contenu.",
+      {table: {head: ['Sujet', 'Focale plein format', 'Hauteur de caméra'], rows: [
+        ['Produit, nature morte', '50 à 100 mm', "À peu près à mi-hauteur de l'objet, ou un peu au-dessus"],
+        ['Intérieur, architecture', '24 à 35 mm', "Yeux d'une personne debout, environ 1,6 m, verticales bien droites"],
+        ['Personnes', '35 à 85 mm', 'Hauteur des yeux ; la contre-plongée donne de la force, la plongée en retire'],
+        ['Grands espaces', "24 mm pour donner de l'espace, 100 mm et plus pour rapprocher les montagnes", 'Placer un élément dont la taille est connue'],
+        ['Très petits objets', '85 à 100 mm', 'Au ras de la table']
+      ]}}
+    ]},
+    {id: 'focus', title: 'Profondeur de champ', blocks: [
+      {compare: 'focus', alt: 'La même nature morte avec trois profondeurs de champ', labels: ['Tout net', 'f/5,6', 'f/1'], caption: '62 mm, à environ 53 centimètres du sujet.'},
+      {list: [
+        "Le point suit le sujet. Une seule bascule de point, avec sa première et sa dernière image notées. Dans le premier plan du film d'exemple, la bascule occupait tout le plan et aucune image n'était nette ; elle a été ramenée aux images 26 à 46.",
+        "Avec trop de flou, des immeubles ou des montagnes ressemblent à des maquettes sur une table ; une expérience l'a montré ([article](miniatureBlur)). Pour les vues lointaines, fermez à f/8 ou plus, ou désactivez la profondeur de champ.",
+        "Utilisez les ouvertures d'un vrai objectif. Pour un arrière-plan plus flou, rapprochez-vous du sujet ou prenez une focale un peu plus longue, sans écrire f/0,2.",
+        'Un texte ou un logo qui doit être net dans le film se place dans le plan de mise au point.'
+      ]}
+    ]},
+    {id: 'contact', title: 'Contact', blocks: [
+      {compare: 'contact', alt: "L'orange au-dessus de la table, puis posée dessus", labels: ['4 mm au-dessus', 'Posée'], caption: "Regardez l'ombre sous l'orange."},
+      "Sous un objet posé, l'ombre est la plus noire et la plus étroite au point de contact. À 4 millimètres au-dessus, elle s'étale déjà. Calculez le sommet le plus bas du maillage, amenez-le à la hauteur de la table, puis enfoncez-le de quelques dixièmes de millimètre. Un objet mou s'aplatit au contact, un objet lourd creuse un support mou.",
+      "Autour du contact, il y a aussi de la poussière, un interstice et une bande de reflets plus sombres. À faire en gros plan, inutile de loin."
+    ]},
+    {id: 'blur', title: 'Flou de mouvement', blocks: [
+      {compare: 'blur', alt: "L'orange qui roule, avec et sans flou de mouvement", labels: ['Sans', 'Demi-image'], caption: "Image 96, l'orange de droite est en train de rouler."},
+      "Blender ne l'active pas par défaut. Un obturateur à 0,5 expose pendant une demi-image, comme l'obturateur à 180 degrés du cinéma. Sans flou, un mouvement rapide saccade. Le déplacement d'une lampe n'est pas pris en compte : pour voir la traînée de phares, remplacez la lampe par un maillage émissif ([manuel](motionBlur))."
+    ]},
+    {id: 'colour', title: 'Conversion des couleurs', blocks: [
+      {compare: 'colour', alt: 'La même image avec deux conversions des couleurs', labels: ['Standard', 'AgX'], caption: "Regardez la partie la plus claire de l'orange."},
+      "Le rendu calcule des luminances bien au-delà de ce qu'un écran affiche, et il faut choisir une façon de les ramener dans cette plage. Choisissez avant d'éclairer : si vous en changez, chaque plan est à régler à nouveau.",
+      {table: {head: ['Conversion', 'Le rouge 230, 0, 38 devient', 'Convient à'], rows: [
+        ['Standard', '230, 0, 38', 'Graphisme à plat, style illustration'],
+        ['Khronos PBR Neutral', '228, 9, 38', "Plans dont les couleurs doivent correspondre à un catalogue de produits"],
+        ['AgX', '207, 46, 42', 'Soleil, nuit, forts contrastes'],
+        ['ACES 2.0', '175, 19, 31', 'Livraison à une équipe qui utilise ACES'],
+        ['Filmic', '197, 0, 40', 'Anciens projets. Officiellement remplacé par AgX']
+      ]}},
+      "Dans l'ordre : rendre en EXR linéaire, composer la brume et les couches en linéaire, appliquer AgX, étalonner, ajouter le logo et le titre, enregistrer en PNG 16 bits, puis encoder avec les métadonnées BT.709. La conversion ne s'applique qu'une fois ; appliquée deux fois, elle grise l'image.",
+      "Valeurs mesurées dans Blender 5.2.3 sur une pastille de couleur émissive. Le logo et le titre ne passent pas par AgX : ajoutez-les une fois la 3D convertie. Étalonnez avec une table fixe. Un calcul automatique d'après la luminosité de chaque image ferait alterner clair et sombre."
+    ]},
+    {id: 'camera', title: 'Caméra et coupes', blocks: [
+      {table: {head: ['Mouvement', 'Valeurs de départ', 'Sert à'], rows: [
+        ['Panoramique', "Au moins 7 secondes pour parcourir une largeur d'image ; en 1920 de large à 24 images/s, environ 11 pixels par image", "Faire sentir l'espace. Plus vite, ajouter du flou ou passer franchement au filé"],
+        ['Travelling avant', "Le sujet grossit d'environ 10 à 30 % dans un plan", "Attirer l'attention sur un élément"],
+        ['Orbite', "5 à 15 degrés par seconde pour un produit, avec le centre, le rayon et les angles de départ et d'arrivée", 'Montrer la forme et les reflets'],
+        ['Travelling latéral', "Un avant-plan passe devant l'objectif", 'Rendre les distances lisibles'],
+        ['Grue', "S'arrêter sur ce qu'il faut regarder", "Passer du détail à l'ensemble"],
+        ['Plan fixe', "Un seul élément bouge dans l'image", 'Garder pour le moment le plus important']
+      ]}},
+      "Les 7 secondes viennent des [recommandations de RED](redPan). Les autres valeurs sont des points de départ tirés de l'expérience, pas une norme. Un seul mouvement par plan, adouci aux deux bouts, sur une seule courbe et sans image clé ajoutée en chemin.",
+      {list: [
+        "Pour chaque plan, écrivez en une phrase ce que le spectateur regarde, puis vérifiez que c'est la seule chose qui bouge, ou la seule qui ne bouge pas. Les agents aiment tout animer ; il faut souvent en retirer.",
+        "Rendez les images clés en silhouettes noir et blanc. Si l'action ne se lit pas, changez d'abord le cadre ou la pose, et laissez les matériaux pour plus tard.",
+        "Réduisez les plans à des vignettes et alignez-les sur une rangée, en ne gardant que les couleurs principales et la direction de la lumière, pour voir si la suite s'enchaîne bien. Le studio de Blender le fait même pour des animations très courtes ([article](colourScript)).",
+        "Dans les films hollywoodiens de 1935 à 2010, les plans raccourcissent sans cesse, jusqu'à moins de 4 secondes en moyenne après 2000 ([étude](shotLength)). À cette durée, 60 secondes contiennent environ 15 plans ; avec 3 seulement, chacun doit contenir un changement.",
+        "Pour une coupe discrète, les premières images du plan suivant continuent le mouvement et le son se prolonge. Dans une expérience, les spectateurs repéraient plus facilement la coupe quand le mouvement manquait après elle ; le retirer avant ne faisait pas de différence nette ([étude](matchCut)).",
+        "Un plan-séquence se fabrique par morceaux. De part et d'autre de la jonction, la caméra, la vitesse, la focale et la lumière doivent être identiques. Essayez d'abord la jonction en basse résolution."
+      ]}
+    ]},
+    {id: 'scale', title: 'Échelle', blocks: [
+      "Le spectateur juge la taille d'après le temps. Un objet qui tombe de sa propre hauteur et une tour qui s'écroule ne mettent pas du tout le même temps :",
+      {table: {head: ['Hauteur', "Chute jusqu'au sol"], rows: [['2 m', '0,64 seconde'], ['20 m', '2,0 secondes'], ['200 m', '6,4 secondes']]}},
+      "Un éboulement, une vague géante ou un immeuble qui s'écroule trop vite ressemble à une maquette. Pour qu'un objet paraisse 25 fois plus grand, sa chute doit être 5 fois plus lente, soit la racine carrée du rapport de taille ([formule pour filmer les miniatures](miniature)). Pour l'eau, il faut aussi des gouttes et une mousse plus fines ; ralentir ne suffit pas.",
+      {list: [
+        "Placez dans l'image un élément dont la taille est connue : une personne, une porte, un bateau, un oiseau, une fenêtre.",
+        "Voilez les lointains : plus c'est loin, plus c'est pâle et proche de la couleur du ciel.",
+        "Un grand objet a des détails nombreux et petits : des châssis de fenêtre sur un immeuble, des arbres sur une montagne, des cordages sur un bateau.",
+        "La caméra aussi a un poids. Un drone parcourt quelques mètres par seconde, il ne fait pas le tour d'une ville en une seconde.",
+        "Un géant n'est pas lent tout le temps. Le directeur de l'animation de « Godzilla x Kong : Le Nouvel Empire » parle de mouvements tantôt rapides, tantôt lents, d'une longue prise d'élan, et de poussière et d'eau qui retombent lentement ([entretien](godzilla))."
+      ]}
+    ]},
+    {id: 'matter', title: 'Météo et matières', blocks: [
+      {table: {head: ['À faire', 'Méthode', 'Attention'], rows: [
+        ['Neige au sol', "Lancer des rayons vers le haut depuis les surfaces ; la neige ne tient que là où l'on voit le ciel, plus mince quand la pente augmente. Convertir ensuite en maillage", "Pas de neige sous les avant-toits. L'extension Real Snow n'est plus maintenue"],
+        ['Chute de neige, pluie', 'Instances de gouttes allongées avec flou de mouvement, une couche de grosses gouttes au premier plan, une couche de fines au loin', 'Visible seulement à contre-jour'],
+        ['Brouillard', 'Rendre une passe Mist, puis mélanger au compositing la couleur du brouillard selon la distance', 'La densité se règle au compositing, sans bruit. Volumétrique seulement pour voir des rayons'],
+        ['Nuages', "Photo d'un vrai ciel placée au loin, avec du brouillard", "Nous avons essayé des nuages volumétriques procéduraux : 340 secondes à 15 minutes par image, et un aspect de pop-corn ; avec une photo, 10 à 60 secondes"],
+        ['Mer', 'Modificateur Ocean, Time à vitesse constante, déplacement et écume précalculés en textures', "Pour un étang ou un verre d'eau, une surface plane avec des rides"],
+        ["Surface vue de sous l'eau", "Une surface d'eau, indice de réfraction 1,33, caméra vers le haut", "Au-dessus, un disque clair d'environ 97 degrés ; autour, un miroir"],
+        ['Verre, gobelets', 'Épaisseur réelle, caustiques de réfraction activées, une zone claire derrière', 'Blender 5.3 a un paramètre Dispersion pour les franges irisées du prisme'],
+        ['Jade, marbre, glace', 'Diffusion sous la surface (subsurface) et une mince couche brillante. Pour la glace, indice de réfraction 1,31, fissures et bulles en vraie géométrie', 'Éclairer de dos ou de côté'],
+        ["Encre, peinture à l'huile", "Valeurs réduites à quelques paliers, filtre Kuwahara et contours Line Art, texture de papier en dernier", 'Essayer sur un plan en mouvement : les touches grouillent facilement dans les détails'],
+        ['Entrer dans un tableau', "Volumes simples d'après les grandes formes du tableau, sur lesquels UV Project projette l'image depuis le point de vue du peintre", 'La caméra ne peut bouger que de quelques degrés ; les parties cachées sont à repeindre'],
+        ['Ville la nuit', 'Immeubles instanciés ; le numéro de chaque fenêtre détermine si elle est allumée et de quelle couleur', "Pour les fenêtres proches, interior mapping, qui montre les murs de la pièce"],
+        ['Forêt, foule', 'Faire 5 à 10 modèles et en instancier des milliers, avec taille, orientation et départ du mouvement aléatoires', "Tirer les valeurs d'un numéro stable : quand la densité change, tout ne change pas de place"],
+        ["Vol d'oiseaux, banc de poissons", 'Trois règles, séparation, alignement, cohésion, calculées puis écrites en images clés', 'Fixer la graine aléatoire'],
+        ['Objet 3D dans un plan filmé', "Noter la focale et le capteur, retrouver la caméra ; Shadow Catcher pour recevoir l'ombre ; photographier sur place un panorama de la lumière", "La caméra doit se déplacer : un panoramique pur ne permet pas de calculer l'espace"]
+      ]}},
+      "Les nuages et l'eau viennent de nos propres films. Le reste est tiré du manuel de Blender et d'articles, sans que nous ayons rendu chaque cas. Avant de commencer, faites l'essai d'une seconde décrit à la page [Étapes](#workflow/risk)."
+    ]},
+    {id: 'style', title: 'Style', blocks: [
+      "À côté du réalisme, il existe des voies bien moins chères. OpenShanshui place 570 montagnes peintes dans un espace 3D, sans calcul de lumière, en 3 à 4 secondes par image de 2560 pixels de large ([projet](openshanshui)). Paysages à l'encre, papier découpé et illustration peuvent suivre cette méthode ; le verre et le métal, non.",
+      {list: [
+        "[cpp-3d-styles](cppStyles) : 630 styles, chacun avec un extrait de 6 secondes et le code C++ qui le produit. Pour choisir une direction.",
+        '[Lemo-Opuscar](lemo) : 99 styles par le code, pour des films stylisés de 30 à 60 secondes, sans Blender.',
+        "Une fois le style choisi, écrivez-le en règles : nombre de couleurs, contours ou non, paliers d'ombre, dessins par seconde. À 12 dessins par seconde, on retrouve l'impression du dessin à la main."
+      ]}
+    ]}
+  ]
+};

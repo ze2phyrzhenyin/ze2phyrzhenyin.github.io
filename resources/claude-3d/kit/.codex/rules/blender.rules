@@ -1,0 +1,9 @@
+# The macOS sandbox of Codex hides the GPU and Blender stops at start. This lets Blender, and only Blender, run outside it.
+# Loaded when the project is trusted. Test: codex execpolicy check --rules .codex/rules/blender.rules -- blender -b -P film/render.py
+prefix_rule(
+    pattern = ["blender", "-b", "--factory-startup", "-noaudio"],
+    decision = "prompt",
+    justification = "Blender needs the GPU, which the sandbox hides",
+    match = ["blender -b --factory-startup -noaudio --python-exit-code 3 -P film/render.py -- --quality grey --frames 1"],
+    not_match = ["blender film.blend"],
+)

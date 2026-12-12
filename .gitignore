@@ -39,3 +39,6 @@ resources/rural-ai/prompt.zh.md
 resources/rural-ai/contacts.csv
 resources/rural-ai/content/
 resources/rural-ai/translate/
+
+# Python caches of the sample film (resources/claude-3d/kit)
+__pycache__/

@@ -1,0 +1,63 @@
+{
+  "title": "Trois oranges",
+  "fps": 24,
+  "resolution": [1920, 1080],
+  "frames": 192,
+  "shots": [
+    {
+      "id": "s01",
+      "from": 1,
+      "to": 60,
+      "purpose": "Light slides over the glaze; the fruit behind comes into focus.",
+      "camera": {
+        "start": {"pos": [-0.150, -0.330, 0.115], "target": [-0.012, 0.000, 0.052], "lens": 85, "fstop": 8.0, "focus": [-0.030, -0.072, 0.062]},
+        "end":   {"pos": [-0.105, -0.345, 0.108], "target": [0.030, 0.010, 0.050], "lens": 85, "fstop": 8.0, "focus": [0.118, 0.026, 0.045]},
+        "ease": "smoother",
+        "focus_frames": [26, 46]
+      },
+      "objects": ["bowl x1", "orange with leaf x1", "orange x1", "slate table", "plaster wall"],
+      "accept": [
+        "Frames 1 to 26: the front of the bowl is sharp, the fruit is soft.",
+        "Frames 46 to 60: the fruit is sharp, the front of the bowl is soft.",
+        "The window reflection moves over the glaze and never jumps."
+      ]
+    },
+    {
+      "id": "s02",
+      "from": 61,
+      "to": 132,
+      "purpose": "An orange rolls in, touches the one at rest, and both settle.",
+      "camera": {
+        "start": {"pos": [0.250, -0.570, 0.074], "target": [0.172, 0.030, 0.042], "lens": 62, "fstop": 5.6, "focus": [0.190, -0.022, 0.040]},
+        "end":   {"pos": [0.215, -0.545, 0.076], "target": [0.150, 0.030, 0.042], "lens": 62, "fstop": 5.6, "focus": [0.190, -0.022, 0.040]},
+        "ease": "smoother"
+      },
+      "objects": ["bowl x1", "orange with leaf x1", "orange x2", "slate table", "plaster wall"],
+      "accept": [
+        "The fruit turns as far as it travels: no sliding.",
+        "Both fruits touch the table in every frame.",
+        "Contact is at frame 109; nothing moves after frame 128."
+      ]
+    },
+    {
+      "id": "s03",
+      "from": 133,
+      "to": 192,
+      "purpose": "The whole still life while the sun goes behind a cloud.",
+      "camera": {
+        "start": {"pos": [0.030, -0.820, 0.215], "target": [0.088, 0.030, 0.076], "lens": 58, "fstop": 5.6, "focus": [0.080, -0.020, 0.040]},
+        "end":   {"pos": [0.030, -0.900, 0.240], "target": [0.088, 0.030, 0.084], "lens": 58, "fstop": 5.6, "focus": [0.080, -0.020, 0.040]},
+        "ease": "smoother"
+      },
+      "objects": ["bowl x1", "orange with leaf x1", "orange x2", "slate table", "plaster wall"],
+      "accept": [
+        "The three fruits are where shot s02 left them.",
+        "The window pattern on the wall fades without a jump.",
+        "The last 12 frames are almost still."
+      ]
+    }
+  ],
+  "action": {
+    "roll": {"start": 61, "contact": 109, "rest": 128, "from_x": 0.560, "speed_at_contact": 0.045}
+  }
+}

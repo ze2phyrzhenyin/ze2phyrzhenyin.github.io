@@ -6,6 +6,7 @@ import {createServer} from 'node:http';
 import {mkdir, readFile, stat} from 'node:fs/promises';
 import {extname, join, normalize} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {tools, cases} from '../../resources/claude-3d/catalog.mjs';
 const {chromium} = await import(process.env.GUIDE_PLAYWRIGHT_MODULE || 'playwright');
 
 const publicRoot = fileURLToPath(new URL('../../public', import.meta.url));
@@ -20,8 +21,11 @@ const server = process.env.GUIDE_URL ? null : createServer(async (request, respo
       file = join(file, 'index.html');
     }
     const body = await readFile(file);
-    response.writeHead(200, {'content-type': types[extname(file)] || 'application/octet-stream', 'content-length': body.length, 'cache-control': 'no-store'});
-    response.end(body);
+    const head = {'content-type': types[extname(file)] || 'application/octet-stream', 'cache-control': 'no-store', 'accept-ranges': 'bytes'};
+    const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.range || '');          // a video can only be moved to another second with ranges
+    const from = range ? Number(range[1]) : 0, to = range && range[2] ? Number(range[2]) : body.length - 1;
+    response.writeHead(range ? 206 : 200, {...head, 'content-length': to - from + 1, ...range && {'content-range': `bytes ${from}-${to}/${body.length}`}});
+    response.end(body.subarray(from, to + 1));
   } catch { response.writeHead(404, {'content-type': 'text/plain'}); response.end('not found'); }
 });
 if (server) await new Promise(done => server.listen(0, '127.0.0.1', done));
@@ -31,33 +35,33 @@ const out = process.env.GUIDE_ARTIFACTS;
 if (out) await mkdir(out, {recursive: true});
 
 const locales = ['zh', 'en', 'fr'];
-const slugs = ['', 'tools/', 'cases/', 'estimate/', 'handbook/'];
+const slugs = ['', 'workflow/', 'agents/', 'picture/', 'estimate/', 'hybrid/', 'delivery/', 'tools/', 'cases/', 'handbook/'];
 const pageName = slug => slug.replace('/', '') || 'home';
 const chinese = /[⺀-⿟　-ヿ㐀-䶿一-鿿豈-﫿＀-￯]/u;
 // What a reader sees in each language. \u00a0 and \u202f are the French non-breaking spaces.
 const expected = {
   zh: {
-    lang: 'zh-CN', nav: ['制作路线', '工具比较', '案例库', '用量估算', '项目手册'], hub: '攻略总览',
-    dark: '深色', light: '浅色', toLight: '切换为浅色模式', toDark: '切换为深色模式', advice: /^录制原始界面.*。在本机逐帧导出一段/,
-    compare: '对比 Remotion', remove: '移除 Remotion', found: '显示 4 项工具', chosen: '已选 3 项，共可选三项。', rows: ['用途', '使用限制', '搭配方式'],
+    lang: 'zh-CN', nav: ['总览', '流程', '分工', '画面', '渲染', '混合', '交付', '工具', '案例', '手册'], hub: '攻略总览',
+    dark: '深色', light: '浅色', toLight: '切换为浅色模式', toDark: '切换为深色模式',
+    compare: '对比 Remotion', remove: '移除 Remotion', found: '显示 {n} 项工具', copied1: '已复制', chosen: '已选 3 项，共可选三项。', rows: ['用途', '限制', '怎么接'],
     render: '480 帧，约 80 分钟', decimal: '375 帧，约 46.25 分钟', single: '1 帧，约 1 分钟', large: '108,000 帧，约 180,000 分钟',
     quota: '约占该额度窗口的 20%', cost: '2.25 美元', invalid: '请填写有效的每帧耗时（秒）。',
     brief: '项目内容：', file: 'claude-3d-项目提示词.txt', prompt: 'developer-kit-prompt.txt', copied: '已复制提示词。'
   },
   en: {
-    lang: 'en', nav: ['Routes', 'Tools', 'Examples', 'Estimates', 'Handbook'], hub: 'All guides',
-    dark: 'Dark', light: 'Light', toLight: 'Switch to light mode', toDark: 'Switch to dark mode', advice: /^Record the original interface.*\. Export a section frame by frame/,
-    compare: 'Compare Remotion', remove: 'Remove Remotion', found: '4 tools shown', chosen: '3 of three selected.', rows: ['Use', 'Limits', 'Setup'],
+    lang: 'en', nav: ['Overview', 'Workflow', 'Agents', 'Picture', 'Rendering', 'Hybrid', 'Delivery', 'Tools', 'Cases', 'Handbook'], hub: 'All guides',
+    dark: 'Dark', light: 'Light', toLight: 'Switch to light mode', toDark: 'Switch to dark mode',
+    compare: 'Compare Remotion', remove: 'Remove Remotion', found: '{n} tools shown', copied1: 'Copied', chosen: '3 of three selected.', rows: ['Use', 'Limits', 'Setup'],
     render: '480 frames, about 80 minutes', decimal: '375 frames, about 46.25 minutes', single: '1 frame, about 1 minute', large: '108,000 frames, about 180,000 minutes',
     quota: 'About 20% of that limit window', cost: '$2.25', invalid: 'Time per frame (seconds): enter a valid number.',
     brief: 'Project: ', file: 'claude-3d-project-prompt.txt', prompt: 'developer-kit-prompt.en.txt', copied: 'Prompt copied.'
   },
   fr: {
-    lang: 'fr', nav: ['Méthodes', 'Outils', 'Exemples', 'Estimations', 'Manuel'], hub: 'Tous les guides',
-    dark: 'Sombre', light: 'Clair', toLight: 'Passer au mode clair', toDark: 'Passer au mode sombre', advice: /^Enregistrez l’interface d’origine.*\. Exportez un passage image par image/,
-    compare: 'Comparer Remotion', remove: 'Retirer Remotion', found: '4\u00a0outils affichés', chosen: '3\u00a0outils sélectionnés sur trois.', rows: ['Usage', 'Limites', 'Mise en œuvre'],
+    lang: 'fr', nav: ['Accueil', 'Étapes', 'Rôles', 'Image', 'Rendu', 'Hybride', 'Livraison', 'Outils', 'Exemples', 'Manuel'], hub: 'Tous les guides',
+    dark: 'Sombre', light: 'Clair', toLight: 'Passer au mode clair', toDark: 'Passer au mode sombre',
+    compare: 'Comparer Remotion', remove: 'Retirer Remotion', found: '{n}\u00a0outils affichés', copied1: 'Copié', chosen: '3\u00a0outils sélectionnés sur trois possibles.', rows: ['Usage', 'Limites', 'Mise en œuvre'],
     render: '480\u00a0images, environ 80\u00a0minutes', decimal: '375\u00a0images, environ 46,25\u00a0minutes', single: '1\u00a0image, environ 1\u00a0minute', large: '108\u202f000\u00a0images, environ 180\u202f000\u00a0minutes',
-    quota: 'Environ 20\u00a0% de cette fenêtre de limite', cost: '2,25\u00a0$', invalid: 'Temps par image (secondes)\u00a0: saisissez un nombre valide.',
+    quota: 'Environ 20\u00a0% de cette fenêtre de quota', cost: '2,25\u00a0$', invalid: 'Temps par image (secondes)\u00a0: saisissez un nombre valide.',
     brief: 'Projet\u00a0: ', file: 'claude-3d-prompt-projet.txt', prompt: 'developer-kit-prompt.fr.txt', copied: 'Prompt copié.'
   }
 };
@@ -67,7 +71,8 @@ try {
   const context = await browser.newContext({viewport: {width: 1280, height: 900}, colorScheme: 'light', permissions: ['clipboard-read', 'clipboard-write']});
   const p = await context.newPage();
   const errors = [];
-  p.on('pageerror', error => errors.push(error.message));
+  // The guide index animates its page changes; Chrome reports it when the next page does not. Not an error of either page.
+  p.on('pageerror', error => { if (!/ViewTransition opt-in disabled/.test(error.message)) errors.push(error.message); });
   p.on('response', response => { if (response.url().startsWith(origin) && response.status() >= 400) errors.push(response.url() + ' ' + response.status()); });
   const byId = id => p.locator('#' + id);
   const ready = () => p.locator('html.enhanced').waitFor({state: 'attached'});
@@ -98,12 +103,19 @@ try {
     assert.equal(await byId('all-guides').innerText(), expected[locale].hub);
     assert.equal(await byId('all-guides').getAttribute('href'), `/guides/${locale}/`);
     assert.equal(await p.locator('.languages a[aria-current="page"]').getAttribute('data-language'), locale);
-    assert.equal((await p.locator('.mast').boundingBox()).height < 80, true, `${locale}/${slug}: one-row header at 1280`);
+    assert((await p.locator('.mast').boundingBox()).height < 110, `${locale}/${slug}: the name and the sections take two rows at 1280`);
+    assert.equal(await p.locator('.main-nav').evaluate(nav => nav.scrollWidth - nav.clientWidth), 0, `${locale}/${slug}: all sections fit at 1280`);
+    // Pictures, links inside the page and code blocks.
+    assert.deepEqual(await p.evaluate(async () => {
+      const broken = [];
+      for (const image of document.images) { image.loading = 'eager'; await image.decode().catch(() => broken.push(image.src)); }
+      for (const link of document.querySelectorAll('main a[href^="#"]')) if (!document.getElementById(link.hash.slice(1))) broken.push(link.hash);
+      return broken;
+    }), [], `${locale}/${slug}: pictures and links inside the page`);
     if (locale !== 'zh') {
       const visible = (await p.locator('body').innerText()).replaceAll('中文', '');
       assert(!chinese.test(visible), `${locale}/${slug}: ${visible.match(new RegExp(`.{0,20}${chinese.source}.{0,20}`, 'u'))?.[0]}`);
     }
-    if (slug === '') await byId('study').evaluate(image => image.decode());
     await shot(`${locale}-${pageName(slug)}-1280`);
   }
 
@@ -128,51 +140,69 @@ try {
     await ready();
     assert.equal(address(), to, from);
   }
+  const codeTools = tools.filter(([, category]) => category === 'code').length;
   await open(`${base}fr/tools/?category=code`);
-  assert.equal(await p.locator('[data-tool]:visible').count(), 4);
+  assert.equal(await p.locator('[data-tool]:visible').count(), codeTools);
 
   const results = {};
   for (const locale of locales) {
     const t = expected[locale], home = `${base}${locale}/`;
     const record = results[locale] = {};
 
-    // Cover: render views, routes and the adviser.
+    // Cover: the film and its grey version change in place at the same second; routes.
     await open(home);
-    for (const view of ['clay', 'detail', 'studio']) {
+    await byId('study').evaluate(async film => { await film.play(); await new Promise(done => setTimeout(done, 900)); film.pause(); });
+    const second = await byId('study').evaluate(film => film.currentTime);
+    assert(second > 0.3 && second < 3);
+    for (const [view, file] of [['grey', 'film-grey'], ['final', 'film']]) {
       await p.locator(`[data-view="${view}"]`).click();
-      await byId('study').evaluate(image => image.decode());
-      assert((await byId('study').getAttribute('src')).endsWith(view + '.webp'));
-      const alt = await byId('study').getAttribute('alt');
-      assert(alt && (locale === 'zh') === chinese.test(alt), `${locale}: image description ${alt}`);
+      await p.waitForFunction(at => Math.abs(document.getElementById('study').currentTime - at) < 0.2, second);
+      assert((await byId('study').evaluate(film => film.currentSrc)).endsWith(`/media/${file}.mp4`));
+      assert((await byId('study').getAttribute('poster')).endsWith(`/media/${file}.webp`));
+      assert.equal(await p.locator(`[data-view="${view}"]`).getAttribute('aria-pressed'), 'true');
     }
-    await p.locator('[data-route="code"]').click();
-    assert(await byId('route-code').isVisible());
-    await p.locator('[data-route="video"]').click();
+    assert.equal(Math.round(await byId('study').evaluate(film => film.duration)), 8);
+    const kit = await p.request.get(origin + await p.locator('.cover a[download]').getAttribute('href'));
+    assert(kit.ok() && (await kit.body()).subarray(0, 2).toString() === 'PK', `${locale}: the film kit is a ZIP file`);
+    await p.locator('[data-route="web"]').click();
+    assert(await byId('route-web').isVisible());
+    await p.locator('[data-route="hybrid"]').click();
     await p.goBack();
-    assert(await byId('route-code').isVisible());
-    await p.locator('.adviser summary').click();
-    await byId('subject').selectOption('ui');
-    assert.match(await byId('advice').innerText(), t.advice);
+    assert(await byId('route-web').isVisible());
     // Switching language keeps the chosen route.
     for (const other of locales.filter(item => item !== locale)) {
       await switchTo(other, '');
-      assert.equal(new URL(p.url()).hash, '#route-code');
-      assert(await byId('route-code').isVisible() && !await byId('route-native').isVisible());
+      assert.equal(new URL(p.url()).hash, '#route-web');
+      assert(await byId('route-web').isVisible() && !await byId('route-blender').isVisible());
       await switchTo(locale, '');
     }
 
     // Tools: filter, search, comparison, and the same view in the other languages.
-    await byId('route-code').locator('a').click();
-    await p.waitForURL(url => url.pathname === `${home}tools/`);
-    await ready();
+    await open(`${home}picture/`);
+    // Pictures compared in place: one at a time, and nothing moves when they change.
+    const compare = p.locator('[data-compare]').nth(4), before = await compare.boundingBox();
+    for (const index of [0, 1, 2]) {
+      await compare.locator(`[data-layer="${index}"]`).click();
+      assert.deepEqual(await compare.locator('.layer').evaluateAll(layers => layers.map(layer => getComputedStyle(layer).visibility)), [0, 1, 2].map(item => item === index ? 'visible' : 'hidden'));
+      assert.equal((await compare.boundingBox()).height, before.height);
+    }
+    // A prompt and a command are copied exactly as shown.
+    await open(`${home}agents/`);
+    for (const kind of ['.prompt', '.code']) {
+      const box = p.locator(kind).first();
+      await box.locator('[data-copy]').click();
+      await p.waitForFunction(([item, word]) => document.querySelector(item + ' [data-copy]').textContent === word, [kind, t.copied1]);
+      assert.equal(await p.evaluate(() => navigator.clipboard.readText()), await box.locator('pre').evaluate(pre => pre.textContent));
+    }
+    await open(`${home}tools/?category=code`);
     assert.equal(await byId('category').inputValue(), 'code');
-    assert.equal(await p.locator('[data-tool]:visible').count(), 4);
-    assert.equal(await byId('found').innerText(), t.found);
+    assert.equal(await p.locator('[data-tool]:visible').count(), codeTools);
+    assert.equal(await byId('found').innerText(), t.found.replace('{n}', codeTools));
     await byId('category').selectOption('all');
     await byId('search').fill('zzz-no-such-tool');
     assert(await byId('no-tools').isVisible());
     await byId('reset-filter').click();
-    assert.equal(await p.locator('[data-tool]:visible').count(), 22);
+    assert.equal(await p.locator('[data-tool]:visible').count(), tools.length);
     record.search = {};
     for (const query of ['blender', 'remotion', 'ffmpeg', 'three.js', 'claude', 'hdri']) {
       await byId('search').fill(query);
@@ -187,7 +217,7 @@ try {
     await p.reload();
     await ready();
     assert.equal(await p.locator('.compare-choice input:checked').count(), 3);
-    assert.equal(await p.locator('.compare-choice input:disabled').count(), 19);
+    assert.equal(await p.locator('.compare-choice input:disabled').count(), tools.length - 3);
     assert.equal(await byId('compare-hint').innerText(), t.chosen);
     for (const other of [...locales.filter(item => item !== locale), locale]) {
       await switchTo(other, 'tools/');
@@ -240,13 +270,14 @@ try {
 
     // Examples: filter, video, downloadable Blender file.
     await open(`${home}cases/`);
-    assert.equal(await p.locator('[data-case]:visible').count(), 14);
+    assert.equal(await p.locator('[data-case]:visible').count(), cases.length);
+    const films = cases.filter(([type]) => type === 'film').length;
     await byId('case-type').selectOption('film');
-    assert.equal(await p.locator('[data-case]:visible').count(), 3);
+    assert.equal(await p.locator('[data-case]:visible').count(), films);
     for (const other of [...locales.filter(item => item !== locale), locale]) {
       await switchTo(other, 'cases/');
       assert.equal(await byId('case-type').inputValue(), 'film');
-      assert.equal(await p.locator('[data-case]:visible').count(), 3);
+      assert.equal(await p.locator('[data-case]:visible').count(), films);
     }
     const video = await p.locator('video').evaluate(async element => {
       await element.play();
@@ -300,7 +331,6 @@ try {
       assert(colours.paper < 70 && colours.ink > 200, `${locale}/${slug}: dark colours ${JSON.stringify(colours)}`);
     }
     await open(home);
-    await byId('study').evaluate(image => image.decode());
     await shot(`${locale}-home-1280-dark`);
     const other = locales[(locales.indexOf(locale) + 1) % 3];
     await switchTo(other, '');
@@ -322,15 +352,16 @@ try {
     for (const locale of locales) for (const slug of slugs) {
       await open(`${base}${locale}/${slug}`);
       assert(await overflow() < 2, `${locale}/${slug} overflows at ${width}`);
-      for (const link of await p.locator('.main-nav a').all()) {
-        const box = await link.boundingBox();
-        assert(box && box.x >= 0 && box.x + box.width <= width + 1, `${locale}/${slug}: navigation fits at ${width}`);
+      const inside = async link => { const box = await link.boundingBox(); return box && box.x >= -1 && box.x + box.width <= width + 1; };
+      assert(await inside(p.locator('.main-nav a[aria-current="page"]')), `${locale}/${slug}: the open section is in view at ${width}`);
+      for (const link of [p.locator('.main-nav a').last(), p.locator('.main-nav a').first()]) {
+        await link.evaluate(element => element.scrollIntoView({block: 'nearest', inline: 'nearest'}));
+        assert(await inside(link), `${locale}/${slug}: every section can be reached at ${width}`);
       }
       assert(await byId('all-guides').isVisible() && await byId('theme').isVisible() && await p.locator('.brand').isVisible());
       assert.equal(await p.locator('.languages a:visible').count(), width === 390 ? 3 : 2);
       const tools = await p.locator('.mast-tools').boundingBox(), brand = await p.locator('.brand').boundingBox();
       assert(Math.abs(tools.y + tools.height / 2 - (brand.y + brand.height / 2)) < 12, `${locale}/${slug}: languages share the first header row at ${width}`);
-      if (slug === '') await byId('study').evaluate(image => image.decode());
       if (width === 390) await shot(`${locale}-${pageName(slug)}-390`);
       if (width === 390 && slug === '') {
         // Navigation and language switching by touch-sized targets.

@@ -1,125 +1,256 @@
 <!doctype html>
-<html lang="en" data-locale="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tool comparison | Making 3D video with Claude</title>
-<meta name="description" content="Tool comparison. Learn how a 3D shot is built from a Blender camera file, and look up tools, examples and render estimates."><link rel="canonical" href="https://zhaoyang.fr/guides/claude-3d/en/tools/">
+<html lang="en" data-locale="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tools | Making 3D video with Claude and Codex</title>
+<meta name="description" content="Tools. Short 3D films with Claude Code, Codex and Blender: shot list, greybox, light and materials, review, render costs, video models, sound and publishing labels, with a sample project you can run."><link rel="canonical" href="https://zhaoyang.fr/guides/claude-3d/en/tools/">
 <link rel="alternate" hreflang="zh-Hans" href="https://zhaoyang.fr/guides/claude-3d/zh/tools/"><link rel="alternate" hreflang="en" href="https://zhaoyang.fr/guides/claude-3d/en/tools/"><link rel="alternate" hreflang="fr" href="https://zhaoyang.fr/guides/claude-3d/fr/tools/"><link rel="alternate" hreflang="x-default" href="https://zhaoyang.fr/guides/claude-3d/en/tools/">
-<link rel="icon" href="/guides/claude-3d/media/studio.webp" type="image/webp"><meta property="og:title" content="Tool comparison | Making 3D video with Claude"><meta property="og:image" content="https://zhaoyang.fr/guides/claude-3d/media/studio.webp">
-<script src="/guides/theme.js?v=20260924c"></script><link rel="stylesheet" href="/guides/claude-3d/guide.css?v=2"><script defer src="/guides/claude-3d/guide.js?v=2"></script></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="mast"><div class="mast-inner"><div class="identity"><a id="all-guides" href="/guides/en/"><span class="hub-arrow" aria-hidden="true">←</span><span class="hub-label">All guides</span></a><span aria-hidden="true">/</span><a class="brand" href="/guides/claude-3d/en/">Video handbook</a></div><nav class="main-nav" aria-label="Guide sections"><a href="/guides/claude-3d/en/" >Routes</a><a href="/guides/claude-3d/en/tools/" aria-current="page">Tools</a><a href="/guides/claude-3d/en/cases/" >Examples</a><a href="/guides/claude-3d/en/estimate/" >Estimates</a><a href="/guides/claude-3d/en/handbook/" >Handbook</a></nav>
-<div class="mast-tools"><div class="languages" aria-label="Language"><a href="/guides/claude-3d/zh/tools/" lang="zh" hreflang="zh-Hans" data-language="zh" >中文</a><a href="/guides/claude-3d/en/tools/" lang="en" hreflang="en" data-language="en" aria-current="page">EN</a><a href="/guides/claude-3d/fr/tools/" lang="fr" hreflang="fr" data-language="fr" >FR</a></div><button id="theme" class="only-js" type="button" aria-label="Switch colour theme"><span aria-hidden="true" class="theme-symbol"></span><span id="theme-label">Theme</span></button></div></div></header>
-<main id="main" class="shell"><header class="page-title"><h1>Tool comparison</h1></header>
+<link rel="icon" href="/guides/claude-3d/media/icon.webp" type="image/webp"><meta property="og:title" content="Tools | Making 3D video with Claude and Codex"><meta property="og:image" content="https://zhaoyang.fr/guides/claude-3d/media/film.webp">
+<script src="/guides/theme.js?v=20260924c"></script><link rel="stylesheet" href="/guides/claude-3d/guide.css?v=3"><script defer src="/guides/claude-3d/guide.js?v=3"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="mast"><div class="mast-inner"><div class="identity"><a id="all-guides" href="/guides/en/"><span class="hub-arrow" aria-hidden="true">←</span><span class="hub-label">All guides</span></a><span aria-hidden="true">/</span><a class="brand" href="/guides/claude-3d/en/">3D video guide</a></div>
+<div class="mast-tools"><div class="languages" aria-label="Language"><a href="/guides/claude-3d/zh/tools/" lang="zh" hreflang="zh-Hans" data-language="zh" >中文</a><a href="/guides/claude-3d/en/tools/" lang="en" hreflang="en" data-language="en" aria-current="page">EN</a><a href="/guides/claude-3d/fr/tools/" lang="fr" hreflang="fr" data-language="fr" >FR</a></div><button id="theme" class="only-js" type="button" aria-label="Switch colour theme"><span aria-hidden="true" class="theme-symbol"></span><span id="theme-label">Theme</span></button></div>
+<nav class="main-nav" aria-label="Guide sections"><a href="/guides/claude-3d/en/" >Overview</a><a href="/guides/claude-3d/en/workflow/" >Workflow</a><a href="/guides/claude-3d/en/agents/" >Agents</a><a href="/guides/claude-3d/en/picture/" >Picture</a><a href="/guides/claude-3d/en/estimate/" >Rendering</a><a href="/guides/claude-3d/en/hybrid/" >Hybrid</a><a href="/guides/claude-3d/en/delivery/" >Delivery</a><a href="/guides/claude-3d/en/tools/" aria-current="page">Tools</a><a href="/guides/claude-3d/en/cases/" >Cases</a><a href="/guides/claude-3d/en/handbook/" >Handbook</a></nav></div></header>
+<main id="main" class="shell"><header class="page-title"><h1>Tools</h1></header>
   <div class="toolbar only-js"><label>Search tools<input type="search" id="search" placeholder="Name, use or setup"></label>
-  <label>Category<select id="category"><option value="all">All categories</option><option value="native">3D software and connectors</option><option value="code">Animation in code</option><option value="skill">Production Skills</option><option value="asset">Assets and output</option><option value="video">Generated video</option></select></label><a class="button" href="#comparison">View comparison<span id="picked"></span></a></div>
+  <label>Category<select id="category"><option value="all">All categories</option><option value="native">3D software</option><option value="agent">Connectors and skills</option><option value="code">Animation in code</option><option value="asset">Assets</option><option value="video">Video models</option><option value="sound">Sound</option><option value="render">Rendering and output</option></select></label><a class="button" href="#comparison">View comparison<span id="picked"></span></a></div>
   <p id="found" class="status only-js" role="status"></p>
   <div id="tools-list" class="catalog">
     <article data-category="native" data-tool="blender">
-      <div class="tool-description"><h2><a href="https://docs.blender.org/manual/en/latest/">Blender</a></h2><p>Modelling, lighting and rendering, delivered as a .blend file that can still be edited.</p></div><span class="type">3D software and connectors</span>
+      <div class="tool-description"><h2><a href="https://docs.blender.org/manual/en/latest/">Blender</a></h2><p>Modelling, animation and rendering, all of which can be written in Python.</p></div><span class="type">3D software</span>
       <label class="compare-choice only-js"><input type="checkbox" value="blender" aria-label="Compare Blender">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Render time per frame depends on the scene, the sampling and the hardware.</dd><dt>Setup</dt><dd data-setup>Set up cameras and keyframes in Python and output an image sequence.</dd></dl></details>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The stable release is 5.3.1, and long-term support for 5.2 runs until July 2028. Many scripts online still use 4.x syntax.</dd><dt>Setup</dt><dd data-setup><code>blender -b -P scene.py</code> runs in the background and outputs an image sequence.</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="blender-mcp">
-      <div class="tool-description"><h2><a href="https://www.blender.org/lab/mcp-server/">Blender MCP</a></h2><p>Inspect or change the open Blender scene from Claude.</p></div><span class="type">3D software and connectors</span>
+    <article data-category="native" data-tool="unreal-engine">
+      <div class="tool-description"><h2><a href="https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274">Unreal Engine</a></h2><p>Large worlds, MetaHuman, one scene needed in many versions.</p></div><span class="type">3D software</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="unreal-engine" aria-label="Compare Unreal Engine">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>5.9 was released on 10 December 2026. It needs a good graphics card, and changes are harder to compare in a project than in a script.</dd><dt>Setup</dt><dd data-setup>Arrange the shots in Sequencer and output with Movie Render Graph.</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="cinema-4d">
+      <div class="tool-description"><h2><a href="https://www.maxon.net/en/cinema-4d/features/mcp-server">Cinema 4D</a></h2><p>Motion graphics teams that already use it.</p></div><span class="type">3D software</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="cinema-4d" aria-label="Compare Cinema 4D">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Rental only. The MCP in 2026.4 is off by default and unavailable when rendering from the command line.</dd><dt>Setup</dt><dd data-setup>Turn on the MCP and have the agent change an existing project.</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="houdini">
+      <div class="tool-description"><h2><a href="https://www.sidefx.com/products/compare/">Houdini</a></h2><p>Shots where destruction, sand, fluids or large crowds are the subject.</p></div><span class="type">3D software</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="houdini" aria-label="Compare Houdini">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The free edition has a watermark, is limited to 1920 × 1080 and excludes commercial use. Indie costs $299 a year.</dd><dt>Setup</dt><dd data-setup>Run the simulation, export Alembic, USD or VDB, and render in Blender.</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="godot">
+      <div class="tool-description"><h2><a href="https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html">Godot</a></h2><p>Films that come from a game or interactive work made in Godot.</p></div><span class="type">3D software</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="godot" aria-label="Compare Godot">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>It renders in real time, and its light and shadow are usually less fine than in Cycles.</dd><dt>Setup</dt><dd data-setup><code>--write-movie</code> with <code>--fixed-fps</code> outputs frame by frame.</dd></dl></details>
+    </article>
+    <article data-category="native" data-tool="touchdesigner">
+      <div class="tool-description"><h2><a href="https://derivative.ca/community-post/derivative-tdmcp-mcp-server-touchdesigner-beta/75406">TouchDesigner</a></h2><p>Live shows, projections, pictures that move with sound.</p></div><span class="type">3D software</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="touchdesigner" aria-label="Compare TouchDesigner">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The free edition is limited to 1280 × 1280 and may not be used for paid work.</dd><dt>Setup</dt><dd data-setup>It has had an official MCP in beta since September 2026.</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="blender-mcp">
+      <div class="tool-description"><h2><a href="https://projects.blender.org/lab/blender_mcp">Blender MCP</a></h2><p>The official connector from Blender Lab. An agent can look at the scene and search the manual and the API.</p></div><span class="type">Connectors and skills</span>
       <label class="compare-choice only-js"><input type="checkbox" value="blender-mcp" aria-label="Compare Blender MCP">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Shot design and render settings still have to be written into the file.</dd><dt>Setup</dt><dd data-setup>Enable the matching extension in Blender, then connect an MCP client.</dd></dl></details>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Needs Blender 5.1 or later. Background calls stop after 120 seconds, so keep long renders away from it.</dd><dt>Setup</dt><dd data-setup>Use it to try layouts, and write the final work into scripts.</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="mcp-for-blender">
-      <div class="tool-description"><h2><a href="https://github.com/ahujasid/mcp-for-blender">mcp-for-blender</a></h2><p>Community-maintained Blender connector, with examples of bringing in models and environment assets.</p></div><span class="type">3D software and connectors</span>
+    <article data-category="agent" data-tool="mcp-for-blender">
+      <div class="tool-description"><h2><a href="https://github.com/ahujasid/mcp-for-blender">mcp-for-blender</a></h2><p>Community connector, formerly called blender-mcp. It can fetch assets directly from Poly Haven and others.</p></div><span class="type">Connectors and skills</span>
       <label class="compare-choice only-js"><input type="checkbox" value="mcp-for-blender" aria-label="Compare mcp-for-blender">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The connector can execute code. Check the tool permissions before using it.</dd><dt>Setup</dt><dd data-setup>Pair the community add-on with its matching server.</dd></dl></details>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>It and the official add-on both use port 9876 by default, so run only one. It can execute arbitrary code.</dd><dt>Setup</dt><dd data-setup>Install the add-on and the matching server, and use it on a copy of the project.</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="cinema-4d-mcp">
-      <div class="tool-description"><h2><a href="https://www.maxon.net/en/cinema-4d/features/mcp-server">Cinema 4D MCP</a></h2><p>Adjust objects and motion graphics in an existing Cinema 4D project.</p></div><span class="type">3D software and connectors</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="cinema-4d-mcp" aria-label="Compare Cinema 4D MCP">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The production machine needs a working Cinema 4D installation.</dd><dt>Setup</dt><dd data-setup>Carry on with the project’s existing MoGraph and render settings.</dd></dl></details>
+    <article data-category="agent" data-tool="unreal-mcp">
+      <div class="tool-description"><h2><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor">Unreal MCP</a></h2><p>Lets an agent look at the viewport, call editor tools and render the scene.</p></div><span class="type">Connectors and skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="unreal-mcp" aria-label="Compare Unreal MCP">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Still marked Experimental. It has no login check, so run it only on your own machine.</dd><dt>Setup</dt><dd data-setup>Start long renders from the command line.</dd></dl></details>
     </article>
-    <article data-category="native" data-tool="unreal-engine-mcp">
-      <div class="tool-description"><h2><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor">Unreal Engine MCP</a></h2><p>Call editor tools and inspect the scene in Unreal Editor.</p></div><span class="type">3D software and connectors</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="unreal-engine-mcp" aria-label="Compare Unreal Engine MCP">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>What the plugin can do depends on the engine version the project uses.</dd><dt>Setup</dt><dd data-setup>Manage shots in Sequencer and output with Movie Render Queue.</dd></dl></details>
+    <article data-category="agent" data-tool="codex-plugin-cc">
+      <div class="tool-description"><h2><a href="https://github.com/openai/codex-plugin-cc">codex-plugin-cc</a></h2><p>Have Codex review or take over a task from inside Claude Code.</p></div><span class="type">Connectors and skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="codex-plugin-cc" aria-label="Compare codex-plugin-cc">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>It uses Codex quota. The switch for an automatic review on every turn is expensive.</dd><dt>Setup</dt><dd data-setup>Call it once each for the greybox, the animation and the finished film.</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="el4cteo-blender-skills">
+      <div class="tool-description"><h2><a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO / blender-skills</a></h2><p>Look up how to write modelling, UV, materials, rigging and baking, by task.</p></div><span class="type">Connectors and skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="el4cteo-blender-skills" aria-label="Compare EL4CTEO / blender-skills">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>2.0.0 was released on 11 December 2026. Check what changed before you use it.</dd><dt>Setup</dt><dd data-setup>Install only the few skills the current shot needs.</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="claude-blender-skills">
+      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">claude-blender-skills</a></h2><p>The complete method for three films, a night flight over a city, a forest and a car on a snowy night, with scripts.</p></div><span class="type">Connectors and skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="claude-blender-skills" aria-label="Compare claude-blender-skills">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The models are not in the repository. The car is CC BY 4.0.</dd><dt>Setup</dt><dd data-setup>Bake the snowfall first: the author’s time for one frame fell from 158 seconds to 6.</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="cook">
+      <div class="tool-description"><h2><a href="https://github.com/Leonxlnx/cook">cook</a></h2><p>A review method that settles still frames first and then has a new session score them. Mostly documentation.</p></div><span class="type">Connectors and skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="cook" aria-label="Compare cook">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>It covers pictures only and leaves out sound and motion.</dd><dt>Setup</dt><dd data-setup>Take its approval step for stills and its review rules.</dd></dl></details>
+    </article>
+    <article data-category="agent" data-tool="make-short">
+      <div class="tool-description"><h2><a href="https://github.com/nocodehack/make-short">make-short</a></h2><p>A workflow for shorts, with a record of failures.</p></div><span class="type">Connectors and skills</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="make-short" aria-label="Compare make-short">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The author’s own record: once the session had passed 450,000 tokens, the same five gags failed two rounds in a row.</dd><dt>Setup</dt><dd data-setup>Open one session per scene, and freeze the sizes of the characters first.</dd></dl></details>
     </article>
     <article data-category="code" data-tool="remotion">
-      <div class="tool-description"><h2><a href="https://www.remotion.dev/docs/ai/claude-code-plugin">Remotion</a></h2><p>Arrange shots, subtitles and audio tracks in React.</p></div><span class="type">Animation in code</span>
+      <div class="tool-description"><h2><a href="https://www.remotion.dev/docs/agents/claude-code-plugin">Remotion</a></h2><p>Subtitles, charts, versions in several languages and social formats, written in React.</p></div><span class="type">Animation in code</span>
       <label class="compare-choice only-js"><input type="checkbox" value="remotion" aria-label="Compare Remotion">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Complex 3D scenes need extra rendering components.</dd><dt>Setup</dt><dd data-setup>Use parameters to swap the product name, language or aspect ratio.</dd></dl></details>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>For-profit companies with more than 3 people have to buy a licence.</dd><dt>Setup</dt><dd data-setup>Use <code>ThreeCanvas</code> for 3D. Compute the animation from the frame number and do not use <code>useFrame</code>.</dd></dl></details>
+    </article>
+    <article data-category="code" data-tool="hyperframes">
+      <div class="tool-description"><h2><a href="https://github.com/heygen-com/hyperframes">HyperFrames</a></h2><p>Intros, data and interface demos made as web pages and captured frame by frame.</p></div><span class="type">Animation in code</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="hyperframes" aria-label="Compare HyperFrames">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Suitable when text is the subject of the picture. Light and shadow fall short of Blender.</dd><dt>Setup</dt><dd data-setup>Blender supplies the 3D frames, and HyperFrames lays the text over them.</dd></dl></details>
+    </article>
+    <article data-category="code" data-tool="three-js">
+      <div class="tool-description"><h2><a href="https://threejs.org/">Three.js</a></h2><p>The finished film is also a web page, and viewers can turn it.</p></div><span class="type">Animation in code</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="three-js" aria-label="Compare Three.js">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Soft shadows and glass fall short of Cycles.</dd><dt>Setup</dt><dd data-setup>Export frame by frame with a fixed time step. Do not record the screen.</dd></dl></details>
     </article>
     <article data-category="code" data-tool="react-three-fiber">
       <div class="tool-description"><h2><a href="https://www.remotion.dev/templates/three">React Three Fiber</a></h2><p>Write Three.js scenes as React components.</p></div><span class="type">Animation in code</span>
       <label class="compare-choice only-js"><input type="checkbox" value="react-three-fiber" aria-label="Compare React Three Fiber">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>For video export, the animation has to give the same result each time a given frame is computed.</dd><dt>Setup</dt><dd data-setup>Render inside Remotion’s ThreeCanvas.</dd></dl></details>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>It must be possible to recompute the animation for any single frame.</dd><dt>Setup</dt><dd data-setup>Render it inside ThreeCanvas in Remotion.</dd></dl></details>
     </article>
-    <article data-category="code" data-tool="three-js">
-      <div class="tool-description"><h2><a href="https://threejs.org/">Three.js</a></h2><p>Control models, materials, cameras and lighting in the browser.</p></div><span class="type">Animation in code</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="three-js" aria-label="Compare Three.js">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Audio recording, the timeline and video encoding have to be arranged separately.</dd><dt>Setup</dt><dd data-setup>Pair it with Remotion or a frame-by-frame export tool.</dd></dl></details>
+    <article data-category="code" data-tool="threejs-skills">
+      <div class="tool-description"><h2><a href="https://github.com/CloudAI-X/threejs-skills">threejs-skills</a></h2><p>Look up how to write animation, shaders and performance code in Three.js.</p></div><span class="type">Animation in code</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="threejs-skills" aria-label="Compare threejs-skills">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>It has no timeline and no export.</dd><dt>Setup</dt><dd data-setup>Use it with Three.js or R3F.</dd></dl></details>
     </article>
-    <article data-category="code" data-tool="hyperframes">
-      <div class="tool-description"><h2><a href="https://github.com/heygen-com/hyperframes">HyperFrames</a></h2><p>Stage interface demos, text and media with web elements.</p></div><span class="type">Animation in code</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="hyperframes" aria-label="Compare HyperFrames">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Shots that need models and lights require a separate 3D scene.</dd><dt>Setup</dt><dd data-setup>Put existing web animations and screen recordings on one timeline.</dd></dl></details>
+    <article data-category="code" data-tool="cpp-3d-styles">
+      <div class="tool-description"><h2><a href="https://github.com/petergpt/cpp-3d-styles">cpp-3d-styles</a></h2><p>630 drawing styles, each with a 6-second sample and source code.</p></div><span class="type">Animation in code</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="cpp-3d-styles" aria-label="Compare cpp-3d-styles">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The renderer is written in C++ and is not compatible with Blender projects.</dd><dt>Setup</dt><dd data-setup>Use it to choose a direction or to make stylised shorts.</dd></dl></details>
     </article>
-    <article data-category="skill" data-tool="blender-film">
-      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">blender-film</a></h2><p>A fly-through of a city at night, with scripts for the flight path, lighting and sound.</p></div><span class="type">Production Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="blender-film" aria-label="Compare blender-film">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Flight speed and camera positions need adjusting to the scale of the scene.</dd><dt>Setup</dt><dd data-setup>Use with Blender, and see the author’s finished city night flight.</dd></dl></details>
-    </article>
-    <article data-category="skill" data-tool="blender-forest">
-      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">blender-forest</a></h2><p>Breaks down a forest set, vegetation scattering and the motion of a car.</p></div><span class="type">Production Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="blender-forest" aria-label="Compare blender-forest">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Tree density and materials affect VRAM use.</dd><dt>Setup</dt><dd data-setup>Check vegetation, bodywork reflections and cast shadows on representative frames.</dd></dl></details>
-    </article>
-    <article data-category="skill" data-tool="blender-car-film">
-      <div class="tool-description"><h2><a href="https://github.com/mromidev/claude-blender-skills">blender-car-film</a></h2><p>Storyboard, snowfall and multi-camera scripts for a short film of a car on a snowy night.</p></div><span class="type">Production Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="blender-car-film" aria-label="Compare blender-car-film">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The vehicle model and external assets have to be replaced for each project.</dd><dt>Setup</dt><dd data-setup>The shots share one set of assets. Output each separately, then edit.</dd></dl></details>
-    </article>
-    <article data-category="skill" data-tool="el4cteo-blender-skills">
-      <div class="tool-description"><h2><a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO / blender-skills</a></h2><p>Look up instructions by task: modelling, UV, materials, rigging and baking.</p></div><span class="type">Production Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="el4cteo-blender-skills" aria-label="Compare EL4CTEO / blender-skills">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Each skill may require a different Blender version.</dd><dt>Setup</dt><dd data-setup>Pick the skill the current shot needs.</dd></dl></details>
-    </article>
-    <article data-category="skill" data-tool="claude-3d-harness">
-      <div class="tool-description"><h2><a href="https://github.com/MAX-786/claude-3d-harness">claude-3d-harness</a></h2><p>Manages production stages, skill versions and intermediate outputs.</p></div><span class="type">Production Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="claude-3d-harness" aria-label="Compare claude-3d-harness">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Check its folder conventions before it takes over an existing project.</dd><dt>Setup</dt><dd data-setup>Follow the scene stages and checkpoints in the repository.</dd></dl></details>
-    </article>
-    <article data-category="skill" data-tool="cloudai-x-threejs-skills">
-      <div class="tool-description"><h2><a href="https://github.com/CloudAI-X/threejs-skills">CloudAI-X / threejs-skills</a></h2><p>Three.js examples of animation, shaders and performance.</p></div><span class="type">Production Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="cloudai-x-threejs-skills" aria-label="Compare CloudAI-X / threejs-skills">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The video timeline and the export have to be built separately.</dd><dt>Setup</dt><dd data-setup>Use with Three.js scenes or R3F components.</dd></dl></details>
-    </article>
-    <article data-category="skill" data-tool="cinematic-3d-video">
-      <div class="tool-description"><h2><a href="https://github.com/cumalibilgic/cinematic-3d-video">cinematic-3d-video</a></h2><p>Makes short films from a Three.js scene, browser screenshots and FFmpeg.</p></div><span class="type">Production Skills</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="cinematic-3d-video" aria-label="Compare cinematic-3d-video">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>First check the template’s frame-by-frame output in the target browser.</dd><dt>Setup</dt><dd data-setup>Suits intros and logo animations that can be described with geometric primitives.</dd></dl></details>
-    </article>
-    <article data-category="asset" data-tool="meshy-3d-agent">
-      <div class="tool-description"><h2><a href="https://github.com/meshy-dev/meshy-3d-agent">Meshy 3D Agent</a></h2><p>Generate a model from text or a reference image, then import it into the scene.</p></div><span class="type">Assets and output</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="meshy-3d-agent" aria-label="Compare Meshy 3D Agent">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The model’s dimensions, topology and outline need checking by hand.</dd><dt>Setup</dt><dd data-setup>After importing into Blender, check it against the product reference images.</dd></dl></details>
+    <article data-category="code" data-tool="lemo-opuscar">
+      <div class="tool-description"><h2><a href="https://github.com/lemomo-ai/lemo-opuscar">Lemo-Opuscar</a></h2><p>99 styles drawn in code, for shorts of 30 to 60 seconds.</p></div><span class="type">Animation in code</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="lemo-opuscar" aria-label="Compare Lemo-Opuscar">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The code is MIT. The documentation may not be republished commercially.</dd><dt>Setup</dt><dd data-setup>Install it as a skill, choose a style, then write the script.</dd></dl></details>
     </article>
     <article data-category="asset" data-tool="poly-haven">
-      <div class="tool-description"><h2><a href="https://polyhaven.com/license">Poly Haven</a></h2><p>Search CC0 HDRIs, textures and models.</p></div><span class="type">Assets and output</span>
+      <div class="tool-description"><h2><a href="https://polyhaven.com/license">Poly Haven</a></h2><p>HDRIs, textures and models, CC0.</p></div><span class="type">Assets</span>
       <label class="compare-choice only-js"><input type="checkbox" value="poly-haven" aria-label="Compare Poly Haven">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Download resolution affects project size and render memory.</dd><dt>Setup</dt><dd data-setup>Light with an HDRI and choose textures for the actual frame size.</dd></dl></details>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>One 8K texture takes about 256 MB of VRAM.</dd><dt>Setup</dt><dd data-setup>Choose 1K to 4K by the actual size in the picture.</dd></dl></details>
     </article>
-    <article data-category="asset" data-tool="ffmpeg">
-      <div class="tool-description"><h2><a href="https://ffmpeg.org/ffmpeg-formats.html#image2">FFmpeg</a></h2><p>Assemble consecutive frames into a video, encode it and mux the audio track.</p></div><span class="type">Assets and output</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="ffmpeg" aria-label="Compare FFmpeg">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Sequence numbering and the input frame rate must match the render settings.</dd><dt>Setup</dt><dd data-setup>Reads frame sequences exported from Blender or from a browser.</dd></dl></details>
+    <article data-category="asset" data-tool="ambientcg">
+      <div class="tool-description"><h2><a href="https://docs.ambientcg.com/license/">ambientCG</a></h2><p>Materials and HDRIs, CC0.</p></div><span class="type">Assets</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="ambientcg" aria-label="Compare ambientCG">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>You have to set the real size of scanned materials yourself.</dd><dt>Setup</dt><dd data-setup>Download by script. You may also share the files together with the project.</dd></dl></details>
     </article>
-    <article data-category="video" data-tool="runway-mcp">
-      <div class="tool-description"><h2><a href="https://runway.com/mcp/claude">Runway MCP</a></h2><p>Call Runway’s image and video tools from Claude.</p></div><span class="type">Generated video</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="runway-mcp" aria-label="Compare Runway MCP">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Requires a Runway account. Generation usage is accounted for separately.</dd><dt>Setup</dt><dd data-setup>Generate candidate clips from the storyboard and subject images, then edit.</dd></dl></details>
+    <article data-category="asset" data-tool="blendkit">
+      <div class="tool-description"><h2><a href="https://www.blenderkit.com/docs/licenses/">Blendkit</a></h2><p>Search for models and materials inside Blender. Formerly called BlenderKit.</p></div><span class="type">Assets</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="blendkit" aria-label="Compare Blendkit">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>There are two licences. Royalty Free items may not be sold on as assets.</dd><dt>Setup</dt><dd data-setup>Use them in the finished film and do not pass them on with the project.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="fab">
+      <div class="tool-description"><h2><a href="https://www.fab.com/eula">Fab</a></h2><p>Ready-made models to buy, in Epic’s store.</p></div><span class="type">Assets</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="fab" aria-label="Compare Fab">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The personal tier is limited to $100,000 in revenue over the last 12 months. CC BY items need attribution.</dd><dt>Setup</dt><dd data-setup>Have the agent write down the licence field before downloading.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="meshy">
+      <div class="tool-description"><h2><a href="https://github.com/meshy-dev/meshy-3d-agent">Meshy</a></h2><p>Generates models from text or pictures. T3 outputs quads.</p></div><span class="type">Assets</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="meshy" aria-label="Compare Meshy">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The free version requires CC BY 4.0 attribution. The prime mode of Text to Motion is not available in the EU.</dd><dt>Setup</dt><dd data-setup>It has a command line and an MCP. One script can generate, import and scale.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="tripo">
+      <div class="tool-description"><h2><a href="https://developers.tripo3d.ai/en/pricing">Tripo</a></h2><p>Turns pictures into models.</p></div><span class="type">Assets</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="tripo" aria-label="Compare Tripo">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>For quads choose P2 or H3.1. H3.5 does not support them.</dd><dt>Setup</dt><dd data-setup>After generating, render one full turn and look at the back.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="trellis-2">
+      <div class="tool-description"><h2><a href="https://github.com/microsoft/TRELLIS.2">TRELLIS.2</a></h2><p>Open-source tool that turns pictures into models, MIT licence, with PBR materials.</p></div><span class="type">Assets</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="trellis-2" aria-label="Compare TRELLIS.2">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Needs Linux and an NVIDIA card with 24 GB of VRAM.</dd><dt>Setup</dt><dd data-setup>Rent a graphics card for an hour and make all the props at once.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="mixamo">
+      <div class="tool-description"><h2><a href="https://community.adobe.com/questions-696/mixamo-faq-licensing-royalties-ownership-eula-and-tos-589400">Mixamo</a></h2><p>Humanoid motion and automatic rigging. Free, and finished films may be used commercially.</p></div><span class="type">Assets</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="mixamo" aria-label="Compare Mixamo">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The original motion files may not be passed on.</dd><dt>Setup</dt><dd data-setup>Take the motion files out before you publish a project.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="rokoko">
+      <div class="tool-description"><h2><a href="https://www.rokoko.com/pricing">Rokoko</a></h2><p>Film a short clip with a phone and turn it into motion.</p></div><span class="type">Assets</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="rokoko" aria-label="Compare Rokoko">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The free version covers 30 seconds a month.</dd><dt>Setup</dt><dd data-setup>Act out the one key movement yourself, export FBX, then correct the feet.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="paris-mus-es">
+      <div class="tool-description"><h2><a href="https://parismusees.paris.fr/en/news/open-content-150000-works-from-the-museum-collections-of-the-city-of-paris-freely-available">Paris Musées</a></h2><p>Public-domain paintings from the museums of the City of Paris, CC0, commercial use allowed.</p></div><span class="type">Assets</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="paris-mus-es" aria-label="Compare Paris Musées">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The long edge is 3000 pixels. At 1080p you can push in about 1.5 times.</dd><dt>Setup</dt><dd data-setup>Credit artist, title, date and museum at the end of the film.</dd></dl></details>
+    </article>
+    <article data-category="asset" data-tool="lxgw-wenkai">
+      <div class="tool-description"><h2><a href="https://github.com/lxgw/LxgwWenKai">LXGW WenKai</a></h2><p>A Chinese typeface under the OFL licence, usable for titles and lines of verse.</p></div><span class="type">Assets</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="lxgw-wenkai" aria-label="Compare LXGW WenKai">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Missing characters are silently replaced from another font.</dd><dt>Setup</dt><dd data-setup>Render every character you need and look at them. Similar typefaces are Noto Serif CJK and Smiley Sans.</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="seedance-2-5">
+      <div class="tool-description"><h2><a href="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5">Seedance 2.5</a></h2><p>Up to 30 seconds. A greybox video can be used as a reference.</p></div><span class="type">Video models</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="seedance-2-5" aria-label="Compare Seedance 2.5">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Some platforms add a watermark and refuse real faces.</dd><dt>Setup</dt><dd data-setup>Name in the prompt which file controls the camera and which the look.</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="kling-4-0">
+      <div class="tool-description"><h2><a href="https://kling.ai/quickstart/kling-4-model-user-guide">Kling 4.0</a></h2><p>Takes motion from an untextured or depth video, accepts up to 10 keyframes and outputs up to 4K.</p></div><span class="type">Video models</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="kling-4-0" aria-label="Compare Kling 4.0">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The app and the API have different terms for commercial use.</dd><dt>Setup</dt><dd data-setup>There is an official MCP and a command line. Accounts for China and for other countries are separate.</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="ltx-2-5">
+      <div class="tool-description"><h2><a href="https://docs.ltx.io/open-source-model/vfx-post-production/layout-to-render.md">LTX-2.5</a></h2><p>The Layout to Render adapter is made for Blender greyboxes.</p></div><span class="type">Video models</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="ltx-2-5" aria-label="Compare LTX-2.5">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The weights are about 66 GiB. From $10 million in annual revenue you need a paid licence.</dd><dt>Setup</dt><dd data-setup>24 fps, 1920 × 1088. Colour the first frame before you start.</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="luma-ray3-2">
+      <div class="tool-description"><h2><a href="https://lumalabs.ai/llm-info">Luma Ray3.2</a></h2><p>Up to 16 keyframes. Can output 16-bit HDR and EXR.</p></div><span class="type">Video models</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="luma-ray3-2" aria-label="Compare Luma Ray3.2">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Editing video is limited to 20 seconds.</dd><dt>Setup</dt><dd data-setup>Give it the rendered keyframes in order.</dd></dl></details>
+    </article>
+    <article data-category="video" data-tool="runway">
+      <div class="tool-description"><h2><a href="https://runway.com/mcp/claude">Runway</a></h2><p>One API for Seedance, Kling, Veo and Runway’s own models.</p></div><span class="type">Video models</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="runway" aria-label="Compare Runway">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Reference video is charged for too.</dd><dt>Setup</dt><dd data-setup>Try the same greybox with three providers, then decide which to use.</dd></dl></details>
     </article>
     <article data-category="video" data-tool="google-flow">
-      <div class="tool-description"><h2><a href="https://labs.google/fx/tools/flow">Google Flow</a></h2><p>Generate and arrange video shots from reference material.</p></div><span class="type">Generated video</span>
+      <div class="tool-description"><h2><a href="https://flow.google.com/">Google Flow</a></h2><p>Arranges shots from reference pictures. The free allowance is 50 credits a day.</p></div><span class="type">Video models</span>
       <label class="compare-choice only-js"><input type="checkbox" value="google-flow" aria-label="Compare Google Flow">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Available models and input types depend on the product’s current settings.</dd><dt>Setup</dt><dd data-setup>First compare how the same subject looks in adjacent shots.</dd></dl></details>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>All pictures carry an invisible SynthID mark.</dd><dt>Setup</dt><dd data-setup>Check the switch for the visible watermark before exporting.</dd></dl></details>
     </article>
-    <article data-category="video" data-tool="kling-ai">
-      <div class="tool-description"><h2><a href="https://kling.ai/quickstart/kling-4-model-user-guide">Kling AI</a></h2><p>Generate shots with Kling’s reference images, prompts and keyframe controls.</p></div><span class="type">Generated video</span>
-      <label class="compare-choice only-js"><input type="checkbox" value="kling-ai" aria-label="Compare Kling AI">Compare</label>
-      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Local geometric dimensions are hard to specify one by one.</dd><dt>Setup</dt><dd data-setup>Keep the reference images and generation settings, and check continuity when editing.</dd></dl></details>
+    <article data-category="sound" data-tool="freesound">
+      <div class="tool-description"><h2><a href="https://freesound.org/help/faq/">Freesound</a></h2><p>Real recordings that can be filtered by licence.</p></div><span class="type">Sound</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="freesound" aria-label="Compare Freesound">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>CC BY-NC sounds may not be used in films that make money.</dd><dt>Setup</dt><dd data-setup>Filter for CC0 first, and write the credit into the asset list when you download.</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="sonniss-gdc">
+      <div class="tool-description"><h2><a href="https://gdc.sonniss.com/">Sonniss GDC</a></h2><p>Professional sound effect packs, royalty-free, no credit needed. The 2026 pack is 7.47 GB.</p></div><span class="type">Sound</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="sonniss-gdc" aria-label="Compare Sonniss GDC">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>They may not be used to train models.</dd><dt>Setup</dt><dd data-setup>Look here first for footsteps, doors, wind and machines.</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="stable-audio-3">
+      <div class="tool-description"><h2><a href="https://stability.ai/license">Stable Audio 3</a></h2><p>Generates ambience and sound effects on your own computer.</p></div><span class="type">Sound</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="stable-audio-3" aria-label="Compare Stable Audio 3">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Free below $1 million in annual revenue.</dd><dt>Setup</dt><dd data-setup>Lay down the background first, then add recordings.</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="elevenlabs">
+      <div class="tool-description"><h2><a href="https://elevenlabs.io/music-terms">ElevenLabs</a></h2><p>Generates sound effects from text, up to 30 seconds.</p></div><span class="type">Sound</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="elevenlabs" aria-label="Compare ElevenLabs">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The music terms exclude film, television and broadcasting, except on the full enterprise plan.</dd><dt>Setup</dt><dd data-setup>Generate one file per sound effect and place them by frame number.</dd></dl></details>
+    </article>
+    <article data-category="sound" data-tool="suno">
+      <div class="tool-description"><h2><a href="https://suno.com/blog/suno-updates-tos">Suno</a></h2><p>Music with vocals.</p></div><span class="type">Sound</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="suno" aria-label="Compare Suno">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>Only songs downloaded during a paid period may be used commercially. Pro includes 20 a month.</dd><dt>Setup</dt><dd data-setup>Download the stems and keep the receipt.</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="runpod">
+      <div class="tool-description"><h2><a href="https://www.runpod.io/pricing">RunPod</a></h2><p>Graphics cards for rent, with a web page, an API and a command line.</p></div><span class="type">Rendering and output</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="runpod" aria-label="Compare RunPod">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The disk of a stopped machine is still charged for.</dd><dt>Setup</dt><dd data-setup>Delete the machine when the render is done. Keep the frames on a network volume, or copy them back during the render.</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="vast-ai">
+      <div class="tool-description"><h2><a href="https://docs.vast.ai/guides/instances/pricing">Vast.ai</a></h2><p>A cheaper market for graphics cards.</p></div><span class="type">Rendering and output</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="vast-ai" aria-label="Compare Vast.ai">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>The hosts are private and their driver versions differ.</dd><dt>Setup</dt><dd data-setup>Do not put unreleased client products on it.</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="rebusfarm">
+      <div class="tool-description"><h2><a href="https://rebusfarm.net/buy/products">RebusFarm</a></h2><p>Upload a project and many machines render it together.</p></div><span class="type">Rendering and output</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="rebusfarm" aria-label="Compare RebusFarm">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>More expensive than renting cards yourself.</dd><dt>Setup</dt><dd data-setup>Bake and pack first, then submit one frame as a test.</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="sheepit">
+      <div class="tool-description"><h2><a href="https://www.sheepit-renderfarm.com">SheepIt</a></h2><p>Members render for each other, free of charge.</p></div><span class="type">Rendering and output</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="sheepit" aria-label="Compare SheepIt">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>By default anyone can render your project.</dd><dt>Setup</dt><dd data-setup>Use it for personal work only.</dd></dl></details>
+    </article>
+    <article data-category="render" data-tool="ffmpeg">
+      <div class="tool-description"><h2><a href="https://ffmpeg.org/ffmpeg-formats.html#image2">FFmpeg</a></h2><p>Assembles and encodes video, measures loudness and extracts frames.</p></div><span class="type">Rendering and output</span>
+      <label class="compare-choice only-js"><input type="checkbox" value="ffmpeg" aria-label="Compare FFmpeg">Compare</label>
+      <details><summary>Limits and setup</summary><dl><dt>Limits</dt><dd data-limit>If the colour matrix is not stated, red shifts towards orange.</dd><dt>Setup</dt><dd data-setup>The commands are on the <a href="/guides/claude-3d/en/delivery/#encode">Delivery</a> page.</dd></dl></details>
     </article></div><div id="no-tools" hidden><p>No tools match these filters.</p><button id="reset-filter" type="button">Clear filters</button></div>
-  <section class="section only-js" id="comparison" tabindex="-1"><div class="section-head"><h2>Selected tools</h2><button type="button" class="quiet" id="clear" hidden>Clear comparison</button></div><p class="status" id="compare-hint">Tick tools in the list to compare up to three.</p><div id="compare-table"></div></section><a href="#comparison" id="compare-shortcut" class="button primary" hidden>View comparison</a></main><footer class="shell foot"><a href="/guides/claude-3d/en/">Making 3D video with Claude</a><a href="/guides/claude-3d/en/handbook/#sources">References</a></footer>
-<script type="application/json" id="guide-copy">{"theme":{"light":"Light","dark":"Dark","toLight":"Switch to light mode","toDark":"Switch to dark mode"},"found":{"one":"{n} tool shown","other":"{n} tools shown"},"picked":" ({n})","chosen":{"other":"{n} of three selected."},"shortcut":"Compare selected tools ({n})","tableLabel":"Use, limits and setup of the selected tools","tool":"Tool","remove":"Remove","removeAria":"Remove {name}","rows":["Use","Limits","Setup"]}</script></body></html>
+  <section class="section only-js" id="comparison" tabindex="-1"><div class="section-head"><h2>Selected tools</h2><button type="button" class="quiet" id="clear" hidden>Clear comparison</button></div><p class="status" id="compare-hint">Tick tools in the list to compare up to three.</p><div id="compare-table"></div></section><a href="#comparison" id="compare-shortcut" class="button primary" hidden>View comparison</a></main><footer class="shell foot"><a href="/guides/claude-3d/en/handbook/#sources">Sources</a><a href="/guides/claude-3d/en/cases/">Next page <span>Cases</span></a></footer>
+<script type="application/json" id="guide-copy">{"theme":{"light":"Light","dark":"Dark","toLight":"Switch to light mode","toDark":"Switch to dark mode"},"copied":"Copied","copyFailed":"Selected, use system copy","found":{"one":"{n} tool shown","other":"{n} tools shown"},"picked":" ({n})","chosen":{"other":"{n} of three selected."},"shortcut":"Compare selected tools ({n})","tableLabel":"Use, limits and setup of the selected tools","tool":"Tool","remove":"Remove","removeAria":"Remove {name}","rows":["Use","Limits","Setup"]}</script></body></html>

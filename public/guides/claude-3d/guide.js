@@ -32,10 +32,17 @@ function setParams(values) {
   history.replaceState(null,'',url);
 }
 function setupCover() {
-  const buttons = all('[data-view]');
+  const buttons = all('[data-view]'), film = byId('study');
   for (const button of buttons) button.addEventListener('click',() => {
-    byId('study').src = base + 'media/' + button.dataset.view + '.webp';
-    byId('study').alt = copy.views[button.dataset.view];
+    const name = button.dataset.view === 'grey' ? 'film-grey' : 'film';
+    const time = film.currentTime, playing = !film.paused;
+    if (time || playing) film.preload = 'auto';          // otherwise the new file stays at its poster
+    film.poster = base + 'media/' + name + '.webp';
+    film.src = base + 'media/' + name + '.mp4';
+    if (time || playing) film.addEventListener('loadedmetadata',() => {
+      film.currentTime = time;
+      if (playing) film.play().catch(() => {});
+    },{once:true});
     for (const item of buttons) item.setAttribute('aria-pressed',String(item === button));
   });
   const links = all('[data-route]');
@@ -46,11 +53,6 @@ function setupCover() {
       if (a === active) a.setAttribute('aria-current','true');
       else a.removeAttribute('aria-current');
     }
-    const goal = active.dataset.route;
-    const deviceAdvice = goal === 'native' ? copy.devices[byId('machine').value]
-      : goal === 'code' ? copy.codeAdvice
-      : copy.videoAdvice;
-    byId('advice').textContent = copy.subjects[byId('subject').value] + copy.adviceJoin + deviceAdvice;
   }
   for (const a of links) a.addEventListener('click',event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -60,10 +62,39 @@ function setupCover() {
   });
   addEventListener('hashchange',update);
   addEventListener('popstate',update);
-  byId('subject').addEventListener('change',update);
-  byId('machine').addEventListener('change',update);
   update();
 }
+function setupComparisons() {
+  for (const figure of all('[data-compare]')) {
+    const layers = all('.layer',figure), buttons = all('[data-layer]',figure);
+    for (const button of buttons) button.addEventListener('click',() => {
+      for (const [i,layer] of layers.entries()) layer.classList.toggle('shown',i === Number(button.dataset.layer));
+      for (const item of buttons) item.setAttribute('aria-pressed',String(item === button));
+    });
+  }
+}
+function setupCopyButtons() {
+  for (const button of all('[data-copy]')) {
+    const label = button.textContent, text = button.parentElement.querySelector('pre');
+    button.addEventListener('click',async() => {
+      try {
+        await navigator.clipboard.writeText(text.textContent);
+        button.textContent = copy.copied;
+      } catch {
+        const range = document.createRange(); range.selectNodeContents(text);
+        const selection = getSelection(); selection.removeAllRanges(); selection.addRange(range);
+        button.textContent = copy.copyFailed;
+      }
+      setTimeout(() => { button.textContent = label; },2400);
+    });
+  }
+}
+function showCurrentPage() {
+  // Ten pages do not fit beside each other on a phone: the open one is scrolled into view.
+  const nav = document.querySelector('.main-nav'), current = nav.querySelector('[aria-current]');
+  nav.scrollLeft = current.offsetLeft - nav.offsetLeft - (nav.clientWidth - current.offsetWidth) / 2;
+}
+
 function setupTools() {
   const rows = all('[data-tool]');
   const checkboxes = rows.map(row=>row.querySelector('input'));
@@ -221,6 +252,9 @@ keepViewAcrossLanguages();
 themeLabel();
 byId('theme').addEventListener('click',()=>window.GuideTheme.toggle());
 document.addEventListener('guide-theme-change',themeLabel);
+showCurrentPage();
+setupComparisons();
+setupCopyButtons();
 if (byId('study')) setupCover();
 if (byId('tools-list')) setupTools();
 if (byId('case-type')) setupCases();
