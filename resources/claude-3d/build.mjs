@@ -217,7 +217,7 @@ function home(w) {
   <dialog id="film" aria-label="${esc(h.filmLabel)}"><video id="study" controls playsinline preload="none" width="1280" height="720" poster="${src('film.webp')}" data-src="${src('film.mp4')}" aria-label="${esc(h.filmLabel)}"></video>
     <div class="film-bar"><span class="choices" role="group" aria-label="${esc(h.viewsLabel)}">${Object.entries(h.views).map(([key,label],i) => `<button type="button" data-view="${key}" aria-pressed="${i === 0}">${esc(label)}</button>`).join('')}</span><button type="button" class="close">${esc(h.close)}</button></div></dialog>
   <section class="band" id="routes"><h2>${esc(h.routesTitle)}</h2>
-    ${w.compare({compare: 'shot', alt: h.routesAlt, labels: h.routesLabels, caption: h.routesCaption})}
+    ${w.compare({compare: h.routesCompare, alt: h.routesAlt, labels: h.routesLabels, caption: h.routesCaption})}
     ${w.table(h.routes,' versus')}<p class="wide-text">${inline(h.both)}</p></section>
   <section class="stage" id="stage" aria-labelledby="stage-title"><div class="stage-view">${stagePictures.map(name => picture(name,'')).join('')}
     <div class="stage-words"><h2 id="stage-title">${esc(h.stageTitle)}</h2><ol>${stagePictures.map((name,i) => { const [title,text,link] = h.stages[name]; return `<li${i ? '' : ' class="now"'}><h3>${esc(title)}</h3><p>${inline(text)}</p><a href="${esc(w.address('#' + link))}">${esc(h.stagesMore)}</a></li>`; }).join('')}</ol></div><div class="stage-line only-js" aria-hidden="true"><i></i></div></div></section>
