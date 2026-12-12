@@ -1,23 +1,28 @@
 // Chinese is the source text. English and French must have the same entries.
 export default {
   htmlLang: 'zh-CN',
-  title: 'Claude 与 Codex 3D 视频制作指南',
-  description: '用 Claude Code、Codex 和 Blender 做三维短片：镜头表、灰模、光和材质、审片、渲染费用、视频模型、声音、发布标识，附可以运行的样片工程。',
+  title: '3D 和 AI 视频制作指南',
+  description: '用 Claude Code、Codex、Blender 和视频模型做短片：3D 和 AI 生成怎么选、怎么合用，同一套流程，每种风格用什么工具，提示词、费用、声音和发布标识，附可以运行的样片工程。',
   titleJoin: ' | ',
   descriptionJoin: '。',
   chrome: {
-    skip: '跳到正文', hub: '攻略总览', brand: '3D 视频制作指南', nav: '指南栏目', languages: '语言',
-    theme: '切换配色', themeLabel: '配色', references: '资料来源', next: '下一页', index: '本页内容'
+    skip: '跳到正文', hub: '攻略总览', brand: '3D 和 AI 视频制作指南', nav: '指南栏目', menu: '目录', closeMenu: '关闭目录', languages: '语言',
+    references: '资料来源', next: '下一页', index: '本页内容', pair: '两种做法'
   },
   common: {
-    copy: '复制', copied: '已复制', copyFailed: '选中了，请用系统复制', codeLabel: '代码', compareLabel: '切换对比图', kilobytes: 'KB',
-    gate: ['交出', '过关', '常见错误']
+    copy: '复制', codeLabel: '代码', kilobytes: 'KB', wipe: '拖动分界线，比较两张图', compareLabel: '左边显示哪一张',
+    gate: ['交出', '过关', '常见错误'], split: ['3D 制作', 'AI 生成'],
+    routes: {'3d': '3D', ai: 'AI 生成', code: '代码', mix: '混合'}
   },
   calculators: {
     pricePlaceholder: '填写单价',
     render: {
       fields: {seconds: '时长（秒）', fps: '帧率（fps）', per: '每帧耗时（秒）'},
       note: '总帧数向上取整，再乘以每帧耗时。结果按一台设备连续渲染计算。', source: 'Blender 动画输出'
+    },
+    generate: {
+      fields: {length: '成片秒数', rate: '每秒单价（美元）', takes: '平均做几次'},
+      note: '秒数 × 单价 × 次数。灰模等参考视频另外计费，图像模型的花费不在里面。', source: 'Runway 价格表'
     },
     quota: {
       intro: '从同一额度窗口记录一次试做前后的用量差。',
@@ -32,26 +37,15 @@ export default {
   },
   // Strings guide.js needs after the page has loaded.
   runtime: {
-    common: {
-      theme: {light: '浅色', dark: '深色', toLight: '切换为浅色模式', toDark: '切换为深色模式'},
-      copied: '已复制', copyFailed: '已选中，请用系统复制命令'
-    },
-    home: {}, workflow: {}, agents: {}, picture: {}, hybrid: {}, delivery: {}, cases: {},
-    tools: {
-      found: {other: '显示 {n} 项工具'},
-      picked: '（{n}）',
-      chosen: {other: '已选 {n} 项，共可选三项。'},
-      shortcut: '对比已选工具（{n}）',
-      tableLabel: '所选工具的用途、限制和接法',
-      tool: '工具',
-      remove: '移除',
-      removeAria: '移除 {name}',
-      rows: ['用途', '限制', '怎么接']
-    },
+    common: {theme: {toLight: '切换为浅色', toDark: '切换为深色'}, copied: '已复制', copyFailed: '已选中，请用系统复制命令'},
+    tools: {found: {other: '{n} 项'}},
+    cases: {found: {other: '{n} 项'}},
+    styles: {found: {other: '{n} 种'}},
     estimate: {
       frames: {other: '{n} 帧'},
       minutes: {other: '约 {n} 分钟'},
       renderJoin: '，',
+      generated: '生成 {n} 秒，约 {cost} 美元',
       quota: '约占该额度窗口的 {n}%',
       cost: '{n} 美元',
       invalid: '请填写有效的{label}。',

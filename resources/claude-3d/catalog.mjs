@@ -53,16 +53,23 @@ export const urls = {
   varg: gh('vargHQ/skills'), shorts: gh('mguzelsoy36/blender-shorts-toolkit'),
   // video models
   seedance: 'https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5',
-  kling: 'https://kling.ai/quickstart/kling-4-model-user-guide', klingApi: 'https://kling.ai/document-api/api/video/4-0/video-omni/create-omni-video.md',
+  kling: 'https://kling.ai/quickstart/kling-4-model-user-guide', claudeRegions: 'https://www.anthropic.com/legal/supported-regions', openaiRegions: 'https://developers.openai.com/api/docs/supported-countries',
+  klingBlog: 'https://kling.ai/blog/kling-4-vs-3', klingPrice: 'https://kling.ai/document-api/pricing/base/video.md', klingApi: 'https://kling.ai/document-api/api/video/4-0/video-omni/create-omni-video.md',
   klingPaid: 'https://kling.ai/document-api/guides/protocols/paid-service.md',
   ltxLayout: 'https://docs.ltx.io/open-source-model/vfx-post-production/layout-to-render.md',
   ltxLicence: 'https://raw.githubusercontent.com/Lightricks/LTX-2/HEAD/LICENSE-2_x',
   luma: 'https://lumalabs.ai/llm-info', runway: 'https://runway.com/mcp/claude', runwayApi: 'https://docs.dev.runwayml.com/guides/models/',
-  runwayPricing: 'https://docs.dev.runwayml.com/guides/pricing/', flow: 'https://flow.google.com/',
+  runwayPricing: 'https://docs.dev.runwayml.com/guides/pricing/', flow: 'https://flow.google.com/', fluxVideo: 'https://bfl.ai/blog/flux-3-1-video',
+  aaI2v: 'https://artificialanalysis.ai/video/leaderboard/image-to-video', kapwingDrone: 'https://www.kapwing.com/resources/how-to-turn-an-image-into-a-cinematic-drone-shot-with-ai/',
+  flickStyles: 'https://flick.art/blog/animation-styles-for-ai', wuxia: 'https://post.smzdm.com/p/ae6reom4/',
   sora: 'https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-app-discontinuation',
   omni: 'https://ai.google.dev/gemini-api/docs/omni.md.txt',
   minimax: 'https://huggingface.co/MiniMaxAI/MiniMax-H3/raw/main/LICENSE',
   hunyuan: 'https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan3D-2.1/HEAD/LICENSE',
+  // image models, faces, repair
+  gptImage: 'https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst', nanoBanana: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/',
+  seedream: 'https://seed.bytedance.com/en/seedream5_5', midjourney: 'https://www.midjourney.com/', comfy: 'https://docs.comfy.org/', heygen: 'https://www.heygen.com/avatars/avatar-v',
+  sync: 'https://sync.so/', beeble: 'https://beeble.ai/', topaz: 'https://www.topazlabs.com/topaz-video',
   // assets
   poly: 'https://polyhaven.com/license', ambient: 'https://docs.ambientcg.com/license/', blendkit: 'https://www.blenderkit.com/docs/licenses/',
   fab: 'https://www.fab.com/eula', meshy: gh('meshy-dev/meshy-3d-agent'), meshyChangelog: 'https://docs.meshy.ai/en/api/changelog',
@@ -99,6 +106,13 @@ export const urls = {
   godzilla: 'https://beforesandafters.com/2024/05/01/for-godzillas-walk-we-put-a-speedometer-on-his-feet-just-to-see-how-fast-they-go/',
   shinyMotion: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3246380/', lasseter: 'https://courses.cs.washington.edu/courses/cse557/08wi/projects/animator/linkedItems/lasseter.pdf',
   // cases
+  ifanr: 'https://ifanr.com/1680580', danjia: 'https://finance.ifeng.com/c/8yf8ksg2bGt', zhanxian: 'https://www.lanjinger.com/d/1770778050868351191',
+  quixote: 'https://www.creativebloq.com/ai/two-animators-reveal-the-roles-risks-and-limits-of-making-don-quixote-with-ai',
+  gossip: 'https://pjace.beehiiv.com/p/gossip-goblin-s-crazy-workflow-for-building-original-worlds-200m-views',
+  neighbors: 'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/dear-upstairs-neighbors/', danse: 'https://digitalproduction.com/2026/11/09/danse-macabre-stijn-calis-fusion-pipeline/',
+  falClay: 'https://fal.ai/blog/from-clay-3d-render-to-a-real-action-short-a-3d-to-ai-pipeline-with-total-control',
+  deathWalks: 'https://www.youtube.com/watch?v=4wFBA9-KyzY', deathBreakdown: 'https://www.youtube.com/watch?v=b5F81eip5BM',
+  gaudette: 'https://www.hollywoodreporter.com/movies/movie-features/ai-films-face-mother-love-robert-gaudette-runway-1236624039/',
   kingy: 'https://kingy.ai/blog/gpt-6-3-astra-blender-portrait-shot-test/', qiita: 'https://qiita.com/tomoki-miso/items/e20d6992ca6c783a6019',
   tankai: 'https://note.com/tank_ai/n/n20d065a3d1dd', tankai2: 'https://note.com/tank_ai/n/n5e208c49c4d4',
   agentDemosGrand: demos('blob/main/prompts/grand/generations/sonnet-5.5-claude-code/NOTES.md'),
@@ -114,11 +128,15 @@ export const urls = {
   films: 'https://films.rex31.com/{L}/', film1200: 'https://films.rex31.com/{L}/1200/', filmEau: 'https://films.rex31.com/{L}/eau/', filmBabel: 'https://films.rex31.com/{L}/babel/'
 };
 
-export const categories = ['native', 'agent', 'code', 'asset', 'video', 'sound', 'render'];
+export const categories = ['native', 'image', 'video', 'people', 'agent', 'code', 'asset', 'sound', 'render'];
 // name, category, address. The use, limit and set-up of each tool are in pages/<language>/tools.mjs.
 export const tools = [
   ['Blender', 'native', 'blender'], ['Unreal Engine', 'native', 'unreal'], ['Cinema 4D', 'native', 'c4d'], ['Houdini', 'native', 'houdini'],
   ['Godot', 'native', 'godot'], ['TouchDesigner', 'native', 'touchdesigner'],
+  ['GPT Image 2.6', 'image', 'gptImage'], ['Nano Banana 3', 'image', 'nanoBanana'], ['Seedream 5.5', 'image', 'seedream'], ['Midjourney', 'image', 'midjourney'],
+  ['Seedance 2.5', 'video', 'seedance'], ['Kling 4.0', 'video', 'kling'], ['Wan 3.0', 'video', 'runwayApi'], ['Gemini Omni 1.2 Flash', 'video', 'omni'],
+  ['MiniMax H3', 'video', 'runwayApi'], ['LTX-2.5', 'video', 'ltxLayout'], ['Luma Ray3.2', 'video', 'luma'], ['Runway', 'video', 'runway'], ['Google Flow', 'video', 'flow'], ['ComfyUI', 'video', 'comfy'],
+  ['HeyGen', 'people', 'heygen'], ['Runway Act-Two', 'people', 'runwayApi'], ['Sync Labs', 'people', 'sync'], ['Beeble SwitchX', 'people', 'beeble'], ['Topaz Video', 'people', 'topaz'],
   ['Blender MCP', 'agent', 'blenderMcpRepo'], ['mcp-for-blender', 'agent', 'community'], ['Unreal MCP', 'agent', 'unrealMcp'],
   ['codex-plugin-cc', 'agent', 'codexPlugin'], ['EL4CTEO / blender-skills', 'agent', 'skills'], ['claude-blender-skills', 'agent', 'film'],
   ['cook', 'agent', 'cook'], ['make-short', 'agent', 'makeShort'],
@@ -127,23 +145,25 @@ export const tools = [
   ['Poly Haven', 'asset', 'poly'], ['ambientCG', 'asset', 'ambient'], ['Blendkit', 'asset', 'blendkit'], ['Fab', 'asset', 'fab'],
   ['Meshy', 'asset', 'meshy'], ['Tripo', 'asset', 'tripo'], ['TRELLIS.2', 'asset', 'trellis'], ['Mixamo', 'asset', 'mixamo'], ['Rokoko', 'asset', 'rokoko'],
   ['Paris Musées', 'asset', 'paris'], ['LXGW WenKai', 'asset', 'lxgw'],
-  ['Seedance 2.5', 'video', 'seedance'], ['Kling 4.0', 'video', 'kling'], ['LTX-2.5', 'video', 'ltxLayout'], ['Luma Ray3.2', 'video', 'luma'],
-  ['Runway', 'video', 'runway'], ['Google Flow', 'video', 'flow'],
   ['Freesound', 'sound', 'freesound'], ['Sonniss GDC', 'sound', 'sonniss'], ['Stable Audio 3', 'sound', 'stableAudio'], ['ElevenLabs', 'sound', 'eleven'], ['Suno', 'sound', 'suno'],
   ['RunPod', 'render', 'runpod'], ['Vast.ai', 'render', 'vast'], ['RebusFarm', 'render', 'rebus'], ['SheepIt', 'render', 'sheepit'], ['FFmpeg', 'render', 'ffmpeg']
 ];
 
-export const caseTypes = ['film', 'process', 'test'];
-// key, type, author, address. The name and what to look at are in pages/<language>/cases.mjs, in this order.
+// How a picture is made. The styles page and the cases page use the same four words.
+export const routes = ['3d', 'ai', 'code', 'mix'];
+// group, route, author, address. The name and what to look at are in pages/<language>/cases.mjs, in this order.
 export const cases = [
-  ['film', 'REX', 'film1200'], ['film', 'REX', 'filmBabel'], ['film', 'REX', 'filmEau'],
-  ['film', 'flowith-ai', 'openshanshui'], ['film', 'Leonxlnx', 'escapement'], ['film', 'Leonxlnx', 'afterglow'], ['film', 'Leonxlnx', 'watershed'],
-  ['film', 'mromidev', 'cityFlight'], ['film', 'mromidev', 'forestCar'], ['film', 'mromidev', 'snowCar'],
-  ['process', 'tank_ai', 'tankai'], ['process', 'Riley Brown', 'riley'], ['process', 'OpenAI', 'openaiArch'], ['process', 'OpenAI', 'launchFilm'],
-  ['process', 'Nicolás Minahk', 'minahk'], ['process', 'manfye', 'manfye'], ['process', 'mguzelsoy36', 'shorts'], ['process', 'Ellquartz', 'codeCinema'],
-  ['process', 'vargHQ', 'varg'], ['process', 'chickensintrees', 'tdHarness'],
-  ['test', 'RezAIT00', 'agentDemosCrash'], ['test', 'RezAIT00', 'agentDemosUnreal'], ['test', 'Gekkode', 'gekkode'], ['test', 'Kingy AI', 'kingy'],
-  ['test', 'Le Artist', 'leartist'], ['test', 'Sunwood', 'sunwood']
+  ['own', '3d', 'REX', 'film1200'], ['own', '3d', 'REX', 'filmBabel'], ['own', '3d', 'REX', 'filmEau'],
+  ['work', 'ai', 'Theoretically Media', 'deathWalks'], ['work', 'mix', 'Li Wei, Kling AI', 'danjia'], ['work', 'ai', 'Robert Gaudette', 'gaudette'], ['work', 'ai', 'Gossip Goblin', 'gossip'],
+  ['work', 'ai', 'ifanr', 'ifanr'], ['work', 'ai', 'Miranda, de la Chica', 'quixote'], ['work', 'ai', 'Kemeng AI', 'zhanxian'],
+  ['work', 'mix', 'Google DeepMind', 'neighbors'], ['work', 'mix', 'Hisko Hulsing', 'danse'], ['work', 'mix', 'fal', 'falClay'],
+  ['work', '3d', 'flowith-ai', 'openshanshui'], ['work', '3d', 'Leonxlnx', 'escapement'], ['work', 'code', 'Leonxlnx', 'afterglow'], ['work', 'code', 'Leonxlnx', 'watershed'],
+  ['work', '3d', 'mromidev', 'cityFlight'], ['work', '3d', 'mromidev', 'forestCar'], ['work', '3d', 'mromidev', 'snowCar'],
+  ['work', '3d', 'tank_ai', 'tankai'], ['work', '3d', 'Riley Brown', 'riley'], ['work', '3d', 'OpenAI', 'openaiArch'], ['work', 'code', 'OpenAI', 'launchFilm'],
+  ['work', '3d', 'Nicolás Minahk', 'minahk'], ['work', '3d', 'manfye', 'manfye'], ['work', '3d', 'mguzelsoy36', 'shorts'], ['work', 'code', 'Ellquartz', 'codeCinema'],
+  ['work', 'code', 'vargHQ', 'varg'], ['work', 'code', 'chickensintrees', 'tdHarness'],
+  ['test', '3d', 'RezAIT00', 'agentDemosCrash'], ['test', '3d', 'RezAIT00', 'agentDemosUnreal'], ['test', '3d', 'Gekkode', 'gekkode'], ['test', '3d', 'Kingy AI', 'kingy'],
+  ['test', '3d', 'Le Artist', 'leartist'], ['test', '3d', 'Sunwood', 'sunwood']
 ];
 
 // The list at the end of the handbook. Names stay in the language of the source.
@@ -153,6 +173,23 @@ export const sources = {
   papers: [['VibePrevisBench', 'vibeprevis'], ['3DCodeEdit', 'codeedit'], ['GoldiBench', 'goldibench'], ['CodingVBench', 'codingvbench'], ['PrevisWorld', 'previsworld'], ['FrontierVideo', 'frontiervideo'], ['ClayBench', 'claybench'], ['VISTA', 'vista'],
     ['Lasseter 1987, Principles of Traditional Animation Applied to 3D', 'lasseter']],
   blender: [['Blender release notes', 'blenderReleases'], ['Blender manual, animation output', 'frames'], ['Blender manual, command line', 'commandLine'], ['Blender manual, reducing noise', 'noise'], ['Blender manual, colour management', 'colourManagement'], ['Blender issue 154889', 'bakeIssue'], ['Blender Open Data', 'openData'], ['OpenImageDenoise', 'oidn'], ['Remotion, ThreeCanvas', 'threeCanvas']],
-  video: [['Seedance 2.5', 'seedance'], ['Kling 4.0 API', 'klingApi'], ['LTX-2.5 Layout to Render', 'ltxLayout'], ['Runway API models', 'runwayApi'], ['Runway API pricing', 'runwayPricing']],
+  video: [['Seedance 2.5', 'seedance'], ['Kling 4.0', 'klingBlog'], ['Kling 4.0 API', 'klingApi'], ['Kling API pricing', 'klingPrice'], ['Artificial Analysis, image to video', 'aaI2v'], ['FLUX 3.1 Video', 'fluxVideo'], ['LTX-2.5 Layout to Render', 'ltxLayout'], ['Runway API models', 'runwayApi'], ['Runway API pricing', 'runwayPricing']],
   delivery: [['FFmpeg image sequences', 'ffmpeg'], ['FFmpeg filters', 'ffmpegFilters'], ['YouTube upload settings', 'ytUpload'], ['EBU R 128', 'ebuLoudness'], ['EU guidelines on Article 50', 'euGuidelines'], ['CAC labelling measures', 'cnLabel'], ['Poly Haven licence', 'poly']]
 };
+
+// The styles of styles.json in the order of the page, by group. The names of the groups are in pages/<language>/styles.mjs.
+export const styleGroups = {
+  cinema: 'drama noir scifi horror zhiguai western war disaster wasteland period fantasy wuxia carchase hongkong neoncity nostalgia surreal shrunkhero onetake'.split(' '),
+  stock: 'film16 film8 vhs studio50s japan2000s cctv bodycam phoneclip fpv tiltshift bullettime slowmotion underwater oldphoto'.split(' '),
+  documentary: 'nature landscape docudrama mockumentary livetv buildlapse'.split(' '),
+  advertising: 'productmacro food beauty fashion car archviz sport absurdad unboxroom fakeooh ledscreen projection keynote glassproduct exploded'.split(' '),
+  people: 'ugc presenter dubbing animalvlog timevlog firstperson shortdrama musicvideo performance motiontransfer transition asmr miniworkers onetap sticker live2d'.split(' '),
+  animation: 'tvanime cel90s sakuga roughanime motioncomic webtoon graphicnovel western2d rubberhose cutout flatvector storybook watercolour oilpaint engraving pencil stainedglass mosaic sandart whiteboard ukiyoe paintingalive paintingphoto'.split(' '),
+  china: 'inkwash gongbi dunhuang papercut shadowpuppet newyearprint porcelain embroidery opera shanghai2d guoman'.split(' '),
+  craft: 'family3d toon3d lowpoly voxel pixelart isometric clay puppet felt popup origami collage bricks'.split(' '),
+  design: 'swiss kinetictype type3d logosting explainer stickerexplainer blueprint hud presshighlight captions3d charts ranking3d historymap routemap flyover instruments maths techviz saas screencast scrollfilm doctovideo riso'.split(' '),
+  abstract: 'chrome particles fractal physics morph infinitezoom dither glitch audioreactive codedmv touchdesigner video360'.split(' '),
+  live: 'rotoscope relight setextension vfxlive clay2video livestyle worldmodel splats enginefilm'.split(' ')
+};
+// The styles shown on the first page.
+export const wall = 'noir cel90s inkwash fpv clay neoncity blueprint oilpaint wuxia lowpoly papercut underwater felt hud ukiyoe particles shadowpuppet sport pixelart rubberhose stainedglass swiss chrome origami'.split(' ');

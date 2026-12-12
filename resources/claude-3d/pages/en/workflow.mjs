@@ -87,7 +87,7 @@ export default {
     ]},
     {id: 'final', title: 'Full render', blocks: [
       'Before you start, copy the code and configuration into a new folder and let the render read only that copy. If the scene changes halfway through, the two parts will not match. Output an image sequence and assemble the video at the end. The Blender manual also advises against rendering an animation straight to a video file ([manual](frames)).',
-      'The [Rendering](#estimate/settings) page explains how to work out samples, noise, time and GPU rental.',
+      'The [Rendering](#3d/settings) page explains how to work out samples, noise, time and GPU rental.',
       {gate: ['The complete image sequence, a record of the time each frame took', 'Frame numbers are consecutive, with no black or broken frames and no jumps in brightness.', 'Frames from the previous version are still in the folder. The resume script skips files that exist, and old and new pictures end up mixed.']}
     ]},
     {id: 'edit', title: 'Edit', blocks: [

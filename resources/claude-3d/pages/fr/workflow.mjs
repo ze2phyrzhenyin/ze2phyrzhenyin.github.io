@@ -87,7 +87,7 @@ export default {
     ]},
     {id: 'final', title: 'Rendu complet', blocks: [
       "Avant de lancer, copiez le code et la configuration dans un nouveau dossier et ne rendez qu'à partir de cette copie. Si la scène change en cours de route, le début et la fin ne raccordent plus. Sortez une séquence d'images et assemblez la vidéo à la fin. Le manuel de Blender déconseille lui aussi de rendre une animation directement en fichier vidéo ([manuel](frames)).",
-      'Les échantillons, le bruit, le temps et la location de GPU sont traités à la page [Rendu](#estimate/settings).',
+      'Les échantillons, le bruit, le temps et la location de GPU sont traités à la page [Rendu](#3d/settings).',
       {gate: ["La séquence d'images complète, le temps de chaque image", 'Numéros continus, aucune image noire ou abîmée, aucun saut de luminosité.', "Laisser dans le dossier les images de la version précédente. Le script de reprise saute les fichiers existants, et l'ancien se mélange au nouveau."]}
     ]},
     {id: 'edit', title: 'Montage', blocks: [

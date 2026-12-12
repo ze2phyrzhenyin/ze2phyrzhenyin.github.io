@@ -1,6 +1,7 @@
 export default {
   nav: '分工',
-  title: 'Claude Code 与 Codex 的分工',
+  title: '分工',
+  heroAlt: '同一帧的物体遮罩，每样东西一种颜色',
   sections: [
     {id: 'senses', title: '两边各能看到什么', blocks: [
       {table: {head: ['', 'Claude Code', 'Codex'], rows: [
@@ -96,7 +97,7 @@ export default {
         ['描述画面差别、读日志', 'Haiku 5.5', 'GPT-6 Luna'],
         ['看视频、听声音', '没有', 'GPT-6.3 Astra']
       ]}},
-      '先用一个镜头试，记下用掉的额度，再乘镜头数，[渲染](#estimate/quota)一页有算式。Claude 的订阅额度由网页和 Claude Code 共用，没有公布条数。Codex Plus 每 5 小时的条数因模型不同差很多：官方估计 Astra 18 到 150 条，Luna 350 到 3000 条（[价格页](codexPricing)，2026 年 12 月 12 日）。',
+      '先用一个镜头试，记下用掉的额度，再乘镜头数，[费用](#estimate/quota)一页有算式。Claude 的订阅额度由网页和 Claude Code 共用，没有公布条数。Codex Plus 每 5 小时的条数因模型不同差很多：官方估计 Astra 18 到 150 条，Luna 350 到 3000 条（[价格页](codexPricing)，2026 年 12 月 12 日）。',
       '图片也花额度。一张 1920 × 1080 的图在 Claude 约 2691 token，四张并成一张总览图可以省下大半，但看细节要单独截图。',
       '公开的花费记录：agent-demos 一条 34 秒的片子，API 费用 44.40 美元，制作 670 分钟（[记录](agentDemosCrash)）；Gekkode 一只怪物，按 API 价 22.35 美元（[文章](gekkode)）。'
     ]},
