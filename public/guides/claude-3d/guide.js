@@ -112,6 +112,12 @@ function setupCopyButtons() {
   });
 }
 
+function setupClips() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const seen = new IntersectionObserver(entries => { for (const {target, isIntersecting} of entries) isIntersecting ? target.play().catch(() => {}) : target.pause(); }, {threshold: .6});
+  for (const clip of all('[data-clip]')) seen.observe(clip);
+}
+
 function setupCover() {
   // Once the page is ready its first picture fades to the start of a clip, the last orange rolls in, and the clip ends on that same picture.
   const roll = byId('roll'), saving = navigator.connection && (navigator.connection.saveData || /2g|3g/.test(navigator.connection.effectiveType));
@@ -355,6 +361,7 @@ function setupPrompt() {
 
 setupMast();
 setupWipes();
+setupClips();
 setupCopyButtons();
 ({home() { setupCover(); setupStage(); }, styles: setupStyles, tools: setupTools, cases: setupCases, estimate: setupEstimates, handbook: setupPrompt}[document.documentElement.dataset.page] || (() => {}))();
 setupIndex();

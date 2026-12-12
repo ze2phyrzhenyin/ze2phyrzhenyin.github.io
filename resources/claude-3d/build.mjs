@@ -30,7 +30,7 @@ const heroes = {home: ['final'], styles: ['styles'], workflow: ['frames'], '3d':
 const compares = {
   default: [['default-flat'], 'base'], light: [['light-flat'], 'base'], material: [['material-plain'], 'base'], lens: [['lens-24'], 'base'],
   focus: [['focus-all', 'focus-f1'], 'base'], contact: [['contact-floating'], 'contact-touching', 960, 540], blur: [['blur-off'], 'blur-on'],
-  colour: [['colour-standard'], 'base'], grey: [['still-clay'], 'still-final'], samples: [['samples-4', 'samples-32'], 'samples-128', 960, 540], shot: [['shot-3d', 'shot-clay'], 'shot-ai']
+  colour: [['colour-standard'], 'base'], grey: [['still-clay'], 'still-final'], samples: [['samples-4', 'samples-32'], 'samples-128', 960, 540], shot: [['shot-3d', 'shot-depth'], 'shot-ai', 1280, 720]
 };
 const stagePictures = ['wire', 'clay', 'light', 'final'];
 
@@ -60,7 +60,7 @@ function mapText(value,change) {
 
 // A translation must have the same entries as the Chinese source. Plural forms may differ by language.
 // These entries name parts of the page (a picture, a calculator). A label for the reader that has the same key is text.
-const partKeys = ['id','styles','code','compare','figure','calculator','tool','download'];
+const partKeys = ['id','styles','clip','code','compare','figure','calculator','tool','download'];
 const isPart = (key,value) => partKeys.includes(key) && /^[a-z][A-Za-z0-9 -]*$/.test(value);
 const pluralKeys = new Set(['zero','one','two','few','many','other']);
 const isPlural = value => typeof value === 'object' && !Array.isArray(value) && Object.keys(value).length > 0 && Object.keys(value).every(key => pluralKeys.has(key));
@@ -173,6 +173,7 @@ function writer(locale) {
     if (item.code) return `<div class="code">${copyButton}<pre tabindex="0" aria-label="${esc(c.codeLabel)}"><code>${esc(code[item.code])}</code></pre></div>`;
     if (item.prompt) return `<div class="prompt">${item.label ? `<h3>${esc(item.label)}</h3>` : ''}${copyButton}<pre>${esc(item.prompt)}</pre></div>`;
     if (item.compare) return compare(item);
+    if (item.clip) return `<figure class="clip"><div class="frame"><video data-clip controls muted loop playsinline preload="none" width="1920" height="1080" poster="${src(`${item.clip}.webp`)}" src="${src(`${item.clip}.mp4`)}" aria-label="${esc(item.alt)}"></video>${item.labels.map(label => `<span class="tag">${esc(label)}</span>`).join('')}</div><figcaption><span>${inline(item.caption)}</span></figcaption></figure>`;
     if (item.styles) return `<div class="examples">${item.styles.split(' ').map(id => `<a href="${path('styles')}#${id}"><img src="${src(`styles/${id}-s.webp`)}" width="480" height="320" loading="lazy" decoding="async" alt=""><span>${esc(styleOf[id].name[locale])}</span></a>`).join('')}</div>${item.caption ? `<p class="small">${inline(item.caption)}</p>` : ''}`;
     if (item.figure) return `<figure class="figure">${figures[item.figure](item.alt)}<figcaption><span>${inline(item.caption)}</span></figcaption></figure>`;
     if (item.download) return `<p><a class="button" href="${base}film-kit.zip" download>${esc(item.label)}</a> <span class="size">${Math.round(kitZip.length / 1024)}\u00a0${esc(c.kilobytes)}</span></p>`;

@@ -75,10 +75,19 @@ export default {
     ]},
     {id: 'control', title: 'Guider avec une maquette grise', blocks: [
       "Blender s'occupe du cadre, des déplacements et du temps ; le modèle vidéo, de la peau, du tissu, du feu et de la lumière. Vous y perdez en exactitude : ClayBench a comparé 200 cas, et 29 à 45 % des points justes dans la maquette étaient perdus après génération ([article](claybench)).",
+      {clip: 'shot', alt: "Quatre vues du plan 2 du film d'exemple : la première image, la vidéo de profondeur, le plan généré par le modèle vidéo et le plan rendu dans Blender", labels: ['Première image', 'Vidéo de profondeur', 'Wan 2.2', 'Rendu Blender'], caption: "Plan 2 du film d'exemple, 3 secondes, 1280 × 720. En haut, ce que le modèle a reçu ; en bas, le résultat des deux méthodes."},
+      "Nous avons fait un essai avec le film d'exemple. La vidéo de profondeur tirée de la maquette et la première image ont été données à [Wan 2.2 VACE-Fun](wanVace), un modèle aux poids ouverts, qui a calculé pendant 38 minutes sur une RTX PRO 6000. Une seule prise, sans choix entre plusieurs. Comparée aux images de Blender :",
+      {list: [
+        "L'endroit et le moment où s'arrête l'orange qui roule diffèrent de 2 pixels au plus.",
+        "Cette orange n'est pas dans la première image : le modèle a décidé seul de sa couleur et de sa peau. Elle est plus jaune que les deux autres, avec des pores plus gros.",
+        "Elle ne roule pas vraiment : le pédoncule tourne, mais un petit creux de la peau reste presque à la même place.",
+        "Une vidéo de profondeur ne contient pas la lumière. Une fois la caméra déplacée, le bord de l'ombre sur le mur était décalé de plus de 200 pixels."
+      ]},
       {table: {head: ['Modèle', 'Comment donner la maquette', 'Prix par seconde en 1080p'], rows: [
         ['[Seedance 2.5](seedance)', "La vidéo de la maquette sert de référence, les images donnent l'apparence, le prompt dit quel fichier commande quoi", '0,68 $, plus 0,34 $ par seconde de maquette, via Runway'],
         ['[Kling 4.0](klingApi)', "Maquette dans `feature_video`. Dans `base_video`, c'est la vidéo grise elle-même qui est modifiée", '0,141 $, en comptant les secondes du résultat et celles de la maquette ; 0,235 $ sans maquette'],
         ['[LTX-2.5](ltxLayout)', "Layout to Render, un adaptateur fait pour les maquettes grises de Blender ; il lui faut aussi une première image en couleur", 'Votre propre carte graphique'],
+        ['[Wan 2.2 VACE-Fun](wanVace)', 'Vidéo de profondeur ou dessin au trait, plus la première image. Poids ouverts sous licence Apache 2.0', 'Votre propre carte graphique'],
         ['[Luma Ray3.2](luma)', '16 images clés déjà rendues, au plus', 'Selon la formule']
       ]}},
       {list: [

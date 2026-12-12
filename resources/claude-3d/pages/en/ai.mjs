@@ -75,10 +75,19 @@ export default {
     ]},
     {id: 'control', title: 'Greybox control', blocks: [
       'Blender controls camera positions, blocking and timing. The video model takes care of skin, cloth, fire and light. The cost is accuracy: ClayBench compared 200 cases, and 29% to 45% of the checks that were right in the greybox were lost after generation ([paper](claybench)).',
+      {clip: 'shot', alt: 'Four pictures of shot 2 of the sample film: the first frame, the depth video, the shot made by the video model and the shot rendered in Blender', labels: ['First frame', 'Depth video', 'Wan 2.2', 'Blender render'], caption: 'Shot 2 of the sample film, 3 seconds, 1280 × 720. The top row is what the model was given, the bottom row is the result of each method.'},
+      'We tried it once with the sample film. The depth video of the greybox and the first frame went to [Wan 2.2 VACE-Fun](wanVace), a model with open weights, which worked for 38 minutes on an RTX PRO 6000. We made a single take and did not choose between several. Compared with the Blender frames:',
+      {list: [
+        'Where and when the orange that rolls in comes to rest differs by 2 pixels at most.',
+        'That orange is not in the first frame, so the model decided on its colour and peel. It is yellower than the other two, with coarser pores.',
+        'It does not really roll: the stem end turns, while a small pit in the peel stays almost where it was.',
+        'There is no light in a depth video. Once the camera had moved, the edge of the shadow on the wall was more than 200 pixels out of place.'
+      ]},
       {table: {head: ['Model', 'How to feed it the greybox', '1080p, per second'], rows: [
         ['[Seedance 2.5](seedance)', 'Greybox video as the reference, pictures for the look. Name in the prompt which file controls what', '$0.68, plus $0.34 per second of greybox, through Runway'],
         ['[Kling 4.0](klingApi)', 'The greybox goes into `feature_video`. If you put it into `base_video`, the grey video itself gets edited', '$0.141, counting the seconds of the result and of the greybox; $0.235 without a greybox'],
         ['[LTX-2.5](ltxLayout)', 'Layout to Render, an adapter made specifically for Blender greyboxes, plus a first frame that is already coloured', 'Your own graphics card'],
+        ['[Wan 2.2 VACE-Fun](wanVace)', 'Depth video or line drawing, plus the first frame. Open weights under the Apache 2.0 licence', 'Your own graphics card'],
         ['[Luma Ray3.2](luma)', 'Up to 16 rendered keyframes', 'Depends on the plan']
       ]}},
       {list: [

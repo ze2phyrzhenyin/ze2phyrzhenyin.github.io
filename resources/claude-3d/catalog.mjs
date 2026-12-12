@@ -57,6 +57,7 @@ export const urls = {
   klingBlog: 'https://kling.ai/blog/kling-4-vs-3', klingPrice: 'https://kling.ai/document-api/pricing/base/video.md', klingApi: 'https://kling.ai/document-api/api/video/4-0/video-omni/create-omni-video.md',
   klingPaid: 'https://kling.ai/document-api/guides/protocols/paid-service.md',
   ltxLayout: 'https://docs.ltx.io/open-source-model/vfx-post-production/layout-to-render.md',
+  wanVace: 'https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B',
   ltxLicence: 'https://raw.githubusercontent.com/Lightricks/LTX-2/HEAD/LICENSE-2_x',
   luma: 'https://lumalabs.ai/llm-info', runway: 'https://runway.com/mcp/claude', runwayApi: 'https://docs.dev.runwayml.com/guides/models/',
   runwayPricing: 'https://docs.dev.runwayml.com/guides/pricing/', flow: 'https://flow.google.com/', fluxVideo: 'https://bfl.ai/blog/flux-3-1-video',

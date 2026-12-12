@@ -161,6 +161,7 @@ for (const slug of slugs) {
     if (slug === 'cases/') { assert.equal(count(/^<tr data-row/), cases.filter(([group]) => group !== 'own').length, `${locale}: case rows`); assert.equal(count(/^<video /), 1); }
     if (slug === 'estimate/') { assert.equal(count(/^<div class="calculator"/), 4); assert.equal(count(/^<input type="number"/), 13); }
     if (slug === '3d/') assert.equal(count(/^<figure class="wipe"/), 9);
+    if (slug === 'ai/') { assert.equal(count(/^<video data-clip/), 1); assert.equal(count(/^<span class="tag"/), 4); }
     if (slug === 'handbook/') assert.equal(count(/^<input data-brief/), 4);
   }
 }
