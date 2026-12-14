@@ -11,7 +11,7 @@
   "checked": "Vérifié le"
  },
  "intro": [
-  "Cette partie couvre les démarches entre la préparation de la candidature et le début effectif du doctorat : CSC et recommandation de la HUST, ordre des démarches après une offre dans les cinq pays, organisation du doctorat, langue, déclaration personnelle, enquête sur le directeur de thèse, plan en cas de refus et récits officiels de doctorants. Les universités et programmes principaux sont Auckland, Otago, Edinburgh Precision Medicine, l’optométrie et les sciences de la vision à Bradford, Macquarie, l’University of Alabama at Birmingham (UAB) et une piste TUM/MPI. UCL, Tübingen et d’autres servent seulement à illustrer une règle ou une démarche ; ils ne signifient pas qu’un poste correspondant ouvert au recrutement a été confirmé. Le doctorat dont il est question ici est un diplôme de recherche : l’admission en recherche, l’autorisation de contact avec les patients et le droit d’exercer la médecine se traitent séparément. Votre nationalité, votre statut d’inscription actuel, le type de master (recherche ou professionnel), la date de diplôme, la formation clinique standardisée des résidents (guipei), les notes, l’anglais, les travaux de recherche, la famille qui partirait avec vous et votre budget minimal ne sont pas encore vérifiés : beaucoup de passages sont donc écrits en branches conditionnelles.",
+  "Cette partie couvre les démarches entre la préparation de la candidature et le début effectif du doctorat : CSC et recommandation de l’établissement, ordre des démarches après une offre dans les cinq pays, organisation du doctorat, langue, déclaration personnelle, enquête sur le directeur de thèse, plan en cas de refus et récits officiels de doctorants. Les universités et programmes principaux sont Auckland, Otago, Edinburgh Precision Medicine, l’optométrie et les sciences de la vision à Bradford, Macquarie, l’University of Alabama at Birmingham (UAB) et une piste TUM/MPI. UCL, Tübingen et d’autres servent seulement à illustrer une règle ou une démarche ; ils ne signifient pas qu’un poste correspondant ouvert au recrutement a été confirmé. Le doctorat dont il est question ici est un diplôme de recherche : l’admission en recherche, l’autorisation de contact avec les patients et le droit d’exercer la médecine se traitent séparément. Nationalité, statut d’inscription, type de master (recherche ou professionnel), date de diplôme, formation clinique standardisée des résidents (guipei), notes, anglais, travaux de recherche, famille qui partirait avec vous et budget minimal varient selon chaque personne : beaucoup de passages sont donc écrits en branches conditionnelles.",
   "Ce qui est marqué comme vérifié vient d’un texte officiel, d’un document officiel ou d’une republication ou d’un index de recherche officiels clairement identifiés. Les modalités d’une année passée ne deviennent pas d’elles-mêmes les règles de la nouvelle année ; ce qui est marqué comme conseil est une méthode d’organisation, pas une exigence ajoutée par l’université ; les points à confirmer sont regroupés dans la dernière partie. Il y a 127 entrées de sources, soit 125 adresses officielles une fois les liens identiques fusionnés ; le nombre de numéros n’est pas le nombre de preuves indépendantes. Revérifiez les montants et les pages de démarches avant de candidater ou de payer. À la première lecture, vous pouvez remplir d’abord la liste des points à confirmer, à la fin, puis revenir au tableau du pays concerné."
  ],
  "four": {
@@ -47,8 +47,8 @@
  "modules": [
   {
    "id": "csc",
-   "title": "CSC en Chine et recommandation de la HUST",
-   "lead": "Au 2026-12-14, ni le guide général 2027 du programme Haut niveau ni l’avis annuel de la HUST n’ont été trouvés. Les règles 2026 servent seulement à préparer ; les dates seront fixées à la parution des nouveaux avis.",
+   "title": "CSC en Chine et recommandation de l’établissement",
+   "lead": "Au 2026-12-14, ni le guide général 2027 du programme Haut niveau ni l’avis annuel de chaque établissement n’ont été trouvés. Les règles 2026 servent seulement à préparer ; les dates seront fixées à la parution des nouveaux avis.",
    "blocks": [
     {
      "t": "h",
@@ -56,12 +56,12 @@
     },
     {
      "t": "p",
-     "text": "On sait que vous avez un parcours de master en ophtalmologie à la Huazhong University of Science and Technology (HUST). Restent inconnus : nationalité, résidence permanente à l’étranger, master recherche ou master professionnel, statut d’inscription, mois de diplôme, employeur, résultats de langue et année d’entrée visée. Les règles 2026 ci-dessous servent seulement à préparer et ne se reportent pas d’elles-mêmes sur 2027 ou 2028.",
+     "text": "Cette partie part d’un master en ophtalmologie en Chine. Nationalité, résidence permanente à l’étranger, master recherche ou master professionnel, statut d’inscription, mois de diplôme, employeur, résultats de langue et année d’entrée visée varient selon chaque personne et sont à vérifier d’abord. Les règles 2026 ci-dessous servent seulement à préparer et ne se reportent pas d’elles-mêmes sur 2027 ou 2028 ; les exemples au niveau d’un établissement sont tirés des avis publics de l’université des sciences et technologies de Huazhong (HUST), et dans les autres établissements, suivez les avis de votre établissement.",
      "src": []
     },
     {
      "t": "p",
-     "text": "Le 2026-12-14, les guides de candidature et répertoires de sélection du CSC, la rubrique des bourses publiques de la HUST et les titres exacts ont été consultés : ni le guide général 2027 du programme Haut niveau ni l’avis de sélection correspondant de la HUST n’ont été trouvés. Cela ne prouve pas qu’aucun programme CSC 2027 n’est publié : certains programmes de coopération et programmes d’innovation le sont déjà.",
+     "text": "Le 2026-12-14, les guides de candidature et répertoires de sélection du CSC, la rubrique des bourses publiques de l’université des sciences et technologies de Huazhong (HUST) et les titres exacts ont été consultés : ni le guide général 2027 du programme Haut niveau ni l’avis de sélection correspondant de cet établissement n’ont été trouvés. Cela ne prouve pas qu’aucun programme CSC 2027 n’est publié : certains programmes de coopération et programmes d’innovation le sont déjà.",
      "src": [
       "CSC06",
       "CSC08",
@@ -70,7 +70,7 @@
     },
     {
      "t": "p",
-     "text": "Niveau des sources : les procédures propres à la HUST sont vérifiées dans les textes de la HUST. Certaines pages du CSC ne s’ouvrent pas et les pièces jointes de la HUST demandent un code de vérification ; les explications nationales sur les pièces et la FAQ viennent donc de republications intégrales officielles par des universités, avec le lien CSC d’origine conservé. Ces republications ne sont pas comptées comme une lecture intégrale de la page du CSC.",
+     "text": "Niveau des sources : les procédures au niveau de l’établissement sont vérifiées dans les textes de l’université des sciences et technologies de Huazhong (HUST). Certaines pages du CSC ne s’ouvrent pas et les pièces jointes de cet établissement demandent un code de vérification ; les explications nationales sur les pièces et la FAQ viennent donc de republications intégrales officielles par des universités, avec le lien CSC d’origine conservé. Ces republications ne sont pas comptées comme une lecture intégrale de la page du CSC.",
      "src": [
       "CSC01",
       "CSC02",
@@ -129,7 +129,7 @@
       {
        "cells": [
         "2027 : programme Talents innovants",
-        "L’unité doit d’abord avoir un projet de coopération approuvé, puis elle sélectionne les candidats ; la HUST prévoit des vagues de départ en mars, juin et septembre 2027. Vérifiez si l’unité de formation dont dépend l’ophtalmologie a un projet et des places."
+        "L’unité doit d’abord avoir un projet de coopération approuvé, puis elle sélectionne les candidats ; l’université des sciences et technologies de Huazhong (HUST) prévoit des vagues de départ en mars, juin et septembre 2027. Vérifiez si l’unité de formation dont dépend l’ophtalmologie a un projet et des places."
        ],
        "src": [
         "CSC08"
@@ -151,11 +151,11 @@
     },
     {
      "t": "h",
-     "text": "Calendrier 2026 de la HUST"
+     "text": "Exemple au niveau d’un établissement : calendrier 2026 de l’université des sciences et technologies de Huazhong (HUST)"
     },
     {
      "t": "p",
-     "text": "Ce tableau sert à préparer ; ce n’est pas le calendrier des dates limites 2027. Pour le doctorat complet, l’avis 2026 de la HUST vise les étudiants de licence ou de master de l’université diplômés en juin 2026. C’est plus précis que la description générale des candidats au niveau national : remplir les conditions nationales du CSC ne garantit donc pas que la HUST vous recommandera.",
+     "text": "Ce tableau sert à préparer ; ce n’est pas le calendrier des dates limites 2027. Pour le doctorat complet, l’avis 2026 de l’université des sciences et technologies de Huazhong (HUST) vise les étudiants de licence ou de master de l’établissement diplômés en juin 2026. C’est plus précis que la description générale des candidats au niveau national : remplir les conditions nationales du CSC ne garantit donc pas que votre établissement vous recommandera.",
      "src": [
       "CSC01"
      ]
@@ -200,7 +200,7 @@
        ]
       }
      ],
-     "foot": "Les deux premières lignes reprennent la procédure passée de la HUST ; la fenêtre nationale vient du guide national 2026 et de la FAQ. Les documents passés de la HUST prévoient aussi la transmission par la faculté, l’affichage de la liste et la remontée par l’université : lisez-les dans le texte, sans y appliquer la procédure d’une autre université."
+     "foot": "Les deux premières lignes reprennent la procédure passée de l’université des sciences et technologies de Huazhong (HUST) ; la fenêtre nationale vient du guide national 2026 et de la FAQ. Les documents passés de cet établissement prévoient aussi la transmission par la faculté, l’affichage de la liste et la remontée par l’université : lisez-les dans le texte, sans y appliquer la procédure d’une autre université."
     },
     {
      "t": "tip",
@@ -225,7 +225,7 @@
        "cells": [
         "19 universités désignées",
         "Un avis ultérieur du CSC a reporté la date limite nationale au 2026-09-30 14:00 et la recommandation par les organismes de dépôt au 10-13 16:00, avec résultats en décembre 2026 ; cette fenêtre est passée.",
-        "Ne reprenez pas le 11 septembre de la republication de juillet par la HUST, qui a été modifié, et ne supposez pas que tous les programmes CSC attendent le printemps suivant."
+        "Ne reprenez pas le 11 septembre de la republication de juillet par l’université des sciences et technologies de Huazhong (HUST), qui a été modifié, et ne supposez pas que tous les programmes CSC attendent le printemps suivant."
        ],
        "src": [
         "CSC07"
@@ -297,7 +297,7 @@
       {
        "cells": [
         "Unité de formation",
-        "Formulaires complémentaires de l’université pour l’année et contrôle ; pour la HUST, vérifier dans l’avis de l’année l’évaluation politique et idéologique et les exigences de dépôt papier ou électronique"
+        "Formulaires complémentaires de l’université pour l’année et contrôle ; par exemple pour l’université des sciences et technologies de Huazhong (HUST), vérifier dans l’avis de l’année l’évaluation politique et idéologique et les exigences de dépôt papier ou électronique"
        ],
        "src": [
         "CSC03"
@@ -422,7 +422,7 @@
     },
     {
      "t": "p",
-     "text": "En cas de modification particulière, il faut concilier à la fois la règle interne de la HUST qui interdit les modifications et la règle du CSC qui permet d’en demander dans certains cas. N’en concluez pas que l’on peut « changer d’université librement », ni qu’« aucune demande n’est possible, quelle que soit la situation ».",
+     "text": "En cas de modification particulière, il faut concilier à la fois la règle interne d’un établissement, par exemple l’université des sciences et technologies de Huazhong (HUST), qui interdit les modifications, et la règle du CSC qui permet d’en demander dans certains cas. N’en concluez pas que l’on peut « changer d’université librement », ni qu’« aucune demande n’est possible, quelle que soit la situation ».",
      "src": [
       "CSC01",
       "CSC11"
@@ -434,7 +434,7 @@
     },
     {
      "t": "p",
-     "text": "Les deux textes ci-dessous peuvent être adaptés puis utilisés ; aucun n’a encore été envoyé.",
+     "text": "Adaptez les deux textes ci-dessous à votre situation avant de les utiliser.",
      "src": []
     },
     {
@@ -463,15 +463,15 @@
      "rows": [
       {
        "cells": [
-        "Calendrier 2027 du programme Haut niveau, national et HUST",
-        "Revérifier les rubriques annuelles du CSC et de la HUST",
+        "Calendrier 2027 du programme Haut niveau, national et de l’établissement",
+        "Revérifier les rubriques annuelles du CSC et de votre établissement",
         "Texte de l’année, date de publication, fuseau horaire"
        ],
        "src": []
       },
       {
        "cells": [
-        "La HUST peut-elle vous recommander ?",
+        "Votre établissement peut-il vous recommander ?",
         "Après avoir précisé diplôme, statut d’inscription et situation professionnelle, interroger l’unité de formation",
         "Réponse écrite qui vise clairement votre cas"
        ],
@@ -520,7 +520,7 @@
    "blocks": [
     {
      "t": "p",
-     "text": "Une lettre d’admission académique ne remplace ni la confirmation de bourse, ni le visa, ni l’inscription officielle. Tenez quatre listes séparées : conditions académiques, conditions de financement, conditions d’entrée sur le territoire, conditions d’inscription à l’université. Pour chaque point, notez le service responsable, la preuve demandée, la date limite et l’état d’avancement. Votre nationalité, votre pays de résidence, vos voyages passés, la source de financement et la date d’entrée prévue ne sont pas confirmés : les tableaux ci-dessous gardent donc des branches conditionnelles.",
+     "text": "Une lettre d’admission académique ne remplace ni la confirmation de bourse, ni le visa, ni l’inscription officielle. Tenez quatre listes séparées : conditions académiques, conditions de financement, conditions d’entrée sur le territoire, conditions d’inscription à l’université. Pour chaque point, notez le service responsable, la preuve demandée, la date limite et l’état d’avancement. Nationalité, pays de résidence, voyages passés, source de financement et date d’entrée prévue varient selon chaque personne : les tableaux ci-dessous gardent donc des branches conditionnelles.",
      "src": []
     },
     {
@@ -585,7 +585,7 @@
            "k": "UK-F",
            "title": "Lettre de financement officielle et pièces allégées",
            "rule": "Si le financement n’est pas inscrit dans le CAS, il faut une lettre de financement officielle vérifiable qui indique l’organisme, le montant et la durée. Les candidats de nationalités concernées par les pièces allégées (differentiation arrangements) peuvent ne pas avoir à fournir de justificatif de ressources au départ, mais doivent quand même remplir la condition et pouvoir le fournir sur demande.",
-           "act": "Le nom du CSC, un e-mail du directeur ou une demande non encore acceptée ne sont pas une preuve de financement définitive ; si le financement ne couvre pas tout, calculez le manque. Votre nationalité et votre lieu de dépôt du visa restent à confirmer.",
+           "act": "Le nom du CSC, un e-mail du directeur ou une demande non encore acceptée ne sont pas une preuve de financement définitive ; si le financement ne couvre pas tout, calculez le manque. Les exigences varient selon la nationalité et le lieu de dépôt du visa.",
            "src": [
             "UK05"
            ]
@@ -1014,7 +1014,7 @@
            "k": "A2",
            "title": "Pièces du visa",
            "rule": "Vérifiez les exigences, dont les ressources, d’après le pays du passeport, les informations de l’université et la liste ImmiAccount. La dispense de preuve d’anglais côté visa pour les formations de recherche ne lève pas la condition de langue de l’université.",
-           "act": "Aucune liste personnalisée n’a été générée ici pour vous ; votre nationalité n’est pas confirmée.",
+           "act": "Générez la liste personnalisée dans ImmiAccount selon votre nationalité.",
            "src": [
             "AU08",
             "AU03"
@@ -2069,7 +2069,7 @@
       {
        "cells": [
         "Du 2026-12-14 au 12-20",
-        "Remplir la fiche de profil, les fiches de contribution à la recherche et l’état de la langue ; confirmer le statut et le canal de dépôt à la HUST ; donner un état à chaque voie",
+        "Remplir la fiche de profil, les fiches de contribution à la recherche et l’état de la langue ; confirmer le statut et le canal de dépôt dans votre établissement ; donner un état à chaque voie",
         "Ne viser les fenêtres proches qu’avec assez de pièces réelles"
        ],
        "src": []
@@ -2240,7 +2240,7 @@
       {
        "cells": [
         "Situation personnelle et type de diplôme",
-        "Vous-même ; unité de formation de la HUST",
+        "Vous-même ; votre unité de formation",
         "Mois de diplôme, statut d’inscription, formation à la recherche, employeur actuel, résultats de langue et budget minimal",
         "Détermine le canal de recommandation, l’éligibilité à la recherche et les sessions encore accessibles"
        ],
@@ -2248,8 +2248,8 @@
       },
       {
        "cells": [
-        "Avis 2027 du programme Haut niveau du CSC et de la HUST",
-        "Guide annuel du CSC ; École doctorale de la HUST et faculté de rattachement",
+        "Avis 2027 du programme Haut niveau du CSC et de votre établissement",
+        "Guide annuel du CSC ; École doctorale de votre établissement et faculté de rattachement",
         "Texte de l’année et réponse écrite sur votre droit à être recommandé",
         "Ne pas figer le calendrier sur les dates 2026"
        ],

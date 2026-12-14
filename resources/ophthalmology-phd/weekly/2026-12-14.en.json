@@ -181,7 +181,7 @@
        ]
       },
       {
-       "text": "The university pays tuition; CSC pays the living allowance and a return flight, and academic admission and CSC funding must be obtained separately. The project explicitly requires Chinese citizenship, permanent residence in China and a Chinese passport; being a HUST student does not establish this. Also think first about whether a medical degree counts as a relevant subject and whether you want to work on general visual cognition. University admission does not mean CSC has approved funding.",
+       "text": "The university pays tuition; CSC pays the living allowance and a return flight, and academic admission and CSC funding must be obtained separately. The project explicitly requires Chinese citizenship, permanent residence in China and a Chinese passport; Chinese enrolment does not establish this. Also think first about whether a medical degree counts as a relevant subject and whether you want to work on general visual cognition. University admission does not mean CSC has approved funding.",
        "links": []
       }
      ]
@@ -252,7 +252,7 @@
      "title": "TIGP: the admission window is clear; ophthalmology supervisors and years of funding are still to be settled",
      "paras": [
       {
-       "text": "The TIGP 2027 central application deadline is 1 February 2027, 23:59 GMT+8. Interdisciplinary Neuroscience can be an entry point for visual neuroscience, but this search has not confirmed places with a specific ophthalmology supervisor, and which category your nationality and documents fall under is not settled. You can choose only one programme, so sort out the fit before applying.",
+       "text": "The TIGP 2027 central application deadline is 1 February 2027, 23:59 GMT+8. Interdisciplinary Neuroscience can be an entry point for visual neuroscience, but this search has not confirmed places with a specific ophthalmology supervisor, and you need to confirm first which category your own nationality and documents fall under. You can choose only one programme, so sort out the fit before applying.",
        "links": [
         [
          "Central call",
@@ -856,7 +856,7 @@
    "iso": "2027-03-01",
    "isoGuess": false,
    "intake": "Not published; must be arranged around your graduation and the project",
-   "elig": "Officially states Domestic and International; your personal admission eligibility unknown",
+   "elig": "Officially states Domestic and International; check your own admission eligibility",
    "funding": [
     [
      "",
@@ -865,7 +865,7 @@
    ],
    "skills": "Strong backgrounds focus on chemistry/materials/nanotechnology; nano-synthesis and characterisation experience matters; a medical master’s is not automatically a fit",
    "relation": "Known record rechecked: second round R2G04",
-   "next": "If you have evidence of the relevant methods, send an EOI first to the official vivek.gupta@mq.edu.au, with CV, transcripts and details of 2 referees; not sent.",
+   "next": "If you have evidence of the relevant methods, send an EOI first to the official vivek.gupta@mq.edu.au, with CV, transcripts and details of 2 referees.",
    "open": "Entry month\nScholarship insurance/duration details\nYour nanomaterials skills",
    "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/nanotherapeutics-for-neuronal-and-retinal-protection",
    "more": [],
@@ -1041,7 +1041,7 @@
    "iso": "2026-12-31",
    "isoGuess": true,
    "intake": "August 2027 (mapped from the annual rule; portal to be verified)",
-   "elig": "The page lists language and rotation rules for international applicants; your personal eligibility unknown",
+   "elig": "The page lists language and rotation rules for international applicants; check your own eligibility",
    "funding": [
     [
      "",
@@ -1078,7 +1078,7 @@
    "iso": "",
    "isoGuess": false,
    "intake": "Your 2027/28 intention and graduation month to be confirmed by you",
-   "elig": "International qualifications, research volume and English are reviewed by the university and school; a HUST background alone does not settle eligibility",
+   "elig": "International qualifications, research volume and English are reviewed by the university and school; a Chinese ophthalmology master’s background alone does not settle eligibility",
    "funding": [
     [
      "",
@@ -1122,7 +1122,7 @@
      "The directory says a CERA PhD stipend is available, but the specific page lists no amount, tuition or insurance; directory information has been reused in error, so confirm in writing"
     ]
    ],
-   "skills": "Basic neurovascular, imaging and experimental methods; your experience unknown",
+   "skills": "Basic neurovascular, imaging and experimental methods; compare with your own experience",
    "relation": "New project under a known route: GLOBAL-01",
    "next": "Confirm current PhD capacity and full funding at the public lalarcon@cera.org.au; do not treat the directory heading as a promise of full funding.",
    "open": "Whether the EOI is still accepted for 2027/28\nInternational tuition offset\nStipend amount and duration\nSpecific lab skills",
@@ -1468,7 +1468,7 @@
    "skills": "Formulation/nano-characterisation, barrier cell models, RNA expression, imaging",
    "relation": "Unverified second-round lead upgraded: now traced to the official NI-ADAPT page",
    "next": "One application only: choose 2 projects under the same theme at the same university, with an optional 3rd from the same theme and university; first get a number in the QUB portal, then submit the NI-ADAPT form; after two 5-month mini-projects you usually choose 1 project. The three ophthalmology projects belong to different themes and cannot be paired with each other freely.",
-   "open": "Nationality, graduation month, English and 2:1 equivalence unknown; you need a second QUB project under the same theme as the chosen ophthalmology project, which may not be in ophthalmology; limited full international awards are not a guarantee of admission.",
+   "open": "Nationality, graduation month, English and 2:1 equivalence to check for yourself; you need a second QUB project under the same theme as the chosen ophthalmology project, which may not be in ophthalmology; limited full international awards are not a guarantee of admission.",
    "url": "https://ni-adapt.org/projects/engineering-intranasal-peptide-based-nanoparticle-systems-d4b6zk",
    "more": [
     "https://ni-adapt.org/apply",
@@ -1528,7 +1528,7 @@
    "skills": "AI/drug data analysis plus cell, ex vivo eye tissue and formulation validation",
    "relation": "Unverified second-round lead upgraded: now traced to the official NI-ADAPT page",
    "next": "One application only: choose 2 projects under the same theme at the same university, with an optional 3rd from the same theme and university; first get a number in the QUB portal, then submit the NI-ADAPT form; after two 5-month mini-projects you usually choose 1 project. The three ophthalmology projects belong to different themes and cannot be paired with each other freely.",
-   "open": "Nationality, graduation month, English and 2:1 equivalence unknown; you need a second QUB project under the same theme as the chosen ophthalmology project, which may not be in ophthalmology; limited full international awards are not a guarantee of admission.",
+   "open": "Nationality, graduation month, English and 2:1 equivalence to check for yourself; you need a second QUB project under the same theme as the chosen ophthalmology project, which may not be in ophthalmology; limited full international awards are not a guarantee of admission.",
    "url": "https://ni-adapt.org/projects/ai-guided-drug-repurposing-and-non-jqwesu",
    "more": [
     "https://ni-adapt.org/apply",
@@ -1588,7 +1588,7 @@
    "skills": "RPE/iPSC, flow cytometry/confocal, PCR/Western, animal ERG/OCT and retinal histology",
    "relation": "First included: not in the existing 45+20 records",
    "next": "One application only: choose 2 projects under the same theme at the same university, with an optional 3rd from the same theme and university; first get a number in the QUB portal, then submit the NI-ADAPT form; after two 5-month mini-projects you usually choose 1 project. The three ophthalmology projects belong to different themes and cannot be paired with each other freely.",
-   "open": "Nationality, graduation month, English and 2:1 equivalence unknown; you need a second QUB project under the same theme as the chosen ophthalmology project, which may not be in ophthalmology; limited full international awards are not a guarantee of admission.",
+   "open": "Nationality, graduation month, English and 2:1 equivalence to check for yourself; you need a second QUB project under the same theme as the chosen ophthalmology project, which may not be in ophthalmology; limited full international awards are not a guarantee of admission.",
    "url": "https://ni-adapt.org/projects/rna-based-therapeutics-and-non-invasive-cun7we",
    "more": [
     "https://ni-adapt.org/apply",
@@ -1796,7 +1796,7 @@
    "iso": "",
    "isoGuess": false,
    "intake": "Not published; 2027 not confirmed",
-   "elig": "The website lists international scholarships/additional tuition waivers, but the project states no restriction on international applicants; French and English communication recommended; individual admission eligibility unknown.",
+   "elig": "The website lists international scholarships/additional tuition waivers, but the project states no restriction on international applicants; French and English communication recommended; check your own admission eligibility.",
    "funding": [
     [
      "Funding pool",
@@ -1853,7 +1853,7 @@
    "iso": "2027-01-27",
    "isoGuess": false,
    "intake": "2027 entry; exact start date not verified",
-   "elig": "The project explicitly requires Chinese citizenship, permanent residence in China and a Chinese passport, and CSC conditions; the applicant’s nationality is unknown. The relevant master’s and academic background requirements need checking; Medicine is not named among the listed relevant subjects.",
+   "elig": "The project explicitly requires Chinese citizenship, permanent residence in China and a Chinese passport, and CSC conditions. The relevant master’s and academic background requirements need checking; Medicine is not named among the listed relevant subjects.",
    "funding": [
     [
      "",
@@ -1862,8 +1862,8 @@
    ],
    "skills": "Preparation in psychology/neuroscience; biology/mathematics/computer science/engineering backgrounds may be considered; MATLAB/R/Python, psychophysics, eye tracking, electrophysiology or modelling are advantages, and the page states they are not required.",
    "relation": "New find: this project was not in the 45 first-round or 20 second-round records",
-   "next": "First check nationality, graduation date and CSC applicability, then prepare an application tailored to the project; the project page explicitly allows questions about this project to Emma Stewart. Nobody has been contacted.",
-   "open": "Exact deadline time/time zone not published; Chinese citizenship and residence/passport conditions cannot be inferred from HUST student status.\nWhether a medical degree meets the relevant subject condition, the CSC category/quota for the year, how the project divides human and animal research, and the exact living allowance are to be confirmed.\nThe university advises meeting the English conditions before 2027-03-17 for the CSC timeline; do not turn this suggested date into a hard requirement for all applications.",
+   "next": "First check nationality, graduation date and CSC applicability, then prepare an application tailored to the project; the project page explicitly allows questions about this project to Emma Stewart.",
+   "open": "Exact deadline time/time zone not published; Chinese citizenship and residence/passport conditions cannot be inferred from Chinese enrolment.\nWhether a medical degree meets the relevant subject condition, the CSC category/quota for the year, how the project divides human and animal research, and the exact living allowance are to be confirmed.\nThe university advises meeting the English conditions before 2027-03-17 for the CSC timeline; do not turn this suggested date into a hard requirement for all applications.",
    "url": "https://www.qmul.ac.uk/sbbs/postgraduate/phd-programmes/projects/display-title-2242024-en.html",
    "more": [
     "https://calendar.cvnet.org/"
@@ -1899,7 +1899,7 @@
    ],
    "skills": "Interdisciplinary vision research and computational preparation; state your actual programming, modelling and psychophysics skills truthfully.",
    "relation": "New find: not among the first- or second-round candidates",
-   "next": "If your materials are mostly ready, check fit and the deadline time against the formal CS requirements now; if you are considering contact, read the lab manual first and ask only specific questions about fit. No email has been sent.",
+   "next": "If your materials are mostly ready, check fit and the deadline time against the formal CS requirements now; if you are considering contact, read the lab manual first and ask only specific questions about fit.",
    "open": "The graduate division’s official programme page confirms the Fall 2027 deadline as 2026-12-16; no exact time/time zone seen.\nThe lab also lists PBS and Dynamical Neuroscience, but those two routes closed on 1 December; do not describe all three as open.\nThe lab’s expected intake does not guarantee admission or separate project funding; there is a real threshold in matching a medical background to CS admission requirements.",
    "url": "https://bionicvisionlab.org/join/",
    "more": [
@@ -2052,7 +2052,7 @@
    "skills": "Open to bachelor’s or master’s holders; English and research fit; only one TIGP programme can be chosen.",
    "relation": "New find",
    "next": "First check the application category and ophthalmology supervisors, then resolve the reference letter conflict, later funding and the degree-awarding university; do not use up your single programme choice just because there is no application fee.",
-   "open": "The INS page says 2 reference letters and the central general requirements say 3; the official pages disagree, so resolve it with the current application system and the programme’s written answer.\nNo specific vision/ophthalmology supervisor or 2027 capacity confirmed; do not describe TIGP as a whole as confirmed ophthalmology places.\nNationality unknown; the regional classification is not a political or personal eligibility judgement.",
+   "open": "The INS page says 2 reference letters and the central general requirements say 3; the official pages disagree, so resolve it with the current application system and the programme’s written answer.\nNo specific vision/ophthalmology supervisor or 2027 capacity confirmed; do not describe TIGP as a whole as confirmed ophthalmology places.\nNationality category to check for yourself; the regional classification is not a political or personal eligibility judgement.",
    "url": "https://tigp.sinica.edu.tw/posts/192139",
    "more": [
     "https://tigp.apps.sinica.edu.tw/",
@@ -2090,7 +2090,7 @@
      "Funding for specific partner projects/PIs is separate; no current paid PhD vacancy in ophthalmology verified."
     ]
    ],
-   "skills": "An individual partnership usually requires you to become a PhD student at a partner university first and then arrange research collaboration; it does not mean a HUST master’s gets NIH PhD student status directly.",
+   "skills": "An individual partnership usually requires you to become a PhD student at a partner university first and then arrange research collaboration; it does not mean a Chinese master’s gets NIH PhD student status directly.",
    "relation": "New route: not a new independent degree-awarding PhD intake",
    "next": "Assess it as a research platform after you have PhD admission, or as an entry point through a clear institutional partnership; exclude internships, postdocs and short visits from formal PhD posts.",
    "open": "The formal degree-awarding body, partnership agreement, research residence, visa and funding depend on the route.\nThe NEI page was cross-checked only through search index information and the full NIH GPP text; labs were not scanned one by one.",
@@ -2309,7 +2309,7 @@
    "iso": "2026-07-09",
    "isoGuess": false,
    "intake": "Spring 2027",
-   "elig": "International categories include conditions on the applicant’s/parents’ nationality or education abroad; HUST student status alone cannot determine the category.",
+   "elig": "International categories include conditions on the applicant’s/parents’ nationality or education abroad; Chinese enrolment alone cannot determine the category.",
    "funding": [
     [
      "",
@@ -2522,7 +2522,7 @@
    "iso": "2027-01-11",
    "isoGuess": false,
    "intake": "September 2027; 13 September on the previous round’s page",
-   "elig": "Same DTP international competition eligibility; your eligibility unknown",
+   "elig": "Same DTP international competition eligibility; check your own eligibility",
    "funding": [
     [
      "Funding pool",
@@ -2567,7 +2567,7 @@
    "iso": "2027-01-11",
    "isoGuess": false,
    "intake": "September 2027; 13 September on the previous round’s page",
-   "elig": "Same DTP international competition eligibility; your eligibility unknown",
+   "elig": "Same DTP international competition eligibility; check your own eligibility",
    "funding": [
     [
      "Funding pool",
@@ -2582,7 +2582,7 @@
      "One application with up to three projects from the same pool; international difference per DTP rules; see the shared verification under WEA02"
     ]
    ],
-   "skills": "Cell culture/primary cells, quantitative imaging and omics skills unknown; the Karolinska collaboration does not mean a joint degree or a Swedish clinical qualification; this round’s 8 December Q&A has passed and should not be recommended as a future event",
+   "skills": "Needs cell culture/primary cells, quantitative imaging and omics skills; the Karolinska collaboration does not mean a joint degree or a Swedish clinical qualification; this round’s 8 December Q&A has passed and should not be recommended as a future event",
    "relation": "Known record rechecked: R2G03",
    "next": "Compare within the same pool; a formal application can include up to 3 projects; not counted again as a new scholarship pool",
    "open": "Actual personal eligibility, funding outcome and specific entry arrangements to be confirmed",
@@ -2612,7 +2612,7 @@
    "iso": "2027-01-11",
    "isoGuess": false,
    "intake": "September 2027; 13 September on the previous round’s page",
-   "elig": "Same DTP international competition eligibility; your eligibility unknown",
+   "elig": "Same DTP international competition eligibility; check your own eligibility",
    "funding": [
     [
      "Funding pool",
@@ -2657,7 +2657,7 @@
    "iso": "2027-01-11",
    "isoGuess": false,
    "intake": "September 2027; 13 September on the previous round’s page",
-   "elig": "Same DTP international competition eligibility; your eligibility unknown",
+   "elig": "Same DTP international competition eligibility; check your own eligibility",
    "funding": [
     [
      "Funding pool",

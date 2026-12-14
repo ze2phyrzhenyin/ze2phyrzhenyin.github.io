@@ -11,7 +11,7 @@
   "checked": "Checked"
  },
  "intro": [
-  "This part fills in the steps between preparing applications and actually starting a PhD: CSC and HUST endorsement, what to do in each of the five countries after an offer, how the PhD systems work, language, the personal statement, checking out supervisors, what to do if you are not admitted, and official accounts from other students. The main universities and programmes are Auckland, Otago, Edinburgh Precision Medicine, Bradford optometry/vision science, Macquarie, the University of Alabama at Birmingham (UAB) and the TUM/MPI candidate route; UCL, Tübingen and others are used only to explain a system or a procedure and do not mean a matching post with confirmed recruitment exists. PhD here means a research degree; research admission, authorisation for patient contact and a licence to practise medicine are handled separately. Your nationality, current enrolment status, academic or professional master's, graduation month and year, standardised residency training plans, grades, English, research output, family members coming with you and minimum funding have not been confirmed, so many sections branch by condition.",
+  "This part fills in the steps between preparing applications and actually starting a PhD: CSC and university endorsement, what to do in each of the five countries after an offer, how the PhD systems work, language, the personal statement, checking out supervisors, what to do if you are not admitted, and official accounts from other students. The main universities and programmes are Auckland, Otago, Edinburgh Precision Medicine, Bradford optometry/vision science, Macquarie, the University of Alabama at Birmingham (UAB) and the TUM/MPI candidate route; UCL, Tübingen and others are used only to explain a system or a procedure and do not mean a matching post with confirmed recruitment exists. PhD here means a research degree; research admission, authorisation for patient contact and a licence to practise medicine are handled separately. Nationality, enrolment status, academic or professional master's, graduation month and year, standardised residency training plans, grades, English, research output, family members coming with you and minimum funding vary from person to person, so many sections branch by condition.",
   "Content marked as verified comes from official original text, official documents, or clearly labelled official republications or search indexes. Arrangements from past years do not automatically become rules for a new year; tips are ways of organising the work, not extra requirements from a university; open questions are listed in the last section. There are 127 source records, merged by identical link into 125 official source addresses, and the number of ids is not the number of independent pieces of evidence. Check amounts and service pages again before you actually apply or pay. On first use, you can fill in the list of open questions at the end first, then go back to the table for the relevant country."
  ],
  "four": {
@@ -47,8 +47,8 @@
  "modules": [
   {
    "id": "csc",
-   "title": "CSC steps in China and HUST endorsement",
-   "lead": "On 2026-12-14 neither the general guidelines for the 2027 CSC high-level university programme nor HUST's notice for that year had been found. The 2026 rules can only be used to prepare early; fix the dates once the new notices are out.",
+   "title": "CSC steps in China and university endorsement",
+   "lead": "On 2026-12-14 neither the general guidelines for the 2027 CSC high-level university programme nor each university's notice for that year had been found. The 2026 rules can only be used to prepare early; fix the dates once the new notices are out.",
    "blocks": [
     {
      "t": "h",
@@ -56,12 +56,12 @@
     },
     {
      "t": "p",
-     "text": "What is known is that you have a background linked to a master's in ophthalmology at Huazhong University of Science and Technology (HUST). Your nationality, permanent residence abroad, academic or professional master's, enrolment status, graduation month, employer, language scores and target start year are still unknown. The 2026 rules below are only for preparing early and do not carry over automatically to 2027/2028.",
+     "text": "This section assumes a master's in ophthalmology at a Chinese university. Nationality, permanent residence abroad, academic or professional master's, enrolment status, graduation month, employer, language scores and target start year vary from person to person and need to be confirmed first. The 2026 rules below are only for preparing early and do not carry over automatically to 2027/2028; the university-level examples are taken from the public notices of Huazhong University of Science and Technology (HUST), and at other universities you follow your own university's notices.",
      "src": []
     },
     {
      "t": "p",
-     "text": "On 2026-12-14 the CSC application guidelines and selection catalogues, HUST's state-sponsored study section and exact titles were searched, and neither the general guidelines for the 2027 high-level university programme nor HUST's selection notice for that year was found. This is only the result of a search and does not mean no 2027 CSC programme has been published: some cooperation programmes and innovation programmes already have.",
+     "text": "On 2026-12-14 the CSC application guidelines and selection catalogues, the state-sponsored study section of Huazhong University of Science and Technology (HUST) and exact titles were searched, and neither the general guidelines for the 2027 high-level university programme nor that university's selection notice for that year was found. This is only the result of a search and does not mean no 2027 CSC programme has been published: some cooperation programmes and innovation programmes already have.",
      "src": [
       "CSC06",
       "CSC08",
@@ -70,7 +70,7 @@
     },
     {
      "t": "p",
-     "text": "Source grading: for HUST's own procedures, HUST's original text was checked directly. Some CSC pages would not open and HUST's attachments require a captcha, so the national materials guidance and FAQ use complete official republications by universities, with the original CSC link kept; a republication is not recorded as a full reading of the original CSC page.",
+     "text": "Source grading: for university-level procedures, the original text of Huazhong University of Science and Technology (HUST) was checked directly. Some CSC pages would not open and that university's attachments require a captcha, so the national materials guidance and FAQ use complete official republications by universities, with the original CSC link kept; a republication is not recorded as a full reading of the original CSC page.",
      "src": [
       "CSC01",
       "CSC02",
@@ -129,7 +129,7 @@
       {
        "cells": [
         "2027 innovative talent programme",
-        "The unit must first have an approved cooperation project, then selects people; HUST lists candidate rounds in March, June and September 2027, so check whether the training unit your ophthalmology programme belongs to has a relevant project and places."
+        "The unit must first have an approved cooperation project, then selects people; Huazhong University of Science and Technology (HUST) lists candidate rounds in March, June and September 2027, so check whether the training unit your ophthalmology programme belongs to has a relevant project and places."
        ],
        "src": [
         "CSC08"
@@ -151,11 +151,11 @@
     },
     {
      "t": "h",
-     "text": "HUST 2026 timeline, for reference"
+     "text": "University-level example: the 2026 timeline of Huazhong University of Science and Technology (HUST)"
     },
     {
      "t": "p",
-     "text": "This table is for preparing early; it is not a 2027 deadline table. HUST's 2026 notice states that for students going abroad for a PhD it covers its own undergraduates or master's students graduating in June 2026. This is more specific than the general description of who the national selection is for, so even if you meet CSC's national conditions, you cannot assume HUST will endorse you.",
+     "text": "This table is for preparing early; it is not a 2027 deadline table. The 2026 notice of Huazhong University of Science and Technology (HUST) states that for students going abroad for a PhD it covers its own undergraduates or master's students graduating in June 2026. This is more specific than the general description of who the national selection is for, so even if you meet CSC's national conditions, you cannot assume your university will endorse you.",
      "src": [
       "CSC01"
      ]
@@ -200,7 +200,7 @@
        ]
       }
      ],
-     "foot": "The first two rows are HUST's past procedure; the national window comes from the 2026 national guidelines and FAQ. HUST's past documents also set out school submission, public listing of names and university submission, which you should read in the original; do not apply another university's procedure."
+     "foot": "The first two rows are the past procedure of Huazhong University of Science and Technology (HUST); the national window comes from the 2026 national guidelines and FAQ. That university's past documents also set out school submission, public listing of names and university submission, which you should read in the original; do not apply another university's procedure."
     },
     {
      "t": "tip",
@@ -225,7 +225,7 @@
        "cells": [
         "Designated 19 universities",
         "A later CSC notice extended the national deadline to 2026-09-30 14:00, with receiving units' endorsement until 10-13 16:00 and results in December 2026; this application window has closed.",
-        "Do not use 11 September from HUST's July republication, which has since been changed, and do not assume every CSC programme waits until the following spring."
+        "Do not use 11 September from the July republication by Huazhong University of Science and Technology (HUST), which has since been changed, and do not assume every CSC programme waits until the following spring."
        ],
        "src": [
         "CSC07"
@@ -297,7 +297,7 @@
       {
        "cells": [
         "Training unit",
-        "The university's extra forms for that year and its review; check HUST's political and ideological assessment and paper or electronic submission requirements against that year's notice"
+        "The university's extra forms for that year and its review; taking Huazhong University of Science and Technology (HUST) as an example, check the political and ideological assessment and paper or electronic submission requirements against that year's notice"
        ],
        "src": [
         "CSC03"
@@ -422,7 +422,7 @@
     },
     {
      "t": "p",
-     "text": "For any unusual change, the ‘no changes’ management requirement in HUST's internal documents and CSC's provision for applying for special changes must be reconciled; do not read this as ‘you can switch university freely’, nor as ‘there is no way to apply whatever happens’.",
+     "text": "For any unusual change, the ‘no changes’ management requirement in the internal documents of a university such as Huazhong University of Science and Technology (HUST) and CSC's provision for applying for special changes must be reconciled; do not read this as ‘you can switch university freely’, nor as ‘there is no way to apply whatever happens’.",
      "src": [
       "CSC01",
       "CSC11"
@@ -434,7 +434,7 @@
     },
     {
      "t": "p",
-     "text": "You can edit the two texts below and use them; neither has been sent yet.",
+     "text": "Adapt the two texts below to your own situation before using them.",
      "src": []
     },
     {
@@ -463,15 +463,15 @@
      "rows": [
       {
        "cells": [
-        "2027 high-level university programme dates, national and HUST",
-        "Recheck the CSC and HUST sections for the year",
+        "2027 high-level university programme dates, national and university",
+        "Recheck the CSC's and your university's sections for the year",
         "Original text for the year, publication date, time zone"
        ],
        "src": []
       },
       {
        "cells": [
-        "Whether HUST can endorse you",
+        "Whether your university can endorse you",
         "Fill in your graduation, enrolment and employment status, then ask the training unit",
         "A written reply that clearly applies to you"
        ],
@@ -520,7 +520,7 @@
    "blocks": [
     {
      "t": "p",
-     "text": "An academic offer does not replace scholarship confirmation, a visa or formal registration. Keep four separate checklists: academic conditions, funding conditions, entry conditions and university registration conditions, and for each item record the office responsible, the evidence needed, the deadline and the current status. Your nationality, country of residence, travel history, funding source and planned start date have not been confirmed, so the tables below keep the conditional branches.",
+     "text": "An academic offer does not replace scholarship confirmation, a visa or formal registration. Keep four separate checklists: academic conditions, funding conditions, entry conditions and university registration conditions, and for each item record the office responsible, the evidence needed, the deadline and the current status. Nationality, country of residence, travel history, funding source and planned start date vary from person to person, so the tables below keep the conditional branches.",
      "src": []
     },
     {
@@ -585,7 +585,7 @@
            "k": "UK-F",
            "title": "Official sponsorship and differentiation arrangements",
            "rule": "If the funding is not recorded on the CAS, you need a verifiable official sponsorship letter stating the organisation, amount and duration. Applicants whose nationality falls under the differentiation arrangements may not need to submit proof of funds at first, but must still meet the funds requirement and be able to provide evidence when asked.",
-           "act": "Do not treat the CSC name, a supervisor's email or an unapproved application as final proof of funding; if the funding does not cover all costs, calculate the gap. Your nationality and where you apply for the visa are to be confirmed.",
+           "act": "Do not treat the CSC name, a supervisor's email or an unapproved application as final proof of funding; if the funding does not cover all costs, calculate the gap. Requirements differ by nationality and by where you apply for the visa.",
            "src": [
             "UK05"
            ]
@@ -1014,7 +1014,7 @@
            "k": "A2",
            "title": "Check the visa documents",
            "rule": "Check funds and other requirements against your passport country, the university's details and the ImmiAccount checklist. The visa's ‘exemption from English test evidence for research courses’ does not remove the university's language condition.",
-           "act": "No personalised checklist was generated for you here; your nationality has not been confirmed.",
+           "act": "Generate the personalised checklist in ImmiAccount for your own nationality.",
            "src": [
             "AU08",
             "AU03"
@@ -2069,7 +2069,7 @@
       {
        "cells": [
         "2026-12-14 to 12-20",
-        "Fill in your profile, research contribution cards and current language status; confirm your HUST receiving status and channel; give every route a status",
+        "Fill in your profile, research contribution cards and current language status; confirm your receiving status and channel at your university; give every route a status",
         "Go for a near window only if you have enough real material"
        ],
        "src": []
@@ -2240,7 +2240,7 @@
       {
        "cells": [
         "Your status and type of degree",
-        "You; your HUST training unit",
+        "You; your training unit",
         "Graduation month, enrolment status, research training, current employer, language scores and minimum funding",
         "Decides the endorsement channel, research eligibility and which rounds you can make"
        ],
@@ -2248,8 +2248,8 @@
       },
       {
        "cells": [
-        "2027 CSC high-level university programme and HUST notices",
-        "CSC guidelines for the year; HUST Graduate School and your school or department",
+        "2027 CSC high-level university programme and your university's notices",
+        "CSC guidelines for the year; Your university's Graduate School and your school or department",
         "The original text for the round, and a written answer on your endorsement eligibility",
         "Do not fix the calendar on 2026 dates"
        ],

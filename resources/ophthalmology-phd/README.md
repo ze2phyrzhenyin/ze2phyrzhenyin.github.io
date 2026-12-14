@@ -4,8 +4,11 @@ Owner request 2026-12-14: 「做一个非常牛逼哇塞的 放到个人网站�
 「交互和动画什么的希望做得世界级」 and 「同时清晰完整」.
 
 Source: the second-round research package of 2026-12-14 (tracker CSV, 95-row evidence CSV, report,
-toolkit, supervisor dossier). The two CSVs are kept in `source/`. The applicant stays anonymous:
-only 「华中科技大学眼科学硕士在读」 appears.
+toolkit, supervisor dossier). Only the evidence CSV is kept in `source/`; the tracker CSV holds
+personal application status and lives outside the repo (~/Documents/private-sources/ophthalmology-phd/).
+The page is public and says nothing about the person who asked for it: no school, degree status,
+contact status or nationality of a particular applicant. HUST appears only as the example university
+in the CSC chapter and in source titles. check.mjs fails on the old wording.
 
 ## Files
 
@@ -72,9 +75,9 @@ The first issue (2026-12-14) was checked against its PDF, docx and md report and
 
 ## Application process (申请流程)
 
-`process/<date>.{zh,en,fr}.json` holds the application-process report of 2026-12-14: CSC and HUST endorsement, five-country steps after an offer, PhD systems, language tests, personal statement, supervisor and student interviews, plan B through 2028, official story pages, open questions, and its own 127 sources (ids CSC, UK, NZ, US, DE, AU, LANG, PLAN, SUP, EXP; no clash with the guide's ids). `build.mjs` reads the latest date and places each module in a chapter (`moduleHTML(id)`); it fails if a module is left unplaced or a source id is unknown. Block types: p, tip, h, table, list, steps, tabs, draft.
+`process/<date>.{zh,en,fr}.json` holds the application-process report of 2026-12-14: CSC and school endorsement, five-country steps after an offer, PhD systems, language tests, personal statement, supervisor and student interviews, plan B through 2028, official story pages, open questions, and its own 127 sources (ids CSC, UK, NZ, US, DE, AU, LANG, PLAN, SUP, EXP; no clash with the guide's ids). `build.mjs` reads the latest date and places each module in a chapter (`moduleHTML(id)`); it fails if a module is left unplaced or a source id is unknown. Block types: p, tip, h, table, list, steps, tabs, draft.
 
-- Edit the Chinese file, then have en/fr updated and run `node process/check-i18n.mjs en` and `fr`. The Chinese draft to the HUST office stays in Chinese in every language.
+- Edit the Chinese file, then have en/fr updated and run `node process/check-i18n.mjs en` and `fr`. The Chinese draft to the graduate office stays in Chinese in every language.
 - Left out on purpose: the report's prompt and framework file, who asked for it and their own background, section 10 (what the round covered), CSV/JSON ledgers that were not supplied.
 
 ## Layout (2026-12-14 restructure)

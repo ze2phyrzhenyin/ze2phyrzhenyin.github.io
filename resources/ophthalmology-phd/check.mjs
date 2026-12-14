@@ -42,6 +42,8 @@ for (const lang of langs) {
       for (const id of ['timeline', 'weekly', 'routes', 'materials', 'csc', 'contact', 'offer', 'plan', 'sources']) assert.ok(await page.locator(`#${id} > h2 .va`).count() === 1, id);
       assert.equal(await page.locator('.guide-navigation a[hreflang]').count(), 3);
       assert.equal(await page.getAttribute('.guide-navigation [data-guide-home]', 'href'), `/guides/${lang}/`);
+      const leakText = await page.evaluate(() => [...document.querySelectorAll('main > header, main > section:not(#csc):not(#sources)')].map(e => e.textContent).join(' '));
+      for (const w of ['华中', '华科', 'HUST', 'Huazhong', '还没有联系', '都还没填', 'has been contacted', 'n’a encore été contacté', 'not sent', 'non envoyé']) assert.ok(!leakText.includes(w), `personal wording: ${w}`);
       const dead = await page.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href')).filter(h => h.length > 1 && !document.getElementById(decodeURIComponent(h.slice(1)))));
       assert.deepEqual(dead, []);
     });

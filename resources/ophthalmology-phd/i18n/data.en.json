@@ -4,11 +4,9 @@
  "docTitle": "Ophthalmology PhD applications: supervisors, programmes and deadlines",
  "description": "11 supervisor routes in New Zealand and 9 programmes in the UK, Australia, Germany and the US; deadlines, funding conditions, contact channels and the papers to read before you get in touch. Researched on 2026-12-14.",
  "meta": [
-  "Researched on 14 December 2026",
-  "Prepared for a current master's student in ophthalmology at Huazhong University of Science and Technology",
-  "Nobody on the list has been contacted yet"
+  "Researched on 14 December 2026"
  ],
- "unknowns": "Academic or professional master's, graduation date, grades, English, research output, statistics and programming level: none of these has been filled in yet. So this page only says under what conditions a route fits and does not estimate your chance of admission.",
+ "unknowns": "Academic or professional master's, graduation date, grades, English, research output, statistics and programming level vary from person to person, so this page only says under what conditions a route fits and does not estimate your chance of admission.",
  "findings": [
   {
    "title": "Jay South openly welcomes enquiries",
@@ -305,7 +303,7 @@
     "Use the e-mail address above to ask about the direction, target start month and funding; once you get a reply, follow the FMHS process."
    ],
    "gaps": [
-    "Your willingness to do animal or ex vivo research is not known yet.",
+    "Decide first if you would do animal or ex vivo research.",
     "The specific project, the main supervisor's capacity, data and lab resources, and 2027/28 funding are all unconfirmed."
    ],
    "src": [
@@ -398,7 +396,7 @@
     "Use a one-page research statement to show the clinical questions you can bring and the quantitative training you need, and ask about a target month in 2027/28."
    ],
    "gaps": [
-    "The clinical and computational routes need very different skills, and your current level is not known yet.",
+    "The clinical and computational routes need very different skills, so first compare them with your current level.",
     "International collaborators, co-supervisors, data access and 2027/28 capacity are unconfirmed."
    ],
    "src": [
@@ -582,7 +580,7 @@
     "Ask about 2027/28 capacity, co-supervision, and project or university scholarship funding."
    ],
    "gaps": [
-    "Your programming and mathematics background is not known yet.",
+    "Some background in programming and mathematics is needed.",
     "Whether the project needs you to develop hardware or algorithms on your own is unknown.",
     "Funding, data and supervision arrangements for 2027/28 are to be confirmed."
    ],
@@ -1358,7 +1356,7 @@
     "Prepare the Recruitment Form."
    ],
    "gaps": [
-    "Your master's research area, your OCT, FAF and visual function experience, and your basic R or Python are unknown.",
+    "Compare with your own master's research area, OCT, FAF and visual function experience, and basic R or Python.",
     "UK 2:1 equivalence and the shortened route for master's graduates have not been assessed individually yet.",
     "International competition ratios and your personal chance of admission cannot be worked out from the number of projects."
    ],
@@ -1507,7 +1505,7 @@
     "Apply through the same DTP process, up to three projects."
    ],
    "gaps": [
-    "Cell culture, quantitative imaging and omics skills unknown.",
+    "Needs cell culture, quantitative imaging and omics skills.",
     "The Karolinska collaboration does not mean a joint degree or Swedish clinical eligibility."
    ],
    "src": [
@@ -2165,7 +2163,7 @@
    {
     "lead": "NTU Tong Ling optoretinography / functional neuroimaging",
     "status": "Not counted as a new A",
-    "reason": "There is a reliable recruitment lead for a named lab, but 2027 funding and deadlines have not been fully checked, and the engineering bar is high. The AGS international route has its own requirement for degrees from Singapore's autonomous universities, so do not assume a current HUST student qualifies; WRIN has regional preferences.",
+    "reason": "There is a reliable recruitment lead for a named lab, but 2027 funding and deadlines have not been fully checked, and the engineering bar is high. The AGS international route has its own requirement for degrees from Singapore's autonomous universities, so do not assume a current student at a Chinese university qualifies; WRIN has regional preferences.",
     "src": [
      "R2GS27",
      "R2GS28"
@@ -2616,7 +2614,7 @@
   },
   "summaryTemplate": {
    "title": "English template for a research training summary",
-   "body": "Official programme title: [exact official English title used by your university]\nInstitution and expected award date: Huazhong University of Science and Technology, [Month Year]\nResearch component: [Thesis/dissertation/research project; official credits or documented workload; do not call it an MSc by Research unless it is one]\nProject title and question: [one sentence on the clinical problem and the research question]\nStudy design and methods: [design; sample source; analysis or laboratory methods]\nResearch period and workload: [Dates; documented allocation of research time; source of confirmation]\nMy individual contribution: [3–5 items you can evidence]\nProgress and outputs: [thesis status / manuscript / abstract / analysis files; if no results yet, the current stage]\nSupervision and assessment: [supervisor; assessment method; thesis grade if available]\nAvailable supporting documents: [documents you can actually provide]"
+   "body": "Official programme title: [exact official English title used by your university]\nInstitution and expected award date: [university], [Month Year]\nResearch component: [Thesis/dissertation/research project; official credits or documented workload; do not call it an MSc by Research unless it is one]\nProject title and question: [one sentence on the clinical problem and the research question]\nStudy design and methods: [design; sample source; analysis or laboratory methods]\nResearch period and workload: [Dates; documented allocation of research time; source of confirmation]\nMy individual contribution: [3–5 items you can evidence]\nProgress and outputs: [thesis status / manuscript / abstract / analysis files; if no results yet, the current stage]\nSupervision and assessment: [supervisor; assessment method; thesis grade if available]\nAvailable supporting documents: [documents you can actually provide]"
   },
   "cv": {
    "title": "Order of a two-page academic CV",
@@ -2880,7 +2878,7 @@
     {
      "id": "M15",
      "name": "CSC eligibility and dates in China",
-     "text": "Confirm nationality, CSC category, English, and HUST and national application dates yourself; 1 February 2027 is Auckland’s date for this joint programme and does not replace the national deadline.",
+     "text": "Confirm nationality, CSC category, English, and your university’s internal and national application dates yourself; 1 February 2027 is Auckland’s date for this joint programme and does not replace the national deadline.",
      "src": [
       "R2ROOT07",
       "CXS10",
@@ -2994,7 +2992,7 @@
   },
   "templates": {
    "title": "E-mail drafts",
-   "text": "Replace everything in square brackets with real experience; delete sentences you cannot back up. Keep the attachment sentence only if you actually attach the files. None of these drafts has been sent.",
+   "text": "Replace everything in square brackets with real experience; delete sentences you cannot back up. Keep the attachment sentence only if you actually attach the files.",
    "items": [
     {
      "id": "A",
@@ -3002,7 +3000,7 @@
      "route": "NZ2-05",
      "when": "You have a real interest in at least one of the areas she lists.",
      "subject": "Prospective PhD enquiry: [specific vision topic], [2027/2028]",
-     "body": "Dear Dr South,\n\nI am currently studying for a master's degree in ophthalmology at Huazhong University of Science and Technology, with expected completion in [month/year]. My thesis concerns [question], and my own contribution has been [specific, verifiable work].\n\nYour supervision profile lists interests in amblyopia, binocular vision and visual rehabilitation. I am particularly interested in whether [one focused question, for example how a feasible visual assessment relates to a meaningful functional outcome] could form part of a clinically grounded PhD.\n\nWould you be open to discussing supervision for [intended start date]? I would also appreciate advice on the research preparation you would expect and whether there may be project funding or a suitable university scholarship route. My current strengths are [actual skills], and I would need further training in [specific methods].\n\n[If actually attached: I have attached a concise CV and a one-page summary of my research training and interests.]\n\nThank you for considering my enquiry.\n\nKind regards,\n[Full name]"
+     "body": "Dear Dr South,\n\nI am currently studying for a master's degree in ophthalmology at [university], with expected completion in [month/year]. My thesis concerns [question], and my own contribution has been [specific, verifiable work].\n\nYour supervision profile lists interests in amblyopia, binocular vision and visual rehabilitation. I am particularly interested in whether [one focused question, for example how a feasible visual assessment relates to a meaningful functional outcome] could form part of a clinically grounded PhD.\n\nWould you be open to discussing supervision for [intended start date]? I would also appreciate advice on the research preparation you would expect and whether there may be project funding or a suitable university scholarship route. My current strengths are [actual skills], and I would need further training in [specific methods].\n\n[If actually attached: I have attached a concise CV and a one-page summary of my research training and interests.]\n\nThank you for considering my enquiry.\n\nKind regards,\n[Full name]"
     },
     {
      "id": "B",
@@ -3010,7 +3008,7 @@
      "route": "NZ2-01",
      "when": "You have checked the current official supervisor page and e-mail address, and read at least the abstracts you plan to discuss. Pick the question from a disease process you really care about; do not claim skills in animal work, cell culture or omics.",
      "subject": "Prospective PhD enquiry: retinal [mechanism/function], [intended year]",
-     "body": "Dear Associate Professor Acosta,\n\nI am a master's student in ophthalmology at Huazhong University of Science and Technology, expecting to complete my degree in [month/year]. My current research examines [question], using [methods actually used]. I have personally undertaken [contribution].\n\nYour work on retinal function and disease mechanisms is relevant to my interest in [specific disease process]. I would like to explore how [candidate mechanism or intervention] could be linked to [clinically meaningful functional outcome], with a research design suited to the models and facilities available in your group.\n\nCould you advise whether you expect to consider PhD applicants for [start period], and what experimental preparation would be essential before entry? I would also welcome guidance on possible project funding or the timing of a university scholarship application.\n\n[If actually attached: My CV and a one-page research summary are attached.] I would be happy to provide my thesis summary and academic record for an initial discussion of fit.\n\nKind regards,\n[Full name]"
+     "body": "Dear Associate Professor Acosta,\n\nI am a master's student in ophthalmology at [university], expecting to complete my degree in [month/year]. My current research examines [question], using [methods actually used]. I have personally undertaken [contribution].\n\nYour work on retinal function and disease mechanisms is relevant to my interest in [specific disease process]. I would like to explore how [candidate mechanism or intervention] could be linked to [clinically meaningful functional outcome], with a research design suited to the models and facilities available in your group.\n\nCould you advise whether you expect to consider PhD applicants for [start period], and what experimental preparation would be essential before entry? I would also welcome guidance on possible project funding or the timing of a university scholarship application.\n\n[If actually attached: My CV and a one-page research summary are attached.] I would be happy to provide my thesis summary and academic record for an initial discussion of fit.\n\nKind regards,\n[Full name]"
     },
     {
      "id": "C",
@@ -3018,7 +3016,7 @@
      "route": "NZ2-06",
      "when": "You are open to public health or epidemiology; do not choose it only because it ‘looks like it needs no programming’.",
      "subject": "PhD enquiry: [eye-care access question], [intended year]",
-     "body": "Dear Associate Professor Ramke,\n\nI am completing a master's degree in ophthalmology at Huazhong University of Science and Technology, with an expected award date of [month/year]. My [documented clinical or research work] has led me to an interest in [a specific barrier to timely or effective eye care]. My present research contribution is [verified example].\n\nI would like to investigate [a focused service or access question], and to understand which qualitative, quantitative or mixed methods would be most useful. Your work on underserved populations and effective eye-care coverage makes this a relevant direction to explore.\n\nMight there be scope for a PhD starting in [period], either within an existing project or through a university scholarship application? I would be grateful to understand the group's priorities, the training needed, and how community partnerships and data governance would shape a suitable project.\n\n[If actually attached: I attach my CV and a brief research-training summary.] I would welcome the opportunity to discuss whether my background could contribute.\n\nKind regards,\n[Full name]"
+     "body": "Dear Associate Professor Ramke,\n\nI am completing a master's degree in ophthalmology at [university], with an expected award date of [month/year]. My [documented clinical or research work] has led me to an interest in [a specific barrier to timely or effective eye care]. My present research contribution is [verified example].\n\nI would like to investigate [a focused service or access question], and to understand which qualitative, quantitative or mixed methods would be most useful. Your work on underserved populations and effective eye-care coverage makes this a relevant direction to explore.\n\nMight there be scope for a PhD starting in [period], either within an existing project or through a university scholarship application? I would be grateful to understand the group's priorities, the training needed, and how community partnerships and data governance would shape a suitable project.\n\n[If actually attached: I attach my CV and a brief research-training summary.] I would welcome the opportunity to discuss whether my background could contribute.\n\nKind regards,\n[Full name]"
     },
     {
      "id": "D",
@@ -3027,7 +3025,7 @@
      "when": "For areas listed under Medicine, such as Ogbuehi's and Mitchell's corneal and intraocular pressure measurement. Slatter is now in Medical Laboratory Science, so do not assume her retinal lead passes to Medicine; check with her own unit first.",
      "channel": "medicine.research-administrator@otago.ac.nz",
      "subject": "Prospective ophthalmic PhD: supervision and research-background enquiry",
-     "body": "Dear Postgraduate Research Team,\n\nI am currently studying for a master's degree in ophthalmology at Huazhong University of Science and Technology and expect to graduate in [month/year]. I am interested in [specific research direction] and saw the department's research opportunities relating to [named topic or team].\n\nMy programme's official title is [exact title]. It includes a supervised thesis on [question], with [documented research component or workload]. My role has involved [specific work], and I can provide a thesis summary, academic record and details of research-methods training.\n\nCould you advise which postgraduate coordinator or supervisor would be the appropriate first contact, whether the proposed team is considering PhD candidates for [period], and what evidence would assist an assessment of my research preparation? I would also appreciate guidance on the relevant doctoral scholarship review round.\n\nThank you for your advice.\n\nKind regards,\n[Full name]"
+     "body": "Dear Postgraduate Research Team,\n\nI am currently studying for a master's degree in ophthalmology at [university] and expect to graduate in [month/year]. I am interested in [specific research direction] and saw the department's research opportunities relating to [named topic or team].\n\nMy programme's official title is [exact title]. It includes a supervised thesis on [question], with [documented research component or workload]. My role has involved [specific work], and I can provide a thesis summary, academic record and details of research-methods training.\n\nCould you advise which postgraduate coordinator or supervisor would be the appropriate first contact, whether the proposed team is considering PhD candidates for [period], and what evidence would assist an assessment of my research preparation? I would also appreciate guidance on the relevant doctoral scholarship review round.\n\nThank you for your advice.\n\nKind regards,\n[Full name]"
     },
     {
      "id": "E",
@@ -3038,8 +3036,8 @@
      "src": [
       "R2ROOT01"
      ],
-     "subject": "Doctoral eligibility documentation: ophthalmology master's at HUST",
-     "body": "Dear Admissions Team,\n\nI am a current master's student in ophthalmology at Huazhong University of Science and Technology and am considering a PhD in [subject/faculty], starting in [month/year]. My official programme title is [exact title], and my expected award date is [date].\n\nI would like to clarify the documentation needed to assess the significant-research requirement. My programme includes [supervised thesis/research component], with [official credits or documented workload], assessed through [actual assessment process]. I can provide my transcript with the institutional grading scale, a thesis summary, a description of my individual contribution, and confirmation from my supervisor.\n\nWould these be the appropriate documents for an initial eligibility assessment, and is there any additional evidence you require for this type of qualification? Please also advise whether I should direct this enquiry to the proposed faculty or proceed through the formal doctoral application process.\n\nThank you for your guidance.\n\nKind regards,\n[Full name]"
+     "subject": "Doctoral eligibility documentation: ophthalmology master's in China",
+     "body": "Dear Admissions Team,\n\nI am a current master's student in ophthalmology at [university] and am considering a PhD in [subject/faculty], starting in [month/year]. My official programme title is [exact title], and my expected award date is [date].\n\nI would like to clarify the documentation needed to assess the significant-research requirement. My programme includes [supervised thesis/research component], with [official credits or documented workload], assessed through [actual assessment process]. I can provide my transcript with the institutional grading scale, a thesis summary, a description of my individual contribution, and confirmation from my supervisor.\n\nWould these be the appropriate documents for an initial eligibility assessment, and is there any additional evidence you require for this type of qualification? Please also advise whether I should direct this enquiry to the proposed faculty or proceed through the formal doctoral application process.\n\nThank you for your guidance.\n\nKind regards,\n[Full name]"
     },
     {
      "id": "F",
@@ -3047,7 +3045,7 @@
      "route": "CX01",
      "when": "First confirm that this public project or the faculty allows this contact channel; do not make a general enquiry about positions, and do not bypass the department's rules.",
      "subject": "Enquiry about the listed vision-loss risk PhD project: [intended start year]",
-     "body": "Dear Dr Schierding,\n\nI am a master's student in Ophthalmology at Huazhong University of Science and Technology, expecting to graduate in [month/year]. My thesis concerns [specific question], and my own contribution has been [two verifiable tasks].\n\nI am writing about your publicly listed supervision project on developing a risk score for vision loss with Professor Danesh-Meyer. Your group's 2026 work comparing diagnostic-based and treatment-based glaucoma definitions raises a question I would like to explore: how can clinically meaningful phenotypes support prediction without introducing information unavailable at the prediction time?\n\nMy current experience includes [verified methods], while I would need further training in [specific gaps]. Would a PhD emphasizing clinical phenotyping, a statistical baseline and independent validation fit this project's current scope? I would also appreciate clarification of the required computational preparation and whether the relevant data and day-to-day supervision are available.\n\nIf the project is considering candidates for [year], could you advise on the designated application channel and funding covering international tuition and living costs? I have attached [CV and a one-page research summary].\n\nKind regards,\n[Full name]"
+     "body": "Dear Dr Schierding,\n\nI am a master's student in Ophthalmology at [university], expecting to graduate in [month/year]. My thesis concerns [specific question], and my own contribution has been [two verifiable tasks].\n\nI am writing about your publicly listed supervision project on developing a risk score for vision loss with Professor Danesh-Meyer. Your group's 2026 work comparing diagnostic-based and treatment-based glaucoma definitions raises a question I would like to explore: how can clinically meaningful phenotypes support prediction without introducing information unavailable at the prediction time?\n\nMy current experience includes [verified methods], while I would need further training in [specific gaps]. Would a PhD emphasizing clinical phenotyping, a statistical baseline and independent validation fit this project's current scope? I would also appreciate clarification of the required computational preparation and whether the relevant data and day-to-day supervision are available.\n\nIf the project is considering candidates for [year], could you advise on the designated application channel and funding covering international tuition and living costs? I have attached [CV and a one-page research summary].\n\nKind regards,\n[Full name]"
     },
     {
      "id": "G",
@@ -3055,7 +3053,7 @@
      "route": "CX02",
      "when": "Fill in the blanks according to your real skills and interests; if CSC does not apply, replace the CSC sentence with a question about other funding.",
      "subject": "Ophthalmology master's applicant: eye-focused OCT research and [2027/2028] PhD funding",
-     "body": "Dear Professor Vanholsbeeck,\n\nI am studying for a master's degree in Ophthalmology at Huazhong University of Science and Technology and expect to graduate in [month/year]. My research concerns [specific topic], with personal responsibility for [two verifiable tasks].\n\nI found your entry in Auckland's 2027 CSC opportunities and the record of your recent work on optical-axis visualization in polarization-sensitive OCT. I am interested in connecting quantitative imaging with a clearly defined ophthalmic question, particularly [one genuine interest].\n\nWould your current programme support an eye-focused PhD emphasizing measurement repeatability or clinically meaningful OCT features, with an ophthalmology co-supervisor? My present skills are [verified skills]; I would need training in [specific methods]. It would help to understand whether the main work involves optical hardware, signal processing or clinical evaluation, and which doctoral subject could accept my medical research background.\n\n[If applicable after checking eligibility: I am interested in applying through the CSC–University of Auckland collaborative pathway.] Could you advise on other funding possibilities, available project resources, and the timing for supervisory support? I have attached [CV and a one-page research summary].\n\nKind regards,\n[Full name]"
+     "body": "Dear Professor Vanholsbeeck,\n\nI am studying for a master's degree in Ophthalmology at [university] and expect to graduate in [month/year]. My research concerns [specific topic], with personal responsibility for [two verifiable tasks].\n\nI found your entry in Auckland's 2027 CSC opportunities and the record of your recent work on optical-axis visualization in polarization-sensitive OCT. I am interested in connecting quantitative imaging with a clearly defined ophthalmic question, particularly [one genuine interest].\n\nWould your current programme support an eye-focused PhD emphasizing measurement repeatability or clinically meaningful OCT features, with an ophthalmology co-supervisor? My present skills are [verified skills]; I would need training in [specific methods]. It would help to understand whether the main work involves optical hardware, signal processing or clinical evaluation, and which doctoral subject could accept my medical research background.\n\n[If applicable after checking eligibility: I am interested in applying through the CSC–University of Auckland collaborative pathway.] Could you advise on other funding possibilities, available project resources, and the timing for supervisory support? I have attached [CV and a one-page research summary].\n\nKind regards,\n[Full name]"
     },
     {
      "id": "H",
@@ -3269,7 +3267,7 @@
   "title": "Still unconfirmed",
   "items": [
    "For most New Zealand supervisors, how many students they will actually take in 2027/28, the student funding they can allocate and co-supervision arrangements are not on any public page; ask through the permitted channels.",
-   "Your degree type, actual research component, grades, English, graduation month and nationality are not known yet, so eligibility for any individual scholarship or post cannot be judged.",
+   "Degree type, actual research component, grades, English, graduation month and nationality vary from person to person, so this page does not judge eligibility for any individual scholarship or post.",
    "Some supervisors' papers were only verified on an official outputs page or as abstracts; a conference abstract is not a full paper. Each card notes how far the reading went.",
    "Some UAB admissions information uses usual annual dates, and the 2027 portal status needs checking; do not mix the new TOEFL scale with old scores.",
    "In cross-disciplinary projects the main training is sometimes engineering, neuroscience or public health; how useful your ophthalmology experience is depends on the actual tasks.",
@@ -3322,7 +3320,7 @@
    "weekly": "{n} recruiting projects",
    "routes": "{n} routes in {c} countries",
    "materials": "CV, research interest, {n} tasks",
-   "csc": "HUST endorsement, CSC channels, test scores",
+   "csc": "School endorsement, CSC channels, test scores",
    "contact": "{n} email templates",
    "offer": "Steps in {n} countries",
    "plan": "Through to a 2028 start",
