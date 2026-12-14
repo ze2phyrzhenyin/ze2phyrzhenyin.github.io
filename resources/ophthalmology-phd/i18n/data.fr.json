@@ -2,7 +2,7 @@
  "lang": "fr",
  "title": "Candidatures au doctorat en ophtalmologie",
  "docTitle": "Candidatures au doctorat en ophtalmologie : directeurs de thèse, programmes et dates limites",
- "description": "11 pistes de directeurs de thèse en Nouvelle-Zélande, 9 programmes au Royaume-Uni, en Australie, en Allemagne et aux États-Unis ; dates limites, conditions de financement, canaux de contact et articles à lire avant d’écrire. Recherches arrêtées au 2026-12-14. Veille mise à jour chaque lundi.",
+ "description": "11 pistes de directeurs de thèse en Nouvelle-Zélande, 9 programmes au Royaume-Uni, en Australie, en Allemagne et aux États-Unis ; dates limites, conditions de financement, canaux de contact et articles à lire avant d’écrire. Recherches arrêtées au 2026-12-14.",
  "meta": [
   "Recherches arrêtées au 14 décembre 2026",
   "Établi pour un master d’ophtalmologie en cours à l’université des sciences et technologies de Huazhong",
@@ -3286,7 +3286,7 @@
    ],
    [
     "weekly",
-    "Veille"
+    "Postes"
    ],
    [
     "routes",
@@ -3294,7 +3294,11 @@
    ],
    [
     "materials",
-    "Documents"
+    "Dossier"
+   ],
+   [
+    "csc",
+    "CSC et langue"
    ],
    [
     "contact",
@@ -3302,13 +3306,30 @@
    ],
    [
     "offer",
-    "Avant d’accepter"
+    "Après l’offre"
+   ],
+   [
+    "plan",
+    "Plan B"
    ],
    [
     "sources",
     "Sources"
    ]
   ],
+  "chart": {
+   "timeline": "{n} dates limites",
+   "weekly": "{n} projets qui recrutent",
+   "routes": "{n} pistes dans {c} pays",
+   "materials": "CV, intérêt de recherche, {n} tâches",
+   "csc": "Avis de la HUST, voies CSC, scores de langue",
+   "contact": "{n} modèles d’e-mail",
+   "offer": "Démarches dans {n} pays",
+   "plan": "Jusqu’à une rentrée 2028",
+   "sources": "{n} sources",
+   "chartLabel": "Sommaire",
+   "va": "Acuité"
+  },
   "home": "Tous les guides",
   "langName": "Français",
   "skip": "Aller au contenu",
@@ -3380,8 +3401,6 @@
   "pct": "%",
   "tz": "Votre fuseau horaire",
   "updated": "Recherches arrêtées au",
-  "wkNext": "Prochain numéro",
-  "wkHero": "{n} projets qui recrutent",
   "version": "Version"
  }
 }

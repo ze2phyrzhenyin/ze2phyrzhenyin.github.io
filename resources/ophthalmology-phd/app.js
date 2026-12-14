@@ -340,20 +340,22 @@
     scrollToEl($('#routes'));
   }));
 
-  /* ---------- Template tabs ---------- */
-  const tabs = $$('.tpl-tabs [role=tab]');
-  function selectTab(tab, focus) {
-    tabs.forEach(t => { const on = t === tab; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; const p = document.getElementById(t.getAttribute('aria-controls')); if (on && p.hidden) { p.hidden = false; p.classList.remove('is-in'); void p.offsetWidth; p.classList.add('is-in'); } else if (!on) p.hidden = true; });
-    if (focus) tab.focus();
-    if (matchMedia('(max-width: 900px)').matches) tab.scrollIntoView({ block: 'nearest', inline: 'center', behavior: reduce ? 'auto' : 'smooth' });
-  }
-  tabs.forEach((t, i) => {
-    t.addEventListener('click', () => selectTab(t));
-    t.addEventListener('keydown', e => {
-      const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-      if (d) { e.preventDefault(); selectTab(tabs[(i + d + tabs.length) % tabs.length], true); }
-      if (e.key === 'Home') { e.preventDefault(); selectTab(tabs[0], true); }
-      if (e.key === 'End') { e.preventDefault(); selectTab(tabs[tabs.length - 1], true); }
+  /* ---------- Tabs (templates, countries) ---------- */
+  $$('[role=tablist]').forEach(list => {
+    const tabs = $$('[role=tab]', list);
+    function selectTab(tab, focus) {
+      tabs.forEach(t => { const on = t === tab; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; const p = document.getElementById(t.getAttribute('aria-controls')); if (on && p.hidden) { p.hidden = false; p.classList.remove('is-in'); void p.offsetWidth; p.classList.add('is-in'); } else if (!on) p.hidden = true; });
+      if (focus) tab.focus();
+      if (list.scrollWidth > list.clientWidth) tab.scrollIntoView({ block: 'nearest', inline: 'center', behavior: reduce ? 'auto' : 'smooth' });
+    }
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => selectTab(t));
+      t.addEventListener('keydown', e => {
+        const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+        if (d) { e.preventDefault(); selectTab(tabs[(i + d + tabs.length) % tabs.length], true); }
+        if (e.key === 'Home') { e.preventDefault(); selectTab(tabs[0], true); }
+        if (e.key === 'End') { e.preventDefault(); selectTab(tabs[tabs.length - 1], true); }
+      });
     });
   });
 
@@ -397,10 +399,6 @@
   /* ---------- Globe ---------- */
   const globe = makeGlobe($('.ex-side .globe'), { view: { lon: 96, lat: 10, zoom: 0.9 } });
   const globeVisible = () => globe?.isVisible() || false;
-  makeGlobe($('.hero-globe'), {
-    spin: true, scale: 0.8, view: { lon: 70, lat: 18, zoom: 1 },
-    onPin: key => { for (const k in state) state[k] = ''; state.place = key; render({ animate: false }); scrollToEl($('#routes')); }
-  });
 
   function makeGlobe(box, opts) {
     if (!box || !window.CanvasRenderingContext2D) return null;

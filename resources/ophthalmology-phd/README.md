@@ -69,3 +69,18 @@ To add an issue:
 Left out of the page on purpose: the automation prompt and its file IDs, `queries.json`, `opportunity_state.json`,
 `source_registry.json`, raw agent outputs, and the applicant-profile template (the six questions are in the issue text).
 The first issue (2026-12-14) was checked against its PDF, docx and md report and the four workbook sheets.
+
+## Application process (申请流程)
+
+`process/<date>.{zh,en,fr}.json` holds the application-process report of 2026-12-14: CSC and HUST endorsement, five-country steps after an offer, PhD systems, language tests, personal statement, supervisor and student interviews, plan B through 2028, official story pages, open questions, and its own 127 sources (ids CSC, UK, NZ, US, DE, AU, LANG, PLAN, SUP, EXP; no clash with the guide's ids). `build.mjs` reads the latest date and places each module in a chapter (`moduleHTML(id)`); it fails if a module is left unplaced or a source id is unknown. Block types: p, tip, h, table, list, steps, tabs, draft.
+
+- Edit the Chinese file, then have en/fr updated and run `node process/check-i18n.mjs en` and `fr`. The Chinese draft to the HUST office stays in Chinese in every language.
+- Left out on purpose: the report's prompt and framework file, who asked for it and their own background, section 10 (what the round covered), CSV/JSON ledgers that were not supplied.
+
+## Layout (2026-12-14 restructure)
+
+See `DESIGN.md`. The contents are a logarithmic visual acuity chart: chapter i sits on row 4.0 + i/10, optotype size 64 × 10^(−i/10) px. Adding a chapter means adding it to `ui.nav` in all three languages and to `chartFact` in `build.mjs`; `ROW_O`/`ROW_N` already cover ten rows. Optician Sans (OFL, `fonts/`) is inlined as base64 for the acuity values and step codes only.
+
+### The weekly data is shown as 在招项目 (2026-12-14)
+
+Owner: 「不需要显示周报什么的…周报只是我上传的 看的人不需要知道」「只需要信息足够全面就可以」. The `#weekly` chapter is titled 在招项目 / Open positions / Postes ouverts; the page shows no issue number, next date, cadence, monitoring profile request or search log, and the records and text avoid 本期 / this issue / ce numéro (check.mjs fails if they come back). A new GPT issue still goes through `weekly/import.py`, but rewrite its `text` and any issue wording in the rows the same way before building.

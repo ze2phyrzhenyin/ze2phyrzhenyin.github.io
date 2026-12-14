@@ -31,7 +31,7 @@
    "region": "New Zealand",
    "access": "full",
    "query": "site.auckland.ac.nz PhD scholarship vision ophthalmology 2027 [recency:365]",
-   "finding": "La page générale des bourses doctorales internationales liste les financements et les sessions 2027 ; la page FMHS utilise encore en partie les montants 2026. Ce numéro ne remplace pas, sur la foi de cette page générale, les conditions officielles 2027 déjà vérifiées.",
+   "finding": "La page générale des bourses doctorales internationales liste les financements et les sessions 2027 ; la page FMHS utilise encore en partie les montants 2026. Cette recherche ne remplace pas, sur la foi de cette page générale, les conditions officielles 2027 déjà vérifiées.",
    "urls": [
     "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/scholarships-for-international-students/doctoral-scholarships-for-international-students.html"
    ],
@@ -79,7 +79,7 @@
    "region": "New Zealand",
    "access": "full",
    "query": "site.canterbury.ac.nz PhD vision eye neuroscience scholarship\nsite.canterbury.ac.nz (\"vision\" OR \"visual perception\") (\"PhD\" OR \"doctoral\")",
-   "finding": "Un sujet de doctorat sur l’interaction en AR a été trouvé, mais clos le 2026-10-27 ; un faux positif en sciences de l’éducation (visual methodologies) est aussi apparu. Aucun nouveau poste de doctorat en ophtalmologie confirmé dans ce numéro.",
+   "finding": "Un sujet de doctorat sur l’interaction en AR a été trouvé, mais clos le 2026-10-27 ; un faux positif en sciences de l’éducation (visual methodologies) est aussi apparu. Aucun nouveau poste de doctorat en ophtalmologie confirmé dans cette recherche.",
    "urls": [
     "https://www.canterbury.ac.nz/"
    ],
@@ -211,7 +211,7 @@
    "region": "Australia",
    "access": "full",
    "query": "site.unsw.edu.au vision PhD scholarship 2027 [recency:365]",
-   "finding": "Page du projet : date limite 2026-11-27 et Domestic only ; une actualité d’octobre donnait une date plus précoce, le 8 novembre. Les deux sont passées ; revérification close pour ce numéro, et une collaboration internationale n’est pas confondue avec l’éligibilité des étudiants internationaux.",
+   "finding": "Page du projet : date limite 2026-11-27 et Domestic only ; une actualité d’octobre donnait une date plus précoce, le 8 novembre. Les deux sont passées ; revérification close pour cette recherche, et une collaboration internationale n’est pas confondue avec l’éligibilité des étudiants internationaux.",
    "urls": [
     "https://www.unsw.edu.au/research/hdr/our-projects/digital-twin-for-healthy-vision"
    ],
@@ -235,7 +235,7 @@
    "region": "Australia",
    "access": "full",
    "query": "site.sydney.edu.au PhD scholarship retina ophthalmology vision 2027 [recency:365]",
-   "finding": "La session générale des bourses de la faculté des sciences court jusqu’au 2027-01-05, mais ce numéro n’a trouvé aucun sujet d’ophtalmologie adapté parmi ses projets désignés ; non listé comme piste.",
+   "finding": "La session générale des bourses de la faculté des sciences court jusqu’au 2027-01-05, mais cette recherche n’a trouvé aucun sujet d’ophtalmologie adapté parmi ses projets désignés ; non listé comme piste.",
    "urls": [
     "https://www.sydney.edu.au/scholarships/d/research-scholarship-science.html"
    ],
@@ -1327,7 +1327,7 @@
    "region": "United Kingdom",
    "access": "full",
    "query": "Revérification une par une des offres ouvertes déjà connues",
-   "finding": "La page du projet est toujours lisible ; les règles communes d’admission et de financement 2027 sont revérifiées dans ce numéro par WEA02 ; maintenu comme une seule et même enveloppe de financement.",
+   "finding": "La page du projet est toujours lisible ; les règles communes d’admission et de financement 2027 sont revérifiées dans cette recherche par WEA02 ; maintenu comme une seule et même enveloppe de financement.",
    "urls": [
     "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/deciphering-the-vasoreactivity-signature-in-the"
    ],
@@ -1339,7 +1339,7 @@
    "region": "United Kingdom",
    "access": "full",
    "query": "Revérification une par une des offres ouvertes déjà connues",
-   "finding": "La page du projet est toujours lisible ; les règles communes d’admission et de financement 2027 sont revérifiées dans ce numéro par WEA02 ; maintenu comme une seule et même enveloppe de financement.",
+   "finding": "La page du projet est toujours lisible ; les règles communes d’admission et de financement 2027 sont revérifiées dans cette recherche par WEA02 ; maintenu comme une seule et même enveloppe de financement.",
    "urls": [
     "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/free-the-hippo-to-release-glaucoma-pressure"
    ],
@@ -1351,7 +1351,7 @@
    "region": "United Kingdom",
    "access": "full",
    "query": "Revérification une par une des offres ouvertes déjà connues",
-   "finding": "La page du projet est toujours lisible ; les règles communes d’admission et de financement 2027 sont revérifiées dans ce numéro par WEA02 ; maintenu comme une seule et même enveloppe de financement.",
+   "finding": "La page du projet est toujours lisible ; les règles communes d’admission et de financement 2027 sont revérifiées dans cette recherche par WEA02 ; maintenu comme une seule et même enveloppe de financement.",
    "urls": [
     "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/precision-psychiatry-through-the-eye-retinal"
    ],
@@ -1363,7 +1363,7 @@
    "region": "United Kingdom",
    "access": "full",
    "query": "Revérification une par une des offres ouvertes déjà connues",
-   "finding": "La page du projet est toujours lisible ; les règles communes d’admission et de financement 2027 sont revérifiées dans ce numéro par WEA02 ; maintenu comme une seule et même enveloppe de financement.",
+   "finding": "La page du projet est toujours lisible ; les règles communes d’admission et de financement 2027 sont revérifiées dans cette recherche par WEA02 ; maintenu comme une seule et même enveloppe de financement.",
    "urls": [
     "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/collaborative-predicting-progression-in-multiple"
    ],
@@ -1533,7 +1533,7 @@
    "region": "Global themes: ocular immunity/infection/tumour",
    "access": "index",
    "query": "(PhD OR doctoral studentship) (uveitis OR ocular immunology OR ocular infection OR retinoblastoma OR uveal melanoma) 2027 [recency:90 days]",
-   "finding": "Recherche large par thème terminée ; les informations de Fight for Sight sur les infections fongiques de la cornée et autres concernent des studentship déjà attribuées à des directeurs ; aucun recrutement individuel vérifié pour ce numéro.",
+   "finding": "Recherche large par thème terminée ; les informations de Fight for Sight sur les infections fongiques de la cornée et autres concernent des studentship déjà attribuées à des directeurs ; aucun recrutement individuel vérifié pour cette recherche.",
    "urls": [],
    "date": "2026-12-14"
   },
@@ -1553,7 +1553,7 @@
    "region": "Global themes: cataract/lens/refraction",
    "access": "index",
    "query": "(PhD OR doctoral studentship) (cataract OR crystalline lens OR intraocular lens OR refractive surgery) 2027 [recency:90 days]",
-   "finding": "L’ancien catalogue de l’UPC fait doublon avec ENGIOL, dont la date limite est passée dans ce numéro ; la bourse AAOpt qui exige un OD n’est pas une voie ordinaire pour un master d’ophtalmologie.",
+   "finding": "L’ancien catalogue de l’UPC fait doublon avec ENGIOL, dont la date limite est passée dans cette recherche ; la bourse AAOpt qui exige un OD n’est pas une voie ordinaire pour un master d’ophtalmologie.",
    "urls": [],
    "date": "2026-12-14"
   },

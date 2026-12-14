@@ -31,7 +31,7 @@
    "region": "New Zealand",
    "access": "full",
    "query": "site.auckland.ac.nz PhD scholarship vision ophthalmology 2027 [recency:365]",
-   "finding": "The international doctoral scholarships overview lists 2027 funding and rounds; the FMHS page still partly uses 2026 amounts. This issue does not use the overview to replace the formal 2027 terms already verified.",
+   "finding": "The international doctoral scholarships overview lists 2027 funding and rounds; the FMHS page still partly uses 2026 amounts. This search does not use the overview to replace the formal 2027 terms already verified.",
    "urls": [
     "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/scholarships-for-international-students/doctoral-scholarships-for-international-students.html"
    ],
@@ -79,7 +79,7 @@
    "region": "New Zealand",
    "access": "full",
    "query": "site.canterbury.ac.nz PhD vision eye neuroscience scholarship\nsite.canterbury.ac.nz (\"vision\" OR \"visual perception\") (\"PhD\" OR \"doctoral\")",
-   "finding": "Found an AR interaction doctoral topic, but it closed on 2026-10-27; an education visual methodologies false hit also appeared. No new ophthalmology doctoral position confirmed this issue.",
+   "finding": "Found an AR interaction doctoral topic, but it closed on 2026-10-27; an education visual methodologies false hit also appeared. No new ophthalmology doctoral position confirmed this search.",
    "urls": [
     "https://www.canterbury.ac.nz/"
    ],
@@ -211,7 +211,7 @@
    "region": "Australia",
    "access": "full",
    "query": "site.unsw.edu.au vision PhD scholarship 2027 [recency:365]",
-   "finding": "The project page has a 2026-11-27 deadline and is Domestic only; October news gave an even earlier date of 8 November. Both have passed; closed on recheck this issue. International collaboration is not to be mistaken for international student eligibility.",
+   "finding": "The project page has a 2026-11-27 deadline and is Domestic only; October news gave an even earlier date of 8 November. Both have passed; closed on recheck this search. International collaboration is not to be mistaken for international student eligibility.",
    "urls": [
     "https://www.unsw.edu.au/research/hdr/our-projects/digital-twin-for-healthy-vision"
    ],
@@ -235,7 +235,7 @@
    "region": "Australia",
    "access": "full",
    "query": "site.sydney.edu.au PhD scholarship retina ophthalmology vision 2027 [recency:365]",
-   "finding": "The general Faculty of Science scholarship round runs to 2027-01-05, but this issue did not verify a suitable ophthalmology topic among its designated projects, so it is not listed as an opportunity.",
+   "finding": "The general Faculty of Science scholarship round runs to 2027-01-05, but this search did not verify a suitable ophthalmology topic among its designated projects, so it is not listed as an opportunity.",
    "urls": [
     "https://www.sydney.edu.au/scholarships/d/research-scholarship-science.html"
    ],
@@ -1327,7 +1327,7 @@
    "region": "United Kingdom",
    "access": "full",
    "query": "Item-by-item recheck of known open topics",
-   "finding": "Project page still readable; the shared 2027 admissions and funding rules were rechecked this issue under WEA02; kept as one funding pool.",
+   "finding": "Project page still readable; the shared 2027 admissions and funding rules were rechecked this search under WEA02; kept as one funding pool.",
    "urls": [
     "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/deciphering-the-vasoreactivity-signature-in-the"
    ],
@@ -1339,7 +1339,7 @@
    "region": "United Kingdom",
    "access": "full",
    "query": "Item-by-item recheck of known open topics",
-   "finding": "Project page still readable; the shared 2027 admissions and funding rules were rechecked this issue under WEA02; kept as one funding pool.",
+   "finding": "Project page still readable; the shared 2027 admissions and funding rules were rechecked this search under WEA02; kept as one funding pool.",
    "urls": [
     "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/free-the-hippo-to-release-glaucoma-pressure"
    ],
@@ -1351,7 +1351,7 @@
    "region": "United Kingdom",
    "access": "full",
    "query": "Item-by-item recheck of known open topics",
-   "finding": "Project page still readable; the shared 2027 admissions and funding rules were rechecked this issue under WEA02; kept as one funding pool.",
+   "finding": "Project page still readable; the shared 2027 admissions and funding rules were rechecked this search under WEA02; kept as one funding pool.",
    "urls": [
     "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/precision-psychiatry-through-the-eye-retinal"
    ],
@@ -1363,7 +1363,7 @@
    "region": "United Kingdom",
    "access": "full",
    "query": "Item-by-item recheck of known open topics",
-   "finding": "Project page still readable; the shared 2027 admissions and funding rules were rechecked this issue under WEA02; kept as one funding pool.",
+   "finding": "Project page still readable; the shared 2027 admissions and funding rules were rechecked this search under WEA02; kept as one funding pool.",
    "urls": [
     "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/collaborative-predicting-progression-in-multiple"
    ],

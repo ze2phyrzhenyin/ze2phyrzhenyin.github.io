@@ -37,7 +37,9 @@ for (const lang of langs) {
       assert.ok((await page.getAttribute('html', 'lang')).startsWith(lang === 'zh' ? 'zh' : lang));
       assert.equal(await page.locator('.route').count(), 20);
       assert.equal(await page.locator('.tl-row').count(), 9);
-      assert.equal(await page.locator('.sources li').count(), 95);
+      assert.equal(await page.locator('.sources li').count(), 95 + 127);
+      assert.equal(await page.locator('.chart li').count(), 9);
+      for (const id of ['timeline', 'weekly', 'routes', 'materials', 'csc', 'contact', 'offer', 'plan', 'sources']) assert.ok(await page.locator(`#${id} > h2 .va`).count() === 1, id);
       assert.equal(await page.locator('.guide-navigation a[hreflang]').count(), 3);
       assert.equal(await page.getAttribute('.guide-navigation [data-guide-home]', 'href'), `/guides/${lang}/`);
       const dead = await page.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href')).filter(h => h.length > 1 && !document.getElementById(decodeURIComponent(h.slice(1)))));
@@ -100,6 +102,30 @@ for (const lang of langs) {
       await page.keyboard.press('Escape');
       assert.ok(!(await page.locator('.pop').isVisible()));
     });
+    await step(tag, 'contents chart', async () => {
+      await page.evaluate(() => scrollTo(0, 0));
+      const row = page.locator('.chart a[href="#offer"]');
+      if (!phone) {
+        await row.hover(); await page.waitForTimeout(450);
+        const blur = await page.locator('.chart a[href="#csc"]').evaluate(a => getComputedStyle(a).filter);
+        assert.ok(blur.includes('blur'), blur);
+      }
+      await row.click(); await page.waitForTimeout(1500);
+      const top = await page.locator('#offer').evaluate(e => e.getBoundingClientRect().top);
+      assert.ok(top < 200 && top > -20, `offer top ${top}`);
+    });
+    await step(tag, 'process: country tabs and source', async () => {
+      const nz = page.locator('#p-offer [role=tab]').nth(1);
+      await nz.scrollIntoViewIfNeeded(); await nz.click(); await page.waitForTimeout(300);
+      const vis = await page.$$eval('#p-offer [role=tabpanel]', ps => ps.map(p => !p.hidden));
+      assert.deepEqual(vis, [false, true, false, false, false]);
+      assert.ok(!(await page.locator('#tpl-A').isHidden()) || !(await page.locator('#tpl-C').isHidden()), 'template panels untouched');
+      const chip = page.locator('#p-offer [role=tabpanel]:not([hidden]) a.src').first();
+      await chip.click(); await page.waitForTimeout(300);
+      assert.ok(await page.locator('.pop').isVisible());
+      assert.ok((await page.locator('.pop').textContent()).includes('NZ'));
+      await page.keyboard.press('Escape');
+    });
     await step(tag, 'template tabs and copy', async () => {
       await page.locator('#tab-C').scrollIntoViewIfNeeded();
       await page.locator('#tab-C').click();
@@ -122,7 +148,8 @@ for (const lang of langs) {
     });
     await step(tag, 'weekly records', async () => {
       assert.equal(await page.locator('.wk-row').count(), 50);
-      assert.equal(await page.locator('.wk-log li').count(), 140);
+      assert.equal(await page.locator('.wk-log li').count(), 0);
+      for (const w of ['周报', '本期', '下一期', 'Weekly report', 'this issue', 'next issue', 'Bulletin hebdomadaire', 'ce numéro', 'prochain numéro']) assert.ok(!(await page.locator('main').textContent()).includes(w), w);
       assert.equal(await page.locator('.wk-arc tbody tr').count(), 88);
       await page.locator('.wk-stat[data-status="open"]').click();
       await page.waitForTimeout(900);

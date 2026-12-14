@@ -1,0 +1,3072 @@
+{
+ "lang": "en",
+ "verified": "2026-12-14",
+ "ui": {
+  "tip": "Tip",
+  "rule": "Rules and conditions",
+  "act": "What to do and when it is done",
+  "countries": "Countries",
+  "sourcesTitle": "Sources for the application process",
+  "sourcesText": "127 records, which come to 125 official addresses once identical links are merged. One page can carry several ids, so the number of ids is not the number of independent pieces of evidence.",
+  "checked": "Checked"
+ },
+ "intro": [
+  "This part fills in the steps between preparing applications and actually starting a PhD: CSC and HUST endorsement, what to do in each of the five countries after an offer, how the PhD systems work, language, the personal statement, checking out supervisors, what to do if you are not admitted, and official accounts from other students. The main universities and programmes are Auckland, Otago, Edinburgh Precision Medicine, Bradford optometry/vision science, Macquarie, the University of Alabama at Birmingham (UAB) and the TUM/MPI candidate route; UCL, Tübingen and others are used only to explain a system or a procedure and do not mean a matching post with confirmed recruitment exists. PhD here means a research degree; research admission, authorisation for patient contact and a licence to practise medicine are handled separately. Your nationality, current enrolment status, academic or professional master's, graduation month and year, standardised residency training plans, grades, English, research output, family members coming with you and minimum funding have not been confirmed, so many sections branch by condition.",
+  "Content marked as verified comes from official original text, official documents, or clearly labelled official republications or search indexes. Arrangements from past years do not automatically become rules for a new year; tips are ways of organising the work, not extra requirements from a university; open questions are listed in the last section. There are 127 source records, merged by identical link into 125 official source addresses, and the number of ids is not the number of independent pieces of evidence. Check amounts and service pages again before you actually apply or pay. On first use, you can fill in the list of open questions at the end first, then go back to the table for the relevant country."
+ ],
+ "four": {
+  "title": "Four documents to draw up first",
+  "cols": [
+   "Question",
+   "Document to draw up",
+   "Done when"
+  ],
+  "rows": [
+   [
+    "Can I take this application or funding route?",
+    "Personal status sheet and exact programme names",
+    "All your own facts are filled in; the university and funding rules apply to that status and year"
+   ],
+   [
+    "Does the money last until the thesis is finished?",
+    "Funding table for tuition, living costs, insurance, research costs and extensions",
+    "A funding document that applies to you personally states the amount, number of months, conditions and what you pay yourself"
+   ],
+   [
+    "What must I have by when, at the latest?",
+    "Separate calendars for the school, the university, CSC, language, visa and registration",
+    "Every milestone has a source, a time zone, a person responsible and proof of completion"
+   ],
+   [
+    "Is this supervisor right for me?",
+    "Research fit note and notes from talks with students",
+    "The research question, resources, supervision arrangements and funding can all be traced to a source"
+   ]
+  ]
+ },
+ "modules": [
+  {
+   "id": "csc",
+   "title": "CSC steps in China and HUST endorsement",
+   "lead": "On 2026-12-14 neither the general guidelines for the 2027 CSC high-level university programme nor HUST's notice for that year had been found. The 2026 rules can only be used to prepare early; fix the dates once the new notices are out.",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Scope"
+    },
+    {
+     "t": "p",
+     "text": "What is known is that you have a background linked to a master's in ophthalmology at Huazhong University of Science and Technology (HUST). Your nationality, permanent residence abroad, academic or professional master's, enrolment status, graduation month, employer, language scores and target start year are still unknown. The 2026 rules below are only for preparing early and do not carry over automatically to 2027/2028.",
+     "src": []
+    },
+    {
+     "t": "p",
+     "text": "On 2026-12-14 the CSC application guidelines and selection catalogues, HUST's state-sponsored study section and exact titles were searched, and neither the general guidelines for the 2027 high-level university programme nor HUST's selection notice for that year was found. This is only the result of a search and does not mean no 2027 CSC programme has been published: some cooperation programmes and innovation programmes already have.",
+     "src": [
+      "CSC06",
+      "CSC08",
+      "CSC17"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Source grading: for HUST's own procedures, HUST's original text was checked directly. Some CSC pages would not open and HUST's attachments require a captcha, so the national materials guidance and FAQ use complete official republications by universities, with the original CSC link kept; a republication is not recorded as a full reading of the original CSC page.",
+     "src": [
+      "CSC01",
+      "CSC02",
+      "CSC03",
+      "CSC04",
+      "CSC05"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Choose the programme first, then plan the timing"
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Route",
+      "Verified rule and effect on the application"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "High-level university programme: full PhD abroad",
+        "In 2026 funding was usually 36–48 months, with no tuition fees covered; a master's student in China applying for a full PhD abroad should check this category. The time abroad can be longer than the funded period."
+       ],
+       "src": [
+        "CSC02"
+       ]
+      },
+      {
+       "cells": [
+        "High-level university programme: joint PhD training",
+        "In 2026 this was 6–24 months and required you to be already enrolled in a PhD in China; ‘going abroad for a PhD after a master's’ must not be entered as joint training."
+       ],
+       "src": [
+        "CSC02"
+       ]
+      },
+      {
+       "cells": [
+        "Foreign cooperation programmes",
+        "The 2026 FAQ moved the former high-level ‘Chinese-foreign cooperation channel’ into the foreign cooperation programmes; check the university's nomination and the channel in the system, and do not mix them up on the grounds that ‘they all involve CSC’."
+       ],
+       "src": [
+        "CSC04"
+       ]
+      },
+      {
+       "cells": [
+        "2027 designated 19-university cooperation programme",
+        "You apply for CSC scholarship eligibility first, then secure admission abroad; the New Zealand university on the list is Waikato, not Auckland or Otago."
+       ],
+       "src": [
+        "CSC06"
+       ]
+      },
+      {
+       "cells": [
+        "2027 innovative talent programme",
+        "The unit must first have an approved cooperation project, then selects people; HUST lists candidate rounds in March, June and September 2027, so check whether the training unit your ophthalmology programme belongs to has a relevant project and places."
+       ],
+       "src": [
+        "CSC08"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "The 2026 basic eligibility includes Chinese nationality, no permanent residence abroad, and restrictions such as not applying while holding a full foreign scholarship or a valid CSC award. Nationality, status and any existing funding each need to be confirmed separately.",
+     "src": [
+      "CSC05"
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "Make a card for each funding route and fill in, in this order: full programme name, study status, receiving unit in China, internal university deadline, national deadline, nomination deadline abroad, who pays tuition, who pays living costs, number of funded months, conditions not yet met. A university scholarship and CSC at the same university can be assessed as separate options; whether you can apply for both, and whether you can accept both, depends on separate rules.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "HUST 2026 timeline, for reference"
+    },
+    {
+     "t": "p",
+     "text": "This table is for preparing early; it is not a 2027 deadline table. HUST's 2026 notice states that for students going abroad for a PhD it covers its own undergraduates or master's students graduating in June 2026. This is more specific than the general description of who the national selection is for, so even if you meet CSC's national conditions, you cannot assume HUST will endorse you.",
+     "src": [
+      "CSC01"
+     ]
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Step",
+      "Published 2026 arrangement",
+      "Action for 2027"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "School receives materials",
+        "By 27 February, or as set by the training unit",
+        "Ask the academic office of the training unit your ophthalmology programme belongs to whether there is an earlier internal deadline"
+       ],
+       "src": [
+        "CSC01"
+       ]
+      },
+      {
+       "cells": [
+        "CSC online application after university endorsement",
+        "20–27 March",
+        "Confirm whether internal review comes first or runs alongside the application, and follow that year's notice"
+       ],
+       "src": [
+        "CSC01"
+       ]
+      },
+      {
+       "cells": [
+        "National online application window",
+        "10 March 00:00 to 1 April 14:00, Beijing time",
+        "Wait for the 2027 notice; the national closing time does not replace the university deadline"
+       ],
+       "src": [
+        "CSC02",
+        "CSC04"
+       ]
+      }
+     ],
+     "foot": "The first two rows are HUST's past procedure; the national window comes from the 2026 national guidelines and FAQ. HUST's past documents also set out school submission, public listing of names and university submission, which you should read in the original; do not apply another university's procedure."
+    },
+    {
+     "t": "tip",
+     "text": "In December 2026, send your written questions to the training unit, and treat language, transcripts and documents signed abroad as long-lead items; once the official 2027 notice appears, fix the calendar dates that cannot move. If you have already graduated and left, do not assume you can still use your former university's channel for current students; ask your current employer and the relevant receiving body to confirm your endorsement status.",
+     "src": [
+      "CSC04"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cooperation routes published for 2027"
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Route",
+      "Verified facts",
+      "What to do"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Designated 19 universities",
+        "A later CSC notice extended the national deadline to 2026-09-30 14:00, with receiving units' endorsement until 10-13 16:00 and results in December 2026; this application window has closed.",
+        "Do not use 11 September from HUST's July republication, which has since been changed, and do not assume every CSC programme waits until the following spring."
+       ],
+       "src": [
+        "CSC07"
+       ]
+      },
+      {
+       "cells": [
+        "Auckland CSC cooperation",
+        "University deadline 2027-02-01; secure supervisor support first. The English condition must be met at the time of the university's endorsement, and the tuition-waiver endorsement applies only to the cooperation channel; the university plans to announce endorsement results by 1 March.",
+        "Check both the Auckland cooperation channel and that year's procedure on the Chinese side; the university's endorsement is not a CSC funding decision."
+       ],
+       "src": [
+        "CSC14"
+       ]
+      },
+      {
+       "cells": [
+        "Otago CSC cooperation",
+        "You must hold a conditional PhD offer by the end of February 2027; nominations are reviewed in the first week of March, with at most 5 people nominated; CSC outside the cooperation programme does not automatically get matching support from the university.",
+        "Ask the university's postgraduate scholarships contact and the Graduate Research School contact for nomination early; clear the offer conditions one by one."
+       ],
+       "src": [
+        "CSC15"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Otago accepting a conditional offer at the nomination stage does not prove that any language condition can stay open until the final CSC submission. Ask both sides to state which conditions are still outstanding, and do not decide on your own that the two procedures are compatible.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "Who provides each document"
+    },
+    {
+     "t": "p",
+     "text": "The table below covers the 2026 application materials in China; compare it item by item once the 2027 version appears. Leave personal facts blank until you have them. The current requirements of the programme and receiving unit decide the materials list and exceptions.",
+     "src": [
+      "CSC03"
+     ]
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Responsible",
+      "Documents"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Applicant",
+        "National online application form; formal offer or invitation letter; study plan in a foreign language; CV of the supervisor abroad; transcripts from the bachelor's onwards; language certificate; valid Chinese resident identity card; certificate of highest qualification or degree held"
+       ],
+       "src": [
+        "CSC03"
+       ]
+      },
+      {
+       "cells": [
+        "Receiving unit in China",
+        "Unit endorsement; for joint training, also an internal expert review and a recommendation letter from the supervisor in China"
+       ],
+       "src": [
+        "CSC03"
+       ]
+      },
+      {
+       "cells": [
+        "Training unit",
+        "The university's extra forms for that year and its review; check HUST's political and ideological assessment and paper or electronic submission requirements against that year's notice"
+       ],
+       "src": [
+        "CSC03"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "What to check in documents from abroad: in 2026 materials for a PhD abroad were in principle to be an unconditional offer, but the offer could be conditional on receiving CSC funding, obtaining the bachelor's or master's diploma, or a clear master's-to-PhD progression; an English condition is not one of these listed exceptions.",
+     "src": [
+      "CSC03"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "For a full PhD under the high-level university programme, paying tuition yourself or through a third party cannot replace full tuition support from the university abroad; do not treat a single ‘welcome aboard’ email as meaning your documents are complete.",
+     "src": [
+      "CSC04"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "The two plans cannot stand in for each other: the Chinese study plan in the system and the academic plan in a foreign language submitted separately are different documents.",
+     "src": [
+      "CSC04"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "In 2026 the foreign-language plan had to be over 1000 words: for a PhD it is signed by the supervisor abroad, for joint training by the supervisors in China and abroad. The CV of the supervisor abroad is in principle one page, provided and signed by the supervisor; special signing exceptions must be handled as the original text says. Materials in languages other than English come with Chinese translation and review requirements.",
+     "src": [
+      "CSC16"
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "Keep a worksheet for each document with these fields: issued by, version date, language, signatory, stamp requirement, deadline, received, checked, next follow-up. Do not sign on behalf of a supervisor, and do not mark a document as done before you have the original.",
+     "src": []
+    },
+    {
+     "t": "tip",
+     "text": "How to write the research plan (CSC has no standard template): build it around one specific ophthalmology question and set out, in order, the gap in current evidence, what you have done, the question you plan to answer, design and methods, data or samples and ethics permissions, a workable timeline, a fallback if it fails, and how the research continues after you return to China. Treat clinical contact, research permissions and a licence to practise separately. For experiments and analyses you have not done, write ‘plan to receive training’, not ‘proficient in’.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "Language: two sets of requirements, CSC and university"
+    },
+    {
+     "t": "p",
+     "text": "The 2026 high-level university rules list routes such as IELTS Academic 6.5 and TOEFL iBT 95, and also accept a language assessment certificate from the university abroad that meets the terms, so not every applicant has to use IELTS or TOEFL. These are the 2026 provisions: do not convert them yourself to the new TOEFL score scale, and do not treat them as the 2027 threshold.",
+     "src": [
+      "CSC02"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "An application for the Auckland cooperation scholarship still has to meet the university's English condition and the requirements of the endorsement stage.",
+     "src": [
+      "CSC14"
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "If you are considering CSC and several universities at once, work backwards from the earliest date by which the language condition must be met, not just the university start date. After you get a test exemption or interview certificate from a university, still ask the receiving unit in China to confirm whether it meets the evidence format of the CSC programme you chose.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "After admission: agreement, departure and return obligations"
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Item",
+      "Verified rule"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Agreement and departure",
+        "Sign the agreement as the admission documents require and complete departure formalities; funding starts only after arrival is confirmed as required; register your return within 3 months of returning to China."
+       ],
+       "src": [
+        "CSC05"
+       ]
+      },
+      {
+       "cells": [
+        "Notarising the agreement",
+        "A 2019 CSC notice removed the requirement that the agreement be notarised to take effect. For signing and guarantors now, follow the instructions shown after you log in for that round, not the old paper and post procedure."
+       ],
+       "src": [
+        "CSC10"
+       ]
+      },
+      {
+       "cells": [
+        "Registering abroad and service",
+        "The management notice that can currently be verified requires you to register with your consular district within 10 days of arrival; after returning you serve in principle at least 2 years, unless the programme has its own rules."
+       ],
+       "src": [
+        "CSC09"
+       ]
+      },
+      {
+       "cells": [
+        "Changing or giving up the award",
+        "The 2025 rules let eligible people apply for a change; after an approved withdrawal you can apply for other state-sponsored programmes, while withdrawing without approval brings a 2-year ban on applying, counted from the date the original award would have expired. Funding already received is repaid as required."
+       ],
+       "src": [
+        "CSC11"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "Track CSC agreement review, university departure formalities, the visa for the destination country and enrolment at the university abroad as separate statuses, and book final travel only when all four are done. The exact eligibility, number and signing method for guarantors follow the agreement and instructions actually generated; no personal account was accessed here, so the current interface is not described and the agreement content is not assumed. Budget in advance for thesis revision or extension costs beyond the scholarship period.",
+     "src": []
+    },
+    {
+     "t": "p",
+     "text": "For any unusual change, the ‘no changes’ management requirement in HUST's internal documents and CSC's provision for applying for special changes must be reconciled; do not read this as ‘you can switch university freely’, nor as ‘there is no way to apply whatever happens’.",
+     "src": [
+      "CSC01",
+      "CSC11"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Enquiry texts"
+    },
+    {
+     "t": "p",
+     "text": "You can edit the two texts below and use them; neither has been sent yet.",
+     "src": []
+    },
+    {
+     "t": "draft",
+     "lang": "zh",
+     "label": "To the training unit's postgraduate academic office (sent in Chinese)",
+     "text": "老师您好，我是〔培养单位/眼科方向〕〔学硕或专硕〕，目前〔在读/已毕业/在职〕，预计或实际毕业时间为〔年月〕。拟申请〔2027/2028〕年赴〔国家、大学〕攻读完整研究型博士，并考虑〔CSC 项目全名〕。想请您协助确认：\n1. 按我的学籍、毕业时间及工作状态，是否可以由本单位推荐？适用哪份年度通知？\n2. 学院内部截止、校级截止及所需系统分别是什么？应先校内评审还是与 CSC 同步？\n3. 需要哪些校内表格、签字盖章，谁负责上传单位意见？\n4. 外方拟提供〔offer 条件、免学费安排、语言证明〕，是否满足本项目材料要求？\n5. 本单位是否有相关创新型人才获批项目或国外合作渠道？如没有，本人应联系哪个受理机构？\n我会按实际情况附上背景简表及目标项目链接。谢谢。"
+    },
+    {
+     "t": "draft",
+     "lang": "en",
+     "label": "To the supervisor or graduate school abroad",
+     "text": "I am considering the [exact CSC scheme] for doctoral study at [university]. Could you confirm whether I am being considered under your formal CSC collaboration, what tuition support would be documented, and which conditions must be cleared before nomination? If supported, I would also appreciate guidance on obtaining the signed study plan, supervisor CV and the relevant admission/fee-waiver letters. My intended start date is [date], subject to the university's and CSC's requirements."
+    },
+    {
+     "t": "h",
+     "text": "Open questions"
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Question",
+      "Next step",
+      "Proof"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "2027 high-level university programme dates, national and HUST",
+        "Recheck the CSC and HUST sections for the year",
+        "Original text for the year, publication date, time zone"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Whether HUST can endorse you",
+        "Fill in your graduation, enrolment and employment status, then ask the training unit",
+        "A written reply that clearly applies to you"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Internal deadline of the hospital or school your ophthalmology programme belongs to",
+        "Ask the academic office of that training unit",
+        "Your unit's own notice, not another university's dates"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Official Chinese channel for Auckland/Otago",
+        "Compare the current cooperation programme guidelines with the nomination abroad",
+        "Programme names, codes and dates match on both sides"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Language certificate and new score scale",
+        "Wait for the language provisions for that year; ask the receiving unit if needed",
+        "Original text or clear written acceptance"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Whether your status changes if you reapply in 2028",
+        "Check again at that point: enrolled, graduated or employed",
+        "2028 rules and your own status; nothing carried over from 2027"
+       ],
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "offer",
+   "title": "After the offer",
+   "lead": "An academic offer does not replace scholarship confirmation, a visa or formal registration; follow each of the four through to completion.",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "An academic offer does not replace scholarship confirmation, a visa or formal registration. Keep four separate checklists: academic conditions, funding conditions, entry conditions and university registration conditions, and for each item record the office responsible, the evidence needed, the deadline and the current status. Your nationality, country of residence, travel history, funding source and planned start date have not been confirmed, so the tables below keep the conditional branches.",
+     "src": []
+    },
+    {
+     "t": "tabs",
+     "tabs": [
+      {
+       "id": "uk",
+       "label": "United Kingdom",
+       "blocks": [
+        {
+         "t": "steps",
+         "items": [
+          {
+           "k": "UK-A",
+           "title": "Accept the offer and clear conditions",
+           "rule": "The qualification, language and missing-document conditions in the offer letter apply. To clear academic conditions UCL requires final official documents; Chinese qualification documents include the final transcript, degree certificate, graduation certificate and a certificate of the percentage average that the university can issue.",
+           "act": "Make a table of offer conditions, listing separately not yet graduated, final grades not yet out and language not yet met. It is done when the application system confirms the condition has been cleared; a supervisor's verbal acceptance is not enough.",
+           "src": [
+            "UK13"
+           ]
+          },
+          {
+           "k": "UK-B",
+           "title": "Confirm funding",
+           "rule": "Get a separate scholarship or funding decision first, and check your fee status, the international fee difference, stipend start and end dates, research funds and what you pay yourself. UKRI usually covers only home-level tuition and does not pay for the student visa or the IHS; some projects add top-ups.",
+           "act": "Ask the project for a document stating the funding awarded to you personally; treat ‘eligible to compete for funding’ and ‘funding awarded’ as different statuses.",
+           "src": [
+            "UK20"
+           ]
+          },
+          {
+           "k": "UK-C",
+           "title": "ATAS branch",
+           "rule": "Whether it applies depends on nationality, subject, CAH3 code and other factors; you cannot rule it out just because the field is ‘ophthalmology/medicine’. If needed, get it before the visa; official processing takes at least 30 working days, about six weeks, and there is no priority service.",
+           "act": "Ask the university to confirm the applicable code and research summary; apply once your supervisor has approved the summary. Put ATAS on the critical path and do not wait for the CAS before checking whether you need it.",
+           "src": [
+            "UK06"
+           ]
+          },
+          {
+           "k": "UK-D",
+           "title": "CAS",
+           "rule": "The CAS is a required document for the Student visa. UCL says the CAS can be prepared only after you formally accept an unconditional offer.",
+           "act": "Check the CAS details, including passport name, course, tuition and payments made. If there is an error, ask the university to correct it before you apply for the visa. Universities take different times to issue a CAS, and the check on 2026-12-14 found no fixed commitment that applies to all universities.",
+           "src": [
+            "UK01",
+            "UK14"
+           ]
+          },
+          {
+           "k": "UK-E",
+           "title": "Proof of funds",
+           "rule": "From 2026-11-30 the maintenance amount is £1,570 a month in London and £1,203 a month outside London, counted for up to nine months, plus any course fees unpaid and listed on the CAS. Cash funds usually have to be held for 28 consecutive days, with the end date within 31 days before the visa application.",
+           "act": "Nine months of living costs come to £14,130 and £10,827 respectively; these are calculated directly from the monthly amounts above and are not a real living budget. Check the account, balance and dates against the rules that apply.",
+           "src": [
+            "UK02",
+            "UK03",
+            "UK04"
+           ]
+          },
+          {
+           "k": "UK-F",
+           "title": "Official sponsorship and differentiation arrangements",
+           "rule": "If the funding is not recorded on the CAS, you need a verifiable official sponsorship letter stating the organisation, amount and duration. Applicants whose nationality falls under the differentiation arrangements may not need to submit proof of funds at first, but must still meet the funds requirement and be able to provide evidence when asked.",
+           "act": "Do not treat the CSC name, a supervisor's email or an unapproved application as final proof of funding; if the funding does not cover all costs, calculate the gap. Your nationality and where you apply for the visa are to be confirmed.",
+           "src": [
+            "UK05"
+           ]
+          },
+          {
+           "k": "UK-G",
+           "title": "TB, translations and other checks",
+           "rule": "If you are coming to the UK for more than six months and have stayed continuously for at least six months in one or more listed countries, with any of that time falling within the six months before your visa application, you need a TB certificate. It must be issued by an approved clinic, be no more than six months old at the time of application and still be valid. The standard Student document list does not include a criminal record certificate for everyone, but individual cases can still have extra requirements.",
+           "act": "Book at an approved clinic; an ordinary medical check-up does not replace the TB test. Background checks for patient contact, hospital access or extra university requirements are handled separately for each project.",
+           "src": [
+            "UK07",
+            "UK01"
+           ]
+          },
+          {
+           "k": "UK-H",
+           "title": "Visa application and health surcharge",
+           "rule": "From outside the UK you can apply up to six months before the course starts; a decision usually takes three weeks, and complex cases can take longer. The current fee for applying from outside the UK is £558. The Student IHS is currently £776 a year, charged on the length of the visa granted, which can be longer than the course.",
+           "act": "Apply once the CAS, any applicable ATAS, funds and other documents are ready; keep the application and payment records. Recheck all fees before you pay, and do not treat three weeks as a promise.",
+           "src": [
+            "UK08",
+            "UK09",
+            "UK10"
+           ]
+          },
+          {
+           "k": "UK-I",
+           "title": "eVisa and entry",
+           "rule": "After a successful application you get an eVisa. Before travelling, make sure your UKVI account is linked to the passport you will actually travel on and that your details match your ticket. For courses of more than six months you can usually enter up to one month early, but not before the visa start date.",
+           "act": "Check the visa dates, course and work conditions; generate a share code if needed. Plan travel and the start of your tenancy around the valid dates.",
+           "src": [
+            "UK09",
+            "UK15",
+            "UK08"
+           ]
+          },
+          {
+           "k": "UK-J",
+           "title": "Housing and registration",
+           "rule": "Housing can run alongside visa preparation. UCL's current accommodation page says eligible international postgraduates get ‘priority’, not an unconditional guarantee; the current application guidance gives 30 June. Edinburgh's accommodation guarantee applies to eligible new single postgraduates who are at the university for the full academic year starting in September, and who apply and accept an unconditional offer by 31 July.",
+           "act": "Pick your target year and check the cancellation and deferral terms of the contract; do not apply past portal dates to 2027 automatically. Edinburgh's online registration usually opens about four weeks before the start of term, with a separate identity check for international students.",
+           "src": [
+            "UK16",
+            "UK17",
+            "UK18"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "p",
+         "text": "The IHS gives access to the NHS, though some services can still be charged, and it is not full insurance covering travel, luggage, repatriation and so on. Whether to buy travel or belongings insurance as well depends on your plans, the university's requirements and the gaps in cover.",
+         "src": [
+          "UK11"
+         ]
+        },
+        {
+         "t": "h",
+         "text": "Conflicts found during checking"
+        },
+        {
+         "t": "list",
+         "ordered": false,
+         "items": [
+          {
+           "text": "Old UK pages on maintenance funds lag behind. The financial guidance page still shows £1,529/£1,171; the current Immigration Rules, the commencement provisions and the current service page all support the new figures after 2026-11-30. The new amounts are used because they follow the legal rules; the old page is used only for points about sponsorship evidence where there is no conflict.",
+           "src": [
+            "UK05",
+            "UK02",
+            "UK03",
+            "UK04"
+           ]
+          },
+          {
+           "text": "Accommodation is not guaranteed for every international student. An old UCL admissions steps page once said it was guaranteed, while the current accommodation page uses ‘priority’; the current page of the responsible office is used here, to be checked again each year.",
+           "src": [
+            "UK16"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "nz",
+       "label": "New Zealand",
+       "blocks": [
+        {
+         "t": "steps",
+         "items": [
+          {
+           "k": "NZ-A",
+           "title": "Confirm PhD admission and visa category",
+           "rule": "You can start the assessment with a conditional offer, but an unconditional offer must be submitted before the visa is formally approved. Auckland's guidance for new doctoral students asks you to accept the offer and prepare the Admission to Programme Letter and Candidature Summary; government scholarship holders who are unsure of the category should check with INZ.",
+           "act": "Track academic admission, the scholarship decision and the visa application separately; holding CSC funding does not automatically mean you must choose a particular visa category.",
+           "src": [
+            "NZ01",
+            "NZ08"
+           ]
+          },
+          {
+           "k": "NZ-B",
+           "title": "Tuition fees and the AIP branch",
+           "rule": "Applicants outside New Zealand can choose to pay tuition after approval in principle (AIP), but the final visa still requires the payment condition to be met. INZ usually asks for evidence of tuition for one year or the whole course, whichever is shorter; the deadline for providing it after AIP is usually 14 days, or 21 days for FTS, and the letter for your case decides.",
+           "act": "Read the university's fees and refund terms first, then decide whether to pay in advance or use AIP. Auckland's page for new doctoral students asks for a statement or invoice after the payment has been received, not just a screenshot of a bank transfer.",
+           "src": [
+            "NZ02",
+            "NZ08"
+           ]
+          },
+          {
+           "k": "NZ-C",
+           "title": "Living and departure funds",
+           "rule": "Living funds for tertiary study are usually at least NZ$20,000 a year; for less than a year, NZ$1,667 a month, with tuition and departure funds checked separately.",
+           "act": "If a scholarship is your proof of funds, use a formal letter stating the amount and duration. Make two tables, ‘covered for the full year’ and ‘cash available from arrival until the first stipend payment’; the immigration minimum is not a quote for living costs in the city.",
+           "src": [
+            "NZ02",
+            "NZ01"
+           ]
+          },
+          {
+           "k": "NZ-D",
+           "title": "Chest X-ray and medical examination",
+           "rule": "For PhD students the chest X-ray branch for stays of at least twelve months and the medical examination branch for stays of more than twelve months differ from the rules for ordinary fee-paying students; exceptions such as previously accepted examinations, age or pregnancy must be checked separately.",
+           "act": "State your PhD status accurately in the application questionnaire; book an approved panel physician as INZ instructs in your case. A single summary line on the general Fee Paying Student page does not settle an exemption.",
+           "src": [
+            "NZ03"
+           ]
+          },
+          {
+           "k": "NZ-E",
+           "title": "Validity of medical documents",
+           "rule": "INZ guidance says new chest X-ray and medical certificates should usually be no more than three months old when the application is received; using previously accepted examinations has its own rules. Current processing guidance also allows you to be told to have the examination after applying.",
+           "act": "Tip: prepare the application to the point where it can be submitted, then have the examination when the system or the immigration officer asks, so it does not expire because you did it too early; keep the eMedical number.",
+           "src": [
+            "NZ04"
+           ]
+          },
+          {
+           "k": "NZ-F",
+           "title": "Police certificate",
+           "rule": "Usually required if you are 17 or older and plan to stay in New Zealand for a total of at least 24 months. For student categories this covers your country of citizenship and any country where you have lived for more than five years since age 17; the certificate usually has to be less than six months old when you apply. A notice of 2026-07-01 makes clear that the required certificates must be uploaded with the visa application, that a receipt for the certificate application does not replace them, and that you will usually not be asked for them later; where Fiji, Hong Kong or Israel send the certificate directly to INZ, you can upload proof of your request.",
+           "act": "Work out the issuing countries from your residence history and apply early; submit the visa application only once you have everything, and do not count on a chance to send documents later.",
+           "src": [
+            "NZ05",
+            "NZ44"
+           ]
+          },
+          {
+           "k": "NZ-G",
+           "title": "Translations",
+           "rule": "For students and other non-resident, non-visitor categories, medical and police certificates not in English must come with a certified English translation; translations of other non-English evidence help processing; keep both originals and translations.",
+           "act": "Use the English name on your passport consistently. Do not treat your own translation as a certified translation, and do not confuse certified translation with an assessment of your qualification level.",
+           "src": [
+            "NZ06"
+           ]
+          },
+          {
+           "k": "NZ-H",
+           "title": "Insurance",
+           "rule": "Some INZ student visa pages say this insurance requirement does not apply to PhD students, but Auckland states that all international doctoral students must hold medical and travel insurance approved by the university, and Otago also requires insurance for international students.",
+           "act": "Arrange insurance as the university's registration requires, and check whether the scholarship covers your own premium, the start and end of cover and any extra for family members. A visa exemption does not mean you can skip insurance the university requires.",
+           "src": [
+            "NZ01",
+            "NZ09",
+            "NZ20"
+           ]
+          },
+          {
+           "k": "NZ-I",
+           "title": "When to apply and actual waiting times",
+           "rule": "INZ recommends applying at least three months before travel. On 2026-12-14 the figures for the university category were 50% in about two weeks and 80% in about 4.5 weeks, based on applications processed in the last four weeks and updated weekly; this is not a time limit for any individual case.",
+           "act": "Work back from a three-month preparation window; watch for document requests in your application account, and if a deadline is close, ask the university about deferral. Do not book tickets or commit to a start date on the basis of the two-week median.",
+           "src": [
+            "NZ07"
+           ]
+          },
+          {
+           "k": "NZ-J",
+           "title": "Accommodation, entry and registration",
+           "rule": "Auckland's 2027 accommodation is open; hall contracts follow semesters and are not guaranteed to match whichever month your PhD starts, so arriving early means arranging other accommodation.",
+           "act": "Check halls, private rentals and temporary accommodation in parallel, and look at the visa approval date and the date you can enter. After arrival, complete the visa check, PhD registration, insurance payment and the first meeting with your supervisor as the university requires. PhD research, clinical access and a licence to practise medicine are each confirmed separately.",
+           "src": [
+            "NZ21"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "h",
+         "text": "Conflicts found during checking"
+        },
+        {
+         "t": "list",
+         "ordered": false,
+         "items": [
+          {
+           "text": "Visa insurance and university insurance are at different levels. Identify the visa requirement from INZ's PhD branch, then meet the insurance requirement for university registration; one does not replace the other.",
+           "src": [
+            "NZ01",
+            "NZ09",
+            "NZ20"
+           ]
+          },
+          {
+           "text": "INZ's medical examination page has collapsed sections, and the PhD sub-item may not show when the page is opened directly; on 2026-12-14 the sub-item was read through the official search index. New applications should be checked against your PhD status and INZ's checklist for your case, not inferred across categories from the exemption for ordinary fee-paying students.",
+           "src": [
+            "NZ03"
+           ]
+          },
+          {
+           "text": "Otago's three, four and six years mean different things. Three years is the normal research design or minimum period, four years is the usual maximum, and even with approved exceptions you cannot exceed the absolute limit of six years set in the regulations; the formal rules apply.",
+           "src": [
+            "NZ17"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "us",
+       "label": "United States",
+       "blocks": [
+        {
+         "t": "steps",
+         "items": [
+          {
+           "k": "U1",
+           "title": "Admission and funding",
+           "rule": "Meet the admission conditions, send the required evidence of funds to the international student office and confirm the visa category. UAB requires full admission and evidence of funding for one academic year before it issues an I-20 or DS-2019.",
+           "act": "Get a document whose name, degree, funding and start date all match; the admission letter on its own does not replace it.",
+           "src": [
+            "US02"
+           ]
+          },
+          {
+           "k": "U2",
+           "title": "Visa application",
+           "rule": "On the F-1 route, once you have the I-20, pay the I-901 SEVIS fee, complete the DS-160, then pay and book an appointment as the embassy or consulate handling your case requires. The DS-160 needs your SEVIS number and the university's address.",
+           "act": "Keep the payment receipts and the application confirmation page; bring all interview documents on the embassy or consulate's list.",
+           "src": [
+            "US01",
+            "US03"
+           ]
+          },
+          {
+           "k": "U3",
+           "title": "Timing",
+           "rule": "F and M visas for new students can be issued up to 365 days before the programme starts; first entry cannot be more than 30 days before the programme start date. Count appointment waiting time, administrative processing and passport return separately.",
+           "act": "Manage the university's latest arrival date together with your actual visa progress.",
+           "src": [
+            "US01",
+            "US05"
+           ]
+          },
+          {
+           "k": "U4",
+           "title": "Qualifications and transcripts",
+           "rule": "UAB requires a course-by-course evaluation of transcripts from outside the US, done either by the university or by an approved NACES member; check for programme exceptions as well. Submit official transcripts, degree certificates and language versions as the graduate school requires.",
+           "act": "WES is not a national US requirement, nor UAB's only option. The evaluation is part of admission and has nothing to do with the visa process.",
+           "src": [
+            "US09"
+           ]
+          },
+          {
+           "k": "U5",
+           "title": "Health and insurance",
+           "rule": "Prepare vaccination records according to the university's list; UAB's TB test must be done after you arrive in the US. Confirm the university health insurance or an approved alternative, and check the start date.",
+           "act": "Visa documents and campus health clearance are handled separately; funding that pays the premium does not mean all medical costs are free.",
+           "src": [
+            "US11",
+            "US12"
+           ]
+          },
+          {
+           "k": "U6",
+           "title": "Housing",
+           "rule": "UAB graduate students arrange their own housing; you can book temporary accommodation for a few days to a few weeks first, then confirm a long-term lease once you are there.",
+           "act": "Check the lease length, deposit, utilities and early termination terms; PhD admission does not mean a room is allocated.",
+           "src": [
+            "US13"
+           ]
+          },
+          {
+           "k": "U7",
+           "title": "Entry and registration",
+           "rule": "Get your I-94 arrival record, check it and keep it; complete check-in with the international student office, course registration, health documents and orientation.",
+           "act": "Missing health, financial or immigration documents can lead to a hold on registration.",
+           "src": [
+            "US06",
+            "US10"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "p",
+         "text": "The general F-1 list has no standard requirement for a medical examination or police certificate; requirements of a particular embassy or consulate and of the campus still need checking.",
+         "src": [
+          "US01",
+          "US11"
+         ]
+        },
+        {
+         "t": "p",
+         "text": "If you receive a DS-2019, you are on the J-1 route. In cases such as government funding, check the INA 212(e) two-year home residency requirement; it is assessed separately from the obligations under a CSC agreement, the two do not replace each other, and you cannot assume every PhD student is under the same restriction.",
+         "src": [
+          "US04"
+         ]
+        },
+        {
+         "t": "p",
+         "text": "UAB's statement that ‘the international office will contact you about the I-20 within three working days of receiving the admission notice’ is a contact target, not a promise that the I-20 will be issued three working days after the offer.",
+         "src": [
+          "US10"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "de",
+       "label": "Germany",
+       "blocks": [
+        {
+         "t": "steps",
+         "items": [
+          {
+           "k": "D1",
+           "title": "Academic and funding tracks",
+           "rule": "Get formal PhD acceptance and supervision arrangements, and secure a contract or scholarship at the same time; confirm the faculty that awards the degree and its doctoral regulations.",
+           "act": "Tip: collect the PhD acceptance document, the supervision agreement and the funding document; a welcome email from a supervisor cannot stand in for any of the three.",
+           "src": [
+            "DE01",
+            "DE02"
+           ]
+          },
+          {
+           "k": "D2",
+           "title": "Work out the visa route",
+           "rule": "Check the actual arrangement with the host institution's HR or Welcome Center: a research contract or hosting agreement may fall under §18d; full-time doctoral study may fall under §16b.",
+           "act": "You must meet the requirements of the responsible German mission; the §18d checklist of the missions in China requires a compliant hosting agreement or corresponding contract, and an ordinary employment contract is not enough on its own.",
+           "src": [
+            "DE07",
+            "DE04"
+           ]
+          },
+          {
+           "k": "D3",
+           "title": "Work out whether you need APS",
+           "rule": "First ask the admitting university to state whether APS is required, then check against the requirements of the responsible mission. If you need the doctoral D procedure, apply according to its own instructions.",
+           "act": "You cannot say across the board that ‘PhD students are all exempt from APS’ or that ‘PhD students all need APS’.",
+           "src": [
+            "DE05",
+            "DE06"
+           ]
+          },
+          {
+           "k": "D4",
+           "title": "Translation and certification",
+           "rule": "Keep separate document lists for the visa, APS and departmental admission. The visa FAQ of the missions in China does not generally require sworn translations or notarised translations, and English documents do not need translating into German.",
+           "act": "Apostille rules for academic documents and for civil status documents are not interchangeable; do only what is actually required.",
+           "src": [
+            "DE09"
+           ]
+          },
+          {
+           "k": "D5",
+           "title": "Funds and insurance",
+           "rule": "Check the evidence of funds for the route that applies; the current page for the study route says that for 2026 you can use a blocked account of at least €11,904 a year, a scholarship or a formal guarantee, among other options. Check again before submitting in 2027.",
+           "act": "The amount for this study route cannot be applied directly to §18d, whether salaried or on a scholarship; tip: confirm the insurance and its start date according to your actual status.",
+           "src": [
+            "DE08",
+            "DE04"
+           ]
+          },
+          {
+           "k": "D6",
+           "title": "Find housing early",
+           "rule": "Tübingen's accommodation service advises getting in touch as early as possible, ideally six months ahead. Some doctoral residences also require you to have completed university registration.",
+           "act": "Housing can be prepared in parallel with the visa; a PhD acceptance letter does not guarantee a room.",
+           "src": [
+            "DE10"
+           ]
+          },
+          {
+           "k": "D7",
+           "title": "Two registrations after arrival",
+           "rule": "After moving in you usually register your address within two weeks, and tenants need a confirmation from the landlord; apply to the foreigners authority for a residence permit in good time before the entry visa expires. Complete university registration, HR and insurance formalities as the university arranges.",
+           "act": "Address registration, the residence permit and university registration are three different things.",
+           "src": [
+            "DE11",
+            "DE12",
+            "DE01"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "p",
+         "text": "If you need the APS D procedure: the March 2026 instructions require a compliant invitation or admission letter no more than six months old, with processing taking about four weeks. Depending on the type of document, you can submit bilingual originals sealed by the university or bilingual notarised copies; current postgraduate students also need a certificate of enrolment.",
+         "src": [
+          "DE05"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "au",
+       "label": "Australia",
+       "blocks": [
+        {
+         "t": "steps",
+         "items": [
+          {
+           "k": "A1",
+           "title": "Accept the research degree offer",
+           "rule": "In Macquarie eStudent, follow the HDR process to upload the acceptance, research enrolment and Payment/CoE documents, and complete the conditions and payment arrangements set in the offer.",
+           "act": "Once you have the eCoE, follow the ordinary first student visa route; do not assume every scholarship holder has to prepay the same tuition.",
+           "src": [
+            "AU01",
+            "AU02"
+           ]
+          },
+          {
+           "k": "A2",
+           "title": "Check the visa documents",
+           "rule": "Check funds and other requirements against your passport country, the university's details and the ImmiAccount checklist. The visa's ‘exemption from English test evidence for research courses’ does not remove the university's language condition.",
+           "act": "No personalised checklist was generated for you here; your nationality has not been confirmed.",
+           "src": [
+            "AU08",
+            "AU03"
+           ]
+          },
+          {
+           "k": "A3",
+           "title": "GS answers and evidence",
+           "rule": "Answer the Genuine Student questions online in English, up to 150 words each, with supporting documents.",
+           "act": "This is not the university's academic personal statement; your reasons for study, personal circumstances, funding and everything else must be true.",
+           "src": [
+            "AU05"
+           ]
+          },
+          {
+           "k": "A4",
+           "title": "OSHC",
+           "rule": "Unless an official exemption applies, make sure OSHC covers the proposed visa period; check whether the scholarship covers only you or family members as well.",
+           "act": "Do not use your expected thesis submission date as the end date of your insurance.",
+           "src": [
+            "AU13"
+           ]
+          },
+          {
+           "k": "A5",
+           "title": "Medical examination and police certificate",
+           "rule": "Arrange examinations as the visa requires; which ones depend on length of stay, activities and your case. Medical results are generally valid for 12 months; police certificates are provided as required and according to your residence history, and are also generally treated as valid for 12 months.",
+           "act": "Do not get documents that may expire all at once too early; your personal checklist decides which countries you need police certificates from.",
+           "src": [
+            "AU06",
+            "AU07",
+            "AU04"
+           ]
+          },
+          {
+           "k": "A6",
+           "title": "Housing and enrolment",
+           "rule": "Look for housing early; tell the university once your visa is granted, and at enrolment bring your passport and original qualification documents and transcripts or properly certified copies, as required.",
+           "act": "Check the university's original or copy requirements for enrolment separately from the visa upload rules.",
+           "src": [
+            "AU11",
+            "AU01"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "p",
+         "text": "Read the verbs in processing times carefully. PhD applications from outside Australia are currently Priority 1; the official target is to ‘start processing’ within 1–4 weeks of lodgement, not to grant the visa in 1–4 weeks, and the target itself can change.",
+         "src": [
+          "AU09"
+         ]
+        },
+        {
+         "t": "p",
+         "text": "The rules were updated after 2 October 2026. This covers only the baseline for a first PhD visa from outside Australia; for changing or extending a visa inside Australia and for family members, check the pages again at the time.",
+         "src": [
+          "AU12"
+         ]
+        },
+        {
+         "t": "p",
+         "text": "Wording about document certification varies from place to place: follow the requirement in your own ImmiAccount item by item, and ask the receiving office to clarify any conflict. A certified copy is not automatically the same as notarisation by a Chinese notary office.",
+         "src": [
+          "AU02",
+          "AU08"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Certification, notarisation and translation"
+    },
+    {
+     "t": "p",
+     "text": "These three are not a single package you must buy; handle each according to what each university and visa authority actually requires.",
+     "src": []
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Document or action",
+      "Verifiable finding",
+      "What you do"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Chinese qualifications and transcripts",
+        "Universities assess them against their admission requirements. For UCL's requirements on Chinese qualifications see UK-A; Auckland usually accepts official transcripts from the university, does not require notarisation across the board, and may spot-check certified paper copies.",
+        "First get official Chinese and English documents from the university and the final degree and graduation certificates, and keep scans; for each university, record which documents are needed, who issues them and whether they must be sent directly."
+       ],
+       "src": [
+        "UK13",
+        "NZ11"
+       ]
+      },
+      {
+       "cells": [
+        "CSSD/CHSI digital documents",
+        "Auckland accepts verified digital documents from CSSD and My eQuals as a delivery method.",
+        "Do this only if the target university requires that verification or it helps meet a requirement; do not buy other commercial verification services by default."
+       ],
+       "src": [
+        "NZ12"
+       ]
+      },
+      {
+       "cells": [
+        "English translation",
+        "Auckland requires the original and a certified translation from an approved service; documents not in English or Welsh for a UK visa need a professional certified translation that can be independently verified.",
+        "Check the translators and formats accepted by the university and by the visa authority separately; ‘the Chinese document has been stamped’ does not mean the English translation requirement is met."
+       ],
+       "src": [
+        "NZ13",
+        "UK12"
+       ]
+      },
+      {
+       "cells": [
+        "Certified copy",
+        "Auckland has rules on certified copies of specified documents such as proof of identity; abroad you can go to a designated qualified body or person, and an apostille is one of the listed methods.",
+        "Certify only the documents that are asked for, in the right way; do not read this as ‘every transcript needs foreign-use notarisation’."
+       ],
+       "src": [
+        "NZ14"
+       ]
+      },
+      {
+       "cells": [
+        "NZQA / WES / Apostille",
+        "Auckland clearly distinguishes certified copies from an NZQA qualification assessment; the UK and New Zealand admission and student visa rules read on 2026-12-14 did not show that every applicant must buy a WES or NZQA assessment or apostille all transcripts.",
+        "Act only once you have a specific requirement. If the other side just writes ‘certification’, ask them to state in writing whether they mean a certified copy, a certified translation, verification of qualifications or an apostille."
+       ],
+       "src": [
+        "NZ11",
+        "UK12"
+       ]
+      },
+      {
+       "cells": [
+        "Police certificate and medical examination",
+        "New Zealand and the UK have different thresholds and validity periods; see each country's table. These are not certification of academic results.",
+        "For each time-limited document, record the issue date, the last valid date and the application it is for. Do not get documents for every country in bulk because one country needs them."
+       ],
+       "src": [
+        "NZ03",
+        "NZ04",
+        "NZ05",
+        "UK07"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Suggested timeline for the UK and New Zealand"
+    },
+    {
+     "t": "tip",
+     "text": "The table below is a project management suggestion, not a visa processing promise or an extra policy requirement. S is the start date confirmed by the university; if a university or funder deadline is earlier, the earlier date applies.",
+     "src": []
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Window",
+      "United Kingdom",
+      "New Zealand"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "S−6 to S−4 months",
+        "Sort out offer conditions, final documents, language and funding; confirm ATAS; check accommodation opening dates and deadlines.",
+        "Confirm supervisor, offer, scholarship and exact start month; deal with qualifications and translations; check the visa category, tuition and the AIP option."
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "S−4 to S−3 months",
+        "If you need ATAS, apply as early as possible using the university's materials; meet the conditions for the CAS; plan the 28-day funds period.",
+        "Prepare the complete application and check against NZ-F that your police certificates are all in hand; arrange medical documents according to their own requirements. Aim to meet the official advice to apply three months ahead."
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "S−3 to S−2 months",
+        "Apply for the visa within the allowed window once documents are complete; apply for housing in parallel; leave a buffer for extra document requests and university checks.",
+        "Follow up the visa or AIP; pay tuition or send documents by the deadline for your case; arrange insurance and temporary accommodation."
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Visa granted to S",
+        "Check the eVisa, passport and the date you can enter, and book travel; arrange university registration and the start of research.",
+        "Check eVisa conditions, entry deadlines and university requirements, and book travel; complete arrival, insurance, registration and the start of research."
+       ],
+       "src": []
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "Keep a separate amount of bridging money that does not depend on the first stipend payment arriving. Put the passport and visa, IHS or insurance, deposit, flights, first month's rent, basic settling-in costs and the dates funds arrive into a cash-flow table, using real quotes for the amounts. No standard number of days for notarisation or housing is given here for any place.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "Timing in the US, Germany and Australia"
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Country",
+      "What the official sources confirm",
+      "Suggested approach"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "United States",
+        "Appointment waiting times do not include all administrative processing or passport return; there is no guaranteed standard duration.",
+        "Start on the university documents as soon as the offer and funding are confirmed; note the latest arrival date and the contact for deferral at the same time."
+       ],
+       "src": [
+        "US05"
+       ]
+      },
+      {
+       "cells": [
+        "Germany",
+        "The January 2025 instructions of the missions in China say usually about 2–4 weeks, possibly longer; appointments and APS come on top, and this cannot be used to promise a visa date in 2027.",
+        "Run documents, the APS decision and housing in parallel; an ‘8–12 week processing buffer’ is only a personal planning range and may still not be enough. Start on housing earlier, as the university advises."
+       ],
+       "src": [
+        "DE04"
+       ]
+      },
+      {
+       "cells": [
+        "Australia",
+        "The 1–4 weeks for Priority 1 is the target time to start processing.",
+        "Prepare the eCoE, OSHC, GS and evidence of funds early; do not buy non-changeable travel on the strength of the priority level, and do not promise you will make the start of term."
+       ],
+       "src": [
+        "AU09"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "One-page sheet after an offer"
+    },
+    {
+     "t": "tip",
+     "text": "Once you have a specific offer, fill in the six items below on one page. This is a working template, not an extra application requirement from any university.",
+     "src": []
+    },
+    {
+     "t": "list",
+     "ordered": true,
+     "items": [
+      {
+       "text": "Academic conditions and the dates by which they are met",
+       "src": []
+      },
+      {
+       "text": "Funding start and end dates and the gap",
+       "src": []
+      },
+      {
+       "text": "Who is responsible for each visa document, and what must come first",
+       "src": []
+      },
+      {
+       "text": "Latest registration or arrival date",
+       "src": []
+      },
+      {
+       "text": "Validity of health documents, police certificates and insurance",
+       "src": []
+      },
+      {
+       "text": "What happens to the degree, funding, supervisor, visa documents and housing if you defer",
+       "src": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "system",
+   "title": "PhD systems: training, status and funding period",
+   "lead": "The funding period, the registration period and the thesis revision period are three different lengths; ask about each, not just how many years it takes to graduate.",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "United Kingdom and New Zealand"
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Aspect",
+      "United Kingdom",
+      "New Zealand"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Degree structure and length",
+        "The UK has no fixed length that applies to every programme. UCL's MPhil/PhD in ophthalmology currently states three years full time; UKRI full-time studentships usually fund three to four years.",
+        "The Auckland PhD is three to four years full time, provisional in the first year, ending with the thesis and oral examination. At Otago the normal minimum is three years and the usual maximum four; going beyond requires approval, and six years is the absolute limit in the regulations, so it must not be described as an ordinary six-year programme."
+       ],
+       "src": [
+        "UK22",
+        "UK19",
+        "NZ15",
+        "NZ17"
+       ]
+      },
+      {
+       "cells": [
+        "Courses and progress reviews",
+        "Look at the courses, rotations and progress reviews of the specific PhD or DTP; the word ‘studentship’ does not mean a standard teaching system.",
+        "Research-based does not mean there are no training requirements. Auckland FMHS has first-year milestones covering the research proposal, writing, presentations, ethics and safety, and academic integrity; Otago can require additional specified courses."
+       ],
+       "src": [
+        "NZ16",
+        "NZ17"
+       ]
+      },
+      {
+       "cells": [
+        "Whether funding covers the whole period",
+        "The funding period, registration period and thesis revision period all differ. Edinburgh Precision Medicine says funding is for 3.5 or four years and waives the international fee difference; registration fees for years beyond the funding period or for post-viva corrections are not paid by the programme.",
+        "Auckland's 2027 doctoral scholarship lasts up to 42 months FTE; Otago's current doctoral scholarship covers tuition for 36 months, not including the student services fee or insurance, and the policy is still changing."
+       ],
+       "src": [
+        "UK21",
+        "NZ18",
+        "NZ19"
+       ]
+      },
+      {
+       "cells": [
+        "Fee status",
+        "Whether an international student gets a tuition fee waiver has to be confirmed for the individual award; being able to apply for UKRI does not mean your own fee difference is covered.",
+        "International PhD students at Auckland who meet policies such as living in New Zealand can pay domestic fees; 2027 tuition is NZ$9,378 a year and the student services fee is estimated at NZ$1,158; time abroad for research must not exceed twelve months in total, and going over may mean losing eligibility."
+       ],
+       "src": [
+        "UK20",
+        "NZ10"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Ask the supervisor or school about: the expected submission month, the month funding ends, the normal registration limit, how extensions are approved, fees during the revision period, the minimum training requirements, and whether the patients, samples and equipment the project depends on are already authorised. These questions are for checking your own case and do not imply any judgement about a particular lab.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "United States: UAB Vision Science"
+    },
+    {
+     "t": "p",
+     "text": "Take the University of Alabama at Birmingham (UAB) Vision Science PhD as an example: courses, the qualifying examination, research and the dissertation defence together make up PhD training, and ‘about five years’ is not a fixed length or a guaranteed graduation date. On 2026-12-14 no verified distribution of time to degree for the programme that could apply to you was found.",
+     "src": [
+      "US08"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "UAB's current programme page lists three lab rotations of ten weeks each, plus teaching and publication requirements; the published funding description includes a stipend, tuition and fees, and individual health insurance.",
+     "src": [
+      "US07"
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "Check the funding years in the offer, who pays once you join a supervisor's lab, and the conditions for continued funding; how many courses your master's can exempt you from also needs written confirmation from the programme.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "Germany: individual and structured doctorates"
+    },
+    {
+     "t": "p",
+     "text": "Germany has individual doctorates and structured doctorates. Tübingen lists employment, scholarships and self-funding among funding sources.",
+     "src": [
+      "DE01",
+      "DE13"
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "Check supervision, faculty acceptance, funding and university registration documents separately.",
+     "src": []
+    },
+    {
+     "t": "p",
+     "text": "The Tübingen GTC neuroscience doctorate is one example: the programme awards a Dr.rer.nat. in Neuroscience, you usually first get an offer of a doctoral position in a lab and then apply to join the programme, and the training includes 18 ECTS. This cannot be generalised as ‘German PhDs have no courses’ or ‘all come with an employment contract automatically’. The exact degree title, graduation requirements, expected length and funding period depend on the programme you choose and its documents.",
+     "src": [
+      "DE02",
+      "DE03"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Australia: Macquarie"
+    },
+    {
+     "t": "p",
+     "text": "Macquarie's PhD page states three years full-time equivalent, and people with too little research training may first need research preparation; scholarships cover several items, and ‘having a PhD offer’ does not mean ‘fully funded’. There is also confirmation of candidature and an annual progress review; confirmation currently usually takes place 6–8 months after starting.",
+     "src": [
+      "AU03",
+      "AU10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "language",
+   "title": "Language tests and the latest dates",
+   "lead": "Work out the latest test date backwards from the date the university must receive and accept the score; results, score delivery, university verification and clearing the condition are four separate steps.",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The table below follows the rules that could be verified on 2026-12-14. Scores are language thresholds and say nothing about how competitive an application is; an ophthalmology research PhD should not simply take on the language requirements for medical registration or clinical professional degrees.",
+     "src": []
+    },
+    {
+     "t": "table",
+     "cols": [
+      "University or route",
+      "IELTS Academic",
+      "TOEFL iBT",
+      "Format, validity and scope"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Auckland, standard research doctorate",
+        "6.5 overall, 6.0 in each band",
+        "Old scale 90, writing 21; new scale 4.5, writing 4.5",
+        "The specified One Skill Retake is accepted (within 60 days of the original test); you usually have to start study within two years of the test. Where a specific programme sets higher requirements, those apply."
+       ],
+       "src": [
+        "LANG01",
+        "LANG17"
+       ]
+      },
+      {
+       "cells": [
+        "Otago, standard research doctorate",
+        "6.5 overall, 6.0 in each band",
+        "Before 2026-01-21: 90, writing 21; from that date: 4.5, writing 4.5",
+        "TOEFL MyBest is not accepted; the two-year validity is usually counted to the start date, and exceptions are assessed individually."
+       ],
+       "src": [
+        "LANG02"
+       ]
+      },
+      {
+       "cells": [
+        "Edinburgh Precision Medicine, 2027/28",
+        "6.5 overall, 6.0 in each band",
+        "Before 2026-01-21: 92, 23 in each section; from that date: 4.5, 4.5 in each section",
+        "The listed Home Edition is accepted; IELTS One Skill Retake and TOEFL MyBest are not; scores must be no more than two years old on the 1st of the month the programme starts."
+       ],
+       "src": [
+        "LANG03"
+       ]
+      },
+      {
+       "cells": [
+        "Bradford Optometry and Vision Science PhD",
+        "6.0 overall, 5.5 in each band",
+        "The general page lists old scale 80, reading 18, writing 17, listening 17, speaking 20; the new-scale values must be confirmed with admissions",
+        "The language page also shows obvious errors such as an old-scale Home Edition section score of ‘72’, which is not treated as a usable threshold. The programme page requires scores from within two years of the expected start; the entry year selector on the page read still showed 2025/26 as closed, which is not taken to mean the 2027 DTP is closed."
+       ],
+       "src": [
+        "LANG04",
+        "LANG05"
+       ]
+      },
+      {
+       "cells": [
+        "Macquarie, most Graduate Research courses",
+        "6.5 overall, 6.0 in each band",
+        "Separate table for research degrees: old scale 86, reading 18, writing 21, listening 17, speaking 21; new scale 4.5, 4 in each section",
+        "Uses the research degree Schedule 1 in force from 2026-05-04; IELTS OSR is accepted, but must be taken at an approved test centre, and home or remote online versions are not accepted; scores generally have to be less than two years old on the research application date."
+       ],
+       "src": [
+        "LANG06"
+       ]
+      },
+      {
+       "cells": [
+        "UAB Vision Science PhD",
+        "Graduate school's current minimum 6.5",
+        "The graduate school's current page lists 4.0 on the new scale; no section minimums listed",
+        "The university-level page accepts MyBest and IELTS OSR; scores must be within two years when you apply. The programme points to the university-level requirements; the 80 in an old brochure is not treated as the current new-scale requirement."
+       ],
+       "src": [
+        "LANG07",
+        "LANG08"
+       ]
+      },
+      {
+       "cells": [
+        "TUM/MPI candidate route",
+        "No single score can be given for this post yet",
+        "No single score can be given for this post yet",
+        "TUM has no single minimum test score for doctorates in general; specific structured programmes may set their own requirements. The degree route for the original post is not settled, so confirm where it belongs first, then the score."
+       ],
+       "src": [
+        "LANG09",
+        "LANG10"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Three common mistakes"
+    },
+    {
+     "t": "list",
+     "ordered": true,
+     "items": [
+      {
+       "text": "TOEFL moved to a 1–6 scale from 2026-01-21; do not add or compare a university's old-scale and new-scale figures directly, or convert them yourself into CSC conditions.",
+       "src": [
+        "LANG11"
+       ]
+      },
+      {
+       "text": "For Macquarie, use the separate provisions for research degrees.",
+       "src": [
+        "LANG06",
+        "LANG12"
+       ]
+      },
+      {
+       "text": "The label for the new-format test on Auckland's web page has a typo; the formal 2026 policy PDF clearly says Internet-based TOEFL (iBT), and the table above follows the formal document.",
+       "src": [
+        "LANG17"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "An official 2026/27 Otago notice on its website supports OSR, but the current main page mentions it explicitly only in the paragraphs for some programmes with higher requirements; if you plan to meet the ophthalmology PhD condition with OSR, ask admissions first. Get written confirmation from Bradford as well on its new-scale scores and test versions. These are two specific open points and do not mean the universities refuse these scores.",
+     "src": [
+      "LANG02",
+      "LANG13"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Latest test date"
+    },
+    {
+     "t": "p",
+     "text": "Work backwards from when the university receives and accepts the score. Official computer-delivered IELTS results usually come in 1–5 days; standard new-format TOEFL results take about 3 days, but official delivery to institutions takes extra time: ETS lists about 4–8 or 8–10 working days for electronic delivery, and other methods may take longer. Versions designated for Australia may have different result times. Results, score delivery, university verification and clearing the condition are four separate steps.",
+     "src": [
+      "LANG14",
+      "LANG15",
+      "LANG16"
+     ]
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Application milestone",
+      "Verified rule",
+      "Tip (not an official deadline)"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "UAB fall entry, usually 15 January",
+        "The programme requires complete materials; the public page does not state the current intake year, so check again in the application system.",
+        "If you are aiming for 2027 and have no scores yet, book whatever test is available straight away in mid to late December, and try to have a qualifying score sent by the end of December; first ask the programme whether specific documents can be sent later. There is no guarantee that registering now leaves enough time."
+       ],
+       "src": [
+        "LANG08"
+       ]
+      },
+      {
+       "cells": [
+        "Edinburgh 2027-01-11",
+        "No language score is required in the first round; after admission you must meet the offer conditions.",
+        "Complete the required Recruitment Form and CV first while preparing for the language test; once you have an offer, put the deadline for outstanding documents, the CAS and ATAS on the same timeline."
+       ],
+       "src": [
+        "PLAN01"
+       ]
+      },
+      {
+       "cells": [
+        "Auckland CSC university milestone, 2027-02-01",
+        "A cooperation nomination cannot carry an unmet English condition; see the CSC section.",
+        "Tip: have a qualifying score by early January and start verification, leaving time for corrections and university processing. Finishing the test by the end of January is not enough."
+       ],
+       "src": [
+        "CSC14"
+       ]
+      },
+      {
+       "cells": [
+        "2028 entry",
+        "Several universities count the two-year validity to the start date; Macquarie research applications, UAB and others have their own milestones.",
+        "Take the first test when you are actually ready and at a time that still covers your target start; do not test too early out of haste only to have the score expire close to the start. Spring and summer 2027 are usually a reasonable time to begin preparing, with your own case counted from the start date."
+       ],
+       "src": [
+        "LANG01",
+        "LANG02",
+        "LANG06",
+        "LANG07"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "Planning formula: latest test date = date the required score must be accepted, minus time to results, minus official score delivery, minus university verification, minus a buffer. Take the first test you are confident about 8–10 weeks before the real hard deadline, plan any needed retake 4–6 weeks before, and check the verification status 2–3 weeks before. The coming January 2027 window is already too short for this full buffer, so decide based on whether the programme allows documents later; do not use the formula to give yourself a grace period.",
+     "src": []
+    },
+    {
+     "t": "tip",
+     "text": "While preparing English, also practise talking about research: two minutes to explain the problem from your master's, five minutes to explain your own contribution, and one figure to explain the method and its limits. Once your test score meets the threshold, you still need to prepare for speaking in a real interview. This is a training suggestion, not an extra test set by the university.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "ps",
+   "title": "Personal statement and research documents",
+   "lead": "First write down clearly what you yourself did in each real research experience, then organise the documents around each university's prompt; documents for different universities cannot differ only in the university name.",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "UAB explicitly requires a personal statement/essay, and the programme committee reviews applications. The public programme page gives no verifiable standard word count or specific prompt; the current application form applies. Below is a writing method and a skeleton to fill in, not a personal statement ready to submit.",
+     "src": [
+      "LANG08"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "For each real experience, first fill in seven fields: scientific question, project dates, study design, what you did yourself, results you can show, limits of the method, and people or documents that can confirm your contribution. Keep four statuses apart: ‘did independently’, ‘did with others’, ‘received training’ and ‘want to learn’. Clinical patient volume, department case resources or authorship on a paper cannot on their own replace an account of your own research contribution.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "Paragraph structure"
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Paragraph",
+      "Question to answer",
+      "Facts needed"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "1 Motivation for research",
+        "Which specific ophthalmology or vision question made you decide to take up research training?",
+        "A real problem or gap in the literature; do not invent a moving patient story"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "2 Strongest research experience",
+        "How did you turn the problem into a design that could be studied?",
+        "Data or experiments, methods, your own contribution, stating clearly who did what"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "3 Results and reflection",
+        "What did you find, and how far does the evidence support it?",
+        "Results and uncertainty; one real difficulty and how you handled it"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "4 Why a PhD",
+        "What can your current training not yet solve?",
+        "The specific methods and independent research skills you want to gain"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "5 Why this programme",
+        "Which two or three research interests does the programme structure match?",
+        "Official information on the current team or direction; do not pretend a supervisor has already committed"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "6 Next direction",
+        "How do you want to use these skills after the PhD?",
+        "Your real career goal; research and clinical qualifications are handled separately"
+       ],
+       "src": []
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "Write a 700–900 word working draft in English first, then cut or expand it to the official prompt; this length is not set by UAB. For a rotation programme you can describe two or three related research interests and state the scientific question they share. For a programme with a fixed project, centre the text on that project's research question, skills and resources.",
+     "src": []
+    },
+    {
+     "t": "draft",
+     "lang": "en",
+     "label": "Research experience paragraph (fill in)",
+     "text": "During my [degree] at [institution], I investigated [specific question]. My role was to [tasks personally completed], using [methods actually used]. The study produced [verifiable result or current stage]. A limitation was [specific limitation], which led me to [a real methodological change or a proposed next step, clearly distinguished]. This experience made me interested in [research question] and showed me that I need further training in [specific skill]."
+    },
+    {
+     "t": "p",
+     "text": "This text deliberately leaves blanks, which you must replace with your own facts; if the research is not finished, write about progress and open questions, and do not report positive results in advance.",
+     "src": []
+    },
+    {
+     "t": "tip",
+     "text": "Talk it through aloud in Chinese first, then write in English; this keeps your real thinking and tone.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "Checks before submitting"
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "text": "Does the content answer the actual prompt",
+       "src": []
+      },
+      {
+       "text": "Does the research experience match your CV",
+       "src": []
+      },
+      {
+       "text": "Are the data and publication status true",
+       "src": []
+      },
+      {
+       "text": "Is your own contribution specific",
+       "src": []
+      },
+      {
+       "text": "Are the limits stated clearly",
+       "src": []
+      },
+      {
+       "text": "Does it explain the research question rather than just list techniques",
+       "src": []
+      },
+      {
+       "text": "Can the programme fit be supported from official pages",
+       "src": []
+      },
+      {
+       "text": "Does it avoid implying a supervisor has already accepted you",
+       "src": []
+      },
+      {
+       "text": "Has a clinical ambition been wrongly written as if a PhD automatically grants a licence to practise",
+       "src": []
+      },
+      {
+       "text": "Does it meet the programme's published rules on AI use and originality",
+       "src": []
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Where a specific programme sets limits, follow them; do not extend one programme's rules to every university.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "Three kinds of document that must not be mixed up"
+    },
+    {
+     "t": "list",
+     "ordered": false,
+     "items": [
+      {
+       "text": "The UAB PS explains who you are, what research training you have had and how you fit the programme.",
+       "src": [
+        "LANG08"
+       ]
+      },
+      {
+       "text": "Auckland's Statement of Research Intent uses the university's short research intention template.",
+       "src": [
+        "PLAN02"
+       ]
+      },
+      {
+       "text": "Edinburgh Precision Medicine asks for the Recruitment Form in the Research Proposal upload field and does not require a separate research plan. The Recruitment Form does not replace the personal statement and relevant knowledge/training skills fields the system requires.",
+       "src": [
+        "PLAN01",
+        "LANG03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "supervisor",
+   "title": "Choosing a supervisor and talking to students",
+   "lead": "Whether a supervisor is right for you should be cross-checked against three sources: current students, recent graduates and the formal doctoral handbook.",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "TUM officially advises learning about a potential supervisor's work and supervision style from current doctoral students; official advice from Otago's Department of Psychology also lists other postgraduates, supervision expectations, funding and lab resources as important information. The latter is that department's advice, not a rule for every ophthalmology programme.",
+     "src": [
+      "LANG09",
+      "SUP01"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Auckland's university-wide doctoral supervision policy gives a baseline you can compare against, including the expectation of meeting one or more supervisors generally at least once a month.",
+     "src": [
+      "SUP02"
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "Cross-check with three kinds of information: one current student, one person close to finishing or recently graduated, and the formal doctoral handbook or supervision agreement. You do not need a full set of people, and you cannot conclude that a lab has a problem because someone does not reply. Start from official lab lists and university story pages, use public academic contact details first, or ask the programme coordinator to introduce students willing to talk.",
+     "src": []
+    },
+    {
+     "t": "h",
+     "text": "Interview questions"
+    },
+    {
+     "t": "table",
+     "cols": [
+      "What to judge",
+      "How to ask",
+      "What to record"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Actual supervision",
+        "How did you meet your PI or co-supervisor over the last month? Who do you usually go to first when you are stuck?",
+        "Actual frequency and who supervises day to day; keep policy and actual experience apart"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Feedback on writing",
+        "For your most recent paper or chapter, how long did it take from submitting the draft to getting useful feedback?",
+        "A specific example and whether it was a one-off; do not just record ‘quick’"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Resources and feasibility",
+        "What data, samples, equipment and ethics approvals can you use in the first year?",
+        "Three statuses, in place, promised and awaiting approval, and who is responsible for each"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Time and money",
+        "When a recent student's thesis was not finished before the funding ran out, how was it handled?",
+        "Record personal funding, lab costs and extension arrangements separately"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Output and authorship",
+        "How does the group agree in advance on authorship, data sharing, submissions and publication fees?",
+        "Whether there is a written policy, and how it is discussed in practice"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Support for learning",
+        "Who trains newcomers in statistics, imaging or wet lab work? Is there time to take courses?",
+        "People and training you can actually get, not just the equipment list"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Work and leave",
+        "How are working days, weekends, sick leave and annual leave arranged?",
+        "The actual requirements of that post or contract; do not assume they are the same for everyone"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "When there is a disagreement",
+        "Apart from the supervisor, what channels are there for mediation, complaints or changing supervisor?",
+        "Postgraduate lead, committee, student support contacts"
+       ],
+       "src": []
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "For time to graduation, build a small sample table rather than just asking ‘how many years does it take you to graduate’. Fields include start month, full time or not, breaks or clinical work, thesis submission month, defence month, degree award month, months of funding and source of evidence. The date someone joined a lab is not necessarily their PhD start date, and the date a thesis was uploaded to the repository is not necessarily the graduation date. If the sample is incomplete, give the range of verifiable cases instead of an average that looks precise, and do not calculate a completion rate from a list that contains only people who graduated.",
+     "src": []
+    },
+    {
+     "t": "draft",
+     "lang": "en",
+     "label": "English draft for contacting students; edit it before sending",
+     "text": "Hello [Name], I am considering applying to [programme/group] and found your profile through [official page]. If you are comfortable, would you have 15 minutes to share how supervision, research training and day-to-day work are organised? I would also value any practical questions you wish you had asked before joining. There is no obligation to reply, and I would not quote or attribute your comments without permission. Thank you, [Name]."
+    },
+    {
+     "t": "p",
+     "text": "Record in six columns: what the person meant, a specific example, date, the team it applies to, your own judgement, and whether it needs cross-checking. Supervision frequency and confirmed resources can be decision criteria; treat personal opinions as views from a small sample, and do not publish rumours as facts about a supervisor. Public contact details do not mean the person agrees to be contacted by someone on another's behalf.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "title": "No admission, not enough funding, and a 2028 plan",
+   "lead": "If you are not admitted or have no funding, first find out exactly what was missing, then look at the next published windows; do not mechanically apply 2027 dates to 2028.",
+   "blocks": [
+    {
+     "t": "tip",
+     "text": "The table below is decision advice, not an alternative route guaranteed by any university.",
+     "src": []
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Outcome",
+      "Next step",
+      "Conclusion not to draw"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "No academic admission",
+        "If the programme gives feedback, ask about the main weaknesses; compare topic fit, research evidence and references",
+        "One rejection does not prove you are unsuited to research, and you should not put the reason down to nationality or university background on your own"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Admitted but no funding",
+        "Check the next round of university scholarships, project funding or another suitable award; ask whether the offer can be deferred and whether you would have to compete again",
+        "An unfunded offer does not mean full funding next round; formally enrolling early can affect later scholarship eligibility, so keep accepting the offer and formal enrolment apart"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Research eligibility not met",
+        "Ask the school for a formal assessment of your research credits or thesis; then compare a research master's, an MPhil or an RA post with research duties that has clear training value",
+        "A professional master's is not automatically ineligible; an RA post or a master's does not guarantee a move to a PhD"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "English, graduation or residency training not ready in time",
+        "Get a clear new start date and funding start date; check test validity and whether the university requires a new application",
+        "An academic deferral does not automatically defer a scholarship, CSC eligibility or a visa"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Visa or verification later than the start of term",
+        "Ask early about the latest arrival date, whether you can start remotely and whether funding can be pushed back",
+        "A supervisor's personal agreement does not mean university registration and immigration requirements are met"
+       ],
+       "src": []
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Later rounds already published"
+    },
+    {
+     "t": "p",
+     "text": "Auckland's published 2027 rounds give real follow-up options: the 1 May round lists start options in September to November 2027 or February 2028 for international applicants eligible from abroad; the 1 August round lists February to May 2028. These are published rounds, not a guessed 2028 admission deadline. You still have to meet the nine-month rule, faculty support and your own offer conditions, and a scholarship is not guaranteed.",
+     "src": [
+      "PLAN03",
+      "PLAN02"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Counting back nine months, for a 2028-02-01 start the formal submission should usually be no earlier than 2027-05-01; for a 2028-05-01 start, 2027-08-01. This is date arithmetic, and the university must confirm the cut-off days.",
+     "src": []
+    },
+    {
+     "t": "p",
+     "text": "Otago accepts PhD applications all year; people close to graduating or without a language result may get a conditional offer and must meet the conditions before formally starting; scholarship review and academic admission may run on different timetables. Its route of upgrading from a research master's requires a formal assessment, and automatic upgrading cannot be promised.",
+     "src": [
+      "PLAN04"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Timeline"
+    },
+    {
+     "t": "table",
+     "cols": [
+      "Period",
+      "Suggested output",
+      "Decision point"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "2026-12-14 to 12-20",
+        "Fill in your profile, research contribution cards and current language status; confirm your HUST receiving status and channel; give every route a status",
+        "Go for a near window only if you have enough real material"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "2026-12-21 to 2027-01-10",
+        "Complete materials for programmes you can apply to; give your referees a summary of facts; confirm grades and research eligibility; practise research interviews",
+        "Move programmes still lacking materials close to the deadline into the later pool"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "January to March 2027",
+        "Handle interviews, conditional offers and new national and university notices; sort funding and eligibility routes according to the facts",
+        "Get written funding or place results; do not treat a friendly reply as an offer"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "April to June 2027",
+        "Finish the master's thesis or real research output; fill the most important gap in methods; compare published windows such as Auckland's May round",
+        "Another master's or an RA post must fill a clear gap at a cost you can bear"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "July to September 2027",
+        "If planning for 2028, act on the windows universities actually open; choose a supervisor who can support a long-term question",
+        "Recheck every deadline, language requirement and supervisor place"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "October to December 2027",
+        "Complete the 2028 applications published for that round; update output, references and budget",
+        "Do not mechanically turn the 2027 January deadline into 2028"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Before starting in 2028",
+        "Complete funding, visa, insurance, housing and registration separately",
+        "If conditions are not all met, confirm a deferral first so that time pressure does not push you into a costly decision"
+       ],
+       "src": []
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "The comparison table for alternative routes should cover: the actual training, whether there is a salary or scholarship, estimated total cost, whether there is independent research output, where references would come from, whether progression to a PhD is guaranteed (usually needs checking again), the opportunity cost for clinical work or residency training, and exit points. If you already have a master's degree, another degree needs a clear reason, not just that this round did not work out.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "stories",
+   "title": "Official pages with real application experience",
+   "lead": "Official story pages are useful for seeing how topics and training work in practice; check admission conditions again on the official admissions pages.",
+   "blocks": [
+    {
+     "t": "table",
+     "cols": [
+      "Official page",
+      "What you can find",
+      "Limits"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Edinburgh Precision Medicine application page",
+        "A link to a video of Sarah Dunn talking about her application; the page states its subject.",
+        "Only the video link was checked; the video was not watched or analysed, and nothing is assumed about her grades, the reasons for her admission or her full background"
+       ],
+       "src": [
+        "PLAN01"
+       ]
+      },
+      {
+       "cells": [
+        "Auckland FMHS Our doctoral students",
+        "A story about Sachi Rathod's research on children's vision screening.",
+        "An official featured story; check ‘current’ against the article date, and do not treat it as a complete list of current students"
+       ],
+       "src": [
+        "EXP01"
+       ]
+      },
+      {
+       "cells": [
+        "Auckland SOVS doctoral page",
+        "Student experiences and past research topics, for example Safal Khanal's past experience.",
+        "An old account does not prove someone is still enrolled; you cannot infer an admission rate for applicants with a similar background"
+       ],
+       "src": [
+        "EXP02"
+       ]
+      },
+      {
+       "cells": [
+        "Auckland story page on Poutasi W.B. Urale",
+        "One person's study experience in the overlap of visual perception and eye movements.",
+        "One individual's experience does not replace current rules or admission conditions"
+       ],
+       "src": [
+        "EXP03"
+       ]
+      },
+      {
+       "cells": [
+        "UAB Optometry Student Achievement",
+        "Output of vision science PhD students and leads for later interviews.",
+        "Award news is not a database of PhD admissions or rejections"
+       ],
+       "src": [
+        "EXP04"
+       ]
+      },
+      {
+       "cells": [
+        "TUM Graduate School advice on choosing a supervisor",
+        "Official advice on asking doctoral students about supervision style.",
+        "General advice does not describe the actual style of your candidate supervisor"
+       ],
+       "src": [
+        "LANG09"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "text": "When reading stories, note only how topics were chosen, the actual training, the difficulties met and questions you could follow up; check admission conditions on the official admissions pages.",
+     "src": []
+    },
+    {
+     "t": "tip",
+     "text": "If you need admissions data, ask the programme for a specific year, number of applicants, number of complete applications, number interviewed, number of offers and final enrolments, split by international and domestic and by PhD and master's; record missing figures as not published.",
+     "src": []
+    },
+    {
+     "t": "p",
+     "text": "There are currently no data from which your personal chance of success could be calculated, and no admission or rejection cases have been made up here.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "open",
+   "title": "Open questions",
+   "lead": "Each item says whom to ask and what has to arrive for it to be closed; nothing counts as confirmed without a written answer.",
+   "blocks": [
+    {
+     "t": "table",
+     "cols": [
+      "Open item",
+      "Whom to contact or what to read",
+      "Closed when you have",
+      "Effect on the application"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Your status and type of degree",
+        "You; your HUST training unit",
+        "Graduation month, enrolment status, research training, current employer, language scores and minimum funding",
+        "Decides the endorsement channel, research eligibility and which rounds you can make"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "2027 CSC high-level university programme and HUST notices",
+        "CSC guidelines for the year; HUST Graduate School and your school or department",
+        "The original text for the round, and a written answer on your endorsement eligibility",
+        "Do not fix the calendar on 2026 dates"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "UAB prompt and entry for the current year",
+        "The Vision Science programme and the actual application system",
+        "Exact entry year, deadline, PS prompt and word count",
+        "Avoid treating the usual annual date or a suggested length as the current requirement"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "How Bradford's new TOEFL and Otago's OSR rules apply",
+        "Postgraduate admissions and programme lead",
+        "Written acceptance of your test date, format and scores",
+        "Settle before booking a test or relying only on a one-skill retake"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "TUM/MPI degree and visa route",
+        "Recruiting unit, degree-awarding faculty and international office",
+        "Degree-awarding university or programme, doctoral regulations, funding document, hosting document needed for the visa",
+        "Do not apply a general language score first, and do not assume it is employment"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Gaps in tuition, extension and insurance",
+        "Formal funding office, graduate school",
+        "Personal award letter and the items it does not cover",
+        "Decides whether you can afford it and whether you need a deferral"
+       ],
+       "src": []
+      },
+      {
+       "cells": [
+        "Notarisation, certification, medical examination and police certificates",
+        "Target university and the visa authority responsible for you",
+        "Your own document list and validity periods",
+        "Avoids missing documents, paying twice and documents expiring too early"
+       ],
+       "src": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "CSC02",
+   "org": "CSC; official republication by Donghua University Graduate School",
+   "title": "2026 Guidelines for the State-Sponsored Postgraduate Programme for Building High-Level Universities",
+   "url": "https://gs.dhu.edu.cn/2026/0121/c24857a371214/page.htm"
+  },
+  {
+   "id": "CSC04",
+   "org": "CSC; official republication by Donghua University Graduate School",
+   "title": "2026 State-Sponsored Postgraduate Programme for Building High-Level Universities: FAQ (for applicants)",
+   "url": "https://gs.dhu.edu.cn/2026/0121/c24857a371212/page.htm"
+  },
+  {
+   "id": "CSC06",
+   "org": "CSC; republication by HUST Graduate School",
+   "title": "Republished: Notice on changing how applications are made for cooperation scholarship programmes with some universities in Australia, New Zealand and Canada and on starting candidate selection for 2027",
+   "url": "https://gs.hust.edu.cn/info/1032/6807.htm"
+  },
+  {
+   "id": "CSC08",
+   "org": "HUST Graduate School",
+   "title": "Notice on starting the 2027 International Cooperative Training Programme for Innovative Talents",
+   "url": "https://gs.hust.edu.cn/info/1032/6794.htm"
+  },
+  {
+   "id": "CSC05",
+   "org": "CSC; official republication by Donghua University Graduate School",
+   "title": "2026 Selection Guidelines for Study Abroad Funded by the China Scholarship Council",
+   "url": "https://gs.dhu.edu.cn/2026/0121/c9636a371204/page.htm"
+  },
+  {
+   "id": "CSC10",
+   "org": "CSC; official republication by Hubei University of Education",
+   "title": "Notice on removing the notarisation requirement for state-sponsored study abroad agreements and using electronic agreements",
+   "url": "https://coop.hue.edu.cn/2021/0408/c10895a125190/pagem.psp"
+  },
+  {
+   "id": "CSC09",
+   "org": "CSC; official republication on CSCSE / Education Office of the Chinese Consulate General in Vancouver",
+   "title": "Notice on further improving the services and management for state-sponsored study abroad",
+   "url": "https://www.cscse.edu.cn/vancouver/gplx/gpxzdjbd/2023090503472913373/index.html"
+  },
+  {
+   "id": "CSC11",
+   "org": "CSC; official republication by Donghua University Graduate School",
+   "title": "Rules on the Pre-Departure Management of State-Sponsored Students Abroad (2025)",
+   "url": "https://gs.dhu.edu.cn/2026/0121/c9636a371203/page.htm"
+  },
+  {
+   "id": "US02",
+   "org": "University of Alabama at Birmingham",
+   "title": "Frequently Asked Questions — International Students",
+   "url": "https://www.uab.edu/global/students/international-students/frequently-asked-questions"
+  },
+  {
+   "id": "US01",
+   "org": "",
+   "title": "[US03]",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html"
+  },
+  {
+   "id": "US09",
+   "org": "University of Alabama at Birmingham",
+   "title": "International Applicants — Graduate Admissions",
+   "url": "https://www.uab.edu/gradadmissions/apply/international-applicants"
+  },
+  {
+   "id": "US11",
+   "org": "",
+   "title": "[US12]",
+   "url": "https://www.uab.edu/students/health/getting-started/support-and-services/international-students"
+  },
+  {
+   "id": "US13",
+   "org": "University of Alabama at Birmingham, Office of Global Engagement",
+   "title": "Rental Market in the US",
+   "url": "https://www.uab.edu/global/students/international-students/newly-admitted-students/rental-market-in-the-us"
+  },
+  {
+   "id": "US06",
+   "org": "",
+   "title": "[US10]",
+   "url": "https://www.help.cbp.gov/s/article/Article-1428"
+  },
+  {
+   "id": "DE01",
+   "org": "",
+   "title": "[DE02]",
+   "url": "https://uni-tuebingen.de/en/research/support-for-junior-researchers/doctorates-at-the-university-of-tuebingen/"
+  },
+  {
+   "id": "DE07",
+   "org": "",
+   "title": "[DE04]",
+   "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/research"
+  },
+  {
+   "id": "DE05",
+   "org": "",
+   "title": "[DE06]",
+   "url": "https://www.aps.org.cn/wp-content/uploads/241_merkblatt_verfahren_promotion_chn.pdf"
+  },
+  {
+   "id": "DE09",
+   "org": "German Missions in China",
+   "title": "FAQ on long-term stays",
+   "url": "https://china.diplo.de/cn-zh/service/visa-einreise/faq-national-visa-1434978"
+  },
+  {
+   "id": "DE08",
+   "org": "",
+   "title": "[DE04]",
+   "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying"
+  },
+  {
+   "id": "DE10",
+   "org": "University of Tübingen",
+   "title": "Accommodation service",
+   "url": "https://uni-tuebingen.de/en/246379"
+  },
+  {
+   "id": "DE11",
+   "org": "",
+   "title": "[DE12][DE01]",
+   "url": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/housing-registration"
+  },
+  {
+   "id": "AU01",
+   "org": "",
+   "title": "[AU02]",
+   "url": "https://students.mq.edu.au/study/graduate-research/accept-offer"
+  },
+  {
+   "id": "AU08",
+   "org": "",
+   "title": "[AU03]",
+   "url": "https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool"
+  },
+  {
+   "id": "AU05",
+   "org": "Australian Department of Home Affairs",
+   "title": "Genuine Student requirement",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/genuine-student-requirement"
+  },
+  {
+   "id": "AU13",
+   "org": "Australian Government",
+   "title": "PrivateHealth.gov.au — Overseas Student Health Cover",
+   "url": "https://privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm"
+  },
+  {
+   "id": "AU06",
+   "org": "",
+   "title": "[AU07][AU04]",
+   "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/what-health-examinations-you-need"
+  },
+  {
+   "id": "AU11",
+   "org": "",
+   "title": "[AU01]",
+   "url": "https://students.mq.edu.au/study/new-students/international/before-arriving"
+  },
+  {
+   "id": "CSC01",
+   "org": "HUST Graduate School",
+   "title": "Notice on the 2026 selection for the State-Sponsored Postgraduate Programme for Building High-Level Universities",
+   "url": "https://gs.hust.edu.cn/info/1032/6633.htm"
+  },
+  {
+   "id": "CSC03",
+   "org": "CSC; official republication by Donghua University Graduate School",
+   "title": "2026 State-Sponsored Postgraduate Programme for Building High-Level Universities: application materials and notes (for applicants in China)",
+   "url": "https://gs.dhu.edu.cn/2026/0121/c24857a371213/page.htm"
+  },
+  {
+   "id": "CSC07",
+   "org": "China Scholarship Council",
+   "title": "Notice on extending the online application period for cooperation scholarship programmes with 19 universities in Australia, New Zealand and Canada",
+   "url": "https://www.csc.edu.cn/chuguo/s/4290"
+  },
+  {
+   "id": "CSC12",
+   "org": "China Scholarship Council",
+   "title": "Contact details",
+   "url": "https://www.csc.edu.cn/about/lianxifangshi"
+  },
+  {
+   "id": "CSC13",
+   "org": "HUST Graduate School",
+   "title": "Notice on starting candidate selection for 42 Chinese-foreign cooperation scholarship programmes in the Americas and Oceania for 2026",
+   "url": "https://gs.hust.edu.cn/info/1032/6641.htm"
+  },
+  {
+   "id": "CSC14",
+   "org": "University of Auckland",
+   "title": "China Scholarship Council (CSC) scholarships",
+   "url": "https://www.auckland.ac.nz/en/study/international-students/scholarships-loans-and-funding/country-specific-scholarships-and-funding0/china-scholarship-council-scholarships.html"
+  },
+  {
+   "id": "CSC15",
+   "org": "University of Otago",
+   "title": "University of Otago China Scholarship Council Doctoral Scholarship",
+   "url": "https://www.otago.ac.nz/courses/scholarships/university-of-otago-china-scholarship-council-doctoral-scholarship"
+  },
+  {
+   "id": "CSC16",
+   "org": "Shanghai University Graduate School",
+   "title": "2026 Shanghai University implementing rules for the State-Sponsored Postgraduate Programme for Building High-Level Universities (used only to check its summary of the national document requirements)",
+   "url": "https://gs.shu.edu.cn/info/1030/172912.htm"
+  },
+  {
+   "id": "CSC17",
+   "org": "HUST Graduate School / China Scholarship Council",
+   "title": "State-sponsored programmes section / CSC application guidelines list (note on search scope)",
+   "url": "https://gs.hust.edu.cn/pygz/zbjs11/gjgpxm.htm"
+  },
+  {
+   "id": "UK01",
+   "org": "UK government",
+   "title": "Student visa: Documents you will need to apply",
+   "url": "https://www.gov.uk/student-visa/documents-you-must-provide"
+  },
+  {
+   "id": "UK02",
+   "org": "UK government",
+   "title": "Immigration Rules: Appendix Student",
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+  },
+  {
+   "id": "UK03",
+   "org": "UK government",
+   "title": "Statement of changes HC 584, 3 September 2026 (accessible)",
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
+  },
+  {
+   "id": "UK04",
+   "org": "UK government",
+   "title": "Student visa: Money you need",
+   "url": "https://www.gov.uk/student-visa/money"
+  },
+  {
+   "id": "UK05",
+   "org": "UK government",
+   "title": "Financial evidence for Student and Child Student visa applicants",
+   "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants"
+  },
+  {
+   "id": "UK06",
+   "org": "UK government",
+   "title": "Academic Technology Approval Scheme",
+   "url": "https://www.gov.uk/guidance/academic-technology-approval-scheme"
+  },
+  {
+   "id": "UK07",
+   "org": "UK government",
+   "title": "Immigration Rules Appendix Tuberculosis (TB)",
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-tuberculosis-tb"
+  },
+  {
+   "id": "UK08",
+   "org": "UK government",
+   "title": "Student visa: Overview",
+   "url": "https://www.gov.uk/student-visa"
+  },
+  {
+   "id": "UK09",
+   "org": "UK government",
+   "title": "Student visa: Apply online",
+   "url": "https://www.gov.uk/student-visa/apply-online"
+  },
+  {
+   "id": "UK10",
+   "org": "UK government",
+   "title": "Pay for UK healthcare: How much you have to pay",
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay"
+  },
+  {
+   "id": "UK11",
+   "org": "UK government",
+   "title": "Pay for UK healthcare: Overview",
+   "url": "https://www.gov.uk/healthcare-immigration-application"
+  },
+  {
+   "id": "UK12",
+   "org": "UK government",
+   "title": "Student and Child Student: caseworker guidance",
+   "url": "https://www.gov.uk/government/publications/student-route-caseworker-guidance/student-and-child-student"
+  },
+  {
+   "id": "UK13",
+   "org": "University College London",
+   "title": "UCL: Meeting the conditions of your offer",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/your-offer/next-steps/step-8-meeting-conditions-your-offer"
+  },
+  {
+   "id": "UK14",
+   "org": "University College London",
+   "title": "UCL: Graduate offer frequently asked questions",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/your-offer/frequently-asked-questions"
+  },
+  {
+   "id": "UK15",
+   "org": "UK government",
+   "title": "Travel with your eVisa",
+   "url": "https://www.gov.uk/evisa/travel-with-evisa"
+  },
+  {
+   "id": "UK16",
+   "org": "University College London",
+   "title": "UCL: How to apply for postgraduate accommodation",
+   "url": "https://www.ucl.ac.uk/study/accommodation/how-apply-accommodation/how-apply-postgraduates"
+  },
+  {
+   "id": "UK17",
+   "org": "University of Edinburgh",
+   "title": "Edinburgh: Postgraduate accommodation",
+   "url": "https://study.ed.ac.uk/postgraduate/student-life/accommodation"
+  },
+  {
+   "id": "UK18",
+   "org": "University of Edinburgh",
+   "title": "Edinburgh: Register online and confirm funding",
+   "url": "https://www.ed.ac.uk/students/new-students/get-started/top-tasks/register-online-and-confirm-funding"
+  },
+  {
+   "id": "UK19",
+   "org": "UKRI",
+   "title": "UKRI-funded studentships",
+   "url": "https://www.ukri.org/apply-for-funding/ukri-funded-studentships/"
+  },
+  {
+   "id": "UK20",
+   "org": "UKRI",
+   "title": "UKRI: Support for UKRI-funded students",
+   "url": "https://www.ukri.org/manage-your-award/support-for-ukri-funded-students/"
+  },
+  {
+   "id": "UK21",
+   "org": "University of Edinburgh",
+   "title": "Edinburgh Precision Medicine: Funding information",
+   "url": "https://usher.ed.ac.uk/precision-medicine/student-guide/funding-information"
+  },
+  {
+   "id": "UK22",
+   "org": "University College London",
+   "title": "UCL Institute of Ophthalmology MPhil/PhD",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/institute-ophthalmology-mphilphd"
+  },
+  {
+   "id": "NZ01",
+   "org": "Immigration New Zealand",
+   "title": "Fee Paying Student Visa",
+   "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+  },
+  {
+   "id": "NZ02",
+   "org": "Immigration New Zealand",
+   "title": "Student fund requirements",
+   "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/student-fund-requirements/"
+  },
+  {
+   "id": "NZ03",
+   "org": "Immigration New Zealand",
+   "title": "Who needs an X-ray or medical examination",
+   "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/health-requirements/who-needs-an-x-ray-or-medical-examination/"
+  },
+  {
+   "id": "NZ04",
+   "org": "Immigration New Zealand",
+   "title": "How to get an X-ray or medical examination",
+   "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/health-requirements/how-to-get-an-x-ray-or-medical-examination/"
+  },
+  {
+   "id": "NZ05",
+   "org": "Immigration New Zealand",
+   "title": "Police certificates",
+   "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/character-requirements-third-party-checks-and-police-certificates/police-certificates/"
+  },
+  {
+   "id": "NZ06",
+   "org": "Immigration New Zealand",
+   "title": "Providing English translations of supporting documents",
+   "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/providing-english-translations-of-supporting-documents/"
+  },
+  {
+   "id": "NZ07",
+   "org": "Immigration New Zealand",
+   "title": "Student visa wait times",
+   "url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/student-visa-wait-times/"
+  },
+  {
+   "id": "NZ08",
+   "org": "University of Auckland",
+   "title": "Auckland: New PhD candidates — student visas",
+   "url": "https://www.auckland.ac.nz/en/students/student-support/personal-support/international-student-support/visa-information/How-to-apply-for-a-student-visa/student-visa-applications-for-phd-and-doctoral-candidates/new-PhD-candidates.html"
+  },
+  {
+   "id": "NZ09",
+   "org": "University of Auckland",
+   "title": "Insurance at the University of Auckland",
+   "url": "https://www.auckland.ac.nz/en/students/student-support/personal-support/international-student-support/health-and-travel-insurance/insurance-at-the-university-of-auckland.html"
+  },
+  {
+   "id": "NZ10",
+   "org": "University of Auckland",
+   "title": "Auckland: Doctoral fees",
+   "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/doctoral-fees.html"
+  },
+  {
+   "id": "NZ11",
+   "org": "University of Auckland",
+   "title": "Auckland: Tertiary-level transcripts and certificates",
+   "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/supporting-documents/transcripts-for-admissions-purposes/tertiary-level-transcripts.html"
+  },
+  {
+   "id": "NZ12",
+   "org": "University of Auckland",
+   "title": "Sharing certified digital documents with Auckland",
+   "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/supporting-documents/transcripts-for-admissions-purposes/sharing-certified-digital-documents-with-uoa.html"
+  },
+  {
+   "id": "NZ13",
+   "org": "University of Auckland",
+   "title": "Auckland: Translation of documents for admissions",
+   "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/supporting-documents/translation-of-documents-for-admissions.html"
+  },
+  {
+   "id": "NZ14",
+   "org": "University of Auckland",
+   "title": "Auckland: Certifying copies of your documents for admissions",
+   "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/supporting-documents/certifying-copies-of-your-documents-for-admissions.html"
+  },
+  {
+   "id": "NZ15",
+   "org": "University of Auckland",
+   "title": "Auckland: Doctor of Philosophy",
+   "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/doctor-of-philosophy-phd.html"
+  },
+  {
+   "id": "NZ16",
+   "org": "University of Auckland",
+   "title": "Auckland FMHS: Confirmation year process",
+   "url": "https://www.auckland.ac.nz/en/fmhs/current-students/doctoral-students/provisional-year.html"
+  },
+  {
+   "id": "NZ17",
+   "org": "University of Otago",
+   "title": "Otago: Doctor of Philosophy — formal regulations",
+   "url": "https://www.otago.ac.nz/study/qualifications/doctor-of-philosophy"
+  },
+  {
+   "id": "NZ18",
+   "org": "University of Auckland",
+   "title": "Auckland: Doctoral scholarships for international students",
+   "url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/scholarships-for-international-students/doctoral-scholarships-for-international-students.html"
+  },
+  {
+   "id": "NZ19",
+   "org": "University of Otago",
+   "title": "University of Otago Doctoral Scholarship",
+   "url": "https://www.otago.ac.nz/courses/scholarships/university-of-otago-doctoral-scholarship"
+  },
+  {
+   "id": "NZ20",
+   "org": "University of Otago",
+   "title": "Otago: Fees for Graduate Research Candidates",
+   "url": "https://www.otago.ac.nz/graduate-research/study/prospective-phd-students/fees-for-graduate-research-candidates"
+  },
+  {
+   "id": "NZ21",
+   "org": "University of Auckland",
+   "title": "Auckland accommodation: Key dates",
+   "url": "https://www.auckland.ac.nz/en/on-campus/accommodation/how-to-apply/when-can-you-move-in.html"
+  },
+  {
+   "id": "NZ44",
+   "org": "Immigration New Zealand",
+   "title": "Police certificates required upfront for student and temporary visas",
+   "url": "https://www.immigration.govt.nz/about-us/news-centre/police-certificates-required-upfront-for-student-and-temporary-visas/"
+  },
+  {
+   "id": "US03",
+   "org": "U.S. Department of State",
+   "title": "DS-160: Frequently Asked Questions",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application/ds-160-faqs.html"
+  },
+  {
+   "id": "US04",
+   "org": "U.S. Department of State",
+   "title": "Exchange Visitor Visa",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/study/exchange.html"
+  },
+  {
+   "id": "US05",
+   "org": "U.S. Department of State",
+   "title": "Visa Appointment Wait Times",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/wait-times.html"
+  },
+  {
+   "id": "US07",
+   "org": "University of Alabama at Birmingham, School of Optometry",
+   "title": "Vision Science Graduate Program",
+   "url": "https://www.uab.edu/optometry/home/academics/vision-science-graduate-program"
+  },
+  {
+   "id": "US08",
+   "org": "University of Alabama at Birmingham",
+   "title": "Vision Science — Graduate Catalog",
+   "url": "https://catalog.uab.edu/graduate/schoolofoptometry/visionscience/"
+  },
+  {
+   "id": "US10",
+   "org": "University of Alabama at Birmingham, Office of Global Engagement",
+   "title": "Newly Admitted Students",
+   "url": "https://www.uab.edu/global/students/international-students/newly-admitted-students"
+  },
+  {
+   "id": "US12",
+   "org": "University of Alabama at Birmingham",
+   "title": "Student Health Insurance Plan",
+   "url": "https://www.uab.edu/students/health/insurance-requirements/student-health-insurance-plan"
+  },
+  {
+   "id": "DE02",
+   "org": "University of Tübingen, Graduate Training Centre of Neuroscience",
+   "title": "Doctoral Program",
+   "url": "https://www.neuroschool-tuebingen.de/phd/"
+  },
+  {
+   "id": "DE03",
+   "org": "University of Tübingen, Graduate Training Centre of Neuroscience",
+   "title": "Doctoral Training",
+   "url": "https://www.neuroschool-tuebingen.de/phd/doctoral-training/"
+  },
+  {
+   "id": "DE04",
+   "org": "German Missions in China",
+   "title": "Visa information for researchers and doctoral candidates (Residence Act, Section 18d or Section 16b)",
+   "url": "https://china.diplo.de/resource/blob/2258016/78d8b273c22b5e1bf3b435d66a511067/pdf-merkblatt-natvisum-forscher-und-doktoranden-data.pdf"
+  },
+  {
+   "id": "DE06",
+   "org": "APS, Academic Evaluation Centre of the German Embassy Beijing",
+   "title": "FAQ",
+   "url": "https://www.aps.org.cn/zh/faq"
+  },
+  {
+   "id": "DE12",
+   "org": "Federal Government of Germany",
+   "title": "Make it in Germany — How Do I Apply for a Visa?",
+   "url": "https://www.make-it-in-germany.com/en/visa-recognition/apply-for-visa"
+  },
+  {
+   "id": "AU02",
+   "org": "Australian Department of Home Affairs",
+   "title": "Subclass 500 Student visa",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  },
+  {
+   "id": "AU03",
+   "org": "Macquarie University",
+   "title": "Doctor of Philosophy",
+   "url": "https://www.mq.edu.au/research/phd-and-research-degrees/explore-research-degrees/doctor-of-philosophy"
+  },
+  {
+   "id": "AU04",
+   "org": "Australian Department of Home Affairs",
+   "title": "Character requirements for visas",
+   "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/character/"
+  },
+  {
+   "id": "AU07",
+   "org": "Australian Department of Home Affairs",
+   "title": "When to have health examinations",
+   "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/when-to-have-health-examinations"
+  },
+  {
+   "id": "AU09",
+   "org": "Australian Department of Home Affairs",
+   "title": "Student visa processing priorities",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/student-visa"
+  },
+  {
+   "id": "AU10",
+   "org": "Macquarie University",
+   "title": "Milestones and check-in — Graduate Research",
+   "url": "https://students.mq.edu.au/study/graduateresearch/tools-support/milestones-and-check-in"
+  },
+  {
+   "id": "AU12",
+   "org": "Macquarie University",
+   "title": "Student Visa — International Students",
+   "url": "https://students.mq.edu.au/support/international/student-visa"
+  },
+  {
+   "id": "DE13",
+   "org": "University of Tübingen",
+   "title": "Funding and support for early-career researchers",
+   "url": "https://uni-tuebingen.de/en/123038"
+  },
+  {
+   "id": "LANG01",
+   "org": "University of Auckland",
+   "title": "Postgraduate English language requirements",
+   "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/postgraduate-entry-requirements/postgraduate-english-language-requirements.html"
+  },
+  {
+   "id": "LANG02",
+   "org": "University of Otago",
+   "title": "Language Requirements",
+   "url": "https://www.otago.ac.nz/future-students/entry-requirements/language-requirements"
+  },
+  {
+   "id": "LANG03",
+   "org": "University of Edinburgh",
+   "title": "Precision Medicine PhD with Integrated Study — 2027/28 English requirements",
+   "url": "https://study.ed.ac.uk/programmes/postgraduate-research/919-precision-medicine"
+  },
+  {
+   "id": "LANG04",
+   "org": "University of Bradford",
+   "title": "PhD (School of Optometry and Vision Science)",
+   "url": "https://www.bradford.ac.uk/courses/pg/phd-optometry"
+  },
+  {
+   "id": "LANG05",
+   "org": "University of Bradford",
+   "title": "English language requirements",
+   "url": "https://www.bradford.ac.uk/international/entry-requirements"
+  },
+  {
+   "id": "LANG06",
+   "org": "Macquarie University",
+   "title": "Schedule 1 — English Language Admission Requirements for Graduate Research Courses",
+   "url": "https://policies.mq.edu.au/download.php?associated=&id=759&version=9"
+  },
+  {
+   "id": "LANG07",
+   "org": "University of Alabama at Birmingham",
+   "title": "International Applicants — Graduate Admissions",
+   "url": "https://www.uab.edu/gradadmissions/apply/international-applicants"
+  },
+  {
+   "id": "LANG08",
+   "org": "University of Alabama at Birmingham",
+   "title": "Vision Science Graduate Program",
+   "url": "https://www.uab.edu/optometry/home/academics/vision-science-graduate-program"
+  },
+  {
+   "id": "LANG09",
+   "org": "TUM Graduate School",
+   "title": "Requirements",
+   "url": "https://www.gs.tum.de/en/gs/path-to-a-doctorate/application/requirements/"
+  },
+  {
+   "id": "LANG10",
+   "org": "TUM Graduate Center of Medicine and Health",
+   "title": "Application",
+   "url": "https://mgc.mh.tum.de/de/application-0"
+  },
+  {
+   "id": "LANG11",
+   "org": "ETS",
+   "title": "Understanding Your TOEFL iBT Scores",
+   "url": "https://www.ets.org/toefl/test-takers/ibt/scores/understand-scores.html"
+  },
+  {
+   "id": "LANG12",
+   "org": "Macquarie University",
+   "title": "English language requirements — general international admissions",
+   "url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international/english-language-requirements"
+  },
+  {
+   "id": "LANG13",
+   "org": "University of Otago",
+   "title": "2026–2027 Manaaki Subjects at Otago, updated 16 Feb 2026",
+   "url": "https://www.otago.ac.nz/__data/assets/pdf_file/0022/323545/2026-2027-Manaaki-Subjects-at-Otago-updated-16-Feb-2026.pdf"
+  },
+  {
+   "id": "LANG14",
+   "org": "IELTS",
+   "title": "Getting and sharing your IELTS results",
+   "url": "https://ielts.org/take-a-test/your-results/getting-and-sharing-your-results"
+  },
+  {
+   "id": "LANG15",
+   "org": "ETS",
+   "title": "TOEFL iBT Information Bulletin 2025–2026 Update",
+   "url": "https://www.ets.org/pdfs/toefl/toefl-ibt-bulletin.pdf"
+  },
+  {
+   "id": "LANG16",
+   "org": "ETS",
+   "title": "Sending Your TOEFL iBT Scores",
+   "url": "https://www.in.ets.org/toefl-score/send-scores.html"
+  },
+  {
+   "id": "PLAN01",
+   "org": "University of Edinburgh",
+   "title": "Application Process and Eligibility Criteria — Precision Medicine",
+   "url": "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+  },
+  {
+   "id": "PLAN02",
+   "org": "University of Auckland",
+   "title": "Doctoral application help",
+   "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/postgraduate-admission/doctoral-applications/doctoral-application-help.html"
+  },
+  {
+   "id": "PLAN03",
+   "org": "University of Auckland",
+   "title": "University of Auckland Doctoral Scholarships",
+   "url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/postgraduate-scholarships/doctoral-scholarships.html"
+  },
+  {
+   "id": "PLAN04",
+   "org": "University of Otago",
+   "title": "PhD application process",
+   "url": "https://www.otago.ac.nz/graduate-research/study/prospective-phd-students/phd-application-process"
+  },
+  {
+   "id": "SUP01",
+   "org": "University of Otago, Department of Psychology",
+   "title": "Supervisors for postgraduate research",
+   "url": "https://www.otago.ac.nz/psychology/study/postgraduate/supervisors-for-postgraduate-research"
+  },
+  {
+   "id": "SUP02",
+   "org": "University of Auckland",
+   "title": "Doctoral Supervision Policy and Procedures",
+   "url": "https://www.auckland.ac.nz/en/about-us/about-the-university/policy-hub/research-innovation/doctoral-study/supervising/doctoral-supervision-policy-procedures.html"
+  },
+  {
+   "id": "EXP01",
+   "org": "University of Auckland",
+   "title": "Our doctoral students — FMHS",
+   "url": "https://www.auckland.ac.nz/en/fmhs/study-with-us/meet-the-students/our-doctoral-students.html"
+  },
+  {
+   "id": "EXP02",
+   "org": "University of Auckland",
+   "title": "Doctoral study in Optometry and Vision Science",
+   "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/optometry-vision-science/doctoral.html"
+  },
+  {
+   "id": "EXP03",
+   "org": "University of Auckland",
+   "title": "Poutasi W.B. Urale",
+   "url": "https://www.auckland.ac.nz/en/fmhs/study-with-us/meet-the-students/our-doctoral-students/doctoral-optometry-1.html"
+  },
+  {
+   "id": "EXP04",
+   "org": "University of Alabama at Birmingham",
+   "title": "Student Achievement — School of Optometry",
+   "url": "https://www.uab.edu/optometry/home/about/news/student-achievement"
+  },
+  {
+   "id": "LANG17",
+   "org": "University of Auckland",
+   "title": "Postgraduate English Language Proficiency Requirements — effective 1 May 2026",
+   "url": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/postgraduate-entry-requirements/postgraduate-english-language-requirements/2026%2BPG%2BEnglish%2BLanguage%2BProficiency%2BRequirements%2B05.pdf"
+  }
+ ]
+}

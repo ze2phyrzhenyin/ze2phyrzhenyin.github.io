@@ -26,6 +26,8 @@ const LAND = hub.match(/const LAND = '([^']*)'/)[1];
 const css = readFileSync(new URL('app.css', here), 'utf8');
 const js = readFileSync(new URL('app.js', here), 'utf8');
 const assetHash = createHash('sha1').update(css + js).digest('hex').slice(0, 8);
+// Optician Sans (OFL 1.1, fonts/OFL-optician-sans.md), inlined so every copy of the page carries it.
+const opticianFont = readFileSync(new URL('fonts/optician-sans.woff2', here)).toString('base64');
 
 const load = lang => lang === 'zh' ? zhData : JSON.parse(readFileSync(new URL(`i18n/data.${lang}.json`, here)));
 const loadSources = lang => JSON.parse(readFileSync(existsSync(new URL(`i18n/sources.${lang}.json`, here)) ? new URL(`i18n/sources.${lang}.json`, here) : new URL('sources.base.json', here)));
@@ -34,6 +36,20 @@ const loadSources = lang => JSON.parse(readFileSync(existsSync(new URL(`i18n/sou
 const WEEKLY_DIR = new URL('weekly/', here);
 const WEEKS = readdirSync(WEEKLY_DIR).map(f => f.match(/^(\d{4}-\d{2}-\d{2})\.zh\.json$/)?.[1]).filter(Boolean).sort();
 const loadWeek = (date, lang) => ({ ...JSON.parse(readFileSync(new URL(`${date}.${lang}.json`, WEEKLY_DIR))), ...JSON.parse(readFileSync(new URL(`${date}.log.${lang}.json`, WEEKLY_DIR))) });
+// Application process: process/<date>.<lang>.json (modules + their own source list).
+const PROCESS_DIR = new URL('process/', here);
+const PROC_DATE = readdirSync(PROCESS_DIR).map(f => f.match(/^(\d{4}-\d{2}-\d{2})\.zh\.json$/)?.[1]).filter(Boolean).sort().pop();
+const loadProcess = lang => JSON.parse(readFileSync(new URL(`${PROC_DATE}.${lang}.json`, PROCESS_DIR)));
+
+// Contents as a logarithmic visual acuity chart (GB 11533): one row per chapter, 4.0 upward,
+// optotype size steps by 10^-0.1, optotypes per row as on the printed chart.
+const ROW_N = [1, 2, 2, 3, 3, 4, 5, 5, 6, 6];
+const ORIENT = 'rdlu';
+const ROW_O = ['l', 'ur', 'dl', 'rud', 'lru', 'dlur', 'urdlr', 'ldrul', 'rlduru', 'dulrdl'];
+const E = (o, cls = 'e') => `<svg class="${cls} e-${o}" viewBox="0 0 5 5" aria-hidden="true" focusable="false"><use href="#optE"/></svg>`;
+const va = i => (4 + i / 10).toFixed(1);
+const DECIMAL = ['0.1', '0.12', '0.15', '0.2', '0.25', '0.3', '0.4', '0.5', '0.6', '0.8', '1.0'];
+const decimal = i => DECIMAL[i];
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
 
 const esc = v => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -76,6 +92,10 @@ function build(lang) {
   const copyBtn = (text, label = u.copy) => `<button type="button" class="copy" data-copy="${attr(text)}" data-done="${attr(u.copied)}"><span>${esc(label)}</span></button>`;
   const tierBadge = k => `<span class="tier tier-${k}" title="${attr(d.tiers.find(t => t.k === k)?.name)}">${esc(k)}</span>`;
 
+  const CH = u.nav.map(([id]) => id);
+  const chIndex = id => { const i = CH.indexOf(id); if (i < 0) throw new Error(`no chapter ${id}`); return i; };
+  const H2 = (id, title) => { const i = chIndex(id); return `<h2 id="h-${id}"><span class="va" aria-hidden="true">${E(ROW_O[i][0])}<span>${va(i)}</span></span><span class="h-t">${esc(title)}</span></h2>`; };
+  const mark2 = text => esc(text).replace(/\[[^\[\]\n]*\]|〔[^〔〕\n]*〕/g, m => `<mark>${m}</mark>`);
   const cCount = d.routes.reduce((m, r) => (m[r.country] = (m[r.country] || 0) + 1, m), {});
   /* ---------- Timeline ---------- */
   const tl = d.timeline;
@@ -101,7 +121,7 @@ function build(lang) {
 </li>`;
   }).join('\n');
   const timelineHTML = `<section class="sec" id="timeline" aria-labelledby="h-timeline">
-<h2 id="h-timeline">${esc(tl.title)}</h2>
+${H2('timeline', tl.title)}
 <div class="tl" data-a0="${tl.axis[0]}" data-a1="${tl.axis[1]}">
 <div class="tl-axis" aria-hidden="true">${months.map(m => `<span class="tl-month${m.m === 0 ? ' is-year' : m.m % 3 === 0 ? ' is-q' : ''}" style="left:${pos(m.iso)}%">${m.m === 0 ? `<b>${m.y}</b>` : esc(monthName(m.y, m.m))}</span>`).join('')}</div>
 <ol class="tl-rows">${tlRows}</ol>
@@ -117,11 +137,11 @@ function build(lang) {
 </section>`;
 
   /* ---------- Findings ---------- */
-  const findingsHTML = `<section class="sec sec-findings" aria-labelledby="h-findings"><h2 id="h-findings">${esc(u.findings)}</h2>
+  const findingsHTML = `<div class="sub sub-findings"><h3 id="h-findings">${esc(u.findings)}</h3>
 <ol class="findings">${d.findings.map((f, i) => {
     const href = f.route ? `#r-${f.route}` : f.timeline ? `#timeline` : `#${f.section}`;
-    return `<li><a class="finding" href="${href}"${f.timeline ? ` data-row="${f.timeline}"` : ''}><span class="f-n">${i + 1}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></a>${srcChips(f.src)}</li>`;
-  }).join('')}</ol></section>`;
+    return `<li><a class="finding" href="${href}"${f.timeline ? ` data-row="${f.timeline}"` : ''}><span class="f-n">${i + 1}</span><h4>${esc(f.title)}</h4><p>${esc(f.text)}</p></a>${srcChips(f.src)}</li>`;
+  }).join('')}</ol></div>`;
 
   /* ---------- Routes ---------- */
   const countBy = key => d.routes.reduce((m, r) => (m[r[key]] = (m[r[key]] || 0) + 1, m), {});
@@ -204,7 +224,8 @@ ${head}
 <div class="tiers-body"><table class="tbl"><tbody>${d.tiers.map(t => `<tr><th scope="row">${tierBadge(t.k)} ${esc(t.name)}</th><td>${esc(t.meaning)}</td><td>${esc(t.next)}</td></tr>`).join('')}</tbody></table><p>${esc(d.fourThings)}</p><p class="muted">${esc(d.interestNote)}</p></div></details>`;
 
   const routesHTML = `<section class="sec sec-routes" id="routes" aria-labelledby="h-routes">
-<h2 id="h-routes">${esc(u.routesTitle)}</h2>
+${H2('routes', u.routesTitle)}
+${findingsHTML}
 ${tiersHTML}
 <div class="explorer">
 <aside class="ex-side">
@@ -219,12 +240,44 @@ ${listHTML}
 </div>
 </section>`;
 
+  /* ---------- Application process (process/<date>.<lang>.json) ---------- */
+  const P = loadProcess(lang), pu = P.ui;
+  const pIds = new Set(P.sources.map(s => s.id));
+  const pChips = list => (list && list.length) ? ` <span class="srcs">${list.map(id => {
+    if (!pIds.has(id)) throw new Error(`unknown process source ${id}`);
+    return `<a class="src" href="#s-${id}" data-src="${id}">${id}</a>`;
+  }).join('')}</span>` : '';
+  const pTable = b => `<div class="tbl-wrap"><table class="tbl p-tbl"><thead><tr>${b.cols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.cells.map((c, i) => i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td data-label="${attr(b.cols[i] || '')}">${esc(c)}${i === r.cells.length - 1 ? pChips(r.src) : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${b.foot ? `<p class="muted">${esc(b.foot)}</p>` : ''}`;
+  let tabSeq = 0;
+  const block = b => {
+    switch (b.t) {
+      case 'p': return `<p>${esc(b.text)}${pChips(b.src)}</p>`;
+      case 'tip': return `<p class="tip"><span class="tip-k">${esc(pu.tip)}</span><span>${esc(b.text)}${pChips(b.src)}</span></p>`;
+      case 'h': return `<h4 class="p-h">${esc(b.text)}</h4>`;
+      case 'table': return pTable(b);
+      case 'list': { const tag = b.ordered ? 'ol' : 'ul'; return `<${tag} class="notes">${b.items.map(x => `<li>${esc(x.text)}${pChips(x.src)}</li>`).join('')}</${tag}>`; }
+      case 'steps': return `<ol class="p-steps">${b.items.map(x => `<li><div class="st-k"><span class="st-code">${esc(x.k)}</span><b>${esc(x.title)}</b></div><div class="st-rule"><span class="st-l">${esc(pu.rule)}</span><p>${esc(x.rule)}${pChips(x.src)}</p></div><div class="st-act"><span class="st-l">${esc(pu.act)}</span><p>${esc(x.act)}</p></div></li>`).join('')}</ol>`;
+      case 'tabs': { const g = 'pt' + (++tabSeq); return `<div class="tabs p-tabs"><div class="tpl-tabs" role="tablist" aria-label="${attr(pu.countries)}">${b.tabs.map((t, i) => `<button type="button" role="tab" id="tab-${g}-${t.id}" aria-controls="${g}-${t.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}"><span>${esc(t.label)}</span></button>`).join('')}</div>
+<div class="tpl-panels">${b.tabs.map((t, i) => `<div class="tpl p-panel" role="tabpanel" id="${g}-${t.id}" aria-labelledby="tab-${g}-${t.id}"${i ? ' hidden' : ''}>${t.blocks.map(block).join('')}</div>`).join('')}</div></div>`; }
+      case 'draft': return `<div class="tpl-doc p-draft"><p class="tpl-subject"><span>${esc(b.label)}</span></p><pre class="tpl-body" lang="${b.lang === 'zh' ? 'zh-CN' : 'en'}">${mark2(b.text)}</pre>${copyBtn(b.text, u.copyAll)}</div>`;
+      default: throw new Error(`unknown block ${b.t}`);
+    }
+  };
+  const modById = Object.fromEntries(P.modules.map(x => [x.id, x]));
+  const used = new Set();
+  const moduleHTML = id => { const x = modById[id]; if (!x) throw new Error(`no process module ${id}`); used.add(id);
+    return `<div class="sub p-mod" id="p-${id}"><h3>${esc(x.title)}</h3>${x.blocks.map(block).join('\n')}</div>`; };
+  const fourHTML = `<div class="sub" id="four"><h3>${esc(P.four.title)}</h3>${P.intro.map(x => `<p>${esc(x)}</p>`).join('')}${pTable({ cols: P.four.cols, rows: P.four.rows.map(r => ({ cells: r })) })}</div>`;
+
   /* ---------- Materials ---------- */
-  const m = d.materials;
+  const m = d.materials, pl = d.plan;
   const interestBar = `<div class="split" role="list">${m.interest.parts.map((x, i) => `<button type="button" class="split-seg" role="listitem" data-i="${i}" style="flex:${x.pct}"><b>${x.pct}${esc(u.pct)}</b><span>${esc(x.name)}</span></button>`).join('')}</div>
 <ol class="split-text">${m.interest.parts.map((x, i) => `<li data-i="${i}"><b>${esc(x.name)}</b> <span class="muted">${x.pct}${esc(u.pct)}</span><p>${esc(x.text)}</p></li>`).join('')}</ol>`;
   const materialsHTML = `<section class="sec" id="materials" aria-labelledby="h-materials">
-<h2 id="h-materials">${esc(m.title)}</h2>
+${H2('materials', m.title)}
+<div class="sub"><h3>${esc(pl.first.title)}</h3><ol class="first">${pl.first.items.map(x => `<li><p>${esc(x)}</p></li>`).join('')}</ol></div>
+<div class="sub" id="weeks"><h3>${esc(pl.title)}</h3><ol class="weeks">${pl.rows.map(r => `<li><h4>${esc(r[0])}</h4><p>${esc(r[1])}</p><p class="gate">${esc(r[2])}</p></li>`).join('')}</ol><p class="muted">${esc(pl.foot)}</p></div>
+${fourHTML}
 <div class="sub" id="profile"><h3>${esc(m.profile.title)}</h3><p>${esc(m.profile.text)}</p>${table(m.profile.cols, m.profile.rows)}<p class="muted">${esc(m.profile.foot)}</p></div>
 <div class="sub" id="pack"><h3>${esc(m.pack.title)}</h3>${p(m.pack.text, m.pack.src)}${table(m.pack.cols, m.pack.rows)}<p class="muted">${esc(m.pack.foot)}</p></div>
 <div class="sub"><h3>${esc(m.misses.title)}</h3><ol class="cards3">${m.misses.items.map(x => `<li><h4>${esc(x.title)}</h4><p>${esc(x.text)} ${srcChips(x.src)}</p></li>`).join('')}</ol></div>
@@ -234,7 +287,14 @@ ${listHTML}
 <dl class="examples">${m.cv.examples.map(([a, b]) => `<dt>${esc(a)}</dt><dd lang="en">${mark(b)}</dd>`).join('')}</dl><p class="muted">${esc(m.cv.examplesFoot)}</p></div>
 <div class="sub" id="interest"><h3>${esc(m.interest.title)}</h3>${p(m.interest.text, m.interest.src)}<p class="working">${mark(m.interest.working)}</p>${interestBar}<p class="muted">${esc(m.interest.foot)}</p></div>
 <div class="sub"><h3>${esc(m.proof.title)}</h3><p>${esc(m.proof.text)}</p>${table(m.proof.cols, m.proof.rows)}<p class="muted">${esc(m.proof.foot)}</p></div>
+${moduleHTML('ps')}
 <div class="sub"><h3>${esc(m.tasks.title)}</h3><p>${esc(m.tasks.text)}</p><ol class="tasks">${m.tasks.items.map(t => `<li><span class="t-id">${t.id}</span><div><b>${esc(t.name)}</b><p>${esc(t.text)} ${srcChips(t.src)}</p></div></li>`).join('')}</ol></div>
+</section>`;
+
+  const cscHTML = `<section class="sec" id="csc" aria-labelledby="h-csc">
+${H2('csc', u.nav[chIndex('csc')][1])}
+${moduleHTML('csc')}
+${moduleHTML('language')}
 </section>`;
 
   /* ---------- Contact ---------- */
@@ -257,7 +317,7 @@ ${listHTML}
 <p class="pitch-ctl"><button type="button" class="btn pitch-go" data-start="${attr(lang === 'zh' ? '开始计时' : lang === 'fr' ? 'Lancer le chrono' : 'Start timer')}" data-stop="${attr(lang === 'zh' ? '停止计时' : lang === 'fr' ? 'Arrêter le chrono' : 'Stop timer')}">${esc(lang === 'zh' ? '开始计时' : lang === 'fr' ? 'Lancer le chrono' : 'Start timer')}</button><span class="pitch-clock" aria-live="off">0:00 / ${Math.floor(pitchTotal / 60)}:${String(pitchTotal % 60).padStart(2, '0')}</span></p>
 <p class="muted">${esc(c.pitch.foot)}</p></div>`;
   const contactHTML = `<section class="sec" id="contact" aria-labelledby="h-contact">
-<h2 id="h-contact">${esc(c.title)}</h2>
+${H2('contact', c.title)}
 <ul class="notes rules">${c.rules.map(r => `<li>${esc(r.text)} ${srcChips(r.src)}</li>`).join('')}</ul>
 <div class="sub"><h3>${esc(c.questions.title)}</h3><ol class="qs">${c.questions.items.map(q => `<li>${esc(q)}</li>`).join('')}</ol><p class="muted">${esc(c.questions.foot)}</p></div>
 <div class="sub" id="templates"><h3>${esc(c.templates.title)}</h3><p>${esc(c.templates.text)}</p>${templatesHTML}</div>
@@ -266,24 +326,34 @@ ${listHTML}
 <div class="sub"><h3>${esc(c.interview.title)}</h3><ol class="qs">${c.interview.items.map(q => `<li>${esc(q)}</li>`).join('')}</ol>
 <dl class="per-route">${c.interview.routes.map(x => `<dt><a href="#r-${x.id}">${esc(x.id)} ${esc(routeById[x.id].name)}</a></dt><dd>${esc(x.text)}</dd>`).join('')}</dl></div>
 <div class="sub"><h3>${esc(c.meeting.title)}</h3><ol class="qs">${c.meeting.items.map(q => `<li>${esc(q)}</li>`).join('')}</ol>${p(c.meeting.foot, c.meeting.src)}</div>
+${moduleHTML('supervisor')}
+${moduleHTML('stories')}
 </section>`;
 
   /* ---------- Offer, plan, gaps ---------- */
-  const o = d.offer, pl = d.plan;
+  const o = d.offer;
   const offerHTML = `<section class="sec" id="offer" aria-labelledby="h-offer">
-<h2 id="h-offer">${esc(o.title)}</h2>
+${H2('offer', o.title)}
 <p>${esc(o.text)}</p>${table(o.cols, o.rows)}<p class="muted">${esc(o.foot)}</p>
-<div class="sub" id="plan"><h3>${esc(pl.title)}</h3><ol class="weeks">${pl.rows.map(r => `<li><h4>${esc(r[0])}</h4><p>${esc(r[1])}</p><p class="gate">${esc(r[2])}</p></li>`).join('')}</ol><p class="muted">${esc(pl.foot)}</p></div>
-<div class="sub"><h3>${esc(pl.first.title)}</h3><ol class="first">${pl.first.items.map(x => `<li><p>${esc(x)}</p></li>`).join('')}</ol></div>
-<div class="sub"><h3>${esc(d.gaps.title)}</h3><ul class="notes">${d.gaps.items.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+${moduleHTML('offer')}
+${moduleHTML('system')}
 </section>`;
+  const planHTML = `<section class="sec" id="plan" aria-labelledby="h-plan">
+${H2('plan', u.nav[chIndex('plan')][1])}
+${moduleHTML('plan')}
+${moduleHTML('open')}
+<div class="sub" id="gaps"><h3>${esc(d.gaps.title)}</h3><ul class="notes">${d.gaps.items.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+</section>`;
+  for (const x of P.modules) if (!used.has(x.id)) throw new Error(`process module ${x.id} not placed`);
 
   /* ---------- Sources ---------- */
   const sourcesHTML = `<section class="sec" id="sources" aria-labelledby="h-sources">
-<h2 id="h-sources">${esc(d.sourcesTitle)}</h2>
+${H2('sources', d.sourcesTitle)}
 <p>${esc(d.sourcesText)}</p>
 <p class="s-search"><label for="s-q">${esc(u.searchSources)}</label><input id="s-q" type="search" autocomplete="off" spellcheck="false"><span class="s-count" aria-live="polite"></span></p>
 <ol class="sources">${sources.map(s => `<li id="s-${s.id}" data-id="${s.id}"><span class="s-id">${esc(s.id)}</span><div><a href="${attr(s.url)}" rel="noopener" target="_blank" class="s-title">${esc(s.title)}</a><span class="s-org">${esc(s.org)} · ${esc(s.date)}</span><dl><dt>${esc(u.facts)}</dt><dd>${s.facts.map(esc).join('<br>')}</dd><dt>${esc(u.limit)}</dt><dd>${s.limit.map(esc).join('<br>')}</dd></dl></div></li>`).join('')}</ol>
+<div class="sub" id="p-sources"><h3>${esc(pu.sourcesTitle)}</h3><p>${esc(pu.sourcesText)}</p>
+<ol class="sources">${P.sources.map(s => `<li id="s-${s.id}" data-id="${s.id}"><span class="s-id">${esc(s.id)}</span><div><a href="${attr(s.url)}" rel="noopener" target="_blank" class="s-title">${esc(s.title)}</a><span class="s-org">${esc(s.org)} · ${esc(host(s.url))} · ${esc(pu.checked)} ${esc(fmtDate(P.verified, lang))}</span></div></li>`).join('')}</ol></div>
 </section>`;
 
   /* ---------- Weekly ---------- */
@@ -311,7 +381,7 @@ ${listHTML}
 <div class="wu-body"><h4>${esc(r.name)} ${wref(r.rows)}</h4><p class="wu-time">${esc(r.time)}</p><p>${esc(r.fact)}</p><p class="wu-check"><span>${esc(ug.cols[2])}</span>${esc(r.check)}</p><p class="wk-links">${ext(wt.all.source, r.url)}</p></div></li>`).join('')}</ol></div>`;
 
   const item = x => `<article class="wk-item"><h4>${esc(x.title)} ${wref(x.rows)}</h4>${x.table ? `<div class="tbl-wrap"><table class="tbl wk-tbl"><thead><tr>${x.table.cols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${x.table.rows.map(r => `<tr><th scope="row"><a href="${attr(r.url)}" rel="noopener" target="_blank">${esc(r.name)}</a><span class="wk-people">${esc(r.people)}</span>${wref([r.row])}</th><td>${esc(r.method)}</td><td>${esc(r.rel)}</td></tr>`).join('')}</tbody></table></div>` : ''}${wParas(x.paras)}</article>`;
-  const vf = wt.verified, rt = wt.routes, nzw = wt.nz, kn = wt.known, cl = wt.closed, me = wt.method, pr = wt.profile, al = wt.all;
+  const vf = wt.verified, rt = wt.routes, nzw = wt.nz, kn = wt.known, cl = wt.closed, me = wt.method, al = wt.all;
 
   // Upcoming dates first, then rows without a date, then closed or past rows, most recent first.
   const grp = r => r.status === 'closed' || (r.iso && r.iso < wkDate) ? 2 : r.iso ? 0 : 1;
@@ -335,16 +405,12 @@ ${listHTML}
 <p class="wk-empty" hidden>${esc(al.empty)}</p></div>`;
 
   const lg = wt.log, ar = wt.archive;
-  const logHTML = `<details class="shared wk-log-d"><summary>${esc(lg.title)}<span class="muted">${W.log.length}</span></summary><div class="shared-body wk-wide"><p>${esc(lg.text)}</p>
-<p class="s-search"><label for="wl-q">${esc(lg.search)}</label><input id="wl-q" type="search" autocomplete="off" spellcheck="false" data-filter=".wk-log li"><span class="s-count" aria-live="polite"></span></p>
-<ol class="wk-log">${W.log.map(x => `<li id="wl-${x.id}"><span class="s-id">${esc(x.id)}</span><div><b>${esc(x.name)}</b><span class="s-org">${esc(cname(x.region))} · <span class="wk-acc wk-acc-${x.access}">${esc(lg.access[x.access])}</span> · ${esc(x.date)}</span><p>${esc(x.finding)}</p>${x.query ? `<p class="wk-q"><span>${esc(lg.query)}</span>${esc(x.query)}</p>` : ''}${x.urls.length ? `<p class="wk-links">${x.urls.map(u => ext(host(u), u)).join('')}</p>` : ''}</div></li>`).join('')}</ol></div></details>`;
   const archiveHTML = `<details class="shared wk-arc-d"><summary>${esc(ar.title)}<span class="muted">${W.archive.length}</span></summary><div class="shared-body wk-wide"><p>${esc(ar.text)}</p>
 <p class="s-search"><label for="wa-q">${esc(ar.search)}</label><input id="wa-q" type="search" autocomplete="off" spellcheck="false" data-filter=".wk-arc tbody tr"><span class="s-count" aria-live="polite"></span></p>
 <div class="tbl-wrap"><table class="tbl wk-arc"><thead><tr>${ar.cols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${W.archive.map(x => `<tr><th scope="row">${esc(x.id)}</th><td>${esc(cname(x.country))}</td><td>${x.urls[0] ? ext(x.name, x.urls[0]) : esc(x.name)}<span class="wk-people">${esc(x.inst)} · ${esc(ar.type[x.type] || x.type)}</span></td><td>${esc(ar.recruit[x.recruit] || x.recruit)}</td><td>${esc(ar.entry[x.entry] || x.entry)}</td><td>${esc(ar.fund[x.fund] || x.fund)}</td><td>${esc(x.last)}</td><td>${x.obs ? wref([x.obs]) : ''}${x.route ? ` <a href="#r-${x.route}">${esc(x.route)}</a>` : ''}</td></tr>`).join('')}</tbody></table></div></div></details>`;
 
   const weeklyHTML = `<section class="sec sec-weekly" id="weekly" aria-labelledby="h-weekly">
-<h2 id="h-weekly">${esc(wt.title)}</h2>
-<p class="wk-meta"><b>${esc(wt.issue)}</b><time datetime="${wkDate}">${esc(fmtDate(wkDate, lang))}</time><span>${esc(u.wkNext)} <time datetime="${wt.next}">${esc(fmtDate(wt.next, lang))}</time></span><span>${esc(wt.cadence)}</span></p>
+${H2('weekly', wt.title)}
 <div class="wk-intro">${wt.lead.map(x => `<p>${esc(x)}</p>`).join('')}</div>
 ${countsHTML}
 ${urgentHTML}
@@ -356,13 +422,30 @@ ${urgentHTML}
 <div class="sub"><h3>${esc(cl.title)}</h3><p>${esc(cl.text)}</p><div class="tbl-wrap"><table class="tbl wk-tbl"><thead><tr>${cl.cols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${cl.rows.map(r => `<tr><th scope="row">${ext(r.name, r.url)}${wref(r.rows)}</th><td>${esc(r.text)}</td></tr>`).join('')}</tbody></table></div>
 <p>${esc(cl.aston.text)} ${wref(cl.aston.rows)}${wLinks([['Aston', cl.aston.url]])}</p><p>${esc(cl.leads.text)} ${wref(cl.leads.rows)}</p></div>
 ${allHTML}
-<div class="sub"><h3>${esc(pr.title)}</h3><p>${esc(pr.text)} <span class="wk-links"><a href="#profile">${esc(m.profile.title)}</a></span></p><ol class="qs">${pr.items.map(x => `<li>${esc(x)}</li>`).join('')}</ol><p>${esc(pr.then)}</p></div>
-<div class="sub"><h3>${esc(me.title)}</h3>${me.paras.map(x => `<p>${esc(x).replace('博士後期課程', '<span lang="ja">博士後期課程</span>')}</p>`).join('')}<p>${esc(me.scope)}</p><div class="wk-cover">${[['regionsTitle', 'regions'], ['topicsTitle', 'topics']].map(([t, k]) => `<div><h4 class="wk-h4">${esc(me[t])}</h4><ul class="wk-tags">${me[k].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div><h4 class="wk-h4">${esc(me.limitsTitle)}</h4><ul class="notes">${me.limits.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>${esc(me.schedule)}</p>
-${logHTML}
-${archiveHTML}</div>
+${archiveHTML}
+<div class="sub"><h3>${esc(me.title)}</h3>${me.paras.filter((x, i) => i !== 1).map(x => `<p>${esc(x).replace('博士後期課程', '<span lang="ja">博士後期課程</span>')}</p>`).join('')}<p>${esc(me.scope)}</p><div class="wk-cover">${[['regionsTitle', 'regions'], ['topicsTitle', 'topics']].map(([t, k]) => `<div><h4 class="wk-h4">${esc(me[t])}</h4><ul class="wk-tags">${me[k].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div><h4 class="wk-h4">${esc(me.limitsTitle)}</h4><ul class="notes">${me.limits.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
 </section>`;
 
   /* ---------- Page ---------- */
+  /* ---------- Contents chart ---------- */
+  const ch = u.chart;
+  const offerTabs = modById.offer.blocks.find(b => b.t === 'tabs')?.tabs.length || 0;
+  const chartFact = {
+    timeline: fill(ch.timeline, { n: tl.rows.length }),
+    weekly: fill(ch.weekly, { n: sCount.open }),
+    routes: fill(ch.routes, { n: d.routes.length, c: Object.keys(d.countries).length }),
+    materials: fill(ch.materials, { n: m.tasks.items.length }),
+    csc: ch.csc,
+    contact: fill(ch.contact, { n: c.templates.items.length }),
+    offer: fill(ch.offer, { n: offerTabs }),
+    plan: ch.plan,
+    sources: fill(ch.sources, { n: sources.length + P.sources.length })
+  };
+  const chartHTML = `<nav class="chart" aria-label="${attr(ch.chartLabel)}"><ol>${u.nav.map(([id, label], i) => {
+    const size = (64 * Math.pow(10, -i / 10)).toFixed(2);
+    return `<li><a href="#${id}" style="--s:${size}"><span class="c-va">${va(i)}</span><span class="c-e">${[...ROW_O[i].slice(0, ROW_N[i])].map(o => E(o)).join('')}</span><span class="c-dec">${decimal(i)}</span><span class="c-t"><b>${esc(label)}</b><span>${esc(chartFact[id])}</span></span></a></li>`;
+  }).join('')}</ol></nav>`;
+
   const nav = u.nav.map(([id, label]) => `<a href="#${id}" data-nav="${id}">${esc(label)}</a>`).join('');
   const langs = LANGS.map(l => `<a href="${ROUTE}${l}/" hreflang="${HREFLANG[l]}" lang="${HTML_LANG[l]}"${l === lang ? ' aria-current="page"' : ''}>${LANG_LABEL[l]}</a>`).join('');
   const themeLabels = { zh: ['切换到亮色模式', '切换到深色模式', '亮色', '深色'], en: ['Switch to light mode', 'Switch to dark mode', 'Light', 'Dark'], fr: ['Passer au mode clair', 'Passer au mode sombre', 'Clair', 'Sombre'] }[lang];
@@ -398,9 +481,11 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${HREFLANG[l]}" href="${ORIGIN
 <meta name="theme-color" content="#f7f7f5">
 <script>document.documentElement.classList.add("js")</script>
 <script src="/guides/theme.js?v=20260924c"></script>
-<style>${css}</style>
+<style>@font-face{font-family:"Optician Sans";src:url(data:font/woff2;base64,${opticianFont}) format("woff2");font-display:swap}
+${css}</style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="optE" viewBox="0 0 5 5"><path d="M0 0h5v1H1v1h4v1H1v1h4v1H0z"/></symbol></svg>
 <a class="skip" href="#main">${esc(u.skip)}</a>
 <header class="bar guide-navigation">
 <a class="bar-home" href="/guides/${lang}/" data-guide-home>${esc(u.home)}</a>
@@ -413,18 +498,18 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${HREFLANG[l]}" href="${ORIGIN
 <h1>${esc(d.title)}</h1>
 <ul class="hero-meta">${d.meta.map(x => `<li>${esc(x)}</li>`).join('')}<li>${esc(u.version)} ${esc(version.v)} · <time datetime="${stampISO(stamp)}">${esc(stampText(stamp, lang))}</time></li></ul>
 <p class="hero-note">${esc(d.unknowns)}</p>
-<a class="hero-weekly" href="#weekly"><b>${esc(wt.title)}</b><span>${esc(wt.issue)} · ${esc(fmtDate(wkDate, lang))}</span><span>${esc(fill(u.wkHero, { n: sCount.open }))}</span></a>
 <ul class="hero-countries">${Object.entries(d.countries).map(([k, v]) => `<li><a href="#routes" data-country="${k}"><b>${cCount[k]}</b>${esc(v)}</a></li>`).join('')}</ul>
 </div>
-<div class="globe hero-globe" data-hint="${attr(u.mapHint)}"><div class="globe-labels" aria-hidden="true"></div></div>
+${chartHTML}
 </header>
 ${timelineHTML}
 ${weeklyHTML}
-${findingsHTML}
 ${routesHTML}
 ${materialsHTML}
+${cscHTML}
 ${contactHTML}
 ${offerHTML}
+${planHTML}
 ${sourcesHTML}
 </main>
 <footer class="foot"><p><a href="/guides/${lang}/">${esc(u.home)}</a></p><p>zhaoyang.fr · ${esc(u.updated)} 2026-12-14 · ${esc(u.version)} ${esc(version.v)}</p></footer>

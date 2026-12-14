@@ -1,17 +1,17 @@
 {
  "lang": "en",
  "text": {
-  "title": "Weekly report",
+  "title": "Open positions",
   "issue": "Issue 1",
   "date": "2026-12-14",
   "next": "2026-12-21",
   "cadence": "Updated every Monday, in the morning, Paris time.",
   "lead": [
-   "The first two rounds looked for universities, supervisors and projects. Each Monday the weekly report rechecks those records, then searches worldwide for new recruitment, with New Zealand first. Below, what you can act on now, what is only a research direction, and what has been missed this round are listed separately.",
+   "The Routes chapter covers universities, supervisors and projects. This chapter lists specific recruitment found worldwide on 14 December 2026, New Zealand first: what you can act on now, what is only a research direction, and what has already closed.",
    "‘First verified’ means the date a record first entered the verified records; it does not mean the advert was posted this week. An open call, your eligibility and full international funding have to be confirmed as three separate things."
   ],
-  "countsTitle": "Records in this issue",
-  "countNote": "The number of records is not the number of places. The three QUB projects share one funding pool, and so do the five Edinburgh Precision Medicine projects; one RIT record covers two degrees. The source log has 140 entries and 197 URLs; 23 entries hit access, dynamic-page or archive limits, so not every page was read in full. The 65 rows from the first two rounds come to 54 entities after 11 alias merges; with this issue’s additions, the long-term archive holds 88 projects, routes or rounds.",
+  "countsTitle": "Records in this search",
+  "countNote": "The number of records is not the number of places. The three QUB projects share one funding pool, and so do the five Edinburgh Precision Medicine projects; one RIT record covers two degrees. Some pages hit access, dynamic-page or archive limits and were not read in full; each record says how far the evidence goes. Together with the records in Routes, 88 projects, routes or rounds are listed in the project index at the end of this chapter.",
   "urgent": {
    "title": "Nearest deadlines",
    "text": "If your materials are not ready, do not pay a fee because a date is close, and do not claim skills you have no evidence for.",
@@ -106,7 +106,7 @@
         "name": "RNA therapy and non-invasive delivery for inherited retinal disease",
         "people": "Michael O’Hare, Emma McErlean",
         "method": "RPE/iPSC, molecular and imaging validation, animal ERG/OCT and histology. Worth a close comparison if you have basic lab training in ophthalmology.",
-        "rel": "New this issue",
+        "rel": "Newly found",
         "url": "https://ni-adapt.org/projects/rna-based-therapeutics-and-non-invasive-cun7we"
        }
       ]
@@ -252,7 +252,7 @@
      "title": "TIGP: the admission window is clear; ophthalmology supervisors and years of funding are still to be settled",
      "paras": [
       {
-       "text": "The TIGP 2027 central application deadline is 1 February 2027, 23:59 GMT+8. Interdisciplinary Neuroscience can be an entry point for visual neuroscience, but this issue has not confirmed places with a specific ophthalmology supervisor, and which category your nationality and documents fall under is not settled. You can choose only one programme, so sort out the fit before applying.",
+       "text": "The TIGP 2027 central application deadline is 1 February 2027, 23:59 GMT+8. Interdisciplinary Neuroscience can be an entry point for visual neuroscience, but this search has not confirmed places with a specific ophthalmology supervisor, and which category your nationality and documents fall under is not settled. You can choose only one programme, so sort out the fit before applying.",
        "links": [
         [
          "Central call",
@@ -360,7 +360,7 @@
       "WG01"
      ],
      "name": "Universiti Malaya",
-     "text": "The ophthalmology department explicitly opens its research doctorate to international research students; it is an additional route in Southeast Asia. This issue did not verify funding, project places or a 2027 deadline.",
+     "text": "The ophthalmology department explicitly opens its research doctorate to international research students; it is an additional route in Southeast Asia. This search did not verify funding, project places or a 2027 deadline.",
      "links": [
       [
        "Official ophthalmology department page",
@@ -377,7 +377,7 @@
    ],
    "paras": [
     {
-     "text": "This issue ran domain-restricted searches on Auckland, Otago and the other six New Zealand universities, and did not confirm any new, currently open ophthalmology PhD post with clear project funding. Standing supervisor pages, university awards and old adverts cannot be treated as confirmed places; internal places that are not indexed cannot be found this way either.",
+     "text": "This search ran domain-restricted searches on Auckland, Otago and the other six New Zealand universities, and did not confirm any new, currently open ophthalmology PhD post with clear project funding. Standing supervisor pages, university awards and old adverts cannot be treated as confirmed places; internal places that are not indexed cannot be found this way either.",
      "links": []
     },
     {
@@ -411,7 +411,7 @@
      ]
     }
    ],
-   "nextTitle": "To check first next issue",
+   "nextTitle": "To check next",
    "next": [
     "Whether there are new adverts, and whether known projects have been extended.",
     "Whether supervisors who fit your direction have announced places for 2027/28.",
@@ -515,7 +515,7 @@
     }
    ],
    "monash": {
-    "text": "Monash has officially moved the 2027 international R1 deadline forward from 31 March to 28 February. This issue did not verify any specific ophthalmology places in this round; it is only a reminder for the funding calendar.",
+    "text": "Monash has officially moved the 2027 international R1 deadline forward from 31 March to 28 February. This search did not verify any specific ophthalmology places in this round; it is only a reminder for the funding calendar.",
     "url": "https://www.monash.edu/graduate-research/study/apply"
    }
   },
@@ -599,14 +599,14 @@
    }
   },
   "method": {
-   "title": "How the weekly report is made",
+   "title": "Search scope",
    "paras": [
-    "Each issue first rechecks upcoming deadlines, changes to known projects and the core New Zealand entry points, then fills gaps worldwide by region and research method. Every record found is traced to the employer’s or university’s official page to check the degree, application round, personal eligibility, funding coverage and contact rules; social platforms, mailing lists and aggregator sites are used only as leads. When the official page cannot be read, the record says the evidence goes only as far as the index, and fields are not guessed.",
+    "Upcoming deadlines, changes to known projects and the core New Zealand entry points were rechecked first, then gaps were filled worldwide by region and research method. Every record found is traced to the employer’s or university’s official page to check the degree, application round, personal eligibility, funding coverage and contact rules; social platforms, mailing lists and aggregator sites are used only as leads. When the official page cannot be read, the record says the evidence goes only as far as the index, and fields are not guessed.",
     "Each issue has the same six parts: first verified recruitment, changes to existing records, dates in the next 30 days, closed and unsuitable projects, unresolved conflicts, and the most useful next steps. Each record keeps the original URL, verification date, deadline as written and its time zone, funding year, whether international fees are covered, whether it shares a funding pool, and how it relates to earlier rounds.",
     "Channels include university and hospital job pages, formal university awards, EURAXESS and MSCA networks, platforms such as FindAPhD, ARVO and ISER society channels, VISIONLIST and CVNet, and public lab and social indexes. Searches combine fields such as retina, cornea and ocular surface, glaucoma, myopia, immunology, AI and imaging, engineering and rehabilitation, and also use local-language titles: doctoral candidate, studentship, doctorat, Doktorand, 博士後期課程."
    ],
-   "scope": "This issue is a bounded first baseline: all 16 regional units were actually searched and all 13 topics were reached; separate broad searches for some topics and school-by-school checks in some countries are not finished. Of the 54 existing entities, 18 were rechecked separately this issue; the rest carry over the records from the same day as the first two rounds, and supervisor places were not refreshed one by one.",
-   "regionsTitle": "Regions searched in every issue",
+   "scope": "All 16 regional units were actually searched and all 13 topics were reached; separate broad searches for some topics and school-by-school checks in some countries are not finished. Of the 54 existing projects, 18 were rechecked one by one; the rest keep the same-day records from Routes, and supervisor capacity was not refreshed one by one.",
+   "regionsTitle": "Regions searched",
    "regions": [
     "New Zealand",
     "Australia",
@@ -625,7 +625,7 @@
     "South Asia",
     "Rest of Southeast Asia (excluding Singapore)"
    ],
-   "topicsTitle": "Topics searched in every issue",
+   "topicsTitle": "Topics searched",
    "topics": [
     "Retina, macula, inherited eye disease",
     "Glaucoma, optic nerve",
@@ -641,7 +641,7 @@
     "Ophthalmic AI, statistics, multimodal data",
     "Eye health epidemiology, services, equity"
    ],
-   "limitsTitle": "Not checked this issue",
+   "limitsTitle": "Not reached",
    "limits": [
     "The ARVO and ISER job boards were not read in full.",
     "The CVNet members’ mail archive was not logged into.",
@@ -650,7 +650,7 @@
     "Some pages were read only through the search index, and some application portals were not logged into.",
     "The additional routes in Japan, South Korea, Latin America and Africa still have gaps in supervisors, nationality rules and funding; finding a standing route does not mean the region has been fully checked."
    ],
-   "schedule": "The next issue is planned for 21 December 2026, a Monday, around 9 am Paris time; the time may vary. For projects close to their deadline, you still need to check the official portal yourself and keep the submission receipt."
+   "schedule": "The later is planned for 21 December 2026, a Monday, around 9 am Paris time; the time may vary. For projects close to their deadline, you still need to check the official portal yourself and keep the submission receipt."
   },
   "profile": {
    "title": "Six things that would make the list more precise",
@@ -666,7 +666,7 @@
    "then": "With these, the list can be split into three groups: apply soon, apply after strengthening, and keep watching. You do not need to present yourself as someone else for any advert."
   },
   "all": {
-   "title": "All records in this issue",
+   "title": "All records",
    "text": "50 records, sorted by deadline, with closed ones at the end. A date marked ‘earliest’ is the annual deadline or the earliest of several conflicting dates.",
    "search": "Search records",
    "filterStatus": "Status",
@@ -781,8 +781,8 @@
    }
   },
   "archive": {
-   "title": "Long-term archive",
-   "text": "88 projects, routes or rounds, including records from the first two rounds. This is not the number of places open now; entries without a recheck date in this issue keep their earlier verification scope.",
+   "title": "Project index",
+   "text": "88 projects, routes or rounds, including the records in Routes. This is not the number of places open now; entries without a recheck date keep their earlier verification scope.",
    "search": "Search the archive",
    "cols": [
     "ID",
@@ -792,7 +792,7 @@
     "Admission entry point",
     "Funding window",
     "Last verified",
-    "Records in this issue"
+    "Record"
    ],
    "type": {
     "doctoral_route": "PhD route",
@@ -865,7 +865,7 @@
    ],
    "skills": "Strong backgrounds focus on chemistry/materials/nanotechnology; nano-synthesis and characterisation experience matters; a medical master’s is not automatically a fit",
    "relation": "Known record rechecked: second round R2G04",
-   "next": "If you have evidence of the relevant methods, send an EOI first to the official vivek.gupta@mq.edu.au, with CV, transcripts and details of 2 referees; not sent this issue.",
+   "next": "If you have evidence of the relevant methods, send an EOI first to the official vivek.gupta@mq.edu.au, with CV, transcripts and details of 2 referees; not sent.",
    "open": "Entry month\nScholarship insurance/duration details\nYour nanomaterials skills",
    "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/nanotherapeutics-for-neuronal-and-retinal-protection",
    "more": [],
@@ -1036,7 +1036,7 @@
    "degree": "PhD",
    "topic": "Translational eye disease research, retina, AI/population health",
    "people": "Matched through the ophthalmology research topics / Thesis Advisor list",
-   "deadlineText": "The annual 31 December deadline is for August of the following year; this issue maps it to 2026-12-31 for 2027-08 entry, which you must check on the portal",
+   "deadlineText": "The annual 31 December deadline is for August of the following year; this search maps it to 2026-12-31 for 2027-08 entry, which you must check on the portal",
    "tz": "The page lists no time; local time zone Singapore UTC+8",
    "iso": "2026-12-31",
    "isoGuess": true,
@@ -1045,7 +1045,7 @@
    "funding": [
     [
      "",
-     "NUS Research Scholarship / PGF submitted with the main application, competitive; amounts not rechecked this issue; an award is not guaranteed"
+     "NUS Research Scholarship / PGF submitted with the main application, competitive; amounts not rechecked in this search; an award is not guaranteed"
     ]
    ],
    "skills": "Good GPA in relevant bachelor’s and master’s degrees, a research proposal and the proposed supervisor’s support; IELTS 7 or the applicable TOEFL or similar requirement",
@@ -1354,7 +1354,7 @@
     ]
    ],
    "skills": "Relevant master’s; human experiments, experimental data analysis, R/Python; evening experiments accepted; must be on site",
-   "relation": "Known record rechecked: R2G06 (category B in the second round refers to completeness of information; ‘open’ in this issue means only that the advert is still open)",
+   "relation": "Known record rechecked: R2G06 (category B in the second round refers to completeness of information; ‘open’ here means only that the advert is still open)",
    "next": "Write your own original enquiry/application; the public rules say AI-generated enquiry emails get no reply; no application email is generated for this post.",
    "open": "Employer/degree-awarding institution, foreign qualifications, tuition and the deadline for obtaining the master’s to be verified.",
    "url": "https://join.tscnlab.org/jobs.html",
@@ -2458,7 +2458,7 @@
    ],
    "skills": "The advert stresses a strong background in solid mechanics; a medical background alone is not enough",
    "relation": "First included",
-   "next": "Trace the original page only if you are interested in mechanical modelling; not counted as a confirmed open opportunity this issue",
+   "next": "Trace the original page only if you are interested in mechanical modelling; not counted as a confirmed open opportunity",
    "open": "Aggregator page only; the original project title and funding fields were not obtained",
    "url": "",
    "more": [
@@ -2880,7 +2880,7 @@
    "funding": [
     [
      "",
-     "unknown; no project funding found this issue"
+     "unknown; no project funding found in this search"
     ]
    ],
    "skills": "Equivalence of medical and research training, specific direction and English need checking",
@@ -3049,7 +3049,7 @@
    ],
    "skills": "The PhD and the clinical MD must be distinguished under the new call",
    "relation": "First included",
-   "next": "Follow the new call next issue; kept as history, not counted as a current post",
+   "next": "Follow the new call later; kept as history, not counted as a current post",
    "open": "No new 2027 call verified; the general page heading Open to Application is not taken as open",
    "url": "https://www.tcd.ie/medicine/education/postgraduate/fellowships-open-to-application/",
    "more": [],
