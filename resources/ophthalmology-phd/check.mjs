@@ -1,0 +1,151 @@
+// Browser check for /guides/ophthalmology-phd/.
+// GUIDE_URL=http://127.0.0.1:4391 [GUIDE_PLAYWRIGHT_MODULE=...] [PW_EXE=...] node resources/ophthalmology-phd/check.mjs [zh en fr]
+import assert from 'node:assert/strict';
+import { mkdir } from 'node:fs/promises';
+
+const pw = await import(process.env.GUIDE_PLAYWRIGHT_MODULE || 'playwright');
+const chromium = pw.chromium || pw.default.chromium;
+const origin = (process.env.GUIDE_URL || 'http://127.0.0.1:4391').replace(/\/$/, '');
+const out = process.env.GUIDE_ARTIFACTS || '/tmp/ophthalmology-phd-check';
+const langs = process.argv.slice(2).length ? process.argv.slice(2) : ['zh', 'en', 'fr'];
+await mkdir(out, { recursive: true });
+
+const browser = await chromium.launch(process.env.PW_EXE ? { executablePath: process.env.PW_EXE } : {});
+const fails = [];
+const ok = (lang, what) => console.log(`ok   ${lang}  ${what}`);
+async function step(lang, what, fn) {
+  try { await fn(); ok(lang, what); } catch (e) { fails.push(`${lang}  ${what}: ${e.message.split('\n')[0]}`); console.log(`FAIL ${lang}  ${what}: ${e.message.split('\n')[0]}`); }
+}
+const lum = c => { const m = c.match(/[\d.]+/g).map(Number); return 0.2126 * m[0] + 0.7152 * m[1] + 0.0722 * m[2]; };
+
+for (const lang of langs) {
+  const url = `${origin}/guides/ophthalmology-phd/${lang}/`;
+  for (const vp of [{ name: 'desk', width: 1440, height: 900 }, { name: 'phone', width: 390, height: 844 }]) {
+    const phone = vp.name === 'phone';
+    const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, isMobile: phone, hasTouch: phone, colorScheme: 'light' });
+    await ctx.grantPermissions(['clipboard-read', 'clipboard-write']).catch(() => {});
+    const page = await ctx.newPage();
+    const errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
+    page.on('response', r => { if (r.url().startsWith(origin) && r.status() >= 400) errors.push(`${r.status()} ${r.url()}`); });
+    const tag = `${lang} ${vp.name}`;
+    await page.goto(url, { waitUntil: 'load' });
+    await page.waitForTimeout(300);
+
+    await step(tag, 'page basics', async () => {
+      assert.ok((await page.getAttribute('html', 'lang')).startsWith(lang === 'zh' ? 'zh' : lang));
+      assert.equal(await page.locator('.route').count(), 20);
+      assert.equal(await page.locator('.tl-row').count(), 9);
+      assert.equal(await page.locator('.sources li').count(), 95);
+      assert.equal(await page.locator('.guide-navigation a[hreflang]').count(), 3);
+      assert.equal(await page.getAttribute('.guide-navigation [data-guide-home]', 'href'), `/guides/${lang}/`);
+      const dead = await page.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href')).filter(h => h.length > 1 && !document.getElementById(decodeURIComponent(h.slice(1)))));
+      assert.deepEqual(dead, []);
+    });
+    if (lang !== 'zh') await step(tag, 'no Chinese characters', async () => {
+      const leak = await page.evaluate(() => {
+        const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        const hits = [];
+        while (w.nextNode()) { const t = w.currentNode; if (/[㐀-鿿]/.test(t.textContent) && !t.parentElement.closest('[lang^="zh"],.bar-langs,script,style')) hits.push(t.textContent.trim().slice(0, 50)); }
+        return [...new Set(hits)].slice(0, 6);
+      });
+      assert.deepEqual(leak, []);
+    });
+    await step(tag, 'no horizontal overflow', async () => {
+      const r = await page.evaluate(() => ({ s: document.documentElement.scrollWidth, w: innerWidth }));
+      assert.ok(r.s <= r.w + 1, `scrollWidth ${r.s} > ${r.w}`);
+    });
+    await step(tag, 'countdowns filled', async () => {
+      const empty = await page.evaluate(() => [...document.querySelectorAll('[data-count]')].filter(e => !e.textContent.trim()).length);
+      assert.equal(empty, 0);
+    });
+    await step(tag, 'country filter', async () => {
+      await page.evaluate(() => document.querySelector('#routes').scrollIntoView());
+      await page.locator('.chip[data-f="country"][data-v="uk"]').click();
+      await page.waitForTimeout(500);
+      assert.equal(await page.locator('.route:visible').count(), 6);
+      assert.ok(page.url().includes('country=uk'));
+      await page.locator('.chip[data-f="interest"][data-v="neuro"]').click();
+      await page.waitForTimeout(500);
+      const n = await page.locator('.route:visible').count();
+      assert.ok(n >= 1 && n < 6, `neuro in uk: ${n}`);
+      assert.ok((await page.locator('.f-gap').textContent()).length > 10);
+      await page.locator('.f-clear').click();
+      await page.waitForTimeout(500);
+      assert.equal(await page.locator('.route:visible').count(), 20);
+    });
+    await step(tag, 'timeline row filters routes', async () => {
+      await page.evaluate(() => document.querySelector('#timeline').scrollIntoView());
+      await page.locator('.tl-row[data-row="edinburgh"]').click();
+      await page.waitForTimeout(900);
+      assert.equal(await page.locator('.route:visible').count(), 5);
+      await page.locator('.f-clear').click();
+      await page.waitForTimeout(300);
+    });
+    await step(tag, 'deep link opens a card', async () => {
+      await page.goto(url + '#r-CX03', { waitUntil: 'load' });
+      await page.waitForTimeout(900);
+      assert.ok(await page.locator('#r-CX03 .r-more').evaluate(d => d.open));
+      const top = await page.locator('#r-CX03').evaluate(e => e.getBoundingClientRect().top);
+      assert.ok(top > -5 && top < 300, `top ${top}`);
+    });
+    await step(tag, 'source popover', async () => {
+      const chip = page.locator('#r-CX03 a.src').first();
+      await chip.scrollIntoViewIfNeeded();
+      await chip.click();
+      await page.waitForTimeout(300);
+      assert.ok(await page.locator('.pop').isVisible());
+      assert.ok((await page.locator('.pop').textContent()).length > 40);
+      await page.keyboard.press('Escape');
+      assert.ok(!(await page.locator('.pop').isVisible()));
+    });
+    await step(tag, 'template tabs and copy', async () => {
+      await page.locator('#tab-C').scrollIntoViewIfNeeded();
+      await page.locator('#tab-C').click();
+      assert.ok(await page.locator('#tpl-C').isVisible());
+      assert.ok(!(await page.locator('#tpl-A').isVisible()));
+      await page.locator('#tab-C').press('ArrowDown');
+      assert.equal(await page.getAttribute('#tab-D', 'aria-selected'), 'true');
+      const copy = page.locator('#tpl-D .copy');
+      await copy.click();
+      await page.waitForTimeout(150);
+      assert.ok(await copy.evaluate(b => b.classList.contains('is-done')));
+    });
+    await step(tag, 'pitch timer', async () => {
+      const go = page.locator('.pitch-go');
+      await go.scrollIntoViewIfNeeded();
+      await go.click();
+      await page.waitForTimeout(1300);
+      assert.ok(/0:01/.test(await page.locator('.pitch-clock').textContent()));
+      await go.click();
+    });
+    await step(tag, 'sources search', async () => {
+      await page.locator('#s-q').fill('Edinburgh');
+      await page.waitForTimeout(100);
+      const n = await page.locator('.sources li:visible').count();
+      assert.ok(n > 3 && n < 95, `matches ${n}`);
+      await page.locator('#s-q').fill('');
+    });
+    await step(tag, 'theme toggle', async () => {
+      await page.evaluate(() => scrollTo(0, 0));
+      const read = () => page.evaluate(() => ({ bg: getComputedStyle(document.body).backgroundColor, ink: getComputedStyle(document.querySelector('h1')).color, label: document.querySelector('.guide-theme-toggle').getAttribute('aria-label') }));
+      const a = await read();
+      assert.ok(lum(a.bg) > 220 && lum(a.ink) < 100, JSON.stringify(a));
+      await page.locator('.guide-theme-toggle').click();
+      await page.waitForTimeout(400);
+      const b = await read();
+      assert.ok(lum(b.bg) < 65 && lum(b.ink) > 200, JSON.stringify(b));
+      assert.notEqual(a.label, b.label);
+      await page.screenshot({ path: `${out}/${lang}-${vp.name}-dark.png` });
+      await page.locator('.guide-theme-toggle').click();
+      await page.waitForTimeout(500);
+    });
+    await step(tag, 'console clean', async () => assert.deepEqual(errors, []));
+    await page.screenshot({ path: `${out}/${lang}-${vp.name}.png` });
+    await ctx.close();
+  }
+}
+await browser.close();
+if (fails.length) { console.log(`\n${fails.length} failed`); process.exit(1); }
+console.log('\nall passed');

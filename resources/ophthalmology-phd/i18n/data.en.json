@@ -1,0 +1,3146 @@
+{
+ "lang": "en",
+ "title": "Ophthalmology PhD applications",
+ "docTitle": "Ophthalmology PhD applications: supervisors, programmes and deadlines",
+ "description": "11 supervisor routes in New Zealand and 9 programmes in the UK, Australia, Germany and the US; deadlines, funding conditions, contact channels and the papers to read before you get in touch. Researched on 2026-12-14.",
+ "meta": [
+  "Researched on 14 December 2026",
+  "Prepared for a current master's student in ophthalmology at Huazhong University of Science and Technology",
+  "Nobody on the list has been contacted yet"
+ ],
+ "unknowns": "Academic or professional master's, graduation date, grades, English, research output, statistics and programming level: none of these has been filled in yet. So this page only says under what conditions a route fits and does not estimate your chance of admission.",
+ "findings": [
+  {
+   "title": "Jay South openly welcomes enquiries",
+   "text": "Jay South's official supervision page at Auckland says she welcomes enquiries from prospective research students in amblyopia, binocular vision, children's vision screening, neurological vision impairment, vision rehabilitation and eye health services, and that she is eligible to supervise doctoral students. The page does not say whether there are places or funding for 2027/28.",
+   "src": [
+    "R2ROOT10"
+   ],
+   "route": "NZ2-05"
+  },
+  {
+   "title": "Five Edinburgh projects close on 11 January",
+   "text": "Precision Medicine has named cross-disciplinary eye projects on inherited retinal disease, ocular microvascular reactivity and cerebral small vessel disease, glaucoma mechanisms and more. International students can compete for funding, and those selected have the difference between home and international fees waived. The five projects share one funding pool, and one application can choose up to three.",
+   "src": [
+    "R2ROOT11",
+    "R2ROOT12",
+    "R2ROOT13",
+    "R2ROOT14"
+   ],
+   "timeline": "edinburgh"
+  },
+  {
+   "title": "The research part of your master's needs documents to prove it",
+   "text": "A university cannot tell from ‘master's in ophthalmology’ how much independent research you did. Otago sets workload and grade requirements for the research component, and Auckland requires substantial previous research experience. There is no need to rule out a professional master's in advance, but you cannot declare yourself eligible either: build the research evidence pack first, then ask the university to assess it.",
+   "src": [
+    "R2ROOT01",
+    "R2ROOT05"
+   ],
+   "section": "materials"
+  },
+  {
+   "title": "Prepare for 2027 and 2028 separately",
+   "text": "Auckland UoADS has three rounds in 2027, in February, May and August, each tied to different start months; you must start within nine months of formal submission. If you want to start in 2028, you can contact supervisors now and wait for the matching round to apply formally.",
+   "src": [
+    "R2ROOT02",
+    "R2ROOT06"
+   ],
+   "timeline": "uoads-feb"
+  }
+ ],
+ "tiers": [
+  {
+   "k": "A",
+   "name": "Specific open project",
+   "meaning": "A public project, recruitment period or application portal can be verified",
+   "next": "Your own eligibility, fit with the project, competition for funding, whether your documents are complete"
+  },
+  {
+   "k": "B",
+   "name": "Open to contact, needs checking",
+   "meaning": "There is an intention to supervise, specific research or a reliable contact point, but no full evidence of a position yet",
+   "next": "Whether they take students, whether there is funding, the main supervisor and the enrolling unit"
+  },
+  {
+   "k": "C",
+   "name": "Research-area lead",
+   "meaning": "Shows the team works in this area; does not show it is recruiting PhD students",
+   "next": "Wait for formal recruitment, or confirm through a permitted channel"
+  },
+  {
+   "k": "D",
+   "name": "Past or closed",
+   "meaning": "Deadline passed, old project, or recruitment ended",
+   "next": "Only for following the team's later work"
+  },
+  {
+   "k": "E",
+   "name": "Unverified",
+   "meaning": "Evidence is thin or contradictory",
+   "next": "Keep checking; unknown does not mean you cannot apply"
+  }
+ ],
+ "fourThings": "‘The funded programme accepts international students’, ‘the supervisor has research funding’, ‘the supervisor is willing to supervise’ and ‘you hold a funding offer’ are four separate things. A supervisor's total research funding is not a student's living stipend, and an open scholarship web page does not mean there is a place for ophthalmology.",
+ "interests": [
+  {
+   "id": "clinical",
+   "label": "Clinical vision, amblyopia and strabismus, children's or neurological vision impairment",
+   "routes": [
+    "NZ2-05",
+    "NZ2-02",
+    "NZ2-04"
+   ],
+   "gap": "Psychophysics, research measurement, statistics; training and permission for clinical research tasks"
+  },
+  {
+   "id": "cornea",
+   "label": "Cornea, contact lenses, intraocular pressure measurement",
+   "routes": [
+    "CX03"
+   ],
+   "gap": "Repeatability and agreement studies of measurements; where devices and samples come from"
+  },
+  {
+   "id": "retina",
+   "label": "Retinal disease and retinal mechanisms, with laboratory training",
+   "routes": [
+    "NZ2-01",
+    "CX04",
+    "R2G04"
+   ],
+   "gap": "How well you really know cell, animal and molecular methods; Macquarie also needs a grounding in nanomaterial synthesis"
+  },
+  {
+   "id": "myopia",
+   "label": "Myopia and visual development",
+   "routes": [
+    "NZ2-03",
+    "NZ2-04"
+   ],
+   "gap": "Longitudinal design, functional measurement, image and statistical analysis"
+  },
+  {
+   "id": "public",
+   "label": "Eye health services, public health, access to care",
+   "routes": [
+    "NZ2-06"
+   ],
+   "gap": "Epidemiology, qualitative or mixed methods, community partnerships and data governance"
+  },
+  {
+   "id": "data",
+   "label": "Fundus imaging, genetic or clinical data, willing to learn quantitative methods",
+   "routes": [
+    "CX01",
+    "R2G01"
+   ],
+   "gap": "Reproducible analysis, genetic and prediction designs; keeping the clinical question separate from the algorithm implementation"
+  },
+  {
+   "id": "optics",
+   "label": "Instruments, optics or bioengineering",
+   "routes": [
+    "CX02",
+    "NZ2-07",
+    "R2G05"
+   ],
+   "gap": "Mathematics, physics, signal and image analysis; whether there is a co-supervisor with complementary skills"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro-ophthalmology, willing to go beyond traditional eye outcomes",
+   "routes": [
+    "R2G08",
+    "R2G02",
+    "R2G07"
+   ],
+   "gap": "Neurological or psychiatric outcomes, confounding, longitudinal validation; how much of the work is actually ophthalmology"
+  }
+ ],
+ "interestNote": "These matches are suggested from research methods. They are not a promise from any university, and they do not mean a clinical background is an advantage in itself.",
+ "countries": {
+  "nz": "New Zealand",
+  "uk": "United Kingdom",
+  "au": "Australia",
+  "de": "Germany",
+  "us": "United States"
+ },
+ "places": {
+  "wuhan": "Wuhan",
+  "auckland": "Auckland",
+  "dunedin": "Dunedin",
+  "edinburgh": "Edinburgh",
+  "bradford": "Bradford",
+  "sydney": "Sydney",
+  "munich": "Munich",
+  "birmingham": "Birmingham, Alabama"
+ },
+ "nzCommon": {
+  "funding": "Supervision capacity and funding for 2027/28 are not confirmed. The current evidence supports contacting supervisors and taking the formal PhD route; this is not funded recruitment. Do not assume a university scholarship, CSC funding or project funding.",
+  "ask": "After my expected graduation, in my target start month in 2027 or 2028, would you have capacity to supervise me? If the direction fits, is there a funding route that covers an international student's living costs, tuition fees and necessary research costs, or would I need to compete for a university scholarship or other funding? Could you confirm the start month, the main and co-supervisors, and the period the funding would cover?",
+  "route": "The SOVS doctoral page welcomes research proposals in related areas, and Monica Acosta is also the general contact for SOVS doctoral enquiries; ABI has its own postgraduate office. Contact and apply through the unit where the supervisor actually works; the process is not the same across the whole university.",
+  "clinical": "If a research role involves clinical procedures on site, the university has to set out the training, supervision and permissions; you cannot infer them from a medical master's or from PhD status.",
+  "pick": "Do not contact all seven at once with the same template. Pick the 2–3 closest to your actual experience first, and prepare material that shows what you have actually done, what you want to solve and what training you still need.",
+  "src": [
+   "NZD01",
+   "NZD02",
+   "NZD23"
+  ]
+ },
+ "routes": [
+  {
+   "id": "NZ2-01",
+   "prev": "NZ06",
+   "tier": "B",
+   "country": "nz",
+   "place": "auckland",
+   "name": "Monica Acosta",
+   "uni": "University of Auckland",
+   "unit": "School of Optometry and Vision Science (SOVS), FMHS",
+   "role": "Associate Professor, head of the Cell and Molecular Biology of the Retina (CMBR) Laboratory",
+   "topic": "Retinal degeneration, neuroinflammation, OCT and ERG, and cellular and molecular mechanisms",
+   "signal": "The official profile lists both doctoral supervision eligibility and ‘Has Current Supervision Opportunity’; the tag gives no year, project or funding.",
+   "summary": "A 2023 study linked OCT hyperreflective foci, focal ERG and inflammatory markers in rats with diabetic retinopathy; in 2025 Acosta also took part in an ex vivo neurochemistry study of the myopic retina. If you have done fundus imaging or lab work, you could start from validating structure against function, and say clearly which methods you have really mastered. Extrapolate from animal evidence with care.",
+   "deadline": null,
+   "start": null,
+   "contact": [
+    {
+     "email": "m.acosta@auckland.ac.nz",
+     "note": "Personal university e-mail, publicly listed; also the general contact for SOVS doctoral enquiries"
+    }
+   ],
+   "rule": "The official SOVS doctoral page welcomes relevant research proposals.",
+   "read": [
+    {
+     "title": "Hyper-reflective dots in optical coherence tomography imaging and inflammation markers in diabetic retinopathy",
+     "url": "https://doi.org/10.1111/joa.13889",
+     "date": "2023-05-24 online; 2023-10 issue",
+     "who": "Monica L Acosta is an author and the corresponding author",
+     "what": "Hyperglycaemia and a DR rat model; links OCT hyperreflective foci and focal ERG with inflammatory and glial cell markers.",
+     "use": "Ask about the missing link between the imaging phenotype and the tissue mechanism.",
+     "limit": "Animal-model evidence; you cannot say it establishes a diagnostic standard in humans.",
+     "src": [
+      "NZD11"
+     ]
+    },
+    {
+     "title": "Atropine restores retinal glutamate / γ-aminobutyric acid levels in vitro in an experimental chick model of myopia",
+     "url": "https://doi.org/10.1016/j.visres.2025.108656",
+     "date": "2025-06-19 online; 2025-09 issue",
+     "who": "Monica L Acosta and John R Phillips are both co-authors",
+     "what": "Ex vivo retinal neurochemistry study in a chick myopia model.",
+     "use": "Shows the lab also works on myopia mechanisms and retinal neurotransmitters; use it to decide whether you want a lab-based route.",
+     "limit": "Ex vivo pharmacology results cannot be extrapolated to clinical doses or efficacy in children.",
+     "src": [
+      "NZD12"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "have worked on fundus imaging, OCT layer analysis, or phenotyping of DR or AMD cases",
+     "then": "Turn clinical questions into reproducible imaging endpoints, masked grading rules and phenotype groups; look at structure–function associations in data you have permission to use.",
+     "evidence": "A one-page method note marking what you did alone and what you assisted with; you can add a de-identified example or a demonstration on public data."
+    },
+    {
+     "if": "have worked with retinal animal models, immunostaining, cell experiments or ERG",
+     "then": "You will find it easier to propose experiments that link OCT, ERG and molecular mechanisms.",
+     "evidence": "A workflow diagram, the controls you set up, problems you troubleshot and the steps you were responsible for."
+    },
+    {
+     "if": "mostly do clinical rotations and have little lab or quantitative experience",
+     "then": "First ask whether you could start from imaging or functional phenotypes, and how lab training and co-supervision would be arranged; an established platform does not mean you can skip methods training.",
+     "evidence": "List the skills you are willing to learn and the time you can give; do not overstate your animal or lab skills."
+    }
+   ],
+   "skills": [
+    "Build up experimental design, repeatability, masking and quantitative analysis as the project requires.",
+    "Wet-lab projects usually mean learning animal, tissue and cell techniques and research ethics; imaging projects also need reproducible image measurement and basic statistics."
+   ],
+   "question": {
+    "zh": "Could OCT hyperreflective foci in DR be a PhD project: tracking how they change over time in relation to microglial activity and focal retinal function, to separate inflammatory activity from irreversible structural damage? Could the team's current models and data support that kind of validation?",
+    "en": "Could a PhD investigate how OCT hyper-reflective foci track microglial activity and local retinal function over time in diabetic retinopathy, and whether this distinguishes inflammatory activity from irreversible structural damage?"
+   },
+   "next": [
+    "Of the two papers, pick the one closest to your experience and write 150–200 words on how you understand the methods, plus one unresolved question.",
+    "Prepare a one-page research statement: master's type, thesis title, expected graduation date, methods you already have, techniques you want to learn.",
+    "Use the e-mail address above to ask about the direction, target start month and funding; once you get a reply, follow the FMHS process."
+   ],
+   "gaps": [
+    "Your willingness to do animal or ex vivo research is not known yet.",
+    "The specific project, the main supervisor's capacity, data and lab resources, and 2027/28 funding are all unconfirmed."
+   ],
+   "src": [
+    "NZD01",
+    "NZD03",
+    "NZD11",
+    "NZD12",
+    "NZD23"
+   ],
+   "url": "https://profiles.auckland.ac.nz/m-acosta"
+  },
+  {
+   "id": "NZ2-02",
+   "prev": "NZ07",
+   "tier": "B",
+   "country": "nz",
+   "place": "auckland",
+   "name": "Steven Dakin",
+   "uni": "University of Auckland",
+   "unit": "SOVS, FMHS",
+   "role": "Professor (not the current Head of School)",
+   "topic": "Visual psychophysics, amblyopia, visual neuroscience, objective measurement of vision",
+   "signal": "The official profile shows ‘Has Current Supervision Opportunity’; the SOVS doctoral page lists his supervision areas and a past amblyopia detection project.",
+   "summary": "In 2024 he took part in BALANCE, a feasibility trial in children with amblyopia: 32 were enrolled and 20 completed the final visit, so adherence and retention are research questions in their own right. In 2025 he also published psychophysics and fMRI work. If you lean towards clinical amblyopia, prepare visual endpoints and a statistical plan first; for psychophysics or imaging, check the training requirements separately.",
+   "deadline": null,
+   "start": null,
+   "contact": [
+    {
+     "email": "s.dakin@auckland.ac.nz",
+     "note": "Personal university e-mail, publicly listed; if the unit or process is unclear, use the Acosta general enquiry contact on the SOVS doctoral page"
+    }
+   ],
+   "rule": "SOVS welcomes research proposals in related areas. An internationally co-authored paper does not mean training can be shared with another university.",
+   "read": [
+    {
+     "title": "Feasibility of a new ‘balanced binocular viewing’ treatment for unilateral amblyopia in children aged 3–8 years (BALANCE): results of a phase 2a randomised controlled feasibility trial",
+     "url": "https://doi.org/10.1136/bmjopen-2023-082472",
+     "date": "2024-07-30",
+     "who": "Steven C Dakin is a co-author",
+     "what": "Randomised feasibility trial with 32 children enrolled, 20 of whom completed the final visit at 16 weeks; assessed adherence, retention and visual outcomes.",
+     "use": "Frame your question around home delivery, adherence and measuring visual function, instead of only asking whether a treatment works.",
+     "limit": "It does not show that binocular viewing treatment is better than standard treatment; an international collaborative paper does not mean Auckland has a place on the same trial now.",
+     "src": [
+      "NZD13"
+     ]
+    },
+    {
+     "title": "Spatial frequency adaptation modulates population receptive field sizes",
+     "url": "https://doi.org/10.7554/eLife.100734",
+     "date": "2025-09-26 published; 2025-10-31 correction",
+     "who": "Authors include Steven C Dakin and D Samuel Schwarzkopf",
+     "what": "Human study combining visual psychophysics with fMRI population receptive field modelling.",
+     "use": "A concrete methods entry point linking ophthalmology with cognitive and computational neuroscience.",
+     "limit": "Not an amblyopia clinical trial. Read the corrected version: the correction changed the methods text; the original analysis and results did not change.",
+     "src": [
+      "NZD14",
+      "NZD15"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "have done strabismus and amblyopia, binocular vision or children's vision assessment",
+     "then": "Help define clinical phenotypes, reproducible visual endpoints, procedures for studies with children and adherence questions.",
+     "evidence": "State which tests you used, what your research role was, and whether patient-related work was supervised training."
+    },
+    {
+     "if": "are willing to build programming and quantitative skills",
+     "then": "Visual experiment design, psychophysical data processing, eye-tracking or imaging analysis.",
+     "evidence": "A small reproducible analysis, or psychometric curve fitting on public or simulated data."
+    },
+    {
+     "if": "are interested in neuroimaging but have no MRI or programming experience",
+     "then": "First ask whether there is a training path co-supervised across clinical vision and neuroscience; do not say outright that you are ready to do fMRI modelling on your own.",
+     "evidence": "List your actual level in statistics, Python or MATLAB and signal processing, and your plan to fill the gaps."
+    }
+   ],
+   "skills": [
+    "Psychophysical experiments, repeated-measures statistics and reliability analysis are a good starting point.",
+    "Computational or imaging routes need strong programming, mathematics and experimental control; how much depends on the project.",
+    "Clinical research with children needs an understanding of adherence, missing data and feasibility endpoints, not only statistical significance."
+   ],
+   "question": {
+    "zh": "In binocular treatment studies for amblyopia, could baseline interocular suppression and objectively measured home adherence go into a pre-specified analysis model, to better explain individual differences in visual improvement and make later trials more feasible?",
+    "en": "Could a PhD combine baseline interocular suppression with objective home-treatment adherence to explain variation in visual improvement and improve the feasibility of future binocular amblyopia trials?"
+   },
+   "next": [
+    "Choose between clinical amblyopia and computational vision, and make that the focus of your first e-mail.",
+    "Read the feasibility and loss-to-follow-up sections of BALANCE; if you choose imaging, also read the corrected eLife version and the correction notice.",
+    "Use a one-page research statement to show the clinical questions you can bring and the quantitative training you need, and ask about a target month in 2027/28."
+   ],
+   "gaps": [
+    "The clinical and computational routes need very different skills, and your current level is not known yet.",
+    "International collaborators, co-supervisors, data access and 2027/28 capacity are unconfirmed."
+   ],
+   "src": [
+    "NZD01",
+    "NZD04",
+    "NZD13",
+    "NZD14",
+    "NZD15",
+    "NZD23"
+   ],
+   "url": "https://profiles.auckland.ac.nz/s-dakin"
+  },
+  {
+   "id": "NZ2-03",
+   "prev": "NZ08",
+   "tier": "B",
+   "country": "nz",
+   "place": "auckland",
+   "name": "John Phillips",
+   "uni": "University of Auckland",
+   "unit": "SOVS, FMHS; Auckland Myopia Laboratory",
+   "role": "Dr, Senior Lecturer, PI of the Auckland Myopia Laboratory (address him as Dr Phillips, not Professor)",
+   "topic": "Myopia mechanisms, myopia control, retinal electrophysiology, epidemiology",
+   "signal": "The official page lists doctoral supervision eligibility and ‘Has Current Supervision Opportunity’; the SOVS doctoral page also lists his past myopia control projects.",
+   "summary": "In 2023 he and Turnbull studied how bifocal contact lenses affect retinal electrophysiology; a study of driving licence data, published online in 2025, is a way into population research, but it does not describe myopia trends in children. If you know myopia follow-up, axial length or OCT, put clinical endpoints and data quality first, and separate mechanism research from long-term treatment effects.",
+   "deadline": null,
+   "start": null,
+   "contact": [
+    {
+     "email": "j.phillips@auckland.ac.nz",
+     "note": "Personal university e-mail, publicly listed; get in touch with one specific myopia research question"
+    }
+   ],
+   "rule": "There is an SOVS doctoral research route.",
+   "read": [
+    {
+     "title": "Dual-focus contact lenses for myopia control modify central retinal electrophysiology in humans",
+     "url": "https://doi.org/10.1111/opo.13163",
+     "date": "2023-05-15 online; 2023-09 issue",
+     "who": "Authors: Philip R K Turnbull, Lucy K Goodman, John R Phillips",
+     "what": "20 participants; compares multifocal ERG responses under different contact lens conditions.",
+     "use": "Structural, functional and biomarker questions in myopia control are mechanism research that ophthalmology training can feed into.",
+     "limit": "Short-term electrophysiological changes cannot be used directly as a surrogate endpoint for long-term axial length control in children.",
+     "src": [
+      "NZD16"
+     ]
+    },
+    {
+     "title": "Stable myopia prevalence in New Zealand from 2001 to 2023 estimated from national driver licence data on unaided visual acuity",
+     "url": "https://doi.org/10.1080/08164622.2025.2491440",
+     "date": "2025-04-22 online; 2026-01 issue",
+     "who": "Co-authored by Wanyu Xu, Andrew V Collins and John R Phillips",
+     "what": "Estimates myopia trends from driving licence data for ages 25–44, using the licence condition on uncorrected visual acuity.",
+     "use": "Discuss calibration between administrative data and actual refraction, selection bias and validation.",
+     "limit": "Not a study of myopia prevalence in New Zealand children; a proxy measure is not a refraction-based diagnosis for each person.",
+     "src": [
+      "NZD17"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "have worked on myopia follow-up, or on refraction and axial length records",
+     "then": "Propose clinically relevant longitudinal questions and standardise the definitions of endpoints and covariates.",
+     "evidence": "A de-identified data dictionary and a note on the follow-up design, stating your permission to use the data."
+    },
+    {
+     "if": "have electrophysiology, OCT or basic lab experience",
+     "then": "You can connect your work to retinal response mechanisms in myopia control.",
+     "evidence": "State whether you can record and clean signals on your own, and whether you have repeatability and quality control experience."
+    },
+    {
+     "if": "are stronger in statistics or population research",
+     "then": "Start from myopia proxy measures, population heterogeneity and longitudinal statistics.",
+     "evidence": "Write a one-page bias analysis of the driving licence study, without presenting adult administrative data as a trend in prevalence among children."
+    }
+   ],
+   "skills": [
+    "Clinical myopia research needs an understanding of how refraction, axial length, age and follow-up time relate to each other.",
+    "Longitudinal or repeated-measures statistics and signal quality control, depending on the project.",
+    "You do not need to present a clinical ophthalmology background as contact lens fitting or as a licence to practise independently in New Zealand."
+   ],
+   "question": {
+    "zh": "Can early gmfERG changes caused by bifocal contact lenses predict later axial elongation? Does the team have longitudinal data to test that association, or would it consider a PhD project built around the structure–function relationship?",
+    "en": "Could early gmfERG responses to dual-focus lenses predict subsequent axial growth, and does the team have longitudinal data or a feasible study design to test that relationship?"
+   },
+   "next": [
+    "First decide whether your interest is a clinical myopia cohort, visual electrophysiology or animal mechanisms; one e-mail should not cover every route.",
+    "Show your contribution through one research step you actually did, and attach a one-page research statement.",
+    "Ask about the intended start month, available longitudinal data, co-supervisors, and how this fits with a university scholarship or other funding application."
+   ],
+   "gaps": [
+    "Supervision capacity has not been confirmed for 2027/28.",
+    "Whether a new PhD student can use the data, training on lab equipment and funding for international students are all to be confirmed."
+   ],
+   "src": [
+    "NZD01",
+    "NZD05",
+    "NZD16",
+    "NZD17",
+    "NZD23"
+   ],
+   "url": "https://profiles.auckland.ac.nz/j-phillips"
+  },
+  {
+   "id": "NZ2-04",
+   "prev": "NZ09",
+   "tier": "B",
+   "country": "nz",
+   "place": "auckland",
+   "name": "Phil Turnbull",
+   "uni": "University of Auckland",
+   "unit": "SOVS, FMHS; Virtual Eyes Lab",
+   "role": "Associate Professor (from 2026-02-01, according to the official profile)",
+   "topic": "Eye movements, VR, AI, objective vision assessment and device equity",
+   "signal": "The official page lists doctoral supervision eligibility and says he supervises Masters and PhD students; no specific 2027/28 position has been published.",
+   "summary": "A 2025 study used tablet eye tracking to assess colour vision deficiency in 33 participants aged 17–65, so it does not yet count as validated screening for children. If you want to move from ophthalmology to devices or AI, you can first contribute reference standards, clinical stratification and analysis of failure cases, then be clear about your programming training; do not report only overall accuracy.",
+   "deadline": null,
+   "start": null,
+   "contact": [
+    {
+     "email": "p.turnbull@auckland.ac.nz",
+     "note": "Personal university e-mail, publicly listed; get in touch with a clinical measurement question, not a vague ‘medicine plus AI’"
+    }
+   ],
+   "rule": "The official profile says he has PhD supervision experience; whether there is a specific vacancy now is unverified. The Virtual Eyes Lab description is not a job advert.",
+   "read": [
+    {
+     "title": "Diagnosing Colour Vision Deficiencies Using Eye Movements (Without Dedicated Eye-Tracking Hardware)",
+     "url": "https://doi.org/10.3390/jemr18050051",
+     "date": "2025-10-02",
+     "who": "Philip R K Turnbull and Steven C Dakin are co-authors",
+     "what": "33 participants aged 17–65; red–green colour vision deficiency assessed with the built-in features of an unmodified iPad Pro and automated analysis.",
+     "use": "Ask about external validation, failure modes and differences between devices in low-cost vision measurement.",
+     "limit": "Not a fully validated screening method for children; only 10 participants had colour vision deficiency, and classification performance from a small sample cannot be generalised directly.",
+     "src": [
+      "NZD18"
+     ]
+    },
+    {
+     "title": "Dual-focus contact lenses for myopia control modify central retinal electrophysiology in humans",
+     "url": "https://doi.org/10.1111/opo.13163",
+     "date": "2023-05-15 online; 2023-09 issue",
+     "who": "Philip R K Turnbull is the first author",
+     "what": "Uses multifocal ERG to look at retinal function under different contact lens conditions.",
+     "use": "His work also covers physiological signals and clinical vision measurement, where medical training can connect with engineering methods.",
+     "limit": "Differences in physiological signals do not prove long-term clinical efficacy.",
+     "src": [
+      "NZD16"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "are good at eye examinations, case stratification and clinical study design",
+     "then": "Define reference standards, clinical endpoints, failure cases and usability requirements for device development.",
+     "evidence": "A one-page diagnostic validation plan: target population, reference standard, inclusion and exclusion criteria, main measures, how missing data are handled."
+    },
+    {
+     "if": "have experience with Python, MATLAB, or image or signal processing",
+     "then": "Eye-tracking data cleaning, repeatability analysis, cross-device testing, algorithm validation.",
+     "evidence": "A small analysis that runs, or a public code sample, marking the parts you did alone."
+    },
+    {
+     "if": "have no engineering background but want to move into AI or VR",
+     "then": "First ask whether a clinical-validation PhD or co-supervision is possible, and be clear about which algorithm and development work you would do yourself.",
+     "evidence": "Define the technical need through a clinical question, instead of only writing ‘I want to learn AI’."
+    }
+   ],
+   "skills": [
+    "Statistical evaluation, reference standards, repeatability, external validation and error analysis are more useful than reporting accuracy alone.",
+    "Algorithm development projects need programming and signal or image processing; clinical validation projects also need basic data skills."
+   ],
+   "question": {
+    "zh": "When tablet eye-tracking colour vision testing is extended to children or real eye clinic populations, which factors are most likely to make the test fail or lower its accuracy? Could an external validation study be designed across devices and lighting conditions, with repeated measurements?",
+    "en": "When extending tablet-based colour-vision assessment to children or clinical populations, could a PhD examine failure modes and repeatability across devices, lighting conditions and participant characteristics?"
+   },
+   "next": [
+    "Read the methods and participant mix of the 2025 paper, and write down one clinical setting outside its scope.",
+    "Prepare a draft diagnostic validation plan or a small data piece, and say whether you want to do the clinical, statistical or algorithm part.",
+    "Ask about 2027/28 capacity, co-supervision, and project or university scholarship funding."
+   ],
+   "gaps": [
+    "Your programming and mathematics background is not known yet.",
+    "Whether the project needs you to develop hardware or algorithms on your own is unknown.",
+    "Funding, data and supervision arrangements for 2027/28 are to be confirmed."
+   ],
+   "src": [
+    "NZD01",
+    "NZD06",
+    "NZD18",
+    "NZD16",
+    "NZD23"
+   ],
+   "url": "https://profiles.auckland.ac.nz/p-turnbull"
+  },
+  {
+   "id": "NZ2-05",
+   "prev": "New",
+   "tier": "B",
+   "country": "nz",
+   "place": "auckland",
+   "name": "Jay South",
+   "uni": "University of Auckland",
+   "unit": "SOVS, FMHS",
+   "role": "Dr, Research Fellow; officially listed as an accredited doctoral supervisor",
+   "topic": "Strabismus, amblyopia and binocular vision, treatment adherence, visual function and rehabilitation after stroke",
+   "signal": "Of the seven, she gives the most direct public invitation to get in touch: she is eligible to supervise doctoral students and explicitly welcomes enquiries from research students in amblyopia, binocular vision, children's vision screening, neurological vision impairment, rehabilitation and related areas.",
+   "summary": "Her official supervision page explicitly welcomes enquiries from research students in these areas; her current research page covers visual function and rehabilitation after stroke, and also lists a project on monitoring adherence to spectacle wear. The MAGNIFY trial is complete; the old protocol is neither a result nor a recruitment notice. If you lean towards strabismus and amblyopia or neuro-ophthalmology, choose one main line first, and ask what stage the project is at.",
+   "deadline": null,
+   "start": null,
+   "contact": [
+    {
+     "email": "jay.south@auckland.ac.nz",
+     "note": "The e-mail on her current official profile; do not use the address from older papers or the patient contact address of the stroke clinic"
+    }
+   ],
+   "rule": "The Teaching & supervision page explicitly welcomes enquiries from research students in related areas. Welcoming enquiries does not mean she can be sole main supervisor for any topic, and it does not guarantee funding or a place.",
+   "read": [
+    {
+     "title": "Visual Dysfunction Following Stroke",
+     "url": "https://profiles.auckland.ac.nz/jay-south/grants",
+     "date": "Start and end dates not published; current page as of 2026-12-14",
+     "who": "A research programme described on Jay South's own research page; the university's Stroke Research Clinic team page also lists her",
+     "what": "Cross-disciplinary research on visual function after stroke, specialist assessment and barriers to rehabilitation, neuroplasticity and rehabilitation.",
+     "use": "A concrete entry point linking neuro-ophthalmology, rehabilitation and care pathways.",
+     "limit": "The project description does not mention a 2027/28 student position, available data or a scholarship; you also cannot say it is new in 2026.",
+     "src": [
+      "NZD08",
+      "NZD24"
+     ]
+    },
+    {
+     "title": "SpecsOn – Objective Monitoring of Spectacle Wear",
+     "url": "https://profiles.auckland.ac.nz/jay-south/grants",
+     "date": "Start and end dates not published; still on the current research page on 2026-12-14",
+     "who": "Listed under Selected Research Projects on Jay South's official profile",
+     "what": "Development and evaluation of an objective system for monitoring adherence to spectacle wear, relevant to amblyopia treatment in children.",
+     "use": "Connects clinical adherence, sensor data and how treatment actually goes in daily life.",
+     "limit": "This round found no new 2023–2026 results paper and no 2027/28 PhD plan; ask first what stage the project is at.",
+     "src": [
+      "NZD08"
+     ]
+    }
+   ],
+   "history": "The 2022 MAGNIFY paper is a trial protocol; the current project page says the trial is complete and the results are being prepared for publication. The paper reports neither 2026 results nor open recruitment, and the data are not open.",
+   "historySrc": [
+    "NZD08",
+    "NZD25"
+   ],
+   "contribute": [
+    {
+     "if": "have taken part in strabismus, amblyopia, binocular vision or paediatric ophthalmology research",
+     "then": "Raise questions on treatment adherence and functional outcomes, and set reproducible phenotype and follow-up measures.",
+     "evidence": "Describe your experience with research examinations and what you were solely responsible for, keeping clinical training and research methods apart."
+    },
+    {
+     "if": "are interested in neuro-ophthalmology, stroke rehabilitation or health services research",
+     "then": "Identifying visual impairment after stroke, patient pathways, unmet rehabilitation needs and outcome measurement.",
+     "evidence": "A one-page framework of ‘population, measurement, referral and rehabilitation outcomes’, stating the statistical or qualitative training you need."
+    },
+    {
+     "if": "want to join the analysis of the completed MAGNIFY data",
+     "then": "This can only be designed after the supervisor confirms data access, the questions still open and an independent PhD contribution.",
+     "evidence": "Read the 2022 trial protocol first, and be aware that it is not a results paper."
+    }
+   ],
+   "skills": [
+    "Clinical vision and binocular vision measurement, repeatability, longitudinal statistics, adherence and quality control of sensor data.",
+    "Neurorehabilitation or care pathway projects may need training in patient-reported outcomes and mixed methods.",
+    "Permission for clinical procedures in New Zealand and PhD admission have to be confirmed separately."
+   ],
+   "question": {
+    "zh": "If standardised assessment of visual fields, ocular alignment and binocular vision were added for stroke patients, would it find rehabilitation needs that the usual pathway misses? How do those needs relate to later referral and functional outcomes? What kind of study design does the team need most now?",
+    "en": "Could a PhD test whether standardised visual-field, ocular-motility and binocular assessments identify unmet rehabilitation needs after stroke, and how these findings relate to referral and functional outcomes?"
+   },
+   "next": [
+    "If your interest is strabismus and amblyopia, focus on objective adherence; if it is neuro-ophthalmology, use the stroke question. Do not string both into one long list.",
+    "In the e-mail, ask directly whether the project is now at the development, recruitment, analysis or follow-up stage.",
+    "Ask whether she is willing to be main supervisor, which co-supervisors would be needed, and the funding and start date for 2027/28."
+   ],
+   "gaps": [
+    "Unverified new papers have not been counted as 2023–2026 output; the evidence used is the current official research programme.",
+    "Main supervisor arrangement, project stage, funding for international students and 2027/28 capacity are all to be confirmed."
+   ],
+   "src": [
+    "NZD01",
+    "NZD07",
+    "NZD08",
+    "NZD24",
+    "NZD25",
+    "NZD23"
+   ],
+   "url": "https://profiles.auckland.ac.nz/jay-south/teaching"
+  },
+  {
+   "id": "NZ2-06",
+   "prev": "NZ10",
+   "tier": "B",
+   "country": "nz",
+   "place": "auckland",
+   "name": "Jacqueline (Jacqui) Ramke",
+   "uni": "University of Auckland",
+   "unit": "SOVS, FMHS; Community Eye Health",
+   "role": "Associate Professor; eligible to supervise doctoral students; also holds a joint appointment at LSHTM",
+   "topic": "Equity in eye health, health services research, epidemiology, qualitative and quantitative methods",
+   "signal": "The official profile lists PhD/Doctoral Accredited Supervisor; the SOVS doctoral page lists her areas as eye health services, routine big data and equity.",
+   "summary": "A 2025 study interviewed 30 patients whose diabetic eye care had been interrupted, looking at barriers to attending; in 2026 she took part in a multi-country analysis of effective cataract surgical coverage. This suits someone willing to turn clinical questions into epidemiological or mixed-methods research. Being on an HRC team project does not mean there is PhD funding; ask about methods training separately.",
+   "deadline": null,
+   "start": null,
+   "contact": [
+    {
+     "email": "j.ramke@auckland.ac.nz",
+     "note": "Use this university e-mail for an Auckland PhD; discuss the specific research and the home unit first"
+    }
+   ],
+   "rule": "The LSHTM joint appointment does not mean a dual degree, joint training or funding from both institutions.",
+   "read": [
+    {
+     "title": "Barriers and enablers of access to diabetes eye care in Auckland, New Zealand: a qualitative study",
+     "url": "https://doi.org/10.1136/bmjopen-2024-087650",
+     "date": "2025-01-30",
+     "who": "Jacqueline Ramke is a co-author",
+     "what": "Interviews with 30 patients whose diabetic eye care had been interrupted, using thematic analysis and a behavioural theory framework to study barriers to attending.",
+     "use": "Moves from clinical disease to ‘why patients cannot keep receiving care’; medical training helps define pathways and outcomes.",
+     "limit": "Qualitative findings cannot be read as the overall frequency of barriers; participants were mainly Pacific and Māori, so local community partnership and research governance cannot be skipped.",
+     "src": [
+      "NZD19"
+     ]
+    },
+    {
+     "title": "Effective cataract surgical coverage in adults aged 50 years and older: empirical estimates from population-based surveys in 68 countries and modelled estimates for 2000–30",
+     "url": "https://doi.org/10.1016/S2214-109X(25)00435-8",
+     "date": "2026-02-10 online; 2026-03 issue",
+     "who": "Jacqueline Ramke is on the author list",
+     "what": "Analysis and modelling of effective cataract surgical coverage from population survey data in 68 countries.",
+     "use": "A clear entry point linking medicine, public health and statistical modelling.",
+     "limit": "Co-authorship does not mean a student can access the same database; data and an independent PhD question have to be confirmed separately.",
+     "src": [
+      "NZD20"
+     ]
+    }
+   ],
+   "lead": {
+    "text": "HRC official project ‘Improving eye health among the most underserved populations in Aotearoa’: 2025, 36 months, budget NZ$399,783.50; Ramke is one of the research team members. This is a lead on the team's research funding, not open PhD funding; the exact start and end months are not published.",
+    "src": [
+     "NZD22"
+    ]
+   },
+   "contribute": [
+    {
+     "if": "know DR, cataract or eye clinic follow-up processes",
+     "then": "Define care pathways, disease severity, treatment outcomes and possible confounders precisely.",
+     "evidence": "Draw one patient pathway from real experience, separating what you observed from conclusions backed by data."
+    },
+    {
+     "if": "lean towards quantitative work and have cohort or statistics experience",
+     "then": "Cleaning and linking service data, analysing missing data and selection bias, or population coverage indicators.",
+     "evidence": "One R or Python analysis with a data dictionary, explaining sampling, confounding and uncertainty."
+    },
+    {
+     "if": "lean towards patient communication, qualitative or mixed methods",
+     "then": "Designing interview questions, thematic analysis, evaluating service implementation; the actual work needs guidance from and partnership with the local team.",
+     "evidence": "A one-page note on interviews and researcher reflexivity; clinical experience in China does not mean you understand the service context for Māori and Pacific people."
+    }
+   ],
+   "skills": [
+    "Epidemiology, study design, bias; the quantitative route needs statistical programming, and the qualitative route needs systematic methods and reflexivity.",
+    "Research involving Māori or Pacific people means learning cultural safety, community partnership and data governance under the guidance of local collaborators.",
+    "Clinical knowledge is a resource for study design; it does not replace training in public health methods."
+   ],
+   "question": {
+    "zh": "Could diabetic eye referrals, screening records and patient pathway interviews be combined to find the service barriers most open to change, with completed attendance, timely treatment and equity as pre-specified outcomes?",
+    "en": "Could a PhD combine diabetes eye-care pathway data with patient interviews to identify modifiable service barriers and evaluate effects on attendance, timely treatment and equity?"
+   },
+   "next": [
+    "Choose between DR service research and modelling cataract coverage in populations; you do not need to present yourself as knowing every method.",
+    "Prepare one page: research question, likely types of data, your clinical contribution, the methods you need to learn.",
+    "You can ask specifically whether the 2025 HRC project has an independent topic and linked funding suitable for a new PhD student, but do not write as if the project already offers a place."
+   ],
+   "gaps": [
+    "Data access for a PhD, community partnership arrangements and co-supervisors are unconfirmed.",
+    "2027/28 capacity and funding are to be confirmed."
+   ],
+   "src": [
+    "NZD01",
+    "NZD09",
+    "NZD19",
+    "NZD20",
+    "NZD22",
+    "NZD23"
+   ],
+   "url": "https://profiles.auckland.ac.nz/j-ramke"
+  },
+  {
+   "id": "NZ2-07",
+   "prev": "NZ11",
+   "tier": "B",
+   "country": "nz",
+   "place": "auckland",
+   "name": "Jason Turuwhenua",
+   "uni": "University of Auckland",
+   "unit": "Auckland Bioengineering Institute (ABI)",
+   "role": "Dr, Senior Research Fellow; eligible to supervise doctoral students",
+   "topic": "Objective vision testing, optokinetic nystagmus (OKN), eye movement signals and image algorithms, medical device validation",
+   "signal": "The official page lists doctoral supervision eligibility; the ABI doctoral page lists a PhD topic on automated OKN detection that he has supervised, which shows real supervision experience but not a current place.",
+   "summary": "His 2026 original study compared OKN detection methods in 22 adults with normal vision, giving a technical basis for objective vision testing. A medical background can contribute the target population, reference standards and the consequences of misclassification; algorithm-based projects need extra quantitative training, admission is assessed by ABI, and co-supervision also has to be confirmed.",
+   "deadline": null,
+   "start": null,
+   "contact": [
+    {
+     "email": "j.turuwhenua@auckland.ac.nz",
+     "note": "Personal university e-mail, publicly listed; for discussing projects"
+    },
+    {
+     "email": "bioeng-pgoffice@auckland.ac.nz",
+     "note": "ABI postgraduate office: whether someone with a medical background can apply to Bioengineering, and process questions"
+    }
+   ],
+   "rule": "Confirm through the ABI doctoral route; do not apply the internal FMHS or SOVS submission steps.",
+   "read": [
+    {
+     "title": "A Comparison of Centroid Tracking and Image Phase for Improved Optokinetic Nystagmus Detection",
+     "url": "https://doi.org/10.3390/jemr19010012",
+     "date": "2026-01-26",
+     "who": "Jason Turuwhenua is first and corresponding author, with ABI and SOVS affiliations",
+     "what": "22 adults with normal vision; compares commercial eye-tracking signals, centroid tracking and an image phase method for detecting low-amplitude, short-duration OKN.",
+     "use": "External validation in real clinical populations, measurement failure and device usability are concrete questions that link medicine and bioengineering.",
+     "limit": "A sample of healthy adults does not show validation in children or people with low vision; no PhD recruitment information.",
+     "src": [
+      "NZD21"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "know vision testing for children, people with low vision or patients who struggle to cooperate",
+     "then": "Define the clinical situations an objective test really needs to solve, the reference standard and acceptable error.",
+     "evidence": "One page on the target population, difficulties with current measurement, the main outcome and the consequences of misclassification, with no patient identifiers."
+    },
+    {
+     "if": "have programming, signal processing or image analysis experience",
+     "then": "Processing raw eye movement video or time series, and evaluating algorithms.",
+     "evidence": "Reproducible code on public or simulated data, explaining the filtering, detection and validation steps."
+    },
+    {
+     "if": "have no engineering background",
+     "then": "Start by discussing a clinical-validation project co-supervised by ABI and SOVS; whether you need preparatory training is for the faculty to decide.",
+     "evidence": "List your mathematics and programming background honestly, and ask about the main research responsibilities and training arrangements."
+    }
+   ],
+   "skills": [
+    "The algorithm route needs Python or MATLAB, image or signal processing and quantitative validation; the clinical-validation route also needs basic statistics.",
+    "Detecting OKN, estimating visual acuity accurately and improving clinical decisions are three different things.",
+    "Whether a medical master's meets the preparation requirements of an engineering PhD needs a written assessment from ABI."
+   ],
+   "question": {
+    "zh": "In children or clinical populations with low vision, can image-phase-assisted OKN detection still reduce missed detections while keeping repeatability and test time acceptable? Is it possible to run a prospective validation against standard visual acuity testing?",
+    "en": "Could a prospective study test whether image-phase-assisted OKN detection reduces missed responses in children or low-vision patients while preserving repeatability and practical testing time against a clinical reference?"
+   },
+   "next": [
+    "Write a one-page reading summary of the 2026 paper, saying where validation in healthy adults falls short of the target clinical population.",
+    "Prepare a clinical validation plan or a small signal analysis piece, and say which part you want to take on.",
+    "Check together the main and co-supervisors, ABI's assessment of your academic eligibility, engineering training, the 2027/28 start month and the source of funding; take process questions to the postgraduate office."
+   ],
+   "gaps": [
+    "The clinical question, your ability to do engineering work independently and the co-supervision all need a specific match.",
+    "ABI has not yet assessed whether it accepts your research training background.",
+    "Data access, equipment, 2027/28 capacity and funding are unconfirmed."
+   ],
+   "src": [
+    "NZD02",
+    "NZD10",
+    "NZD21",
+    "NZD23"
+   ],
+   "url": "https://profiles.auckland.ac.nz/j-turuwhenua"
+  },
+  {
+   "id": "CX01",
+   "tier": "B",
+   "country": "nz",
+   "place": "auckland",
+   "name": "William Schierding / Helen Danesh-Meyer",
+   "title": "Vision loss and glaucoma risk",
+   "uni": "University of Auckland",
+   "unit": "Department of Ophthalmology, FMHS",
+   "role": "Public PhD or sub-doctoral supervision project, co-supervised by Helen Danesh-Meyer and Schierding",
+   "topic": "Worried about your eyes? Machine/Deep Learning to Develop a Risk Score for Vision Loss",
+   "signal": "Schierding's official supervision page lists this project publicly; it uses large-scale clinical, environmental and genetic information to study vision loss and glaucoma progression. Display dates 2024-07-01 to 2034-04-01. That date range is display information for the entry and does not guarantee intake or funding at any point in those ten years.",
+   "summary": "In 2026 the team compared diagnosis-based and treatment-based case definitions of glaucoma, which gives an angle on how clinical labels are chosen; it did not validate prediction of future blindness. If you have done OCT, visual field or medical record research, you could discuss phenotypes, timelines and model calibration. Places and funding are not confirmed.",
+   "deadline": null,
+   "start": null,
+   "contact": [
+    {
+     "email": "w.schierding@auckland.ac.nz",
+     "note": "Only for contact that this specific public project currently allows"
+    }
+   ],
+   "rule": "The Department of Ophthalmology states publicly that it does not respond to general enquiries about potential PhD or postdoctoral positions. Only write if this public entry currently allows e-mail contact or the faculty has confirmed the channel; an e-mail address online does not mean you can bypass the department's process.",
+   "ruleSrc": [
+    "CXS01",
+    "CXS02"
+   ],
+   "read": [
+    {
+     "title": "Glaucoma in the UK Biobank: A Comparison of Diagnostic-Based versus Treatment-Based Definitions",
+     "url": "https://doi.org/10.1016/j.ophtha.2026.06.012",
+     "date": "2026-06-17 online; 2026-11 issue",
+     "who": "Schierding and Danesh-Meyer are both authors",
+     "what": "Original observational study comparing two case definitions, diagnosis records only versus ‘diagnosis plus evidence of treatment’; the latter is more strongly associated with known risk and severity measures.",
+     "use": "Leads to the question of how research labels affect results.",
+     "limit": "Does not show that either definition is already the gold standard.",
+     "src": [
+      "CXS04"
+     ]
+    },
+    {
+     "title": "Neurodegeneration in Glaucoma: Microstructural Magnetic Resonance Imaging Evidence Within and Beyond the Visual Pathway",
+     "url": "https://doi.org/10.1167/iovs.67.8.34",
+     "date": "2026-07; UK Biobank lists it online on 2026-07-13",
+     "who": "Zhang, Kwon, Danesh-Meyer, Schierding",
+     "what": "Observational study of associations between multimodal MRI and glaucoma and OCT measures.",
+     "use": "Shows that ophthalmology training can connect with visual neuroscience.",
+     "limit": "It did not validate prediction of future blindness in individuals and cannot establish the causal direction of degeneration. Only the abstract, authors and dates were checked; read the full text before an interview, especially the case definitions, time points and exclusion criteria.",
+     "src": [
+      "CXS05"
+     ]
+    }
+   ],
+   "dataNote": {
+    "text": "UK Biobank project 76765 is marked Current, with Danesh-Meyer as PI and Auckland as the lead institution; the page also still says ‘started in 2021, for three years’. Whether a new student can join, which data they can access and who pays all need to be explained by the supervisor.",
+    "src": [
+     "CXS06"
+    ]
+   },
+   "contribute": [
+    {
+     "if": "have done glaucoma clinical research, OCT and visual field interpretation or medical record review",
+     "then": "Organise the evidence into: how true cases are identified, how suspected cases are separated from confirmed ones, how treatment and follow-up times are recorded, and how progression that really matters to patients is defined.",
+     "evidence": "A note on phenotypes and timelines; do not claim in the e-mail that you can build complex genetic deep learning models on your own."
+    },
+    {
+     "if": "do not have a programming background yet",
+     "then": "Present ‘clinical phenotypes, reliable statistics, external evaluation’ as the main line of your training.",
+     "evidence": "Ask first who would be responsible for your day-to-day training in statistics and computing."
+    }
+   ],
+   "angle": "Within cohorts the supervisor is already authorised to use, study how different definitions of glaucoma cases or progression affect the calibration and transferability of risk models. Build an interpretable clinical baseline first, then see how much genetic or imaging information adds. When treatment variables are used to identify cases, check whether they are known at the prediction time point; future treatment or outcomes must not go into the baseline.",
+   "firstYear": "A phenotype and timeline note the team accepts, a data quality report, a reproducible clinical baseline with calibration results, and a plan for external or temporally independent evaluation. If there are too few events or too little follow-up, switch to phenotype reliability or measurement questions; do not use a more complex model to hide a lack of data.",
+   "skills": [],
+   "question": {
+    "zh": "How can clinically meaningful phenotypes support prediction without bringing in information that is not yet available at the prediction time point? Does a PhD built on clinical phenotypes, statistical baselines and independent validation fit the project's current scope?",
+    "en": "How can clinically meaningful phenotypes support prediction without introducing information unavailable at the prediction time?"
+   },
+   "asks": [
+    "Does this entry currently plan to take PhD students, or is it mainly for short-term or sub-doctoral students? How is the research divided between new and current students?",
+    "Which data, time points and disease definitions does the existing UK Biobank project cover? Who is responsible for the costs and training for joining the project, the computing platform, and raw imaging and genetic data?",
+    "What exactly is being predicted: new glaucoma, surgery, visual field progression or actual vision loss? What event data and external evaluation data are available?",
+    "If your strength is clinical phenotyping, who supervises your statistical and computing training day to day? Do you have to be able to use R, Python or genetic analysis tools on your own before you start?",
+    "Who supports the scholarship application? To compete for a UoADS in FMHS, the supervisor has to endorse your research intention and submit a Supervisor Environment Letter before the deadline."
+   ],
+   "next": [
+    "First confirm whether this public entry currently accepts PhD applications and which designated channel to use.",
+    "Read the full text of both 2026 papers, focusing on case definitions, time points and exclusion criteria.",
+    "Prepare a one-page note on phenotypes and timelines."
+   ],
+   "gaps": [
+    "UK Biobank access for new members, the computing platform and costs.",
+    "Which raw or derived OCT, genetic and MRI data you can actually access.",
+    "Prediction time point, number of events, follow-up window; data for temporally independent or external evaluation."
+   ],
+   "src": [
+    "CXS01",
+    "CXS02",
+    "CXS03",
+    "CXS04",
+    "CXS05",
+    "CXS06"
+   ],
+   "url": "https://profiles.auckland.ac.nz/w-schierding/teaching"
+  },
+  {
+   "id": "CX02",
+   "tier": "B",
+   "country": "nz",
+   "place": "auckland",
+   "name": "Frédérique Vanholsbeeck",
+   "title": "OCT and multimodal imaging, 2027 CSC",
+   "uni": "University of Auckland",
+   "unit": "Department of Physics",
+   "role": "Professor; eligible to supervise doctoral students, with the Current Supervision Opportunity tag",
+   "topic": "Using optical coherence tomography and multimodal imaging to detect and understand non-communicable diseases",
+   "signal": "The 2027 CSC list, version of 2026-10-01, names her explicitly, with the topic of OCT and multimodal imaging for non-communicable diseases. The process requires you to contact the supervisor first for support, submit the university application before the 1 February deadline, and meet the English requirement before the university nominates you to CSC.",
+   "summary": "A supervisor on the CSC list does not mean the student has funding. Her 2026 study on visualising the optic axis in polarisation-sensitive OCT offers a methods angle; it is not diagnostic validation in human eyes. A medical background can contribute clinical questions and quality control; optics, programming or signal processing still have to be learnt as the project requires.",
+   "deadline": {
+    "date": "2027-02-01",
+    "note": "Submit the university application before the deadline; the exact time is not published"
+   },
+   "start": null,
+   "contact": [
+    {
+     "email": "f.vanholsbeeck@auckland.ac.nz",
+     "note": "The e-mail address given on the 2027 CSC list"
+    }
+   ],
+   "rule": "The 2027 CSC list explicitly allows contacting the supervisor first. CSC only applies if you meet the nationality and other eligibility conditions and accept the obligations of the agreement; if CSC does not apply, ask separately about other funding. This round did not confirm any other paid place in this team.",
+   "ruleSrc": [
+    "CXS07",
+    "CXS09"
+   ],
+   "read": [
+    {
+     "title": "Enhanced Optical Axis Visualization in Polarization-Sensitive OCT Using Density-Encoded Line Integral Convolution",
+     "url": "https://doi.org/10.1109/TVCG.2026.3737078",
+     "date": "Official outputs page 2026-10-09",
+     "who": "Tharan et al., with Vanholsbeeck as co-author",
+     "what": "Studies visualisation of the optic axis field in PS-OCT, evaluated on several tissues.",
+     "use": "Good for discussing measurement, visualisation and quantitative interpretation.",
+     "limit": "The available abstract does not show completed diagnostic validation for human eye disease; only the bibliographic record and the original abstract were seen.",
+     "src": [
+      "CXS10",
+      "CXS08"
+     ]
+    },
+    {
+     "title": "Low-cost reversible tandem lens mesoscope for brain imaging in rodents",
+     "url": "https://doi.org/10.1117/1.NPh.11.1.014306",
+     "date": "2024-03-08 online",
+     "who": "Jose et al., with Vanholsbeeck and Cheyne as joint corresponding authors",
+     "what": "Original study of device development and rodent brain imaging, combining optics, hardware and physiology experiments.",
+     "use": "Shows how this group works.",
+     "limit": "This is brain imaging, not an eye disease or clinical OCT paper.",
+     "src": [
+      "CXS11"
+     ]
+    }
+   ],
+   "dataNote": {
+    "text": "An earlier university interview did mention AMD and eye tissue, but recent papers also cover cartilage, brain and other tissues. First confirm whether there is an eye disease project for 2027; do not treat an OCT team in a physics department as one recruiting PhD students in fundus AI.",
+    "src": [
+     "CXS12",
+     "CXS08"
+    ]
+   },
+   "contribute": [
+    {
+     "if": "have done OCT image quality control, segmentation, lesion feature definition or clinical quantification",
+     "then": "Your strength is knowing what to measure, which changes are clinically meaningful and which artefacts would distort the conclusions.",
+     "evidence": "You still need to build up the signal processing, mathematics, programming or optics the project requires. Building an optical setup from scratch and analysing existing raw data are two very different kinds of PhD training."
+    }
+   ],
+   "angle": "Using the team's existing imaging platform and lawful eye tissue or clinical collaborations, study the repeatability of one OCT measure, its sensitivity to image quality and its association with a clearly defined eye disease phenotype. For PS-OCT work, confirm that the raw polarisation and phase information needed was actually collected; no clinical OCT screenshot can reproduce this method. If the platform currently works only on non-ocular tissue, decide first if non-ocular biomedical imaging is acceptable to you.",
+   "firstYear": "A check of platform and data availability, a calibration and repeatability plan, a reproducible analysis of existing data, and a clinical evaluation goal agreed by an ophthalmology co-supervisor. If eye tissue or clinical data keep failing to materialise, ask before accepting an offer whether the fallback project would take you completely off your career path.",
+   "skills": [],
+   "question": {
+    "zh": "Could the current project support a PhD centred on eye disease, focused on measurement repeatability or clinically meaningful OCT features, with an ophthalmology co-supervisor?",
+    "en": "Would your current programme support an eye-focused PhD emphasizing measurement repeatability or clinically meaningful OCT features, with an ophthalmology co-supervisor?"
+   },
+   "asks": [
+    "Does the 2027 work plan already include an eye disease or eye tissue project with a clinical partner, or only a general OCT technology area?",
+    "Would you mainly do instrument development, signal processing, visualisation or clinical validation? Which skills are entry requirements, and which can the team teach?",
+    "Should a medical master's graduate enrol in Physics, Medical Imaging or another doctoral subject? Who can formally confirm the equivalence of your degree and research training?",
+    "Which raw data channels, calibration devices, experimental samples and permissions are needed? What is the fallback project if the clinical partnership is delayed?",
+    "Beyond CSC nomination and tuition, who pays for optical consumables, the imaging platform, sample processing, software and computing, and conferences? When must the support letter and research plan be finished?"
+   ],
+   "next": [
+    "First confirm whether CSC applies to you.",
+    "Read the PS-OCT abstract and the university interview, and write down one eye disease question you really care about.",
+    "Contact the supervisor for support before 1 February."
+   ],
+   "gaps": [
+    "Whether there really is an eye disease project and an ophthalmology co-supervisor.",
+    "How instrument work and work on existing data are divided; the raw polarisation and phase channels needed.",
+    "Device calibration, permissions for tissue or clinical data, and training."
+   ],
+   "src": [
+    "CXS07",
+    "CXS08",
+    "CXS09",
+    "CXS10",
+    "CXS11",
+    "CXS12"
+   ],
+   "url": "https://profiles.auckland.ac.nz/f-vanholsbeeck/about"
+  },
+  {
+   "id": "CX03",
+   "tier": "B",
+   "country": "nz",
+   "place": "dunedin",
+   "name": "Kelechi Ogbuehi / Logan Mitchell",
+   "title": "Corneal measurement and clinical quantification",
+   "uni": "University of Otago",
+   "unit": "Department of Medicine, Ophthalmology",
+   "role": "The current Medicine postgraduate page lists both under Ophthalmology",
+   "topic": "Corneal measurement, cross-linking-related experiments, clinical quantification",
+   "signal": "The current postgraduate page of the Otago Department of Medicine encourages medical and non-medical graduates to do research and lists Ogbuehi and Mitchell under Ophthalmology. It is a clear departmental research entry point; no new position with a 2027 deadline and a full funding package was found.",
+   "summary": "Their joint 2025 paper measured the UVA absorption of contact lens materials, which leads to questions on repeatability, calibration and experimental units; in vitro optical results do not show that a treatment is safe and effective. If you have research experience with the cornea, intraocular pressure or instruments, connect through one narrow measurement question.",
+   "deadline": null,
+   "start": null,
+   "contact": [
+    {
+     "email": "medicine.research-administrator@otago.ac.nz",
+     "note": "Confirm current projects and the enrolment route first"
+    },
+    {
+     "email": "kelechi.ogbuehi@otago.ac.nz",
+     "note": "Research contact e-mail listed on the page"
+    },
+    {
+     "email": "logan.mitchell@otago.ac.nz",
+     "note": "Research contact e-mail listed on the page"
+    }
+   ],
+   "rule": "Ask through the official Medicine research entry point about specific current projects and the enrolment route.",
+   "read": [
+    {
+     "title": "Ultraviolet A absorption coefficients of contact lenses for use in contact lens assisted corneal crosslinking for thin Corneas",
+     "url": "https://doi.org/10.1038/s41598-025-18056-0",
+     "date": "2025-09-29",
+     "who": "Ogbuehi, Wynn-Williams, Qu, Mitchell",
+     "what": "Compares UVA absorption across contact lens materials and conditions, and against existing human cornea data; a materials and optical measurement study.",
+     "use": "Leads to questions on repeatability, calibration and experimental units.",
+     "limit": "Does not directly show that any clinical treatment is safe or effective.",
+     "src": [
+      "CXS15"
+     ]
+    },
+    {
+     "title": "Profiling and factors associated with glaucoma diagnostic practice in sub-Saharan Africa—a cross sectional study of Nigerian and Ghanaian optometrists",
+     "url": "https://doi.org/10.1186/s12886-023-03083-0",
+     "date": "2023-08-08",
+     "who": "Ocansey et al.; Ogbuehi is a co-author, Mitchell is not on the author list",
+     "what": "Cross-sectional questionnaire with sampling weights and regression, studying diagnostic practice.",
+     "use": "Shows how ophthalmology training connects with health services research.",
+     "limit": "Does not describe the situation in New Zealand, and does not show that Otago has the same patient or survey data now.",
+     "src": [
+      "CXS16"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "have experience with the cornea, intraocular pressure, instrument measurement or lab experiments",
+     "then": "Pose one narrow question on ‘measurement error, tissue or material differences, clinical interpretation’: get repeatability, instrument calibration, experimental units and batch control right first, then study the effect of one variable.",
+     "evidence": "The measures you have taken, records of repeated measurements, calibration procedures."
+    },
+    {
+     "if": "are stronger in medical record analysis and clinical workflows",
+     "then": "Ask whether the team has corneal or glaucoma clinical data that can be used lawfully; do not rebuild an entire experimental system just to change direction.",
+     "evidence": "A one-page design for a study using clinical data."
+    }
+   ],
+   "angle": "Angle A: on an existing test bench, check the repeatability of one measurable indicator across materials and batches, and assess which layer of evidence is still missing between it and tissue function. This is only an experimental design direction; do not apply any cross-linking protocol to patients yourself. Angle B: within existing services or databases, study the diagnostic process, examination quality or follow-up completion, with a design suited to local New Zealand questions; the African collaborative paper does not show that a local project, ethics approval or partners are in place.",
+   "skills": [],
+   "question": {
+    "zh": "Which specific project already has the equipment, samples, day-to-day supervision and lab budget?",
+    "en": "Which specific project already has the equipment, samples, day-to-day supervision and laboratory budget in place?"
+   },
+   "asks": [
+    "Which part of the supervision does each of the two cover? Who has doctoral supervision capacity in this round, and who leads day-to-day lab work?",
+    "Is what is available now in vitro material, animal or human tissue, or hospital clinical records? Which department holds the equipment, and can students be trained on it and get regular time slots?",
+    "Is the primary endpoint optical absorption, tissue morphology or mechanics, or patient function? Which parts of the validation chain between them already exist, and which would a new PhD student have to supply?",
+    "In the statistics, is the independent unit the lens, the tissue donor, the patient or the eye? How are batches and the correlation between a person's two eyes handled?",
+    "Who is responsible for the living stipend, the tuition fee application and funding for lab consumables? If the scholarship is approved but lab funding falls short, can the main project still go ahead?"
+   ],
+   "next": [
+    "First write to the research administration e-mail to ask about current projects, the enrolment route and the right first contact.",
+    "Prepare a list of your actual experience with the cornea, intraocular pressure or instruments."
+   ],
+   "gaps": [
+    "Source and approval of in vitro material or tissue.",
+    "Instruments, technicians and time slots; measurement calibration and independent replication.",
+    "Clinical data access and partnerships with local services."
+   ],
+   "src": [
+    "CXS13",
+    "CXS14",
+    "CXS15",
+    "CXS16"
+   ],
+   "url": "https://www.otago.ac.nz/dsm-medicine/postgraduate/postgraduate-research-opportunities-at-the-department-of-medicine"
+  },
+  {
+   "id": "CX04",
+   "tier": "C",
+   "country": "nz",
+   "place": "dunedin",
+   "name": "Tania Slatter / Francesc March",
+   "title": "Translational retinal research",
+   "uni": "University of Otago",
+   "unit": "Medical Laboratory Science; Eye Research Otago",
+   "role": "Slatter is now Head of the Department of Medical Laboratory Science (Faculty of Health Professional Programmes) and OMNI Histology academic leader; March is now Honorary Associate Professor",
+   "topic": "Retinal inflammation, degeneration, drug mechanisms, clinical imaging",
+   "signal": "The old ‘Translational retinal research’ advert closed on 2025-06-09 and was listed under Pathology (Dunedin), so it is a historical lead. The Eye Research Otago page still lists research on retinal inflammation, degeneration, drug mechanisms and clinical services, but it is also a fundraising page: you cannot infer new places or funding from it, and the fundraising lead is not an admissions contact.",
+   "summary": "The old project has closed but the team is still there; the enrolling unit and any new place have to be checked again. March co-authored a 2026 OCTA study that controlled for image quality and the correlation between eyes; a cross-sectional difference does not show that treatment caused it. The mechanism work with Slatter has so far only been verified as conference abstracts. Choose clinical imaging or cell mechanisms as your one main line, based on your real experience.",
+   "deadline": null,
+   "start": null,
+   "contact": [
+    {
+     "email": "tania.slatter@otago.ac.nz",
+     "note": "Academic contact"
+    },
+    {
+     "email": "admin.mlsc@otago.ac.nz",
+     "note": "Current department administration e-mail, to confirm the enrolment and application route"
+    },
+    {
+     "email": "francesc.marchderibot@otago.ac.nz",
+     "note": "When you need information on a clinical co-supervisor"
+    }
+   ],
+   "rule": "Ask whether there is a new version of the project and what the current supervision arrangement is; do not write ‘I am applying for your group's open 2025 position’. The old advert's Pathology affiliation cannot be carried over to a new application; March's title and affiliation do not show an on-campus arrangement or eligibility to be main supervisor.",
+   "ruleSrc": [
+    "CXS18",
+    "CXS24",
+    "CXS19"
+   ],
+   "read": [
+    {
+     "title": "Macular superficial capillary plexus perfusion density after panretinal photocoagulation in diabetic retinopathy: an OCT angiography study",
+     "url": "https://doi.org/10.1186/s40942-026-00937-9",
+     "date": "2026-09-11",
+     "who": "Gonzalez-Cortes et al., with March as co-author, affiliated with Girona and Otago",
+     "what": "Cross-sectional OCTA comparison of 97 eyes, accounting for correlation between eyes and for image quality; no specific research funding.",
+     "use": "Methods reference for the clinical imaging branch.",
+     "limit": "There is no pre-treatment OCTA, and the authors state that the perfusion differences cannot be attributed to PRP. Not a paper co-authored with Slatter.",
+     "src": [
+      "CXS21"
+     ]
+    },
+    {
+     "title": "Pro Re Nata brolucizumab for early onset and treatment-naïve diabetic macular edema: A prospective study",
+     "url": "https://doi.org/10.1177/11206721241276576",
+     "date": "2024-08-14 online; 2025-05 issue",
+     "who": "Bilgic et al., with March as co-author, affiliated with Otago",
+     "what": "Prospective clinical study recording visual acuity, OCT structure and the course of treatment.",
+     "use": "Useful for discussing training in longitudinal clinical outcomes.",
+     "limit": "The abstract does not show a randomised controlled design; not seeing a given adverse event in a small sample does not show adequate safety. It also does not show that its data are available to a new Otago PhD student.",
+     "src": [
+      "CXS22"
+     ]
+    }
+   ],
+   "dataNote": {
+    "text": "The joint retinal mechanism lead comes only from two 2024 conference abstracts in the official outputs listing: Cresswell, Walker, March, Slatter, ‘Effects of amiloride and avastin on retinal pigmented epithelial cell fate pathways’ (NZ Journal of Medical Laboratory Science 78(3):152); March, Dolan, Slatter, ‘Amiloride in the retina: Fibrosis and inflammation modulation’ (RANZCO NZ Branch meeting). Only the abstract citations were verified; there is no peer-reviewed full text.",
+    "src": [
+     "CXS23"
+    ]
+   },
+   "contribute": [
+    {
+     "if": "have cell culture, histology or quantitative imaging experience (mechanism branch)",
+     "then": "Discuss reproducible validation of retinal or RPE cell states and of inflammatory or fibrotic phenotypes. Ask whether there is already groundwork on the cell model, sample source, disease relevance, toxicity and functional readouts, and independent replication.",
+     "evidence": "Changes in cell survival or markers do not mean a benefit to patients' vision."
+    },
+    {
+     "if": "are stronger in clinical research (clinical imaging branch)",
+     "then": "Discuss OCT and OCTA quality, the treatment timeline, repeated measurements and visual outcomes. First establish which authorised data and clinical supervision you can really get.",
+     "evidence": "This branch may sit with Medicine or a clinical team; do not assume it is the same funded project as Slatter's mechanism experiments."
+    }
+   ],
+   "firstYear": "Before you start, set out in writing one main branch, one specific question, the main and second supervisors, the enrolling unit, available platforms and funding; in the first year, complete a methods quality check, set up the core model or cohort, and reach a decision point on whether to continue or switch. If any part depends on a pharma collaboration or new cohort that has not been approved yet, have a fallback route that already has permission.",
+   "skills": [],
+   "question": {
+    "zh": "Who is now the main supervisor and day-to-day supervisor, and in which department?",
+    "en": "Who would currently act as primary supervisor and provide day-to-day supervision, and in which department would the PhD be registered?"
+   },
+   "asks": [
+    "Has the old 2025 project been renewed or re-advertised? Is enrolment now through Medical Laboratory Science, Pathology or Medicine?",
+    "Who is the main supervisor meeting the university's requirements, who supervises day to day in Dunedin, and in what form does March take part?",
+    "How far has the work behind the joint conference abstracts got, which materials are already set up, and how is the PhD topic separated from current students' work?",
+    "Can training, booking, consumables and technician fees for OMNI, histology and cell platforms go into the project budget?",
+    "In the clinical collaboration, who is the data controller, what ethics approval is there, and how does a new student get access? If international collaborative data are not available, is there still a topic that can be completed?",
+    "Is there clear project funding and support for a scholarship nomination? ‘A possible pharma collaboration’ or ‘donations welcome’ cannot replace funding documents."
+   ],
+   "next": [
+    "Write to ask about a new version of the project, the current enrolling unit and supervision arrangements.",
+    "Choose either mechanisms or clinical imaging as your main line."
+   ],
+   "gaps": [
+    "Whether the old project was renewed; the current enrolling unit.",
+    "A main supervisor based on site, and day-to-day lab supervision.",
+    "OMNI, cell and sample resources and charges; for clinical data held across institutions, the data controller, ethics and access for new members."
+   ],
+   "src": [
+    "CXS17",
+    "CXS18",
+    "CXS19",
+    "CXS20",
+    "CXS21",
+    "CXS22",
+    "CXS23",
+    "CXS24"
+   ],
+   "url": "https://www.otago.ac.nz/dsm-medicine/research/ophthalmology/eye-research-otago"
+  },
+  {
+   "id": "R2G01",
+   "tier": "A",
+   "country": "uk",
+   "place": "edinburgh",
+   "pool": "edinburgh",
+   "name": "PR-BIRD",
+   "title": "Precision Retinal Biomarkers for Inherited Retinal Diseases",
+   "uni": "University of Edinburgh",
+   "unit": "Edinburgh–Glasgow Precision Medicine DTP",
+   "role": "Main supervisor Roly Megaw, co-supervisors Tom MacGillivray and Chloe Stanton",
+   "topic": "Inherited retinal disease; imaging, visual function and genotype; predicting disease progression; clinical trial endpoints",
+   "signal": "Official project page, 2027 cohort.",
+   "summary": "Combines imaging, genotype and clinical data in inherited retinal disease to predict progression and build more sensitive trial endpoints; needs longitudinal statistics and image analysis. Suits an ophthalmology master's student who has worked with retinal cases, OCT, FAF or visual function follow-up. Shares places with the other Edinburgh Precision Medicine projects; one application can list up to three.",
+   "deadline": {
+    "date": "2027-01-11",
+    "note": "The page gives no exact time"
+   },
+   "start": "2027-09-13",
+   "contact": [
+    {
+     "email": "Roly.Megaw@ed.ac.uk",
+     "note": "Main supervisor"
+    },
+    {
+     "email": "precision.medicine@ed.ac.uk",
+     "note": "Process enquiries"
+    }
+   ],
+   "rule": "Formal applications go through EUCLID.",
+   "read": [
+    {
+     "title": "Precision Retinal Biomarkers for Inherited Retinal Diseases (PR-BIRD)",
+     "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/precision-retinal-biomarkers-for-inherited-retinal",
+     "date": "2027/28 project",
+     "who": "Roly Megaw, Tom MacGillivray, Chloe Stanton",
+     "what": "Original project page.",
+     "use": "A medical background is of real use here; you also need to show that you can learn, or already have, longitudinal statistics and image analysis.",
+     "limit": "There is no need to claim deep learning experience at the last minute to fit an AI label.",
+     "src": [
+      "R2GS05"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "have organised records of retinal cases, OCT, FAF, visual function and follow-up",
+     "then": "Prepare one real research example: ‘clinical question, data source, the analysis you did, findings, limitations’.",
+     "evidence": "An analysis example using longitudinal case or imaging data."
+    }
+   ],
+   "skills": [
+    "Longitudinal statistics, image analysis; basic R or Python."
+   ],
+   "next": [
+    "Using your thesis, put together one analysis example with longitudinal case or imaging data.",
+    "Look up the supervisors' recent research and list the clinical questions you can handle and your skill gaps.",
+    "Check with the admissions team when your degree will be completed and the conditions for submitting English results later.",
+    "Prepare the Recruitment Form."
+   ],
+   "gaps": [
+    "Your master's research area, your OCT, FAF and visual function experience, and your basic R or Python are unknown.",
+    "UK 2:1 equivalence and the shortened route for master's graduates have not been assessed individually yet.",
+    "International competition ratios and your personal chance of admission cannot be worked out from the number of projects."
+   ],
+   "src": [
+    "R2GS04",
+    "R2GS08",
+    "R2GS09",
+    "R2GS10",
+    "R2GS11",
+    "R2GS12",
+    "R2GS05"
+   ],
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/precision-retinal-biomarkers-for-inherited-retinal"
+  },
+  {
+   "id": "R2G02",
+   "tier": "A",
+   "country": "uk",
+   "place": "edinburgh",
+   "pool": "edinburgh",
+   "name": "Ocular microvascular reactivity and cerebral small vessel disease",
+   "title": "Deciphering the vasoreactivity signature in the human eye for personalised stratification and treatment response in cerebral small vessel disease",
+   "uni": "University of Edinburgh",
+   "unit": "Edinburgh–Glasgow Precision Medicine DTP",
+   "role": "Supervisors Ian MacCormick, Tom MacGillivray, Stuart King, Susanne van Veluw, Joanna Wardlaw",
+   "topic": "Retinal vascular responses; cerebral small vessel disease; dynamic imaging and signal processing; biomarkers in clinical cohorts and randomised trials",
+   "signal": "Official project page, 2027 cohort.",
+   "summary": "Uses DVA dynamic retinal vessel recordings to link cerebral small vessel disease, brain MRI and treatment response; methods include signal processing, multivariable analysis and longitudinal modelling. Suits someone willing to move from clinical ophthalmology to neuroscience, epidemiology and data research; clinical experience does not replace computing skills.",
+   "deadline": {
+    "date": "2027-01-11",
+    "note": "The page gives no exact time"
+   },
+   "start": "2027-09-13",
+   "contact": [
+    {
+     "email": "imaccorm@exseed.ed.ac.uk",
+     "note": "Main supervisor"
+    },
+    {
+     "email": "precision.medicine@ed.ac.uk",
+     "note": "Process enquiries"
+    }
+   ],
+   "rule": "Formal applications go through EUCLID.",
+   "read": [
+    {
+     "title": "Deciphering the vasoreactivity signature in the human eye",
+     "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/deciphering-the-vasoreactivity-signature-in-the",
+     "date": "2027/28 project",
+     "who": "Ian MacCormick et al.",
+     "what": "Original project page.",
+     "use": "First decide whether you enjoy handling data, checking models and explaining uncertainty every day.",
+     "limit": "Does not say that a medical degree is automatically acceptable.",
+     "src": [
+      "R2GS06"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "are willing to make R, Python and statistics the core of your training",
+     "then": "Clinical ophthalmology experience can connect to neuroscience, epidemiology and trial design.",
+     "evidence": "Show your analysis workflow with public or simulated data; put no unauthorised patient data in any application attachment."
+    }
+   ],
+   "skills": [
+    "Signal processing, mixed-effects and longitudinal statistics, cross-validation, MRI endpoints."
+   ],
+   "next": [
+    "Build a longitudinal analysis piece you can share, using simulated or anonymised data, without disclosing patient information.",
+    "Understand how waveforms, mixed effects, cross-validation and MRI endpoints relate.",
+    "Rank projects by interest within the same Edinburgh application; do not count it twice as a separate funding pool."
+   ],
+   "gaps": [
+    "Your mathematics and signal processing skills need to be shown; purely clinical experience does not replace programming.",
+    "The exact closing time and the date for submitting final degree evidence are to be confirmed."
+   ],
+   "src": [
+    "R2GS04",
+    "R2GS08",
+    "R2GS09",
+    "R2GS10",
+    "R2GS11",
+    "R2GS12",
+    "R2GS06"
+   ],
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/deciphering-the-vasoreactivity-signature-in-the"
+  },
+  {
+   "id": "R2G03",
+   "tier": "A",
+   "country": "uk",
+   "place": "edinburgh",
+   "pool": "edinburgh",
+   "name": "Free the Hippo",
+   "title": "Free the Hippo – to release Glaucoma Pressure",
+   "uni": "University of Edinburgh",
+   "unit": "Edinburgh–Glasgow Precision Medicine DTP",
+   "role": "Co-supervised by Carsten Gram Hansen, Pierre Bagnaninchi, Andrew Tatham and Craig Wheelock of Karolinska",
+   "topic": "Glaucoma; pressure sensing in trabecular meshwork cells; the Hippo pathway; microfluidics, quantitative imaging and omics",
+   "signal": "Official project page, 2027 cohort. The Q&A event on 8 December listed on the page has already taken place.",
+   "summary": "Glaucoma mechanism research on how trabecular meshwork cells sense intraocular pressure. People with cell culture, molecular lab or basic glaucoma research experience fit better; if you have only done clinical case research, you need wet-lab training. The Karolinska supervisor's involvement is a research collaboration, not a Swedish degree or a joint PhD.",
+   "deadline": {
+    "date": "2027-01-11",
+    "note": "The page gives no exact time"
+   },
+   "start": "2027-09-13",
+   "contact": [
+    {
+     "email": "Carsten.G.Hansen@ed.ac.uk",
+     "note": "Main supervisor"
+    },
+    {
+     "email": "precision.medicine@ed.ac.uk",
+     "note": "Process enquiries"
+    }
+   ],
+   "rule": "Formal applications go through EUCLID.",
+   "read": [
+    {
+     "title": "Free the Hippo – to release Glaucoma Pressure",
+     "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/free-the-hippo-to-release-glaucoma-pressure",
+     "date": "2027/28 project",
+     "who": "Carsten Gram Hansen et al.",
+     "what": "Original project page.",
+     "use": "Compare it with PR-BIRD: do you want the core of your PhD to be wet-lab work or patient data?",
+     "limit": "If you have only done clinical case research, be open about the gap in wet-lab training.",
+     "src": [
+      "R2GS07"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "have done cell culture, molecular experiments or basic glaucoma research",
+     "then": "Connects directly to the cell mechanism part of the project.",
+     "evidence": "Turn your lab records into a skills list, separating techniques you performed independently from those you only watched."
+    }
+   ],
+   "skills": [
+    "Cell culture or primary cells, quantitative imaging, omics."
+   ],
+   "next": [
+    "Turn your lab records into a skills list, separating techniques you performed independently from those you only watched.",
+    "Compare PR-BIRD with this project, and decide whether the core of your PhD is wet-lab work or patient data.",
+    "Apply through the same DTP process, up to three projects."
+   ],
+   "gaps": [
+    "Cell culture, quantitative imaging and omics skills unknown.",
+    "The Karolinska collaboration does not mean a joint degree or Swedish clinical eligibility."
+   ],
+   "src": [
+    "R2GS04",
+    "R2GS08",
+    "R2GS09",
+    "R2GS10",
+    "R2GS11",
+    "R2GS12",
+    "R2GS07"
+   ],
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/free-the-hippo-to-release-glaucoma-pressure"
+  },
+  {
+   "id": "R2G07",
+   "tier": "A",
+   "country": "uk",
+   "place": "edinburgh",
+   "pool": "edinburgh",
+   "name": "The eye and psychiatry: lithium treatment response",
+   "title": "Precision Psychiatry Through the Eye: Retinal Biomarkers for Predicting Lithium Response in Bipolar Disorder",
+   "uni": "University of Edinburgh",
+   "unit": "Edinburgh–Glasgow Precision Medicine DTP",
+   "role": "Supervisors Jasna Martinovic, Tom MacGillivray, Daniel Smith, Arno Onken",
+   "topic": "OCT, pupil, visual evoked potential and psychophysical data; lithium treatment response in bipolar disorder",
+   "signal": "Official project page, 2027 cohort.",
+   "summary": "The team plans to use OCT, pupil, visual evoked potential and psychophysical data to study lithium treatment response in bipolar disorder. It sits between psychiatry and visual neuroscience; it is not a clinical prediction test that is ready to use. A medical background lets you discuss ocular comorbidity, medication and measurement confounding; you have to accept training in statistics and computing.",
+   "deadline": {
+    "date": "2027-01-11",
+    "note": "UK local date; the page gives no exact time"
+   },
+   "start": "2027-09-13",
+   "contact": [
+    {
+     "email": "J.Martinovic@ed.ac.uk",
+     "note": "Main supervisor"
+    },
+    {
+     "email": "precision.medicine@ed.ac.uk",
+     "note": "Process enquiries"
+    }
+   ],
+   "rule": "Apply through Degree Finder; one application shared with the other Edinburgh projects, up to three.",
+   "read": [
+    {
+     "title": "Precision Psychiatry Through the Eye: Retinal Biomarkers for Predicting Lithium Response in Bipolar Disorder",
+     "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/precision-psychiatry-through-the-eye-retinal",
+     "date": "2027/28 project",
+     "who": "Jasna Martinovic et al.",
+     "what": "Original project page.",
+     "use": "A medical background can contribute OCT quality and eye disease confounding, interpretation of visual function and pupil measurements, and interpretability of outcomes.",
+     "limit": "Not a clinical prediction test that is ready to use.",
+     "src": [
+      "R2ROOT15"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "are willing to move into psychiatry and visual neuroscience",
+     "then": "OCT quality and eye disease confounding, interpretation of visual function and pupil measurements, interpretability of outcomes.",
+     "evidence": "Read the Helios-BD study protocol."
+    }
+   ],
+   "skills": [
+    "Statistics, Python or R, signal analysis."
+   ],
+   "question": {
+    "zh": "How do ocular comorbidity, drug exposure and measurement conditions affect the association between retinal measures and lithium response? How do you tell an association apart from a prediction that can be used prospectively?",
+    "en": "How might ocular comorbidity, medication exposure and measurement conditions affect the association between retinal markers and lithium response, and how can association be separated from prospectively usable prediction?"
+   },
+   "next": [
+    "If you are willing to change direction, read the Helios-BD protocol and weigh it within your three choices at most; it is not a separate scholarship pool."
+   ],
+   "gaps": [
+    "Degree equivalence and English; your eligibility with a medical master's still has to be assessed."
+   ],
+   "src": [
+    "R2ROOT11",
+    "R2ROOT12",
+    "R2ROOT13",
+    "R2ROOT14",
+    "R2ROOT15",
+    "R2ROOT17"
+   ],
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/precision-psychiatry-through-the-eye-retinal"
+  },
+  {
+   "id": "R2G08",
+   "tier": "A",
+   "country": "uk",
+   "place": "edinburgh",
+   "pool": "edinburgh",
+   "name": "Multimodal prediction in multiple sclerosis",
+   "title": "Predicting Progression in Multiple Sclerosis Using Wearable Technologies, Retinal Imaging and Blood Biomarkers",
+   "uni": "University of Edinburgh",
+   "unit": "Edinburgh–Glasgow Precision Medicine DTP (Collaborative, partner Celestra Health Systems)",
+   "role": "Supervisors Don Joseph Mahad, Tom MacGillivray, Sethu Vijayakumar, Georgia Andreopoulou, Trinh Duong (UCL)",
+   "topic": "Gait and smart insoles, OCT, MRI, blood markers; progression of multiple sclerosis",
+   "signal": "Official project page, 2027 cohort. A collaborative project usually involves at least three months in total of placement with the non-academic partner.",
+   "summary": "The first three aims are mainly about gait; OCT sits in the multimodal fusion aim, so this is not a pure ophthalmology PhD. A medical background can contribute interpretation of OCT neuroaxonal damage, identification of confounders such as optic neuritis, definition of clinical outcomes and longitudinal data quality. First ask about the actual ophthalmology tasks, supervision and placement arrangements.",
+   "deadline": {
+    "date": "2027-01-11",
+    "note": "UK local date; the page gives no exact time"
+   },
+   "start": "2027-09-13",
+   "contact": [
+    {
+     "email": "don.mahad@ed.ac.uk",
+     "note": "Main supervisor"
+    },
+    {
+     "email": "precision.medicine@ed.ac.uk",
+     "note": "Process enquiries"
+    }
+   ],
+   "rule": "Apply through Degree Finder; one application shared with the other Edinburgh projects, up to three.",
+   "read": [
+    {
+     "title": "Predicting Progression in Multiple Sclerosis Using Wearable Technologies, Retinal Imaging and Blood Biomarkers",
+     "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/collaborative-predicting-progression-in-multiple",
+     "date": "2027/28 project",
+     "who": "Don Joseph Mahad et al.",
+     "what": "Original project page.",
+     "use": "Worth comparing if you lean towards neuro-ophthalmology.",
+     "limit": "Not a fit if you only want to do eye imaging and not the gait part.",
+     "src": [
+      "R2ROOT16"
+     ]
+    }
+   ],
+   "contribute": [
+    {
+     "if": "lean towards neuro-ophthalmology",
+     "then": "Interpreting OCT neuroaxonal damage, identifying confounders such as optic neuritis, defining clinical outcomes, longitudinal data quality.",
+     "evidence": "You would need to cross into neurology, longitudinal statistics, and gait and wearable signals."
+    }
+   ],
+   "skills": [
+    "Longitudinal statistics, gait and wearable signals, neurology."
+   ],
+   "question": {
+    "zh": "On top of gait, MRI and blood markers, how much added predictive value can OCT provide? How should dropout, repeated measurements and a history of optic neuritis be handled?",
+    "en": "How much incremental predictive value does OCT add beyond gait, MRI and blood markers, and how should dropout, repeated measures and a history of optic neuritis be handled?"
+   },
+   "next": [
+    "First ask about the share of OCT work, day-to-day supervision, the timing of the industry placement and data availability, then choose among the three slots alongside PR-BIRD and the others."
+   ],
+   "gaps": [
+    "Degree equivalence and English.",
+    "The actual share of ophthalmology work."
+   ],
+   "src": [
+    "R2ROOT11",
+    "R2ROOT12",
+    "R2ROOT13",
+    "R2ROOT14",
+    "R2ROOT16",
+    "R2ROOT17"
+   ],
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/collaborative-predicting-progression-in-multiple"
+  },
+  {
+   "id": "R2G05",
+   "tier": "A",
+   "country": "uk",
+   "place": "bradford",
+   "name": "Bradford: OCT ageing correction",
+   "title": "Quantifying and Correcting the Effects of Ocular Ageing on Optical Coherence Tomography",
+   "uni": "University of Bradford",
+   "unit": "BBSRC Yorkshire Bioscience DTP (co-supervised with York)",
+   "role": "Supervisors Jonathan Denniss, Niall McLoughlin, Zhihong Huang",
+   "topic": "Age-related OCT artefacts; image restoration; physiological models and simulated data",
+   "signal": "Project advert linked directly from the official 2027 project directory.",
+   "summary": "Studies age-related loss of OCT scan quality, artefact correction and physiological models; it leans towards computing, engineering and optics, and recruits from computer science, engineering, mathematics, physics or related fields. More worth considering for an ophthalmology master's student with OCT algorithm, image quality or Python experience. The first round is only an expression of interest form (EOI); the website strongly discourages using AI to write it and expects you to write it yourself.",
+   "deadline": {
+    "date": "2027-01-06",
+    "time": "17:00",
+    "tz": "Europe/London",
+    "note": "17:00 UK time, which is 18:00 in Paris and 01:00 on 7 January in Beijing"
+   },
+   "start": "2027-10",
+   "contact": [
+    {
+     "email": null,
+     "note": "Official EOI form; supervisor contact details are in the official project advert"
+    }
+   ],
+   "rule": "The EOI page strongly discourages AI-written answers and asks you to use your own e-mail address. This page does not give EOI answers you could submit directly.",
+   "read": [
+    {
+     "title": "BBSRC Yorkshire Bioscience DTP 2027 project directory",
+     "url": "https://www.yorkshirebiosciencedtp.ac.uk/apply/",
+     "date": "2027 entry",
+     "who": "YBDTP",
+     "what": "Official directory.",
+     "use": "Confirm the project is listed and check the process.",
+     "limit": "York's own DTP projects do not take international students this round; that rule does not apply to this project, which is registered at Bradford and co-supervised by York.",
+     "src": [
+      "R2GS13",
+      "R2GS14"
+     ]
+    },
+    {
+     "title": "Quantifying and Correcting the Effects of Ocular Ageing on Optical Coherence Tomography",
+     "url": "https://www.findaphd.com/phds/project/quantifying-and-correcting-the-effects-of-ocular-ageing-on-optical-coherence-tomography/?p201763=",
+     "date": "2027 entry",
+     "who": "Jonathan Denniss, Niall McLoughlin, Zhihong Huang",
+     "what": "Project advert linked directly from the directory.",
+     "use": "Research content, recruitment background and funding terms.",
+     "limit": "The GBP 21,805 in the advert is the 2026/27 reference; 2027/28 is to be confirmed.",
+     "src": [
+      "R2GS15"
+     ]
+    },
+    {
+     "title": "2026-27 BBSRC Yorkshire Bioscience DTP Expression of Interest",
+     "url": "https://app.onlinesurveys.jisc.ac.uk/s/leeds/2026-27-bbsrc-yorkshire-bioscience-dtp-expression-of-interest-f",
+     "date": "Closes 2027-01-06 17:00 UK time",
+     "who": "YBDTP",
+     "what": "Official EOI form.",
+     "use": "The only thing to submit in the first round.",
+     "limit": "The form sends no automatic confirmation e-mail; save a record of the page after you submit.",
+     "src": [
+      "R2GS16"
+     ]
+    }
+   ],
+   "funding": "Four years of funding. The basic award pays only UK home tuition fees; an international student also needs one of the very few bursaries covering the fee difference, and Bradford is on the list of eligible universities. The DTP says that in 2026 each international place had more than 100 applicants; that is past competition, not your admission rate. Visa, IHS, travel insurance and travel to the UK are at your own cost. You must decide within 10 days of receiving an offer.",
+   "contribute": [
+    {
+     "if": "have OCT algorithm, image quality or Python experience",
+     "then": "Connects directly to image restoration and quality assessment.",
+     "evidence": "An imaging or programming piece you can show."
+    }
+   ],
+   "skills": [
+    "Computing, engineering, optics; imaging algorithms and programming."
+   ],
+   "next": [
+    "First check whether you have an imaging or programming piece you can show.",
+    "Fill in the EOI yourself, using your own e-mail address.",
+    "Take screenshots after submitting. You can choose at most two YBDTP projects; references and other documents are only needed once you are shortlisted for interview."
+   ],
+   "gaps": [
+    "The international fee difference must be confirmed in writing; a ‘fully funded’ label is not enough.",
+    "The arrangement of Bradford registration and York training needs confirming."
+   ],
+   "src": [
+    "R2GS13",
+    "R2GS14",
+    "R2GS15",
+    "R2GS16"
+   ],
+   "url": "https://www.yorkshirebiosciencedtp.ac.uk/apply/"
+  },
+  {
+   "id": "R2G04",
+   "tier": "A",
+   "country": "au",
+   "place": "sydney",
+   "name": "Macquarie retinal nanotherapy",
+   "title": "Nanotherapeutics for neuronal and retinal protection",
+   "uni": "Macquarie University",
+   "unit": "Scholarship number 20257848; industry partner CasBio Therapeutics",
+   "role": "Supervisor Vivek Gupta",
+   "topic": "Neuroprotection and retinal protection; nanoparticle design, synthesis, characterisation and delivery",
+   "signal": "Officially open to both domestic and international applicants.",
+   "summary": "The core is nanoparticle synthesis, characterisation and delivery, which clinical eye knowledge alone cannot cover. Suits a master's student with hands-on experience of ophthalmic drugs or nanomaterials. The advert gives a tuition offset and a living stipend of AUD 39,700 a year (indexed) for up to four years; the university's general page gives a different 2027 amount, so go by the award confirmation.",
+   "deadline": {
+    "date": "2027-03-01",
+    "note": "The page gives no exact time"
+   },
+   "start": null,
+   "startNote": "Start date not published",
+   "contact": [
+    {
+     "email": "vivek.gupta@mq.edu.au",
+     "note": "Send the EOI to the supervisor first"
+    }
+   ],
+   "rule": "Send the project EOI to the supervisor first; once you have support, apply through the university's research degree process and quote scholarship number 20257848 in the application.",
+   "read": [
+    {
+     "title": "Nanotherapeutics for neuronal and retinal protection",
+     "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/nanotherapeutics-for-neuronal-and-retinal-protection",
+     "date": "Closes 2027-03-01",
+     "who": "Vivek Gupta",
+     "what": "The specific scholarship advert.",
+     "use": "Skill requirements and funding terms.",
+     "limit": "No start date is given, so you cannot count on starting in 2027 straight after graduating.",
+     "src": [
+      "R2GS01"
+     ]
+    },
+    {
+     "title": "Doctor of Philosophy: entry requirements",
+     "url": "https://www.mq.edu.au/research/phd-and-research-degrees/explore-research-degrees/doctor-of-philosophy",
+     "date": "University general page",
+     "who": "Macquarie University",
+     "what": "PhD entry requirements; the general page gives a 2027 living stipend of AUD 40,900.",
+     "use": "Check yourself against the research experience requirement.",
+     "limit": "The general page amount does not apply to the specific award 20257848.",
+     "src": [
+      "R2GS02"
+     ]
+    }
+   ],
+   "funding": "Tuition offset and AUD 39,700 a year (full time, indexed), for up to four years; the route can be a one-year MRes, a three-year PhD, or a four-year MRes plus PhD. The university's general page gives AUD 40,900 for 2027; do not substitute that for the project amount yourself. Confirm the award's official amount, the amount and length of the offset, OSHC, and whether the award is reassessed when you move from MRes to PhD. The phrase ‘up to four years’ does not mean everyone who goes straight into the PhD gets four years of stipend.",
+   "contribute": [
+    {
+     "if": "have hands-on experience of nanoparticle synthesis, characterisation or biological validation",
+     "then": "You could consider going straight into the PhD or moving on from a research master's.",
+     "evidence": "A list of techniques you have really mastered. If you have none, do not make this a priority."
+    }
+   ],
+   "skills": [
+    "Nanoparticle synthesis and characterisation; chemistry, materials, nanomedicine."
+   ],
+   "next": [
+    "List the nanosynthesis, characterisation and biological validation techniques you have really mastered; if you have none, do not prioritise this route.",
+    "Prepare an EOI with your CV, transcripts and details of two referees, and send it to the supervisor yourself.",
+    "Once you have support, prepare the research proposal and academic documents following the university process; a formal application to the Faculty of Medicine, Health and Human Sciences needs evidence of supervisor support.",
+    "Ask whether you can start in 2027, about your master's completion date, the overseas tuition offset, OSHC, and the years of funding for each route."
+   ],
+   "gaps": [
+    "The first hurdle is synthesis and characterisation skill, not how close the topic is to ophthalmology.",
+    "The 2027 start date and the indexed amount are unclear.",
+    "Not everyone has to do the MRes; first have the research training in your existing master's assessed."
+   ],
+   "src": [
+    "R2GS01",
+    "R2GS02",
+    "R2GS03"
+   ],
+   "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/nanotherapeutics-for-neuronal-and-retinal-protection"
+  },
+  {
+   "id": "R2G06",
+   "tier": "B",
+   "country": "de",
+   "place": "munich",
+   "name": "TUM / MPI daylight, vision and circadian rhythms",
+   "title": "How daylight tunes sensory function: PhD in human visual and circadian neuroscience",
+   "uni": "TUM / Max Planck Institute for Biological Cybernetics",
+   "unit": "Translational Sensory & Circadian Neuroscience Unit",
+   "role": "Manuel Spitschan; funded by VELUX STIFTUNG",
+   "topic": "Retinal photoreceptors; psychophysics; pupil; circadian rhythms and melatonin",
+   "signal": "The advert states clearly that this is a four-year salaried post, E13 (75%).",
+   "summary": "Studies human responses to light through psychophysics, pupil and melatonin measures; requires a relevant master's, experience of human experiments and data analysis, R or Python, and availability for evening experiments. There is some overlap for a medical master's graduate who has done visual function, pupil or human-participant research. The degree-awarding university, the legal employer, international eligibility, language tests and the latest date for proof of graduation before starting are all missing, so it stays in B.",
+   "deadline": {
+    "date": "2027-02-26",
+    "note": "The page gives no exact time"
+   },
+   "start": "2027-06-01",
+   "startNote": "Can start from 2027-06-01",
+   "contact": [
+    {
+     "email": "manuel.spitschan@tum.de",
+     "note": "Only send an e-mail you wrote yourself"
+    }
+   ],
+   "rule": "The lab contact page says: ‘AI-generated emails will not receive a response.’ The job attachment also asks for ‘A brief statement on your use of AI generally and in preparing this application.’ Contact e-mails and statements of motivation must be your own original writing, and you must describe your use of tools honestly. This page does not give a ready-to-send e-mail or motivation letter for this post.",
+   "read": [
+    {
+     "title": "Open positions",
+     "url": "https://join.tscnlab.org/jobs.html",
+     "date": "Closes 2027-02-26",
+     "who": "Manuel Spitschan",
+     "what": "Job page.",
+     "use": "Read the requirements.",
+     "limit": "E13 75% is a pay grade and percentage, not take-home income; you cannot convert it into a fixed net amount.",
+     "src": [
+      "R2GS17"
+     ]
+    },
+    {
+     "title": "PhD in Human Visual and Circadian Neuroscience (one-page PDF)",
+     "url": "https://join.tscnlab.org/assets/jobs/20261207-tSCN-PhD-Human-Visual-and-Circadian-Neuroscience.pdf",
+     "date": "2026-12-07",
+     "who": "tSCN",
+     "what": "Original job PDF.",
+     "use": "Tasks, requirements, list of documents.",
+     "limit": "Does not say which university registers the degree, or what the international eligibility is.",
+     "src": [
+      "R2GS18"
+     ]
+    },
+    {
+     "title": "How to apply",
+     "url": "https://join.tscnlab.org/apply.html",
+     "date": "Current page",
+     "who": "tSCN",
+     "what": "Application instructions and contact rules.",
+     "use": "Confirm the documents and the statement on AI use.",
+     "limit": "‘No reply to AI e-mails’ applies to direct contact e-mails; do not read it as a ban on using AI for any of the materials.",
+     "src": [
+      "R2GS19"
+     ]
+    }
+   ],
+   "funding": "Four years at E13 (75%), funded by the VELUX foundation; the actual contract still has to be settled. Degree registration and fees are not stated, so you cannot infer a full international fee waiver. The employer, tax and social insurance, registration fees, exact workplace, relocation and visa support are not explained.",
+   "contribute": [
+    {
+     "if": "have done visual function, pupil or human-participant research",
+     "then": "Connects to the psychophysics and light-response experiments.",
+     "evidence": "Your own code, a writing sample, a statement on AI use."
+    }
+   ],
+   "skills": [
+    "Human experiments, data analysis, R or Python; evening experiments."
+   ],
+   "next": [
+    "First confirm the degree-awarding university, the contracting employer, eligibility for applicants from abroad and your master's completion date.",
+    "As required, write the e-mail and motivation statement yourself, and attach your own code, a writing sample and a statement on AI use.",
+    "Check the language requirements."
+   ],
+   "gaps": [
+    "Degree-awarding university unclear; international and language eligibility unclear.",
+    "Whether a medical master's in ophthalmology counts as a related field has to be assessed, and whether you will hold the master's degree before starting the job."
+   ],
+   "src": [
+    "R2GS17",
+    "R2GS18",
+    "R2GS19",
+    "R2GS20"
+   ],
+   "url": "https://join.tscnlab.org/jobs.html"
+  },
+  {
+   "id": "R2UAB",
+   "tier": "B",
+   "country": "us",
+   "place": "birmingham",
+   "name": "UAB Vision Science PhD",
+   "title": "Vision Science Graduate Program",
+   "uni": "University of Alabama at Birmingham",
+   "unit": "School of Optometry",
+   "role": "Committee review; three ten-week lab rotations, and you can choose a main supervisor after completing two",
+   "topic": "Ocular biology, systems neuroscience, biomedical optics, patient-based vision science",
+   "signal": "The official programme page still says ‘deadline 15 January each year, autumn entry’; whether a Fall 2027 programme can be selected after logging in was not checked, so it stays in B. Medical and health science backgrounds are listed as suitable preparation.",
+   "summary": "Committee review plus lab rotations: you do not need a commitment from a supervisor before applying, and can set out 2–3 research interests first. International applicants are interviewed online. Admitted PhD students get tuition, fees, individual health insurance and a stipend of USD 35,000 a year (USD 36,000 after reaching candidacy). The MS has no equivalent funding.",
+   "deadline": {
+    "date": "2027-01-15",
+    "note": "Usual annual date; status of the 2027 portal not verified",
+    "uncertain": true
+   },
+   "start": "2027-fall",
+   "startNote": "Autumn 2027, to be confirmed in the portal",
+   "contact": [
+    {
+     "email": "sincich@uab.edu",
+     "note": "Contact person on the degree page"
+    }
+   ],
+   "rule": "Apply through the committee. A reply from a supervisor is not admission; do not pick the MS, OD/MS or another Graduate Biomedical Sciences programme by mistake.",
+   "read": [
+    {
+     "title": "Vision Science Graduate Program",
+     "url": "https://www.uab.edu/optometry/home/academics/vision-science-graduate-program",
+     "date": "Current page",
+     "who": "UAB",
+     "what": "Programme page: deadline, rotations, funding.",
+     "use": "Check funding and documents.",
+     "limit": "No year given.",
+     "src": [
+      "R2GS21"
+     ]
+    },
+    {
+     "title": "International applicants",
+     "url": "https://www.uab.edu/gradadmissions/apply/international-applicants",
+     "date": "Current page",
+     "who": "UAB Graduate School",
+     "what": "Credential evaluation, language requirements.",
+     "use": "Choose how to have your grades evaluated.",
+     "limit": "The internal evaluation report is for UAB use only.",
+     "src": [
+      "R2GS22"
+     ]
+    },
+    {
+     "title": "Online application",
+     "url": "https://www.uab.edu/gradadmissions/online-application",
+     "date": "Current page",
+     "who": "UAB Graduate School",
+     "what": "Application portal.",
+     "use": "Log in to confirm the programme and intake year.",
+     "limit": "The public part only offers account creation and login.",
+     "src": [
+      "R2GS23"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Check your degree and timing first",
+     "text": "You can enter the PhD from a bachelor's or a completed master's; a completed master's may reduce credit requirements, but being a current master's student does not count as completion. UAB requires proof of a qualification equivalent to a US four-year bachelor's, and a course-by-course evaluation for every overseas institution you attended. State your expected graduation, thesis submission and final degree certificate dates.",
+     "src": [
+      "R2GS21",
+      "R2GS22"
+     ]
+    },
+    {
+     "title": "Choose a credential evaluation",
+     "text": "UAB internal evaluation for USD 100, or a course-by-course report (with GPA) from a NACES member organisation. The internal report is for UAB use only, and some programmes may require NACES, so ask VSGP about exceptions before paying. WES is not the only option; a document-by-document report is not a course-by-course evaluation.",
+     "src": [
+      "R2GS22"
+     ]
+    },
+    {
+     "title": "English under the new rules",
+     "text": "TOEFL 4.0 (new scale) or IELTS 6.5, with scores from within two years before applying; the TOEFL institution code is 1856, and IELTS can be verified by TRF. MyBest and One Skill Retake are accepted here, unlike Edinburgh. Do not copy TOEFL 80 from old web pages, and do not use the requirements of the other University of Alabama.",
+     "src": [
+      "R2GS22"
+     ]
+    },
+    {
+     "title": "Prepare the programme documents",
+     "text": "CV, personal statement, three references, academic records; international application fee USD 60, no GRE required. In the personal statement, write the problem you want to solve in ocular biology, clinical vision or neural vision, then list a few labs you are really interested in.",
+     "src": [
+      "R2GS21"
+     ]
+    },
+    {
+     "title": "Check how funding continues",
+     "text": "The website says all admitted PhD students get tuition and fees, individual health insurance and USD 35,000 a year, USD 36,000 after candidacy. In the first year the graduate school and others pay; once you join a lab, the supervisor pays until graduation. In the offer letter, also check the guarantee conditions, annual renewal and research progress requirements, what happens if you change supervisor, insurance for dependants and arrangements if you run over time; the website does not describe an unconditional contract for a fixed number of years.",
+     "src": [
+      "R2GS21"
+     ]
+    }
+   ],
+   "funding": "Tuition, fees, individual insurance; USD 35,000 a year, USD 36,000 after candidacy. Does not apply to the MS.",
+   "contribute": [
+    {
+     "if": "have a medical or health science background",
+     "then": "The programme explicitly lists it as suitable preparation.",
+     "evidence": "In the personal statement, set out the problem you want to solve and 2–3 labs."
+    }
+   ],
+   "skills": [],
+   "next": [
+    "Log in to the portal yourself to check the intake year and the PhD programme.",
+    "Decide how to get a course-by-course evaluation.",
+    "Prepare your CV, statement, three references and language scores."
+   ],
+   "gaps": [
+    "Options for 2027; your individual degree equivalence; fees and funding conditions.",
+    "The CVNet community calendar gives 2027-01-15; it is a second-hand lead and does not replace the official portal."
+   ],
+   "src": [
+    "R2GS21",
+    "R2GS22",
+    "R2GS23",
+    "R2GS24",
+    "R2GS29"
+   ],
+   "url": "https://www.uab.edu/optometry/home/academics/vision-science-graduate-program"
+  }
+ ],
+ "edinburgh": {
+  "title": "Rules shared by the five Edinburgh projects",
+  "items": [
+   {
+    "text": "Closes 2027-01-11, and Degree Finder gives a start date of 2027-09-13. The deadline page gives no time of day, so ‘23:59’ is not added here.",
+    "src": [
+     "R2GS08",
+     "R2GS11"
+    ]
+   },
+   {
+    "text": "Submit only one EUCLID application, listing up to three projects and the main supervisor for each. Upload the Recruitment Form in the Research Proposal field and attach a CV separately; no separate research proposal is required.",
+    "src": [
+     "R2GS08",
+     "R2ROOT12"
+    ]
+   },
+   {
+    "text": "References and English can be submitted after the first-round deadline, but they must meet the conditions of the final offer. For 2027/28: IELTS Academic 6.5 overall with 6.0 in each part; the new TOEFL from 2026-01-21, 4.5 overall and in each part, or the old format 92 with 23 in each part. IELTS One Skill Retake and TOEFL MyBest are not accepted.",
+    "src": [
+     "R2GS11"
+    ]
+   },
+   {
+    "text": "International students can apply and make up at most 30% of the cohort. International students who are selected pay tuition at the home rate, with the international difference waived; the stipend follows the UKRI rate, which the current FAQ gives as at least GBP 21,805 a year, with the 2027/28 figure set by the offer. There is also GBP 5,000 a year in research funding (paid to the project group) and GBP 300 for conference travel; neither is personal living money.",
+    "src": [
+     "R2GS09",
+     "R2GS10"
+    ]
+   },
+   {
+    "text": "Funding covers the approved 3.5 or 4 years; registration fees after that are not covered. No commitment on visa, IHS or flights was found.",
+    "src": [
+     "R2GS10"
+    ]
+   },
+   {
+    "text": "The bar is a UK 2:1 or international equivalent in a relevant field; people about to receive their degree can apply. The bachelor's route is 48 months; with a relevant master's you may take 42 months (or choose 48), as the university decides. If you have not finished your master's, do not assume you can shorten to 42 months; the latest date for submitting degree evidence is not stated, so compare your graduation date with the offer.",
+    "src": [
+     "R2GS08",
+     "R2GS12"
+    ]
+   },
+   {
+    "text": "The number of projects on the web page tells you nothing about the chance of admission.",
+    "src": [
+     "R2ROOT14"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "label": "Admissions page",
+    "url": "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+   },
+   {
+    "label": "FAQ",
+    "url": "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria/faq"
+   },
+   {
+    "label": "Funding page",
+    "url": "https://usher.ed.ac.uk/precision-medicine/student-guide/funding-information"
+   },
+   {
+    "label": "2027 Degree Finder",
+    "url": "https://study.ed.ac.uk/programmes/postgraduate-research/919-precision-medicine"
+   }
+  ]
+ },
+ "excluded": {
+  "title": "Leads not listed as current opportunities",
+  "rows": [
+   {
+    "lead": "King’s College London Glaucoma UK Studentship, starting 2027-02",
+    "status": "D, past",
+    "reason": "Closed on 2026-09-20 and only mentions home fees; ‘starting 2027’ does not mean you can apply now.",
+    "src": [
+     "R2GS25"
+    ]
+   },
+   {
+    "lead": "QUB Targeting Aldehyde Damage / Stargardt, closes 2027-01-04",
+    "status": "Not full funding open to you",
+    "reason": "The original funding terms require nationality or residence status such as UK, ROI or EU settled; a general paragraph about international students does not override the restrictions of a specific award.",
+    "src": [
+     "R2GS26"
+    ]
+   },
+   {
+    "lead": "QUB AI-guided drug repurposing, intranasal mRNA retina",
+    "status": "Not listed for now",
+    "reason": "Only new adverts on aggregator sites were found, without enough official project and funding text; ‘Students Worldwide’ alone is not enough.",
+    "src": []
+   },
+   {
+    "lead": "NTU Tong Ling optoretinography / functional neuroimaging",
+    "status": "Not counted as a new A",
+    "reason": "There is a reliable recruitment lead for a named lab, but 2027 funding and deadlines have not been fully checked, and the engineering bar is high. The AGS international route has its own requirement for degrees from Singapore's autonomous universities, so do not assume a current HUST student qualifies; WRIN has regional preferences.",
+    "src": [
+     "R2GS27",
+     "R2GS28"
+    ]
+   },
+   {
+    "lead": "Other posts: old SINGA, Surrey, PANDORA",
+    "status": "Not added",
+    "reason": "Some have only old or second-hand pages, have passed their deadline, lack funding beyond home fees, or give contradictory dates. Not finding anything does not mean there are no opportunities at these places.",
+    "src": []
+   },
+   {
+    "lead": "UEF, Aarhus AR, UCL and University of Sydney scholarships",
+    "status": "Not counted twice",
+    "reason": "Already listed in the first round; an open university scholarship window does not show that a specific eye project is recruiting.",
+    "src": []
+   }
+  ],
+  "note": "The new finds this round lean towards the UK, because the UK has official project pages that state the 2027 cohort explicitly. Year-round supervisor directories in Asia and old European posts were not promoted to A to balance the regions. For Asia, you can carry on along the first-round paths: NUS, Duke-NUS/SERI, Hong Kong, Japan and South Korea."
+ },
+ "timeline": {
+  "title": "Deadlines and intake",
+  "axis": [
+   "2026-12-01",
+   "2028-06-30"
+  ],
+  "rows": [
+   {
+    "id": "bradford",
+    "label": "Bradford: OCT ageing correction",
+    "routes": [
+     "R2G05"
+    ],
+    "deadline": "2027-01-06",
+    "time": "17:00 UK time; 01:00 on 7 January in Beijing",
+    "intake": [
+     [
+      "2027-10-01",
+      "2027-10-31"
+     ]
+    ],
+    "intakeLabel": "Starts October 2027"
+   },
+   {
+    "id": "edinburgh",
+    "label": "Edinburgh Precision Medicine, five projects",
+    "routes": [
+     "R2G01",
+     "R2G02",
+     "R2G03",
+     "R2G07",
+     "R2G08"
+    ],
+    "deadline": "2027-01-11",
+    "time": "No time given on the page",
+    "intake": [
+     [
+      "2027-09-13",
+      "2027-09-13"
+     ]
+    ],
+    "intakeLabel": "Starts 2027-09-13"
+   },
+   {
+    "id": "uab",
+    "label": "UAB Vision Science",
+    "routes": [
+     "R2UAB"
+    ],
+    "deadline": "2027-01-15",
+    "uncertain": true,
+    "time": "Usual annual date; 2027 portal not verified",
+    "intake": [
+     [
+      "2027-08-01",
+      "2027-09-30"
+     ]
+    ],
+    "intakeLabel": "Autumn 2027",
+    "intakeUncertain": true
+   },
+   {
+    "id": "uoads-feb",
+    "label": "Auckland UoADS, February round",
+    "routes": [
+     "NZ2-01",
+     "NZ2-02",
+     "NZ2-03",
+     "NZ2-04",
+     "NZ2-05",
+     "NZ2-06",
+     "NZ2-07",
+     "CX01",
+     "CX02"
+    ],
+    "deadline": "2027-02-01",
+    "time": "Apply by 1 February",
+    "intake": [
+     [
+      "2027-06-01",
+      "2027-11-30"
+     ]
+    ],
+    "intakeLabel": "Start June–November 2027",
+    "note": "Worth considering if you expect to graduate in mid-2027 and your materials are ready; you still need supervisor and faculty support."
+   },
+   {
+    "id": "csc",
+    "label": "CSC and Auckland joint channel",
+    "routes": [
+     "CX02"
+    ],
+    "deadline": "2027-02-01",
+    "time": "Submit the university application before the deadline",
+    "intake": [],
+    "intakeLabel": "",
+    "note": "You must meet the CSC status conditions; the usual conditional offer practice of ‘English later’ cannot replace the CSC endorsement requirement."
+   },
+   {
+    "id": "tum",
+    "label": "TUM / MPI daylight, vision and circadian rhythms",
+    "routes": [
+     "R2G06"
+    ],
+    "deadline": "2027-02-26",
+    "time": "No time given on the page",
+    "intake": [
+     [
+      "2027-06-01",
+      "2027-07-31"
+     ]
+    ],
+    "intakeLabel": "From 2027-06-01",
+    "intakeOpen": true
+   },
+   {
+    "id": "mq",
+    "label": "Macquarie retinal nanotherapy",
+    "routes": [
+     "R2G04"
+    ],
+    "deadline": "2027-03-01",
+    "time": "No time given on the page",
+    "intake": [],
+    "intakeLabel": "Start date not published"
+   },
+   {
+    "id": "uoads-may",
+    "label": "Auckland UoADS, May round",
+    "routes": [
+     "NZ2-01",
+     "NZ2-02",
+     "NZ2-03",
+     "NZ2-04",
+     "NZ2-05",
+     "NZ2-06",
+     "NZ2-07",
+     "CX01",
+     "CX02"
+    ],
+    "deadline": "2027-05-01",
+    "time": "",
+    "intake": [
+     [
+      "2027-09-01",
+      "2027-11-30"
+     ],
+     [
+      "2028-02-01",
+      "2028-02-29"
+     ]
+    ],
+    "intakeLabel": "Start September–November 2027 or February 2028",
+    "note": "If English, your thesis or supervisor matching need more time, this is a real later window."
+   },
+   {
+    "id": "uoads-aug",
+    "label": "Auckland UoADS, August round",
+    "routes": [
+     "NZ2-01",
+     "NZ2-02",
+     "NZ2-03",
+     "NZ2-04",
+     "NZ2-05",
+     "NZ2-06",
+     "NZ2-07",
+     "CX01",
+     "CX02"
+    ],
+    "deadline": "2027-08-01",
+    "time": "",
+    "intake": [
+     [
+      "2028-02-01",
+      "2028-05-31"
+     ]
+    ],
+    "intakeLabel": "Start February–May 2028",
+    "note": "Suits a planned start in early 2028."
+   }
+  ],
+  "legendDeadline": "Deadline",
+  "legendIntake": "Intake window",
+  "legendToday": "Today",
+  "notes": [
+   {
+    "text": "UoADS start months are taken from the website column for ‘international candidates with qualifying degrees from overseas’; if your status falls into another category, check the matching column.",
+    "src": [
+     "R2ROOT06"
+    ]
+   },
+   {
+    "text": "UoADS can consider applicants who are still studying and have no final grades, and may make a conditional offer or award. So not having finished your master's does not stop you applying, but you must meet the conditions before you start.",
+    "src": [
+     "R2ROOT06"
+    ]
+   },
+   {
+    "text": "Nine-month rule: you must start within nine months of formal submission. If you choose the latest start month in a round (for example February of the following year in the May round, or May of the following year in the August round), submitting early can run into this limit, so ask the faculty how to fill it in first. Do not put a false start date on the form to get through it, and you do not need to wait until deadline day to apply.",
+    "src": [
+     "R2ROOT02",
+     "R2ROOT06"
+    ]
+   },
+   {
+    "text": "The FMHS process has a set order: first find a supervisor and topic that can take you, complete the research intention with the supervisor, then go through academic and funding review. When you compete for a UoADS, the supervisor has to endorse the research intention and submit a Supervisor Environment Letter before the deadline. If you only upload your CV and transcripts, your scholarship application is not complete.",
+    "src": [
+     "R2ROOT04"
+    ]
+   },
+   {
+    "text": "The general application page says you ‘can apply without a supervisor for now’; that does not override the more specific FMHS requirements. If you cross faculties, first confirm the actual enrolling faculty and main supervisor.",
+    "src": [
+     "R2ROOT02",
+     "R2ROOT03",
+     "R2ROOT04"
+    ]
+   },
+   {
+    "text": "A standard Auckland doctoral assessment can take 8 weeks or longer, and FMHS adds supervisor and faculty steps. The deadline is not the day to start preparing.",
+    "src": [
+     "R2ROOT03",
+     "R2ROOT04"
+    ]
+   }
+  ],
+  "decide": {
+   "title": "2027 or 2028",
+   "near": {
+    "title": "Go for an earlier window",
+    "items": [
+     "You already have research work you can explain clearly",
+     "Your graduation date fits",
+     "Your English already meets the bar, or the programme allows later submission and there is time",
+     "Your referees can provide references in time",
+     "The project and funding channel are clear"
+    ],
+    "then": "Focus on a small number of strongly matched applications."
+   },
+   "later": {
+    "title": "Move to a later round",
+    "items": [
+     "You do not yet know what you want to do",
+     "You cannot explain your research training clearly",
+     "Clear gaps between your key lab or quantitative skills and what the post needs",
+     "Graduation or standardised residency training dates clash",
+     "You need full funding, but so far only self-funded admission is on offer"
+    ],
+    "then": "Spending a few months on key evidence and fit is more useful than rushing your name into a system. This is planning advice, not a judgement of your ability."
+   }
+  }
+ },
+ "materials": {
+  "title": "Materials",
+  "profile": {
+   "title": "Write one page for yourself first",
+   "text": "This page is for making choices, not for sending to universities. It does not need your passport number, ID number, medical records or family bank details.",
+   "cols": [
+    "Item",
+    "What to write",
+    "Decision it affects"
+   ],
+   "rows": [
+    [
+     "Degree and progress",
+     "Academic or professional master's; official Chinese and English names of the degree; year of study; expected defence, graduation and award months",
+     "Research eligibility assessment, whether you can start on time"
+    ],
+    [
+     "Ophthalmology area",
+     "Current subspecialty; your master's thesis in one sentence; the area you most want to continue and the one you least want to",
+     "Supervisor matching, whether to change direction"
+    ],
+    [
+     "Research evidence",
+     "List published, accepted, submitted and in-preparation work separately; your actual contribution; papers, code or lab records you can show",
+     "Competitiveness and what to say when you get in touch"
+    ],
+    [
+     "Methods",
+     "For each one, write ‘done independently’, ‘done with others’, ‘only took a course’ or ‘not learnt yet’",
+     "Whether you can do the project"
+    ],
+    [
+     "Grades and English",
+     "Bachelor's and master's grades, with rank if you have it; test type, date, overall and section scores",
+     "Admission and scholarship thresholds, whether to retake"
+    ],
+    [
+     "Timing",
+     "Earliest month you can go abroad; whether you must first finish standardised residency training or a current contract",
+     "2027 or 2028"
+    ],
+    [
+     "Career goal",
+     "Clinical research back in China, research abroad, industry, long-term clinical work abroad and so on, ranked by your own preference",
+     "PhD type, later clinical registration"
+    ],
+    [
+     "Regional preference",
+     "Whether New Zealand is really your first choice; which countries you can accept; family and living constraints",
+     "How you split effort across regions, without others deciding it for you"
+    ],
+    [
+     "Funding",
+     "Whether you need full funding; how large a yearly gap and one-off start-up costs you can cover",
+     "Whether you can actually go after an offer"
+    ],
+    [
+     "Status",
+     "Only the nationality or residence category that affects scholarships; whether you meet the CSC programme conditions",
+     "International scholarships, CSC, MSCA mobility rules"
+    ]
+   ],
+   "foot": "If you have no papers yet, you can still write up the research work you have done. If you have many papers, you still need to show what you were responsible for; titles, author position and impact factors do not replace a specific statement of contribution."
+  },
+  "pack": {
+   "title": "Research eligibility evidence pack",
+   "text": "Auckland requires substantial previous research experience; Otago's master's route usually requires a B+ equivalent both overall and in the research component, with a research component of at least 0.25 EFTS. 0.25 EFTS is a full-time-equivalent workload: do not convert Chinese credits or months mechanically yourself, because the university makes the final assessment.",
+   "src": [
+    "R2ROOT01",
+    "R2ROOT05"
+   ],
+   "cols": [
+    "Evidence",
+    "Content",
+    "Who confirms it"
+   ],
+   "rows": [
+    [
+     "Official programme curriculum",
+     "Courses, research methods training, thesis requirements and the share of research",
+     "Official document from the school or graduate school"
+    ],
+    [
+     "Degree and grades",
+     "Bachelor's and master's transcripts, grading scale, proof of enrolment and expected graduation; consistent English names",
+     "Translations issued or recognised by the university"
+    ],
+    [
+     "Thesis abstract",
+     "Question, design, participants, methods, main results or current progress, limitations",
+     "Written by you, checked by your supervisor"
+    ],
+    [
+     "Statement of research workload",
+     "Start and end dates, full-time research time, how clinical and research time were split, thesis word count or credits",
+     "Certified truthfully by your master's supervisor or programme lead"
+    ],
+    [
+     "Statement of contribution",
+     "The design, experiments or data collection, analysis and writing you were responsible for; team parts listed separately",
+     "You, confirmed by your supervisor, with sample evidence"
+    ],
+    [
+     "Academic references",
+     "Research independence, examples of solving problems, and the basis for comparing you with students at the same stage",
+     "Supervisors who know your research work"
+    ]
+   ],
+   "foot": "The six items are a suggested structure for evidence; not every university wants six separate attachments. Do not change the official degree title to make it sound more research-based, and do not count all clinical rotations as research time. If you fall short, first ask the university which evidence is missing, then compare the time and cost of gaining more research experience, working as a research assistant or doing a research master's."
+  },
+  "misses": {
+   "title": "Three things most often missed",
+   "items": [
+    {
+     "title": "Research workload",
+     "text": "Separate clinical rotations from research time, and describe the actual research process and assessment of your thesis. Otago uses 0.25 EFTS as one of the minimum workload measures for the research component; ‘I studied for three years’ is not enough. Overseas qualifications are assessed individually by the university.",
+     "src": [
+      "R2ROOT05"
+     ]
+    },
+    {
+     "title": "Your own contribution",
+     "text": "Break joint projects into design, sampling and data processing, experiments, statistics, figures and writing, and say for each whether you did it alone, did it with others, or only received training. Unpublished but properly conducted research can be described; for published papers you still need to explain your role.",
+     "src": []
+    },
+    {
+     "title": "Grading scales and referees",
+     "text": "Auckland requires grade documents to include the grading scale; PhD applicants who have not studied at Auckland in the past five years need two academic references that can assess research ability, one of them from the supervisor of a postgraduate thesis. References are submitted through the process the university sends out; do not write or send them on a referee's behalf.",
+     "src": [
+      "R2ROOT02",
+      "R2ROOT03"
+     ]
+    }
+   ]
+  },
+  "outputs": {
+   "title": "Four small documents to do first",
+   "cols": [
+    "Document",
+    "Length",
+    "What it solves"
+   ],
+   "rows": [
+    [
+     "Research training summary",
+     "1 page",
+     "Whether the university can understand the research part of your degree"
+    ],
+    [
+     "Contribution table",
+     "1 page",
+     "Whether a supervisor can judge what you are able to do"
+    ],
+    [
+     "Targeted academic CV",
+     "About 2 pages, adjusted to the university's requirements",
+     "Whether experience relevant to the target project is clear"
+    ],
+    [
+     "Research interest statement",
+     "1 page, or as the faculty specifies",
+     "Whether your contact e-mail can centre on one question that can be discussed"
+    ]
+   ],
+   "foot": "Lengths are suggestions for preparing; the official system's requirements take priority. Edinburgh Precision Medicine wants the Recruitment Form and explicitly does not require a separate research proposal.",
+   "src": [
+    "R2ROOT12"
+   ]
+  },
+  "summaryTemplate": {
+   "title": "English template for a research training summary",
+   "body": "Official programme title: [exact official English title used by your university]\nInstitution and expected award date: Huazhong University of Science and Technology, [Month Year]\nResearch component: [Thesis/dissertation/research project; official credits or documented workload; do not call it an MSc by Research unless it is one]\nProject title and question: [one sentence on the clinical problem and the research question]\nStudy design and methods: [design; sample source; analysis or laboratory methods]\nResearch period and workload: [Dates; documented allocation of research time; source of confirmation]\nMy individual contribution: [3–5 items you can evidence]\nProgress and outputs: [thesis status / manuscript / abstract / analysis files; if no results yet, the current stage]\nSupervision and assessment: [supervisor; assessment method; thesis grade if available]\nAvailable supporting documents: [documents you can actually provide]"
+  },
+  "cv": {
+   "title": "Order of a two-page academic CV",
+   "items": [
+    [
+     "Name and contact details",
+     "Academic e-mail, city, and ORCID if you have one; no photo, ID number or excess personal information."
+    ],
+    [
+     "Research interests",
+     "2–3 related research questions; do not list almost every area of ophthalmology."
+    ],
+    [
+     "Education",
+     "Official bachelor's and master's degrees, universities, dates, expected graduation; give grades together with the grading scale."
+    ],
+    [
+     "Research experience",
+     "For each, give the question, methods, your own contribution and verifiable results; put the 1–3 most relevant first."
+    ],
+    [
+     "Publications and presentations",
+     "List published, accepted, submitted, and abstracts or conference work separately; mark joint first authorship only when you can back it up."
+    ],
+    [
+     "Methods and technical skills",
+     "Group by level of proficiency; you should be able to demonstrate or explain each one at interview."
+    ],
+    [
+     "Clinical training",
+     "List training and rotations objectively; state licence and registration status accurately, without implying that you already hold the right to practise clinically in the target country."
+    ],
+    [
+     "Awards, languages and referees",
+     "For English, give the test date and section scores; ask referees for consent first, then submit as the application system requires."
+    ]
+   ],
+   "examples": [
+    [
+     "Too vague",
+     "Participated in a retinal imaging project."
+    ],
+    [
+     "Fill in like this",
+     "[Defined / helped define] [clinical phenotype] with [supervisor/team], [curated / helped curate] [verified number] eligible examinations, and [independently performed / assisted with] [specific analysis] using [tool]."
+    ],
+    [
+     "Annotation only",
+     "Annotated [type of images] under [actual grading protocol]. [Only if you did it: Assessed agreement with [reference grader/method].]"
+    ],
+    [
+     "Project not finished",
+     "Developed the protocol for [question]; ethics review is [actual stage], and recruitment has [actual status]."
+    ]
+   ],
+   "examplesFoot": "Choose what goes in the brackets according to the facts. Numbers, analysis methods and results all need evidence; do not use made-up data to make the template look ‘complete’."
+  },
+  "interest": {
+   "title": "One-page research interest statement",
+   "text": "One main question plus one alternative. Auckland's general application help page asks for a one-page research intention; FMHS has its own research proposal template and supervisor endorsement requirement, so follow what the target faculty actually requires.",
+   "src": [
+    "R2ROOT02",
+    "R2ROOT04"
+   ],
+   "working": "Working title: [measurable question] in [disease or population]",
+   "parts": [
+    {
+     "pct": 15,
+     "name": "Clinical starting point",
+     "text": "Which patients or study participants face what problem? Where do current methods fall short? Do not just write ‘the disease burden is high’."
+    },
+    {
+     "pct": 15,
+     "name": "Research question",
+     "text": "State the population, exposure or intervention, main outcome and comparator. Define prediction, causal and mechanism questions separately."
+    },
+    {
+     "pct": 30,
+     "name": "Proposed methods",
+     "text": "The design you have in mind, the data or samples needed, the main analysis and how it would be validated. Write resources you already have separately from those the supervisor still has to confirm."
+    },
+    {
+     "pct": 20,
+     "name": "Feasibility and risks",
+     "text": "Data access, sample recruitment, equipment, ethics, co-supervision; if key resources are not in place, what fallback design could still answer the core question?"
+    },
+    {
+     "pct": 20,
+     "name": "Your preparation and fit with the supervisor",
+     "text": "The clinical or research skills you have, the specific methods you need to learn, and the complementary support the target group can give."
+    }
+   ],
+   "foot": "Do not assume you can take patient data from a hospital in China abroad, and do not write ‘I have data from hospital X’ without institutional authorisation. Early discussions can use a description of variables, compliant public data or a pure study design."
+  },
+  "proof": {
+   "title": "Back every claim with evidence",
+   "text": "Prepare a five-minute version: why the question matters; what the study participants or experimental units are; why you chose this design; which part you did; the key result and the uncertainty; what you would change if you did it again. Use ‘I did’, ‘I assisted with’ and ‘a co-author did’ to make the split clear. You can show solid training without positive results, but do not present unfinished analyses or planned experiments as results.",
+   "cols": [
+    "Skill to show",
+    "Suitable evidence",
+    "Distortion to avoid"
+   ],
+   "rows": [
+    [
+     "Question and design",
+     "A real proposal abstract, the study workflow, the definition of the primary outcome and a record of key changes",
+     "Listing only diseases and fashionable techniques, with no testable question"
+    ],
+    [
+     "Clinical research",
+     "De-identified variable dictionary, inclusion and exclusion criteria, follow-up timeline, quality checks you are allowed to share",
+     "Presenting contact with patients as running a cohort study on your own"
+    ],
+    [
+     "Statistics and programming",
+     "Scripts you can explain, a README, demonstrations on public or synthetic data",
+     "Code downloaded at the last minute for the application, without being able to explain the data split, missing data and model assumptions"
+    ],
+    [
+     "Lab work",
+     "SOPs shared with permission, control design, independent replicates and batch records, troubleshooting",
+     "Presenting experiments you watched or assisted with as ones you can do on your own"
+    ],
+    [
+     "Imaging",
+     "Artefact and quality criteria, agreement between human graders, evaluation workflow",
+     "Showing only good-looking images, without addressing independence at the patient level"
+    ],
+    [
+     "Paper contributions",
+     "Exact status (published, accepted or under review), your contribution item by item, tasks your referees can vouch for",
+     "Presenting a paper under review as published, or presenting team work as your own results"
+    ]
+   ],
+   "foot": "Get the permissions you need before sharing materials. There is no need to send a potential supervisor raw patient data, full medical records or unauthorised images."
+  }
+ },
+ "contact": {
+  "title": "Contacting supervisors",
+  "rules": [
+   {
+    "text": "First check whether the programme or department accepts unsolicited enquiries, then decide whether to contact the supervisor or the postgraduate coordinator, or to go through the formal application portal. The Auckland Department of Ophthalmology states publicly that it does not reply to general enquiries about potential positions; SOVS and specific public supervisor projects have different rules, so do not mix them up.",
+    "src": [
+     "R2ROOT09"
+    ]
+   },
+   {
+    "text": "In the first round, contact a few people around one clear direction. Check the facts before sending, and only send content you stand behind.",
+    "src": []
+   },
+   {
+    "text": "Attach what the official guidance asks for. A general enquiry can start with a CV and a one-page research summary; Otago suggests attaching your full academic record, CV, previous papers and proposed funding, adjusted to the specific department.",
+    "src": [
+     "R2ROOT05"
+    ]
+   },
+   {
+    "text": "The ‘questions you can ask’ on each card are candidate ideas based on public research, and no supervisor has endorsed them. Before getting in touch, at least understand the abstract, study participants, core methods and limitations of the relevant papers. Some sources have only been verified as abstracts or conference material, so do not write ‘I have read your full paper carefully’.",
+    "src": []
+   },
+   {
+    "text": "Where a lab or form explicitly restricts AI-written messages (Bradford EOI, TUM/MPI), use this information only for checking; write the application yourself as the programme requires.",
+    "src": [
+     "R2GS16",
+     "R2GS19"
+    ]
+   },
+   {
+    "text": "The first e-mail is for confirming fit, whether they take students, and the next step. Do not cram all your experience, every paper abstract and a full research plan into one e-mail.",
+    "src": []
+   }
+  ],
+  "questions": {
+   "title": "Eight questions you must get answered",
+   "items": [
+    "In the month I could start, do you or the team have capacity to supervise? Who is the main supervisor, and who supervises day to day?",
+    "Is this a project with funding already, or do we need to compete for a scholarship together? Roughly when would the funding decision be known?",
+    "Is my current research training suitable for applying directly? What other documents are needed to assess eligibility?",
+    "Which skills must I have before starting, and which can be trained during the PhD?",
+    "What is the status of the data, samples, platforms and ethics approval? What could I start on in the first year?",
+    "If clinical data or experimental models are delayed, is there a workable fallback research task?",
+    "Who pays the living stipend, international tuition, insurance, research costs and the costs of a fourth year?",
+    "Could I later talk privately with a current PhD student about feedback, working pace and student support?"
+   ],
+   "foot": "Record the answers in your tracker; leave ‘to be confirmed’ until there is something specific to back it. Total research funding and a supervisor's optimistic expectations do not belong in the ‘stipend secured’ column."
+  },
+  "templates": {
+   "title": "E-mail drafts",
+   "text": "Replace everything in square brackets with real experience; delete sentences you cannot back up. Keep the attachment sentence only if you actually attach the files. None of these drafts has been sent.",
+   "items": [
+    {
+     "id": "A",
+     "title": "Jay South: clinical vision, amblyopia, vision rehabilitation",
+     "route": "NZ2-05",
+     "when": "You have a real interest in at least one of the areas she lists.",
+     "subject": "Prospective PhD enquiry: [specific vision topic], [2027/2028]",
+     "body": "Dear Dr South,\n\nI am currently studying for a master's degree in ophthalmology at Huazhong University of Science and Technology, with expected completion in [month/year]. My thesis concerns [question], and my own contribution has been [specific, verifiable work].\n\nYour supervision profile lists interests in amblyopia, binocular vision and visual rehabilitation. I am particularly interested in whether [one focused question, for example how a feasible visual assessment relates to a meaningful functional outcome] could form part of a clinically grounded PhD.\n\nWould you be open to discussing supervision for [intended start date]? I would also appreciate advice on the research preparation you would expect and whether there may be project funding or a suitable university scholarship route. My current strengths are [actual skills], and I would need further training in [specific methods].\n\n[If actually attached: I have attached a concise CV and a one-page summary of my research training and interests.]\n\nThank you for considering my enquiry.\n\nKind regards,\n[Full name]"
+    },
+    {
+     "id": "B",
+     "title": "Basic or translational retinal research, with Acosta as the example",
+     "route": "NZ2-01",
+     "when": "You have checked the current official supervisor page and e-mail address, and read at least the abstracts you plan to discuss. Pick the question from a disease process you really care about; do not claim skills in animal work, cell culture or omics.",
+     "subject": "Prospective PhD enquiry: retinal [mechanism/function], [intended year]",
+     "body": "Dear Associate Professor Acosta,\n\nI am a master's student in ophthalmology at Huazhong University of Science and Technology, expecting to complete my degree in [month/year]. My current research examines [question], using [methods actually used]. I have personally undertaken [contribution].\n\nYour work on retinal function and disease mechanisms is relevant to my interest in [specific disease process]. I would like to explore how [candidate mechanism or intervention] could be linked to [clinically meaningful functional outcome], with a research design suited to the models and facilities available in your group.\n\nCould you advise whether you expect to consider PhD applicants for [start period], and what experimental preparation would be essential before entry? I would also welcome guidance on possible project funding or the timing of a university scholarship application.\n\n[If actually attached: My CV and a one-page research summary are attached.] I would be happy to provide my thesis summary and academic record for an initial discussion of fit.\n\nKind regards,\n[Full name]"
+    },
+    {
+     "id": "C",
+     "title": "Jacqui Ramke: eye health services and inequality",
+     "route": "NZ2-06",
+     "when": "You are open to public health or epidemiology; do not choose it only because it ‘looks like it needs no programming’.",
+     "subject": "PhD enquiry: [eye-care access question], [intended year]",
+     "body": "Dear Associate Professor Ramke,\n\nI am completing a master's degree in ophthalmology at Huazhong University of Science and Technology, with an expected award date of [month/year]. My [documented clinical or research work] has led me to an interest in [a specific barrier to timely or effective eye care]. My present research contribution is [verified example].\n\nI would like to investigate [a focused service or access question], and to understand which qualitative, quantitative or mixed methods would be most useful. Your work on underserved populations and effective eye-care coverage makes this a relevant direction to explore.\n\nMight there be scope for a PhD starting in [period], either within an existing project or through a university scholarship application? I would be grateful to understand the group's priorities, the training needed, and how community partnerships and data governance would shape a suitable project.\n\n[If actually attached: I attach my CV and a brief research-training summary.] I would welcome the opportunity to discuss whether my background could contribute.\n\nKind regards,\n[Full name]"
+    },
+    {
+     "id": "D",
+     "title": "Otago Medicine research administration contact",
+     "route": "CX03",
+     "when": "For areas listed under Medicine, such as Ogbuehi's and Mitchell's corneal and intraocular pressure measurement. Slatter is now in Medical Laboratory Science, so do not assume her retinal lead passes to Medicine; check with her own unit first.",
+     "channel": "medicine.research-administrator@otago.ac.nz",
+     "subject": "Prospective ophthalmic PhD: supervision and research-background enquiry",
+     "body": "Dear Postgraduate Research Team,\n\nI am currently studying for a master's degree in ophthalmology at Huazhong University of Science and Technology and expect to graduate in [month/year]. I am interested in [specific research direction] and saw the department's research opportunities relating to [named topic or team].\n\nMy programme's official title is [exact title]. It includes a supervised thesis on [question], with [documented research component or workload]. My role has involved [specific work], and I can provide a thesis summary, academic record and details of research-methods training.\n\nCould you advise which postgraduate coordinator or supervisor would be the appropriate first contact, whether the proposed team is considering PhD candidates for [period], and what evidence would assist an assessment of my research preparation? I would also appreciate guidance on the relevant doctoral scholarship review round.\n\nThank you for your advice.\n\nKind regards,\n[Full name]"
+    },
+    {
+     "id": "E",
+     "title": "Auckland admissions eligibility enquiry",
+     "route": null,
+     "when": "Find out how your degree documents will be assessed. This is an eligibility and process enquiry; it is not acceptance by a supervisor or a formal admission assessment.",
+     "channel": "admission@auckland.ac.nz",
+     "src": [
+      "R2ROOT01"
+     ],
+     "subject": "Doctoral eligibility documentation: ophthalmology master's at HUST",
+     "body": "Dear Admissions Team,\n\nI am a current master's student in ophthalmology at Huazhong University of Science and Technology and am considering a PhD in [subject/faculty], starting in [month/year]. My official programme title is [exact title], and my expected award date is [date].\n\nI would like to clarify the documentation needed to assess the significant-research requirement. My programme includes [supervised thesis/research component], with [official credits or documented workload], assessed through [actual assessment process]. I can provide my transcript with the institutional grading scale, a thesis summary, a description of my individual contribution, and confirmation from my supervisor.\n\nWould these be the appropriate documents for an initial eligibility assessment, and is there any additional evidence you require for this type of qualification? Please also advise whether I should direct this enquiry to the proposed faculty or proceed through the formal doctoral application process.\n\nThank you for your guidance.\n\nKind regards,\n[Full name]"
+    },
+    {
+     "id": "F",
+     "title": "Schierding / Danesh-Meyer public project",
+     "route": "CX01",
+     "when": "First confirm that this public project or the faculty allows this contact channel; do not make a general enquiry about positions, and do not bypass the department's rules.",
+     "subject": "Enquiry about the listed vision-loss risk PhD project: [intended start year]",
+     "body": "Dear Dr Schierding,\n\nI am a master's student in Ophthalmology at Huazhong University of Science and Technology, expecting to graduate in [month/year]. My thesis concerns [specific question], and my own contribution has been [two verifiable tasks].\n\nI am writing about your publicly listed supervision project on developing a risk score for vision loss with Professor Danesh-Meyer. Your group's 2026 work comparing diagnostic-based and treatment-based glaucoma definitions raises a question I would like to explore: how can clinically meaningful phenotypes support prediction without introducing information unavailable at the prediction time?\n\nMy current experience includes [verified methods], while I would need further training in [specific gaps]. Would a PhD emphasizing clinical phenotyping, a statistical baseline and independent validation fit this project's current scope? I would also appreciate clarification of the required computational preparation and whether the relevant data and day-to-day supervision are available.\n\nIf the project is considering candidates for [year], could you advise on the designated application channel and funding covering international tuition and living costs? I have attached [CV and a one-page research summary].\n\nKind regards,\n[Full name]"
+    },
+    {
+     "id": "G",
+     "title": "Vanholsbeeck: OCT, a medical background and CSC",
+     "route": "CX02",
+     "when": "Fill in the blanks according to your real skills and interests; if CSC does not apply, replace the CSC sentence with a question about other funding.",
+     "subject": "Ophthalmology master's applicant: eye-focused OCT research and [2027/2028] PhD funding",
+     "body": "Dear Professor Vanholsbeeck,\n\nI am studying for a master's degree in Ophthalmology at Huazhong University of Science and Technology and expect to graduate in [month/year]. My research concerns [specific topic], with personal responsibility for [two verifiable tasks].\n\nI found your entry in Auckland's 2027 CSC opportunities and the record of your recent work on optical-axis visualization in polarization-sensitive OCT. I am interested in connecting quantitative imaging with a clearly defined ophthalmic question, particularly [one genuine interest].\n\nWould your current programme support an eye-focused PhD emphasizing measurement repeatability or clinically meaningful OCT features, with an ophthalmology co-supervisor? My present skills are [verified skills]; I would need training in [specific methods]. It would help to understand whether the main work involves optical hardware, signal processing or clinical evaluation, and which doctoral subject could accept my medical research background.\n\n[If applicable after checking eligibility: I am interested in applying through the CSC–University of Auckland collaborative pathway.] Could you advise on other funding possibilities, available project resources, and the timing for supervisory support? I have attached [CV and a one-page research summary].\n\nKind regards,\n[Full name]"
+    },
+    {
+     "id": "H",
+     "title": "Short follow-up",
+     "route": null,
+     "when": "Follow up once if there is no reply after about 10–14 working days, allowing for local holidays.",
+     "subject": "Re: [original subject]",
+     "body": "Dear [Title and surname],\n\nI am following up on my enquiry below about a possible PhD in [topic] starting in [period]. I understand you may have limited availability. If there is a more appropriate contact or application route, I would be grateful for your advice. [One brief factual update, only if relevant.]\n\nKind regards,\n[Full name]"
+    }
+   ]
+  },
+  "replies": {
+   "title": "After you get a reply",
+   "cols": [
+    "They say",
+    "What it means",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Please apply",
+     "Encouragement to apply; not a promise of admission or funding",
+     "Ask how far the supervisor's support goes, how application numbers are linked, and the funding process for the next round"
+    ],
+    [
+     "Interesting, let's meet",
+     "An early sign of fit",
+     "Prepare a three-minute research introduction and a one-page list of questions"
+    ],
+    [
+     "No funding, but could supervise",
+     "Academically they can take you, but the money is not settled",
+     "List the scholarships you can apply for and their dates; ask whether the supervisor is willing to prepare them with you"
+    ],
+    [
+     "Need more research experience",
+     "It may be research training or evidence that falls short, or a missing technique",
+     "Ask them to say exactly what is missing; do not jump straight into an expensive second master's"
+    ],
+    [
+     "No capacity this year",
+     "Limited supervision capacity this year",
+     "With their agreement, ask about later years or other supervisors in the same area"
+    ],
+    [
+     "No reply",
+     "Not enough information to infer rejection or ineligibility",
+     "Follow up briefly once after 10–14 working days; if there is still no reply, move on to another suitable route"
+    ]
+   ],
+   "foot": "The follow-up timing is a suggestion, not a university rule. For formal programmes with deadlines, submit through the designated process; do not miss a system application while waiting for one reply."
+  },
+  "pitch": {
+   "title": "Three-minute introduction",
+   "parts": [
+    {
+     "sec": 30,
+     "text": "What I research now, and why it is worth researching."
+    },
+    {
+     "sec": 60,
+     "text": "What I actually did, and the design, experiments or analysis I used."
+    },
+    {
+     "sec": 40,
+     "text": "What the most reliable finding is, or how far the research has got; what the biggest limitation is."
+    },
+    {
+     "sec": 30,
+     "text": "Why this group is the right place to continue, and what the proposed question is."
+    },
+    {
+     "sec": 20,
+     "text": "The training I need, and the project resources I want to know about."
+    }
+   ],
+   "foot": "For interviews, prepare a separate discussion document of no more than 5 pages: background, master's question, work done, key results and limitations, proposed PhD question and the support needed. Adjust it to the interview invitation."
+  },
+  "interview": {
+   "title": "Questions you should be able to answer at interview",
+   "items": [
+    "Which decisions in your thesis did you make on your own? What is the evidence?",
+    "Why did you choose this primary outcome? How would the conclusion change with a different definition?",
+    "Of sample selection, confounding, measurement error, missing data and batch effects, which affects your study most?",
+    "When the main result is not significant or a model performs worse, how do you work out why?",
+    "What problem did the target group's paper you read most recently solve, and what is still unsolved? Only talk about the parts you really understood.",
+    "Why do you want to do a PhD? How does doctoral training connect with your clinical or career goals?",
+    "Which specific new method are you willing to learn? How can you show you have already started?"
+   ],
+   "routes": [
+    {
+     "id": "CX01",
+     "text": "When a case definition includes treatment, how do you check whether information from after the prediction time point was used? How do you handle both eyes of one person and multiple follow-up visits? When model calibration is poor, why is AUC alone not enough? Without external evaluation, how should the conclusions be narrowed?"
+    },
+    {
+     "id": "CX02",
+     "text": "Are you really measuring structure, polarisation, the optic axis or a derived measure? How do you separate device or sample changes from pathological changes? If the raw channel the project needs does not exist, what is the fallback question? You do not need to have mastered every optical technique already, but you need to show you can recognise the limits of a method."
+    },
+    {
+     "id": "CX03",
+     "text": "What is your independent experimental unit? Does measuring the same lens or tissue repeatedly increase the independent sample size? Why does an improvement in one optical measure still not show clinical benefit? How can the existing platform be used to narrow the question to something a PhD can complete?"
+    },
+    {
+     "id": "CX04",
+     "text": "What can a cell model answer, and what can it not? How do you separate cytotoxicity, inflammatory markers and function? When cross-sectional clinical data lack a pre-treatment baseline, why can you not attribute a difference to treatment? How do you confirm that data from an international collaboration can really be used?"
+    }
+   ]
+  },
+  "meeting": {
+   "title": "What to have before the first meeting ends",
+   "items": [
+    "A clear doctoral enrolment route",
+    "The actual main and second supervisors and day-to-day supervision",
+    "A research question that is ready to start",
+    "A funding channel for each of tuition, stipend and research costs",
+    "The deadline for the next documents, references or formal application"
+   ],
+   "foot": "If all you hear is ‘please apply’, supervisor capacity and funding are not yet confirmed. At Auckland FMHS, settle who completes the research intention endorsement and the Supervisor Environment Letter; for Physics, confirm the department's own procedure; with Slatter and March, resolve the enrolling unit and day-to-day supervision first. Ideally, get the answers confirmed in writing.",
+   "src": [
+    "CXS03"
+   ]
+  }
+ },
+ "offer": {
+  "title": "Look at the offer and the funding together",
+  "text": "Make a one-page checklist, recording for each item the file name, date, contact person and any conditions still open.",
+  "cols": [
+   "Item",
+   "What to check"
+  ],
+  "rows": [
+   [
+    "Enrolment",
+    "Degree-awarding university, official subject or programme, full-time requirement, earliest and latest start dates, academic and English conditions"
+   ],
+   [
+    "Supervision",
+    "Main supervisor, co-supervisors, day-to-day supervisor; what happens if a supervisor leaves or takes long leave"
+   ],
+   [
+    "Stipend",
+    "Annual amount, currency, before or after tax, how many months it is paid, when payments start, renewal conditions"
+   ],
+   [
+    "Tuition",
+    "Whether the international or home rate applies, whether it is fully waived, who pays the difference, whether yearly increases are covered"
+   ],
+   [
+    "Other costs",
+    "Insurance, student services fee, visa, travel, equipment and lab consumables, conference travel"
+   ],
+   [
+    "Research resources",
+    "Access to data and samples, ethics approval, recruitment staff, lab and computing platforms, who pays"
+   ],
+   [
+    "Fourth year and extensions",
+    "How the end of funding relates to thesis submission; how stipend and tuition are handled in an extension"
+   ],
+   [
+    "Programme obligations",
+    "Conditions such as teaching or research assistant hours, intellectual property, and obligations to return home under external funding"
+   ],
+   [
+    "Career support",
+    "Methods training, publication plans, internships and collaboration opportunities, student development, where graduates go"
+   ]
+  ],
+  "foot": "Total lab funding is not a personal scholarship, verbal encouragement is not an offer, and ‘a supervisor is willing to supervise you’ does not mean ‘full funding is secured’."
+ },
+ "plan": {
+  "title": "The next four weeks",
+  "cols": [
+   "Stage",
+   "What to produce",
+   "Condition for moving on"
+  ],
+  "rows": [
+   [
+    "Week 1: confirm your profile",
+    "A one-page statement of your goals; research training summary; first draft of your CV; the real status of graduation and English",
+    "You know your main direction, when you can start and your minimum funding"
+   ],
+   [
+    "Week 2: choose and get in touch",
+    "3 main matched channels and 2 alternatives; tailored questions; applications near their deadline completed as officially required",
+    "Each channel has a clear research reason and the right entry point"
+   ],
+   [
+    "Week 3: feedback and interviews",
+    "A record of e-mail replies; a research introduction of no more than 5 pages; questions for supervisors and their answers",
+    "You know whether they will take you, your eligibility gaps and the funding route"
+   ],
+   [
+    "Week 4: submit or move to a later round",
+    "Complete application documents or a plan for a later round; tasks confirmed with referees and supervisors",
+    "Every key document has an owner and a date"
+   ]
+  ],
+  "foot": "This pace has to give way to actual deadlines. Bradford on 6 January and Edinburgh on 11 January both fall within the four weeks.",
+  "first": {
+   "title": "The first three things to do",
+   "items": [
+    "Write your real background on one page: academic or professional master's, the weight of the research thesis, expected graduation month, specific subspecialty, independent research responsibilities, English, statistics and programming level, and the funding arrangements you can accept. Without this, the supervisor list cannot be put in a reliable order.",
+    "Choose two neighbouring research routes and prepare a small piece of evidence for each. For example, a longitudinal study design for clinical myopia, a structure–function question for the retina, a diagnostic validation plan for eye movements and devices, or a patient pathway and bias analysis for public health. Use only authorised, de-identified, public or simulated data.",
+    "Get your contact materials ready to send: a concise CV, a one-page research intention and one specific question from the cards; ask about the target start month, main and co-supervisors, project stage, and the funding route for tuition, living costs and research costs. Once a supervisor replies, plan the formal application around the faculty's requirements and the nine-month window."
+   ]
+  }
+ },
+ "gaps": {
+  "title": "Still unconfirmed",
+  "items": [
+   "For most New Zealand supervisors, how many students they will actually take in 2027/28, the student funding they can allocate and co-supervision arrangements are not on any public page; ask through the permitted channels.",
+   "Your degree type, actual research component, grades, English, graduation month and nationality are not known yet, so eligibility for any individual scholarship or post cannot be judged.",
+   "Some supervisors' papers were only verified on an official outputs page or as abstracts; a conference abstract is not a full paper. Each card notes how far the reading went.",
+   "Some UAB admissions information uses usual annual dates, and the 2027 portal status needs checking; do not mix the new TOEFL scale with old scores.",
+   "In cross-disciplinary projects the main training is sometimes engineering, neuroscience or public health; how useful your ophthalmology experience is depends on the actual tasks.",
+   "Funding, policies and deadlines can change at any time. This page records the evidence as of 2026-12-14; check the original pages and written conditions again before you formally submit and before you accept an offer."
+  ]
+ },
+ "sourcesTitle": "Sources",
+ "sourcesText": "95 evidence records, in order of their ids; the same URL appears more than once when it supports different topics, and the list includes past and excluded leads, so these are not 95 admissions notices. The research ideas, methods preparation and priority order are this page's suggestions.",
+ "ui": {
+  "nav": [
+   [
+    "timeline",
+    "Deadlines"
+   ],
+   [
+    "routes",
+    "Routes"
+   ],
+   [
+    "materials",
+    "Materials"
+   ],
+   [
+    "contact",
+    "Contact"
+   ],
+   [
+    "offer",
+    "Before you accept"
+   ],
+   [
+    "sources",
+    "Sources"
+   ]
+  ],
+  "home": "All guides",
+  "langName": "English",
+  "skip": "Skip to content",
+  "findings": "New in this round",
+  "tiersTitle": "Categories",
+  "routesTitle": "Routes",
+  "filterAll": "All",
+  "filterCountry": "Country",
+  "filterTier": "Category",
+  "filterInterest": "By your area",
+  "shown": "Showing {n} of {t}",
+  "clear": "Clear filters",
+  "empty": "No matching routes",
+  "deadline": "Deadline",
+  "start": "Start",
+  "noDeadline": "No published deadline",
+  "contact": "Contact",
+  "copy": "Copy",
+  "copied": "Copied",
+  "copyEmail": "Copy e-mail",
+  "copyAll": "Copy text",
+  "details": "Show details",
+  "hide": "Hide",
+  "read": "Read before contacting",
+  "contribute": "What your background can contribute",
+  "ifLabel": "If you",
+  "evidence": "Evidence you can show",
+  "skills": "Skills to prepare",
+  "question": "A question to ask the supervisor",
+  "questionEn": "English",
+  "asks": "Questions to settle",
+  "angle": "Angle to discuss",
+  "firstYear": "What you could deliver in year one",
+  "next": "Next steps",
+  "gaps": "Still unconfirmed",
+  "funding": "Funding",
+  "rule": "Contact rules",
+  "signal": "Public supervision signal",
+  "history": "History that is easy to get wrong",
+  "lead": "Project lead to follow up",
+  "note": "Note",
+  "steps": "Steps in order",
+  "src": "Sources",
+  "official": "Official page",
+  "days": "{n} days left",
+  "today": "Today",
+  "passed": "Passed",
+  "daysAfter": "{n} days ago",
+  "unconfirmed": "To be confirmed",
+  "pool": "Five projects share one funding pool; one application can choose up to three",
+  "nzShared": "What the seven New Zealand supervisors have in common",
+  "commonAsk": "Ask all seven",
+  "tierLabel": "Category {k}",
+  "prev": "First-round id",
+  "subject": "Subject",
+  "channel": "Send to",
+  "use": "When to use",
+  "template": "Template",
+  "open": "Open original page",
+  "mapHint": "Drag the globe; click a place name to filter",
+  "mapReset": "Show all",
+  "from": "Wuhan",
+  "routesOn": "{n} routes",
+  "searchSources": "Search sources",
+  "limit": "Limits",
+  "facts": "What it supports",
+  "sec": "s",
+  "pct": "%",
+  "tz": "Your time zone",
+  "updated": "Researched",
+  "version": "Version"
+ }
+}

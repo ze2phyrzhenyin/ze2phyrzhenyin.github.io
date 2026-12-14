@@ -26,6 +26,13 @@
     macau: [113.54, 22.19, '澳门', 'Macau', 'Macao'],
     shanghai: [121.47, 31.23, '上海', 'Shanghai', 'Shanghai'],
     beijing: [116.40, 39.90, '北京', 'Beijing', 'Pékin'],
+    auckland: [174.77, -36.85, '奥克兰', 'Auckland', 'Auckland'],
+    dunedin: [170.50, -45.87, '达尼丁', 'Dunedin', 'Dunedin'],
+    edinburgh: [-3.19, 55.95, '爱丁堡', 'Edinburgh', 'Édimbourg'],
+    bradford: [-1.75, 53.79, '布拉德福德', 'Bradford', 'Bradford'],
+    sydney: [151.11, -33.77, '悉尼', 'Sydney', 'Sydney'],
+    munich: [11.58, 48.14, '慕尼黑', 'Munich', 'Munich'],
+    birmingham: [-86.80, 33.50, '伯明翰（阿拉巴马）', 'Birmingham, Alabama', 'Birmingham (Alabama)'],
   };
   const HOME = 'toulouse';
   const placeName = key => PLACES[key][{ zh: 2, en: 3, fr: 4 }[lang] || 3];
