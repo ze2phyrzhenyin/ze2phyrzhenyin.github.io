@@ -47,3 +47,25 @@ tracker and evidence sheets are the two CSVs. The workbook's 材料任务 (M01�
 Materials, its 关键日期 (D01–D11) is the timeline plus its notes (UoADS result dates, Otago quarterly rounds).
 Left out on purpose: navigation lines of the report, the paragraph addressed to the person helping the
 applicant (the page speaks to the applicant), and first-round items that this package only names (UEF etc.).
+
+## Weekly report (周报)
+
+Each Monday the monitoring task produces a package: report (md/docx/pdf), workbook, CSVs and JSON state.
+The page shows the latest issue in the 周报 section; files live in `weekly/`:
+
+- `<date>.zh.json`: `text` (the issue written for the applicant, by hand from the report) and `rows` (the observations).
+- `<date>.log.zh.json`: `log` (source and search log) and `archive` (long-term entity index).
+- `<date>.{en,fr}.json`, `<date>.log.{en,fr}.json`: translations, same shape.
+
+To add an issue:
+
+1. `python3 -I weekly/import.py <监测工作簿.xlsx> <机会与变更.csv> <date>` fills `rows`, `log` and `archive`
+   (it maps status codes, funding fields, countries and links to route cards; extend its `GUESS` dates and `FIX` list when needed).
+2. Write `text` for the new date, using the previous issue as the template. Address the applicant as 你; leave out
+   anything about who asked for the research, task IDs, file IDs and agent names.
+3. Translate both files to en and fr, then `node weekly/check-i18n.mjs en` and `fr`.
+4. Build, run `check.mjs` (it expects the counts of the latest issue: update the 50/140/88 numbers and the record IDs it clicks).
+
+Left out of the page on purpose: the automation prompt and its file IDs, `queries.json`, `opportunity_state.json`,
+`source_registry.json`, raw agent outputs, and the applicant-profile template (the six questions are in the issue text).
+The first issue (2026-12-14) was checked against its PDF, docx and md report and the four workbook sheets.

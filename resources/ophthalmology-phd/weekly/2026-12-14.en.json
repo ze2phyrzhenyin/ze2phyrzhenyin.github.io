@@ -1,0 +1,3061 @@
+{
+ "lang": "en",
+ "text": {
+  "title": "Weekly report",
+  "issue": "Issue 1",
+  "date": "2026-12-14",
+  "next": "2026-12-21",
+  "cadence": "Updated every Monday, in the morning, Paris time.",
+  "lead": [
+   "The first two rounds looked for universities, supervisors and projects. Each Monday the weekly report rechecks those records, then searches worldwide for new recruitment, with New Zealand first. Below, what you can act on now, what is only a research direction, and what has been missed this round are listed separately.",
+   "‘First verified’ means the date a record first entered the verified records; it does not mean the advert was posted this week. An open call, your eligibility and full international funding have to be confirmed as three separate things."
+  ],
+  "countsTitle": "Records in this issue",
+  "countNote": "The number of records is not the number of places. The three QUB projects share one funding pool, and so do the five Edinburgh Precision Medicine projects; one RIT record covers two degrees. The source log has 140 entries and 197 URLs; 23 entries hit access, dynamic-page or archive limits, so not every page was read in full. The 65 rows from the first two rounds come to 54 entities after 11 alias merges; with this issue’s additions, the long-term archive holds 88 projects, routes or rounds.",
+  "urgent": {
+   "title": "Nearest deadlines",
+   "text": "If your materials are not ready, do not pay a fee because a date is close, and do not claim skills you have no evidence for.",
+   "cols": [
+    "Project",
+    "Deadline",
+    "Check first"
+   ],
+   "rows": [
+    {
+     "rows": [
+      "WEA01"
+     ],
+     "name": "UEF / PANDORA PhD on retina-targeted intravitreal drug delivery",
+     "iso": "2026-12-14",
+     "time": "23:59 Helsinki time, which is 22:59 in Paris",
+     "fact": "The employer’s original advert is one hour earlier than the structured field on EURAXESS; go by the original advert. After the 10 December revision, pay is about €4,190 a month before tax, including the mobility allowance, or about €4,738 for those eligible for the family allowance; the post lasts three years. Do not use the old amounts, and salary does not tell you whether registration fees are covered.",
+     "check": "When you will receive your master’s degree, certificates and thesis, references, MSCA mobility rules. Being a master’s student does not mean you can start on time.",
+     "url": "https://uef.varbi.com/en/what:job/jobID:988006/"
+    },
+    {
+     "rows": [
+      "WEA10"
+     ],
+     "name": "Indiana Vision Science PhD",
+     "iso": "2026-12-15",
+     "time": "The website says 15 December each year; CVNet gives 2026-12-15 for this cycle; the year and exact time on the official portal have not been verified",
+     "fact": "This is the annual deadline; no specific funded project for 2027 has been confirmed.",
+     "check": "Only if your materials are already complete, check the Fall 2027 entry point and the formal instructions.",
+     "url": "https://optometry.iu.edu/admissions-academics/vision-science-ms-phd/apply/"
+    },
+    {
+     "rows": [
+      "LT-02"
+     ],
+     "name": "UCSB Bionic Vision Lab, applying through the Computer Science PhD",
+     "iso": "2026-12-16",
+     "time": "The graduate division confirms the Fall 2027 deadline; the time and time zone are not given",
+     "fact": "The lab’s two other routes with a 1 December deadline have been missed; do not mix up the dates.",
+     "check": "Whether your computing and research preparation is enough.",
+     "url": "https://engage.graddiv.ucsb.edu/portal/programs?cmd=prog&code=CMPSC-PHD-0"
+    },
+    {
+     "rows": [
+      "WG03"
+     ],
+     "name": "Sydney international RTP / USYDIS, 2027 RP3/4",
+     "iso": "2026-12-18",
+     "time": "Confirmed on the official funding page; time not published",
+     "fact": "This is the university’s funding window; Save Sight Institute has not announced any new ophthalmology post. The official living allowance for 2027 is AUD44,293 a year; an RTP award also brings a tuition offset and OSHC, with the tuition offset lasting up to 14 research periods; the actual length depends on the award and degree terms. The awards are competitive and not guaranteed to any individual.",
+     "check": "Whether the degree application, supervisor support and scholarship materials are ready to submit. Whether specific SSI supervisors have new places has not been confirmed.",
+     "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+    }
+   ]
+  },
+  "verified": {
+   "title": "First verified recruiting projects",
+   "text": "Six projects: three at QUB, and one each at Kingston, QMUL and UCSB. Two of the QUB projects were unverified leads in the previous round; this time the original pages were found. The six are also not six separate full scholarships.",
+   "items": [
+    {
+     "rows": [
+      "WEA06",
+      "WEA07",
+      "WEA08"
+     ],
+     "title": "Queen’s University Belfast / NI-ADAPT: three ophthalmology projects, one funding pool",
+     "table": {
+      "cols": [
+       "Project and supervisors",
+       "Methods and your background",
+       "Relation to earlier rounds"
+      ],
+      "rows": [
+       {
+        "row": "WEA06",
+        "name": "Nose-to-eye delivery of mRNA peptide nanoparticles",
+        "people": "Emma McErlean, Michael O’Hare, Vicky Kett",
+        "method": "Formulation and nano-characterisation, barrier cell models, RNA expression, imaging. Knowledge of eye disease helps; preparation for formulation lab work also matters.",
+        "rel": "Unverified lead from the previous round, now upgraded",
+        "url": "https://ni-adapt.org/projects/engineering-intranasal-peptide-based-nanoparticle-systems-d4b6zk"
+       },
+       {
+        "row": "WEA07",
+        "name": "AI drug repurposing and non-invasive drug delivery for early diabetic retinopathy",
+        "people": "Raj Thakur, Alan Stitt",
+        "method": "Besides computational screening there is cell, ex vivo eye tissue and formulation validation; it is not a project that only analyses clinical data.",
+        "rel": "Unverified lead from the previous round, now upgraded",
+        "url": "https://ni-adapt.org/projects/ai-guided-drug-repurposing-and-non-jqwesu"
+       },
+       {
+        "row": "WEA08",
+        "name": "RNA therapy and non-invasive delivery for inherited retinal disease",
+        "people": "Michael O’Hare, Emma McErlean",
+        "method": "RPE/iPSC, molecular and imaging validation, animal ERG/OCT and histology. Worth a close comparison if you have basic lab training in ophthalmology.",
+        "rel": "New this issue",
+        "url": "https://ni-adapt.org/projects/rna-based-therapeutics-and-non-invasive-cun7we"
+       }
+      ]
+     },
+     "paras": [
+      {
+       "text": "This round opened on 1 December and closes on 15 January 2027; the hour and time zone are not published. The programme lasts four years, with entry in October 2027 or January 2028. It requires a relevant degree in biomedical sciences, pharmacy, pharmaceutical sciences or a related subject; whether your medical degree is accepted needs an individual assessment. International applicants must also meet the English, ATAS and final graduation conditions.",
+       "links": [
+        [
+         "Application and eligibility",
+         "https://ni-adapt.org/apply"
+        ]
+       ]
+      },
+      {
+       "text": "International funding places are limited, and this round they go only to QUB-hosted projects; for those who receive an international award, the university covers the overseas fee difference. The £21,805 a year in the advert is the 2026/27 reference figure; the 2027/28 stipend has not been published. Visa fees and the IHS are not included. Ophthalmology projects at other universities in the same network cannot rely on this international coverage.",
+       "links": []
+      },
+      {
+       "text": "The project selection rules are where mistakes are most likely. You submit only one application and must choose two projects under the same theme at the same university, with an optional third under the same theme at the same university. The three ophthalmology projects belong to different themes and cannot be combined. So first choose the method theme that fits you best, then find a partner project under the same theme at the same university; the second project may not be in ophthalmology. In the first year you do a five-month mini-project on each of the two projects, then usually choose one as your main project. The process is to get a QUB application number first, then submit the NI-ADAPT form.",
+       "links": [
+        [
+         "Formal process",
+         "https://ni-adapt.org/apply/how-to-apply"
+        ],
+        [
+         "Timeline and FAQ",
+         "https://ni-adapt.org/apply/timeline-faq"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "rows": [
+      "WEA09"
+     ],
+     "title": "Kingston: vitreous imaging grading; work out the international fees carefully",
+     "paras": [
+      {
+       "text": "A study grading vitreous degeneration on IRcSLO, aiming to separate and quantify vitreous opacities from dynamic scattering information; the core method is computational image analysis. Clinical ophthalmology knowledge helps interpret outcomes and images but does not replace evidence of programming. The university’s official scholarship page states that this school competes for university awards through designated pre-approved projects, which matches the project advert.",
+       "links": [
+        [
+         "Official university award terms",
+         "https://www.kingston.ac.uk/research/research-degrees/phd-studentships"
+        ],
+        [
+         "Project advert",
+         "https://www.findaphd.com/phds/project/grading-of-vitreous-degeneration-by-ircslo-imaging/?p190467="
+        ]
+       ]
+      },
+      {
+       "text": "Deadline 3 March 2027. The advert says end of day / GMT midnight; the exact submission time follows the portal’s instructions, and it is best to submit early. The awards come in several tiers; even with a full award covering the home fee, international students still have to pay the overseas fee difference. The university lists the 2027/28 international fee as £18,700; the home fee is not set and is estimated at about £5,400; the £23,805 living allowance is the 2026/27 reference figure. Some projects also have a bench fee not covered by the award; whether this project charges one needs checking. If you can only accept full international funding, rank this below channels that clearly cover the overseas fee difference.",
+       "links": []
+      }
+     ]
+    },
+    {
+     "rows": [
+      "LT-01"
+     ],
+     "title": "QMUL: visual cognition, computation and animal work; university admission and CSC must be obtained separately",
+     "paras": [
+      {
+       "text": "Emma Stewart and Andrea Benucci’s project Texture segmentation and numerosity in humans, mice, and machines, deadline 27 January 2027. Methods include human psychophysics, eye tracking and EEG, mouse visual cortex and computational models; there is less clinical disease content than in some ophthalmology mechanism projects. The page lists programming, eye tracking, electrophysiology or modelling as advantages, not requirements.",
+       "links": [
+        [
+         "Official project",
+         "https://www.qmul.ac.uk/sbbs/postgraduate/phd-programmes/projects/display-title-2242024-en.html"
+        ]
+       ]
+      },
+      {
+       "text": "The university pays tuition; CSC pays the living allowance and a return flight, and academic admission and CSC funding must be obtained separately. The project explicitly requires Chinese citizenship, permanent residence in China and a Chinese passport; being a HUST student does not establish this. Also think first about whether a medical degree counts as a relevant subject and whether you want to work on general visual cognition. University admission does not mean CSC has approved funding.",
+       "links": []
+      }
+     ]
+    },
+    {
+     "rows": [
+      "LT-02"
+     ],
+     "title": "UCSB Bionic Vision Lab: visual prostheses and rehabilitation, through the CS PhD application",
+     "paras": [
+      {
+       "text": "The lab says publicly that it plans to take 1 to 2 PhD students for Fall 2027, in visual prostheses and phosphene modelling, low-vision psychophysics and rehabilitation, active vision and NeuroXR. Medical questions and computational methods connect here, but the route still open now is the CS one, which requires academic preparation in science, engineering or mathematics; whether your medical degree counts as equivalent and whether your computational training is enough must each be confirmed.",
+       "links": [
+        [
+         "Lab recruitment",
+         "https://bionicvisionlab.org/join/"
+        ],
+        [
+         "CS application requirements",
+         "https://cs.ucsb.edu/education/graduate/how-to-apply"
+        ]
+       ]
+      },
+      {
+       "text": "‘Expected intake’ does not guarantee admission, and the department’s ‘PhD students are usually supported’ is not a promise of a fixed funding package to each person. Check the years, stipend and later coverage of non-resident tuition in a written offer. If you want to ask questions, read the lab’s manual first and ask only specific questions about fit; no reply does not mean you cannot apply formally.",
+       "links": []
+      }
+     ]
+    }
+   ]
+  },
+  "routes": {
+   "title": "New routes and projects to be verified",
+   "text": "Worth following, but not yet to be treated as fully funded places.",
+   "items": [
+    {
+     "rows": [
+      "WAP-02",
+      "WAP-03",
+      "WAP-04"
+     ],
+     "title": "PolyU: two research leads and the 2027 general entry point",
+     "paras": [
+      {
+       "text": "Danli Shi’s Agentic AI in Ophthalmology/Optometry and Ellen Tan’s work on mechanisms of NMOSD-related optic neuritis are both in the school’s public directory of research student projects. The first lists ophthalmology, optometry and computing backgrounds; the second lists Medicine, Ophthalmology, Neuroscience, Immunology and others; both are worth looking into. The directory says open until filled, but does not state for each project whether it is a PhD, how many are taken for 2027/28 or whether funding is complete, so they remain to be verified.",
+       "links": [
+        [
+         "School directory by project",
+         "https://www.polyu.edu.hk/so/study/research-postgraduate-programme/projects-recruiting-research-students/"
+        ]
+       ]
+      },
+      {
+       "text": "The two projects are at the same URL but are not the same project; the 2027 general degree entry point is a separate, higher-level route. The school’s 2027 intake is in September 2027, with a deadline of 30 April 2027; ordinary studentship places are limited and renewal is conditional. HKPFS has closed for this round; the Residency Research Stream requires a Hong Kong-recognised Part I optometry qualification and does not apply to an ophthalmology master’s in medicine.",
+       "links": [
+        [
+         "2027 research degree entry point",
+         "https://www.polyu.edu.hk/study/pg/rpg/2027/so"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "rows": [
+      "LT-06"
+     ],
+     "title": "TIGP: the admission window is clear; ophthalmology supervisors and years of funding are still to be settled",
+     "paras": [
+      {
+       "text": "The TIGP 2027 central application deadline is 1 February 2027, 23:59 GMT+8. Interdisciplinary Neuroscience can be an entry point for visual neuroscience, but this issue has not confirmed places with a specific ophthalmology supervisor, and which category your nationality and documents fall under is not settled. You can choose only one programme, so sort out the fit before applying.",
+       "links": [
+        [
+         "Central call",
+         "https://tigp.sinica.edu.tw/posts/192139"
+        ],
+        [
+         "INS requirements",
+         "https://si.npas.programs.sinica.edu.tw/ins/admission-02.php"
+        ]
+       ]
+      },
+      {
+       "text": "The current official funding page: NT$40,000 a month, tax-free, in the first year, extendable by one year with satisfactory performance, then dependent on supervisor support; do not describe it as guaranteed for the whole PhD. The INS page asks for 2 reference letters and the central general requirements ask for 3; this is a real conflict between official pages, so go by the current system and the programme’s written answer.",
+       "links": [
+        [
+         "Funding information",
+         "https://tigp.sinica.edu.tw/posts/164618"
+        ],
+        [
+         "Central requirements",
+         "https://tigp.sinica.edu.tw/pages/2758"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "rows": [
+      "WEA11"
+     ],
+     "title": "Houston: medical backgrounds explicitly accepted, but three dates disagree",
+     "paras": [
+      {
+       "text": "The University of Houston Physiological Optics / Vision Science PhD explicitly lists medicine and ophthalmology as eligible backgrounds. The department says complete applications are taken between 1 October and 1 February, the graduate school’s table says 1 March, and CVNet says 31 January 2027. Do not pick the latest; prepare for the earliest date, then check the formal cycle. Parts of the English language page still use old standards, and requirements such as the GRE also need confirming.",
+       "links": [
+        [
+         "Department application",
+         "https://www.opt.uh.edu/education/graduate-programs/how-to-apply.cfm"
+        ],
+        [
+         "Graduate school date table",
+         "https://www.uh.edu/graduate-school/admissions/contacts-and-deadlines/"
+        ]
+       ]
+      },
+      {
+       "text": "The website gives TA/RA support starting at USD28,256 a year, with no year stated; tuition and health insurance support depend on the appointment. For students entering the PhD with a master’s, tuition support lasts at most four academic years and is reviewed each year; do not describe it as an unconditional four-year full international scholarship.",
+       "links": [
+        [
+         "Official funding",
+         "https://www.opt.uh.edu/education/graduate-programs/financial-assistance.cfm"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "othersTitle": "Other additional entry points",
+   "others": [
+    {
+     "rows": [
+      "LT-03"
+     ],
+     "name": "RIT Color Science / Imaging Science",
+     "text": "Two research doctoral programmes, with a standard annual deadline of 15 January; RIT is not the University of Rochester. Colour vision, imaging and vision methods overlap; whether the quantitative prerequisites and a medical degree allow entry needs checking, and no ophthalmology supervisor vacancy has been confirmed.",
+     "links": [
+      [
+       "Color Science",
+       "https://www.rit.edu/study/color-science-phd"
+      ],
+      [
+       "Imaging Science",
+       "https://www.rit.edu/study/imaging-science-phd"
+      ]
+     ]
+    },
+    {
+     "rows": [
+      "LT-04"
+     ],
+     "name": "Université de Montréal Vision Science",
+     "text": "There is a formal research doctorate; it requires supervisor support and sufficient French and English. Current funding and deadlines have not been confirmed.",
+     "links": [
+      [
+       "Admission regulations",
+       "https://admission.umontreal.ca/programmes/doctorat-en-sciences-de-la-vision/reglements/"
+      ]
+     ]
+    },
+    {
+     "rows": [
+      "LT-05"
+     ],
+     "name": "Waterloo",
+     "text": "Known route rechecked: for autumn entry the deadline is 1 February each year; before admission you need a supervisor willing to supervise and fund you, and international applicants cannot use the late exception for domestic applicants.",
+     "links": [
+      [
+       "Application instructions",
+       "https://uwaterloo.ca/optometry-vision-science/vision-science-graduate-studies/how-apply"
+      ]
+     ]
+    },
+    {
+     "rows": [
+      "WG01"
+     ],
+     "name": "Universiti Malaya",
+     "text": "The ophthalmology department explicitly opens its research doctorate to international research students; it is an additional route in Southeast Asia. This issue did not verify funding, project places or a 2027 deadline.",
+     "links": [
+      [
+       "Official ophthalmology department page",
+       "https://medicine.um.edu.my/ophthalmology-department"
+      ]
+     ]
+    }
+   ]
+  },
+  "nz": {
+   "title": "New Zealand",
+   "rows": [
+    "WAP-07"
+   ],
+   "paras": [
+    {
+     "text": "This issue ran domain-restricted searches on Auckland, Otago and the other six New Zealand universities, and did not confirm any new, currently open ophthalmology PhD post with clear project funding. Standing supervisor pages, university awards and old adverts cannot be treated as confirmed places; internal places that are not indexed cannot be found this way either.",
+     "links": []
+    },
+    {
+     "text": "Auckland has to be handled by unit: the School of Optometry and Vision Science has a public entry point for PhD research proposals; Ophthalmology does not reply to general enquiries about potential positions and only uses the channel given in a specific public advert. One unit welcoming enquiries does not mean the other does.",
+     "links": [
+      [
+       "SOVS PhD entry point",
+       "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/optometry-vision-science/doctoral.html"
+      ],
+      [
+       "Ophthalmology notice and contact restrictions",
+       "https://www.auckland.ac.nz/en/fmhs/about-the-faculty/som/departments/Ophthalmology/ophthalmology-teaching-learning/doctoral-and-postdoctoral-research-opportunities-in-ophthalmolog.html"
+      ]
+     ]
+    },
+    {
+     "text": "The routes compiled in earlier rounds on retina, myopia, visual computing, eye health equity, OCT and optics, and Otago clinical quantitative ophthalmology are all kept: they are not deleted because there was no new advert this week, nor upgraded to a committed intake because a supervisor has research output. Some Auckland faculty overview pages and the formal 2027 funding terms refer to different years; follow the formal rules for the relevant year. Otago university awards are still open to competition and are reviewed quarterly; the Cullington ophthalmology award requires New Zealand citizenship or a Residence Class Visa, so do not assume you are eligible.",
+     "links": [
+      [
+       "Auckland international doctoral scholarship",
+       "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/scholarships-for-international-students/doctoral-scholarships-for-international-students.html"
+      ],
+      [
+       "Otago university awards",
+       "https://www.otago.ac.nz/courses/scholarships/university-of-otago-doctoral-scholarship"
+      ],
+      [
+       "Cullington conditions",
+       "https://www.otago.ac.nz/courses/scholarships/the-dr-stella-cullington-postgraduate-scholarship-in-ophthalmology"
+      ]
+     ]
+    }
+   ],
+   "nextTitle": "To check first next issue",
+   "next": [
+    "Whether there are new adverts, and whether known projects have been extended.",
+    "Whether supervisors who fit your direction have announced places for 2027/28.",
+    "Whether university awards, CSC or project funds can cover the specific entry arrangements."
+   ],
+   "foot": "No mass contact without permission; for projects that publicly name a contact, you can prepare a genuine, targeted research summary."
+  },
+  "known": {
+   "title": "Rechecks of known projects",
+   "text": "Still being tracked; not counted as new.",
+   "cols": [
+    "Project or route",
+    "Date",
+    "Limits and what to do"
+   ],
+   "rows": [
+    {
+     "rows": [
+      "WAP-06"
+     ],
+     "name": "NUS Medicine August intake",
+     "date": "31 December each year; this round is for August 2027 entry; check the portal year yourself",
+     "text": "Scholarships are assessed with the application; supervisor support, research preparation and English all need to be in place.",
+     "url": "https://medicine.nus.edu.sg/graduatestudies/application-procedures/"
+    },
+    {
+     "rows": [
+      "WEA03"
+     ],
+     "name": "Bradford / YBDTP OCT and ageing",
+     "date": "2027-01-06, 17:00 GMT",
+     "text": "Full international bursaries are rare; the base award covers only the home fee. You must write the EOI yourself as required.",
+     "url": "https://www.yorkshirebiosciencedtp.ac.uk/apply/"
+    },
+    {
+     "rows": [
+      "WEAX02"
+     ],
+     "name": "UCL IOO + RES",
+     "date": "Central 2027-01-08; the IOO internal date may be earlier",
+     "text": "University-wide awards with no places reserved for the IOO; the 2027/28 stipend is not set; do not wait for the course’s June deadline.",
+     "url": "https://www.ucl.ac.uk/prospective-students/scholarships/research-excellence-scholarship"
+    },
+    {
+     "rows": [
+      "WEA02",
+      "WR-R2G02",
+      "WR-R2G03",
+      "WR-R2G07",
+      "WR-R2G08"
+     ],
+     "name": "Edinburgh Precision Medicine: PR-BIRD and four eye-related cross-disciplinary projects",
+     "date": "2027-01-11, time not published",
+     "text": "One application can choose up to 3 projects from the same funding pool; international places are capped at 30%, and award holders have the overseas fee difference waived under DTP rules.",
+     "url": "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+    },
+    {
+     "rows": [
+      "WEA05"
+     ],
+     "name": "UAB Vision Science",
+     "date": "15 January each year; 2027 portal to be verified",
+     "text": "A standing PhD and rotation route, not a new project.",
+     "url": "https://www.uab.edu/optometry/home/academics/vision-science-graduate-program"
+    },
+    {
+     "rows": [
+      "WAP-05"
+     ],
+     "name": "Duke-NUS IBM/QBM and eye-related supervisors",
+     "date": "15 January each year; the website has a 2027 schedule, but the portal still needs checking",
+     "text": "WES, at least 3 reference letters, and the track must match; IBM/QBM funding cannot be applied to CTS.",
+     "url": "https://www.duke-nus.edu.sg/admissions/phd/how-to-apply"
+    },
+    {
+     "rows": [
+      "WEAX01"
+     ],
+     "name": "Aarhus perception-driven AR rendering",
+     "date": "2027-02-01 23:59 CET",
+     "text": "Clearly recruiting, but the core is computing and HCI, with no specified eye disease or low-vision patients; a medical background is likely a weak fit by default.",
+     "url": "https://phd.nat.au.dk/for-applicants/open-calls/february-2027/perception-based-rendering-for-augmented-reality"
+    },
+    {
+     "rows": [
+      "WEA04"
+     ],
+     "name": "tSCN / TUM daylight",
+     "date": "2027-02-26, time not published",
+     "text": "E13 at 75%, four years; degree registration and your international conditions still need checking; it asks for original enquiries written by you.",
+     "url": "https://join.tscnlab.org/jobs.html"
+    },
+    {
+     "rows": [
+      "WAP-01"
+     ],
+     "name": "Macquarie nanotherapeutics for retinal neuroprotection",
+     "date": "2027-03-01, time not published",
+     "text": "Officially open to international applicants; a tuition offset plus the AUD39,700 a year currently shown on the page (indexed, with no 2027 year stated), for up to four years. Chemistry and nano-synthesis methods are the key threshold.",
+     "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/nanotherapeutics-for-neuronal-and-retinal-protection"
+    }
+   ],
+   "monash": {
+    "text": "Monash has officially moved the 2027 international R1 deadline forward from 31 March to 28 February. This issue did not verify any specific ophthalmology places in this round; it is only a reminder for the funding calendar.",
+    "url": "https://www.monash.edu/graduate-research/study/apply"
+   }
+  },
+  "closed": {
+   "title": "Closed and false positives",
+   "text": "‘Closed’ means the published deadline has passed. Whether places have been filled internally is unknown, and a new round later is not ruled out.",
+   "cols": [
+    "Project",
+    "Status"
+   ],
+   "rows": [
+    {
+     "rows": [],
+     "name": "CERA next-generation gene therapy",
+     "text": "The original page closed on 2026-05-15; the directory still shows it, which does not mean it has reopened.",
+     "url": "https://www.cera.org.au/careers-and-study/student-opportunities/revolutionising-eye-disease-treatment-with-next-generation-gene-therapy/"
+    },
+    {
+     "rows": [],
+     "name": "CERA Usher 1B / Stargardt",
+     "text": "The official index closed on 2026-05-05; do not treat it as a full scholarship newly opened today.",
+     "url": "https://www.cera.org.au/careers-and-study/student-opportunities/restoring-vision-in-usher-1b-and-stargardts-disease-using-next-generation-gene-therapies/"
+    },
+    {
+     "rows": [
+      "LT-09"
+     ],
+     "name": "UPC ENGIOL intraocular lens engineering",
+     "text": "The directory still says Open, but the formal call closed on 2026-11-24 at 14:00 Madrid time.",
+     "url": "https://talenthub.upc.edu/en/jobs/r1/ajuts-formacio-de-doctors-2026/doctoral-training-grants-2026"
+    },
+    {
+     "rows": [
+      "LT-12"
+     ],
+     "name": "Current OIST PhD round",
+     "text": "2026-11-15 23:59 JST has passed; the Apply now button and the new supervisor capacity table do not change this date.",
+     "url": "https://www.oist.jp/admissions/phd-program/apply-phd"
+    },
+    {
+     "rows": [
+      "WEAX03"
+     ],
+     "name": "Oxford Clinical Neurosciences",
+     "text": "The degree page is still open, but the main Oxford scholarships closed on 2026-12-01 at 12:00 noon UK time; no remaining ophthalmology-specific funding open to applications has been confirmed.",
+     "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-clinical-neurosciences"
+    },
+    {
+     "rows": [
+      "LT-10",
+      "LT-11",
+      "WG04"
+     ],
+     "name": "Several PANDORA projects in Europe",
+     "text": "The network receiving funding does not mean all positions are open. MIC Paris (13 November), Institut de la Vision (30 November), and Trinity mitochondria and AMD (7 December) have all passed their deadlines.",
+     "url": "https://euraxess.ec.europa.eu/jobs/472196"
+    },
+    {
+     "rows": [
+      "WG05"
+     ],
+     "name": "Ireland Eithne Walls, old round",
+     "text": "The non-clinical PhD and the clinical MD must be kept apart; the old round found closed on 31 March. The general page saying open to application does not mean there is a new call for 2027.",
+     "url": "https://www.tcd.ie/medicine/education/postgraduate/fellowships-open-to-application/"
+    }
+   ],
+   "aston": {
+    "rows": [
+     "WG02"
+    ],
+    "text": "The funding for the Aston dry eye project is easy to misread: the original page says entry in July 2027, and the funding covers only Home tuition, with no living allowance. The fee difference for international students was £17,712 in 2026/27 and is unknown for 2027/28; the 22 December deadline on an aggregator site is not confirmed on the original page. If you have external funding, you can keep it as a lead for ocular surface research, but it cannot go on the list of full international scholarships, and the aggregator date cannot be taken as the formal deadline.",
+    "url": "https://www.aston.ac.uk/study/courses/dry-eye-disease-and-eye-drops-retention-dry-eye-management-formulations-eye-phd"
+   },
+   "leads": {
+    "rows": [
+     "WAP-08",
+     "LT-08",
+     "WEA12"
+    ],
+    "text": "The CERA neurovascular glaucoma EOI, the news about a PANDORA multicellular digital twin in Toulouse, and intraocular drug delivery at Laval have research value, but the year, places, deadline or funding are not fully settled, so they stay listed as to be verified. New papers, awarded grants, secondments for visiting students and PhD posts you can apply to are recorded separately."
+   }
+  },
+  "method": {
+   "title": "How the weekly report is made",
+   "paras": [
+    "Each issue first rechecks upcoming deadlines, changes to known projects and the core New Zealand entry points, then fills gaps worldwide by region and research method. Every record found is traced to the employer’s or university’s official page to check the degree, application round, personal eligibility, funding coverage and contact rules; social platforms, mailing lists and aggregator sites are used only as leads. When the official page cannot be read, the record says the evidence goes only as far as the index, and fields are not guessed.",
+    "Each issue has the same six parts: first verified recruitment, changes to existing records, dates in the next 30 days, closed and unsuitable projects, unresolved conflicts, and the most useful next steps. Each record keeps the original URL, verification date, deadline as written and its time zone, funding year, whether international fees are covered, whether it shares a funding pool, and how it relates to earlier rounds.",
+    "Channels include university and hospital job pages, formal university awards, EURAXESS and MSCA networks, platforms such as FindAPhD, ARVO and ISER society channels, VISIONLIST and CVNet, and public lab and social indexes. Searches combine fields such as retina, cornea and ocular surface, glaucoma, myopia, immunology, AI and imaging, engineering and rehabilitation, and also use local-language titles: doctoral candidate, studentship, doctorat, Doktorand, 博士後期課程."
+   ],
+   "scope": "This issue is a bounded first baseline: all 16 regional units were actually searched and all 13 topics were reached; separate broad searches for some topics and school-by-school checks in some countries are not finished. Of the 54 existing entities, 18 were rechecked separately this issue; the rest carry over the records from the same day as the first two rounds, and supervisor places were not refreshed one by one.",
+   "regionsTitle": "Regions searched in every issue",
+   "regions": [
+    "New Zealand",
+    "Australia",
+    "UK and Ireland",
+    "Continental Europe",
+    "United States",
+    "Canada",
+    "Hong Kong",
+    "Singapore",
+    "Taiwan",
+    "Japan",
+    "South Korea",
+    "Africa",
+    "Middle East",
+    "Latin America and the Caribbean",
+    "South Asia",
+    "Rest of Southeast Asia (excluding Singapore)"
+   ],
+   "topicsTitle": "Topics searched in every issue",
+   "topics": [
+    "Retina, macula, inherited eye disease",
+    "Glaucoma, optic nerve",
+    "Cornea, ocular surface, dry eye, contact lenses",
+    "Cataract, lens, refraction",
+    "Myopia, visual development, strabismus and amblyopia, binocular vision, children’s vision",
+    "Neuro-ophthalmology, visual rehabilitation, visual prostheses",
+    "Uveitis, immunology, infection, ocular oncology",
+    "Ocular genetics, gene therapy, stem cells, organoids",
+    "Ocular drugs, drug delivery, nanomaterials",
+    "OCT, OCTA, adaptive optics, photoacoustic imaging",
+    "Eye movements, pupil, psychophysics",
+    "Ophthalmic AI, statistics, multimodal data",
+    "Eye health epidemiology, services, equity"
+   ],
+   "limitsTitle": "Not checked this issue",
+   "limits": [
+    "The ARVO and ISER job boards were not read in full.",
+    "The CVNet members’ mail archive was not logged into.",
+    "VISIONLIST was screened only by public yearly subject lines, not read message by message.",
+    "Searches of X and WeChat official accounts found no original posts that could be verified.",
+    "Some pages were read only through the search index, and some application portals were not logged into.",
+    "The additional routes in Japan, South Korea, Latin America and Africa still have gaps in supervisors, nationality rules and funding; finding a standing route does not mean the region has been fully checked."
+   ],
+   "schedule": "The next issue is planned for 21 December 2026, a Monday, around 9 am Paris time; the time may vary. For projects close to their deadline, you still need to check the official portal yourself and keep the submission receipt."
+  },
+  "profile": {
+   "title": "Six things that would make the list more precise",
+   "text": "Monitoring of public information does not wait for these and will continue as usual. You can use the self-assessment form in ‘Materials’ to write them.",
+   "items": [
+    "Nationality and place of residence, academic or professional master’s, expected graduation month, and the year you hope to start.",
+    "The two directions you most want to work on, and any experiments or methods you clearly do not want to do.",
+    "Research you have done: the question, the samples or data, the steps you were responsible for, the methods you know, and the actual status of the results; unpublished work counts too.",
+    "Statistics, code, image analysis; cell, animal or molecular experiments; clinical cohorts: which you have done independently and which you have only observed.",
+    "English scores or test plans; whether the funding must cover both tuition and living costs, and whether you would consider CSC.",
+    "Whether New Zealand is a must, which other regions you would accept, and your career goals and practical constraints."
+   ],
+   "then": "With these, the list can be split into three groups: apply soon, apply after strengthening, and keep watching. You do not need to present yourself as someone else for any advert."
+  },
+  "all": {
+   "title": "All records in this issue",
+   "text": "50 records, sorted by deadline, with closed ones at the end. A date marked ‘earliest’ is the annual deadline or the earliest of several conflicting dates.",
+   "search": "Search records",
+   "filterStatus": "Status",
+   "filterRegion": "Region",
+   "all": "All",
+   "shown": "Showing {n} of {t}",
+   "empty": "No matching records",
+   "clear": "Clear filters",
+   "earliest": "Earliest",
+   "noDate": "No date",
+   "card": "Route cards on this page",
+   "source": "Original page",
+   "more": "Other sources"
+  },
+  "status": {
+   "open": "Recruiting",
+   "fund": "Funding window",
+   "route": "Standing route",
+   "lead": "Lead to be verified",
+   "closed": "Closed"
+  },
+  "statusLong": {
+   "open": "Specific projects recruiting",
+   "fund": "University funding windows",
+   "route": "Standing PhD routes",
+   "lead": "Leads to be verified",
+   "closed": "Deadline passed"
+  },
+  "regions": {
+   "nz": "New Zealand",
+   "au": "Australia",
+   "ukie": "UK and Ireland",
+   "eu": "Continental Europe",
+   "na": "United States and Canada",
+   "asia": "Asia",
+   "other": "Other regions"
+  },
+  "fields": {
+   "evidence": "Evidence status",
+   "degree": "Degree",
+   "topic": "Field",
+   "people": "Supervisor",
+   "deadline": "Deadline as written",
+   "tz": "Time and time zone",
+   "intake": "Entry",
+   "elig": "International eligibility",
+   "funding": "Funding and gaps",
+   "skills": "Skills required",
+   "relation": "Relation to earlier rounds",
+   "next": "Next step",
+   "open": "Not yet confirmed",
+   "published": "Original publication date",
+   "first": "First found",
+   "checked": "Verification date",
+   "entity": "Archive ID"
+  },
+  "countries": {
+   "Africa": "Africa",
+   "Australia": "Australia",
+   "Brazil": "Brazil",
+   "Canada": "Canada",
+   "Denmark": "Denmark",
+   "Europe": "Europe",
+   "Finland": "Finland",
+   "France": "France",
+   "Germany": "Germany",
+   "Global": "Global",
+   "Global themes: cataract/lens/refraction": "Global topic: cataract, lens, refraction",
+   "Global themes: cornea/ocular surface/dry eye": "Global topic: cornea, ocular surface, dry eye",
+   "Global themes: ocular immunity/infection/tumour": "Global topic: ocular immunology, infection, oncology",
+   "Hong Kong": "Hong Kong, China",
+   "India": "India",
+   "Ireland": "Ireland",
+   "Israel": "Israel",
+   "Japan": "Japan",
+   "Latin America / Caribbean": "Latin America and the Caribbean",
+   "Latin America / Spain": "Latin America and Spain",
+   "Mainland China": "Mainland China",
+   "Mainland China / overseas links": "Mainland China and overseas partnerships",
+   "Malaysia": "Malaysia",
+   "Middle East": "Middle East",
+   "Middle East / Africa / Latin America": "Middle East, Africa, Latin America",
+   "Netherlands": "Netherlands",
+   "New Zealand": "New Zealand",
+   "North America": "North America",
+   "Other Southeast Asia": "Other Southeast Asian countries",
+   "Singapore": "Singapore",
+   "South Africa": "South Africa",
+   "South Asia": "South Asia",
+   "South Korea": "South Korea",
+   "Spain": "Spain",
+   "Sweden": "Sweden",
+   "Switzerland": "Switzerland",
+   "Taiwan": "Taiwan, China",
+   "UK / cornea": "UK: cornea",
+   "UK / infection / cornea": "UK: infection, cornea",
+   "United Kingdom": "United Kingdom",
+   "United States": "United States",
+   "United States / Global": "United States and global"
+  },
+  "log": {
+   "title": "Sources and search log",
+   "text": "140 entries, sorted by ID. The same URL may appear in several entries; some entries are only a search, not a page that was read.",
+   "search": "Search the log",
+   "query": "Search",
+   "finding": "Findings and limits",
+   "access": {
+    "full": "Original page read",
+    "index": "Index only",
+    "partial": "Partly restricted",
+    "none": "No matching results"
+   }
+  },
+  "archive": {
+   "title": "Long-term archive",
+   "text": "88 projects, routes or rounds, including records from the first two rounds. This is not the number of places open now; entries without a recheck date in this issue keep their earlier verification scope.",
+   "search": "Search the archive",
+   "cols": [
+    "ID",
+    "Country or region",
+    "Project or route",
+    "Recruitment status",
+    "Admission entry point",
+    "Funding window",
+    "Last verified",
+    "Records in this issue"
+   ],
+   "type": {
+    "doctoral_route": "PhD route",
+    "specific_project": "Specific project",
+    "project_or_research_lead": "Project or research lead",
+    "research_team": "Research team",
+    "admission_cycle": "Admission round",
+    "conflicting_lead": "Lead with conflicting information",
+    "aggregate_route_policy_monitor": "Cross-institution policy",
+    "recruiting_lab_with_degree_route": "Recruiting labs and degree routes",
+    "partnership_route": "Joint training route",
+    "historical_funding_call": "Past funding round"
+   },
+   "recruit": {
+    "not_applicable": "Not applicable",
+    "open_confirmed": "Verified open",
+    "unverified_or_undated": "Not verified or no date",
+    "no_confirmed_current_advertisement": "No current advert confirmed",
+    "deadline_passed": "Deadline passed",
+    "deadline_passed_as_baseline": "Deadline passed (baseline record)"
+   },
+   "entry": {
+    "route_exists_current_window_unconfirmed": "Route exists, current window not confirmed",
+    "unknown": "Unknown",
+    "linked_degree_application_requires_qualification_review": "Through the degree application; eligibility to be assessed",
+    "route_or_later_cycle_not_determined": "Route or later rounds not set",
+    "current_programme_application_window_listed": "Current application window listed",
+    "specified_intake_deadline_passed": "This batch has closed",
+    "open_official_course_entry": "Formal programme entry open",
+    "open_as_checked": "Open when verified",
+    "unit_routes_and_contact_policy_checked_only": "Only the unit’s route and contact policy verified",
+    "future_window_unconfirmed": "Future window not confirmed"
+   },
+   "fund": {
+    "unknown": "Unknown",
+    "open_competition": "Open competition",
+    "funded_position_application_open": "Funded post open for applications",
+    "open_confirmed": "Verified open",
+    "central_open_department_deadline_unconfirmed": "Central call open; department deadline not confirmed",
+    "main_round_deadline_passed": "Main round closed",
+    "specified_round_deadline_passed": "This round has closed"
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "WAP-01",
+   "status": "open",
+   "region": "au",
+   "country": "Australia",
+   "entity": "R2G04",
+   "route": "R2G04",
+   "inst": "Macquarie University",
+   "title": "Nanotherapeutics for neuronal and retinal protection",
+   "evidence": "Recruitment/window verified open",
+   "degree": "PhD / MRes+PhD; direct MRes listed separately, eligibility assessed case by case",
+   "topic": "Nano-synthesis, delivery and retinal neuroprotection",
+   "people": "Vivek Gupta",
+   "deadlineText": "2027-03-01",
+   "tz": "Time/time zone not published; do not assume midnight",
+   "iso": "2027-03-01",
+   "isoGuess": false,
+   "intake": "Not published; must be arranged around your graduation and the project",
+   "elig": "Officially states Domestic and International; your personal admission eligibility unknown",
+   "funding": [
+    [
+     "",
+     "tuition fee offset + AUD39,700 a year (full-time, indexed), up to 4 years; the specific route, OSHC and award terms need checking"
+    ]
+   ],
+   "skills": "Strong backgrounds focus on chemistry/materials/nanotechnology; nano-synthesis and characterisation experience matters; a medical master’s is not automatically a fit",
+   "relation": "Known record rechecked: second round R2G04",
+   "next": "If you have evidence of the relevant methods, send an EOI first to the official vivek.gupta@mq.edu.au, with CV, transcripts and details of 2 referees; not sent this issue.",
+   "open": "Entry month\nScholarship insurance/duration details\nYour nanomaterials skills",
+   "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/nanotherapeutics-for-neuronal-and-retinal-protection",
+   "more": [],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-02",
+   "status": "lead",
+   "region": "asia",
+   "country": "Hong Kong",
+   "entity": "POLYU-AGENTIC-AI",
+   "route": "",
+   "inst": "The Hong Kong Polytechnic University, School of Optometry",
+   "title": "Agentic AI in Ophthalmology/Optometry",
+   "evidence": "Lead: key conditions to be verified",
+   "degree": "The directory does not specify the degree for each project; a school PhD/MPhil entry point exists",
+   "topic": "Agentic AI for ophthalmology/optometry",
+   "people": "Danli Shi",
+   "deadlineText": "open until filled; the general PhD/MPhil entry point for 2027 entry closes 2027-04-30",
+   "tz": "Exact time not published",
+   "iso": "2027-04-30",
+   "isoGuess": true,
+   "intake": "You can ask about a 2027-09 start; this is not a committed start date for this project",
+   "elig": "The project page lists no nationality restriction; eligibility for non-local degrees and awards to be checked separately",
+   "funding": [
+    [
+     "",
+     "Funding for the specific project not listed; the school having studentships does not mean this project is fully funded"
+    ]
+   ],
+   "skills": "The notice accepts BS/MS Optometry/Ophthalmology or CS/AI and similar; ask about the exact programming threshold",
+   "relation": "First included",
+   "next": "You can ask at the public address danli.shi@polyu.edu.hk about PhD capacity, funding and your contribution to clinical research, attaching a genuine summary of your research methods first.",
+   "open": "Whether a PhD student is taken and a place remains for 2027/28\nStipend/tuition for international students\nDivision of tasks between research and AI development",
+   "url": "https://www.polyu.edu.hk/so/study/research-postgraduate-programme/projects-recruiting-research-students/",
+   "more": [
+    "https://www.polyu.edu.hk/study/pg/rpg/2027/so"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-03",
+   "status": "lead",
+   "region": "asia",
+   "country": "Hong Kong",
+   "entity": "POLYU-NMOSD-OPTIC-NEURITIS",
+   "route": "",
+   "inst": "The Hong Kong Polytechnic University, School of Optometry",
+   "title": "Mechanism of Neuromyelitis Optica Spectrum Disorder-related Optic Neuritis",
+   "evidence": "Lead: key conditions to be verified",
+   "degree": "The directory does not specify the degree for each project; a school PhD/MPhil entry point exists",
+   "topic": "Mechanisms of NMOSD-related optic neuritis",
+   "people": "Ellen Tan",
+   "deadlineText": "open until filled; the general 2027 research degree entry point closes 2027-04-30",
+   "tz": "Exact time not published",
+   "iso": "2027-04-30",
+   "isoGuess": true,
+   "intake": "Entry month for the specific project unknown",
+   "elig": "The project lists Medicine, Ophthalmology, Neuroscience, Immunology and similar backgrounds; terms for international status not listed",
+   "funding": [
+    [
+     "",
+     "No project-specific funding listed; the school’s general studentships are limited"
+    ]
+   ],
+   "skills": "Requires a relevant degree, English and teamwork; specific thresholds for wet lab, immunology or animal work not yet listed",
+   "relation": "First included",
+   "next": "If you are interested in neuro-ophthalmology or immunology, you can check PhD eligibility and the project’s method requirements via shaoying.tan@polyu.edu.hk.",
+   "open": "PhD level and capacity for international students\nFunding for the main project\nWhether clinical or mechanistic research training is accepted",
+   "url": "https://www.polyu.edu.hk/so/study/research-postgraduate-programme/projects-recruiting-research-students/",
+   "more": [
+    "https://www.polyu.edu.hk/study/pg/rpg/2027/so"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-04",
+   "status": "route",
+   "region": "asia",
+   "country": "Hong Kong",
+   "entity": "POLYU-OPTOMETRY-RESEARCH-DEGREES",
+   "route": "",
+   "inst": "The Hong Kong Polytechnic University",
+   "title": "PolyU Optometry PhD / MPhil: September 2027",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD; MPhil is a separate option, and repeating a master’s is not recommended by default",
+   "topic": "Myopia, ageing eye, dry eye, glaucoma, retinal degeneration and others",
+   "people": "Matched by research topic; so.rpg@polyu.edu.hk is the public academic affairs contact",
+   "deadlineText": "2027-04-30",
+   "tz": "The project page lists no time; must be confirmed",
+   "iso": "2027-04-30",
+   "isoGuess": false,
+   "intake": "September 2027",
+   "elig": "There are award routes for non-local/international applicants; equivalence of your qualifications and the chosen award are reviewed by the school",
+   "funding": [
+    [
+     "",
+     "General studentship places are limited, reviewed yearly and include teaching duties; HKPFS has closed for this round; ordinary funding is not guaranteed"
+    ]
+   ],
+   "skills": "Requires academic, research and communication skills; develop the proposal with a supervisor first",
+   "relation": "First included",
+   "next": "Check ordinary PhD funding first. Do not apply the Residency Research Stream, which requires a Hong Kong Part I optometry qualification, to an ophthalmology master’s in medicine.",
+   "open": "Specific supervisor vacancies\nOrdinary funding for non-local students\nHow a Chinese academic or professional master’s in ophthalmology is classified",
+   "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/so",
+   "more": [
+    "https://www.polyu.edu.hk/so/study/research-postgraduate-programme/?sc_lang=en"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-05",
+   "status": "route",
+   "region": "asia",
+   "country": "Singapore",
+   "entity": "GLOBAL-21",
+   "route": "",
+   "inst": "Duke-NUS Medical School (NUS) / SERI research partners",
+   "title": "Duke-NUS IBM/QBM PhD with eye-research / SERI pathway",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD in Integrated Biology and Medicine / Quantitative Biology and Medicine",
+   "topic": "Translational basic eye disease research, quantitative/data research",
+   "people": "Approved IBM/QBM mentors; specific ophthalmology supervisor to be chosen",
+   "deadlineText": "15 January each year; the current 2027 schedule supports this cycle, but you must still confirm the portal year yourself",
+   "tz": "The page lists no deadline time; Singapore UTC+8 is only the local time zone",
+   "iso": "2027-01-15",
+   "isoGuess": true,
+   "intake": "2027 cycle; the exact start date follows the admission offer",
+   "elig": "Officially handles overseas undergraduate applications and WES requirements; your grades, English and research training to be reviewed",
+   "funding": [
+    [
+     "",
+     "IBM/QBM students get 4 years of 100% tuition and fees plus a monthly stipend; this fee page lists no amount. A PhD generally has no service commitment; check CTS and SERI-specific terms separately"
+    ]
+   ],
+   "skills": "At least 3 references; WES ICAP course-by-course evaluation for overseas undergraduate degrees; English and research ability must be checked",
+   "relation": "Known record rechecked: GLOBAL-21",
+   "next": "If your materials are ready, first check the 2027 portal and the ophthalmology supervisor’s track, and arrange references and credential evaluation early; IBM/QBM funding cannot be applied to CTS.",
+   "open": "Which track the chosen supervisor belongs to\nTime needed for WES\nProgramme capacity\nWhether the old SERI award terms apply",
+   "url": "https://www.duke-nus.edu.sg/admissions/phd/how-to-apply",
+   "more": [
+    "https://www.snec.com.sg/research-innovation/about-seri/phd-programmes",
+    "https://www.duke-nus.edu.sg/admissions/phd/admissions-requirements",
+    "https://www.duke-nus.edu.sg/admissions/why-duke-nus/tuition-scholarships"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-06",
+   "status": "route",
+   "region": "asia",
+   "country": "Singapore",
+   "entity": "GLOBAL-22",
+   "route": "",
+   "inst": "National University of Singapore, Yong Loo Lin School of Medicine",
+   "title": "NUS Medicine PhD: August intake application checkpoint",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD",
+   "topic": "Translational eye disease research, retina, AI/population health",
+   "people": "Matched through the ophthalmology research topics / Thesis Advisor list",
+   "deadlineText": "The annual 31 December deadline is for August of the following year; this issue maps it to 2026-12-31 for 2027-08 entry, which you must check on the portal",
+   "tz": "The page lists no time; local time zone Singapore UTC+8",
+   "iso": "2026-12-31",
+   "isoGuess": true,
+   "intake": "August 2027 (mapped from the annual rule; portal to be verified)",
+   "elig": "The page lists language and rotation rules for international applicants; your personal eligibility unknown",
+   "funding": [
+    [
+     "",
+     "NUS Research Scholarship / PGF submitted with the main application, competitive; amounts not rechecked this issue; an award is not guaranteed"
+    ]
+   ],
+   "skills": "Good GPA in relevant bachelor’s and master’s degrees, a research proposal and the proposed supervisor’s support; IELTS 7 or the applicable TOEFL or similar requirement",
+   "relation": "Known record rechecked: GLOBAL-22",
+   "next": "Consider the near window only if your materials are ready and the supervisor direction is clear; otherwise plan for the next suitable round, and do not rush to pay for 31 December.",
+   "open": "The exact portal year\nWhich language requirement applies to you\nSupervisor and scholarship",
+   "url": "https://medicine.nus.edu.sg/graduatestudies/application-procedures/",
+   "more": [
+    "https://medicine.nus.edu.sg/medoph/research-master-n-phd-programme.html"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-07",
+   "status": "route",
+   "region": "nz",
+   "country": "New Zealand",
+   "entity": "AUCKLAND-UNIT-ROUTES-MONITOR",
+   "route": "",
+   "inst": "University of Auckland",
+   "title": "Auckland Optometry and Vision Science doctoral route / Ophthalmology notice",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD",
+   "topic": "Vision science, myopia, eye movements, amblyopia, retina, eye health equity",
+   "people": "SOVS matches by topic; Monica Acosta is the public general enquiry contact",
+   "deadlineText": "Not published / to be verified",
+   "tz": "Not applicable",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "Your 2027/28 intention and graduation month to be confirmed by you",
+   "elig": "International qualifications, research volume and English are reviewed by the university and school; a HUST background alone does not settle eligibility",
+   "funding": [
+    [
+     "",
+     "University awards, CSC and project funds are competed for separately; this entry point does not promise a specific funded PhD post"
+    ]
+   ],
+   "skills": "Depending on the topic, check clinical research, statistics, wet lab or engineering methods",
+   "relation": "Known records rechecked: NZ01–NZ11 and second round NZ2-01–07",
+   "next": "SOVS can be contacted through the permitted channels; Ophthalmology does not accept general enquiries about potential positions, so watch for its adverts and follow the channel given in an advert.",
+   "open": "Supervisor capacity for 2027/28\nProject funding\nEntry month",
+   "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/optometry-vision-science/doctoral.html",
+   "more": [
+    "https://www.auckland.ac.nz/en/fmhs/about-the-faculty/som/departments/Ophthalmology/ophthalmology-teaching-learning/doctoral-and-postdoctoral-research-opportunities-in-ophthalmolog.html"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-08",
+   "status": "lead",
+   "region": "au",
+   "country": "Australia",
+   "entity": "CERA-GLAUCOMA-NEUROVASCULAR",
+   "route": "",
+   "inst": "Centre for Eye Research Australia / University of Melbourne route to confirm",
+   "title": "CERA glaucoma visual neurovascular research EOI",
+   "evidence": "Lead: key conditions to be verified",
+   "degree": "The page includes a PhD; the formal enrolling unit and route must be confirmed",
+   "topic": "Neurovascular function in glaucoma, IPTNTs, two-photon microscopy",
+   "people": "Luis Alarcon-Martinez; Anna Wang",
+   "deadlineText": "Not published; a standing EOI page cannot be treated as confirmed places for 2027",
+   "tz": "Not published",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "Not published",
+   "elig": "The specific page does not state international eligibility; welcoming PhD students does not imply international funding",
+   "funding": [
+    [
+     "",
+     "The directory says a CERA PhD stipend is available, but the specific page lists no amount, tuition or insurance; directory information has been reused in error, so confirm in writing"
+    ]
+   ],
+   "skills": "Basic neurovascular, imaging and experimental methods; your experience unknown",
+   "relation": "New project under a known route: GLOBAL-01",
+   "next": "Confirm current PhD capacity and full funding at the public lalarcon@cera.org.au; do not treat the directory heading as a promise of full funding.",
+   "open": "Whether the EOI is still accepted for 2027/28\nInternational tuition offset\nStipend amount and duration\nSpecific lab skills",
+   "url": "https://www.cera.org.au/careers-and-study/student-opportunities/neurovascular-dysfunction-along-the-visual-pathway-in-glaucoma/",
+   "more": [
+    "https://www.cera.org.au/careers-and-study/student-opportunities/"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA01",
+   "status": "open",
+   "region": "eu",
+   "country": "Finland",
+   "entity": "GLOBAL-26",
+   "route": "",
+   "inst": "University of Eastern Finland",
+   "title": "PANDORA: retinal-targeted intravitreal drug formulations",
+   "evidence": "Recruitment/window verified open",
+   "degree": "UEF Doctoral Programme of Health Sciences; you must be registered when the contract is signed",
+   "topic": "AMD; hydrogel/nano formulations; ocular pharmacokinetics",
+   "people": "Arto Urtti",
+   "deadlineText": "2026-12-14 23:59",
+   "tz": "Europe/Helsinki, UTC+02:00; equal to 22:59 Paris, 21:59 UTC",
+   "iso": "2026-12-14",
+   "isoGuess": false,
+   "intake": "2027-02-01 or by agreement; the end of the page still says at latest, to be confirmed",
+   "elig": "Any nationality; no doctorate; must not have lived or worked mainly in Finland for more than 12 months in the 36 months before starting. Requires a relevant master’s in life sciences, chemistry or similar; whether a current master’s student can get the certificate in time must be confirmed separately.",
+   "funding": [
+    [
+     "Funding pool",
+     "PANDORA_UEF_DC"
+    ],
+    [
+     "Type",
+     "Employment contract"
+    ],
+    [
+     "Amount",
+     "About EUR4,190 a month before tax, including mobility; about EUR4,738 for those meeting the family terms"
+    ],
+    [
+     "Duration",
+     "3 years"
+    ],
+    [
+     "International tuition",
+     "The post text does not itemise registration or tuition fees; do not assume international tuition is fully covered"
+    ],
+    [
+     "Notes",
+     "Salary revised on 10 December; do not use the old EURAXESS amount."
+    ]
+   ],
+   "skills": "Quantitative chemistry, biology lab work, cell/eye biology; animal, formulation or computational pharmacology experience is an advantage",
+   "relation": "Known record rechecked: GLOBAL-26",
+   "next": "Closes today; only those whose materials and graduation timing are ready should verify and apply; others keep the team and later PANDORA rounds in view.",
+   "open": "The EURAXESS structured field, 22:59 UTC, is 1 hour later than the employer’s text; go by the earlier employer text. The master’s certificate/thesis and two references are application attachments.",
+   "url": "https://uef.varbi.com/en/what:job/jobID:988006/",
+   "more": [
+    "https://euraxess.ec.europa.eu/jobs/479811"
+   ],
+   "published": "2026-11-10; pay revised 2026-12-10",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA02",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G01",
+   "route": "R2G01",
+   "inst": "University of Edinburgh",
+   "title": "Precision Retinal Biomarkers for Inherited Retinal Diseases (PR-BIRD)",
+   "evidence": "Recruitment/window verified open",
+   "degree": "PhD with Integrated Study / Precision Medicine",
+   "topic": "Longitudinal imaging, genotype, visual function and clinical trial endpoints in IRD",
+   "people": "Roly Megaw; Tom MacGillivray; Chloe Stanton",
+   "deadlineText": "2027-01-11",
+   "tz": "Exact deadline time and time zone not given",
+   "iso": "2027-01-11",
+   "isoGuess": false,
+   "intake": "September 2027 (13 September verified in the previous round; Degree Finder not reopened this time)",
+   "elig": "International applicants can apply; the DTP caps the international share at 30%; requires a 2:1 equivalent degree; your grades and research background to be assessed.",
+   "funding": [
+    [
+     "Funding pool",
+     "EDINBURGH_GLASGOW_PRECISION_MEDICINE_2027"
+    ],
+    [
+     "Type",
+     "Competitive studentship"
+    ],
+    [
+     "Amount",
+     "The current FAQ says at least GBP21,805 a year; 2027/28 is final per UKRI/the offer"
+    ],
+    [
+     "Duration",
+     "Individual routes of 3.5 or 4 years, per the final award period"
+    ],
+    [
+     "International tuition",
+     "Successful international studentship holders get the home fee paid and the overseas difference waived"
+    ],
+    [
+     "Notes",
+     "Shares one pool with R2G02/03/07/08 and others; scholarships do not add up by number of projects."
+    ]
+   ],
+   "skills": "Clinical eye disease/imaging is valuable; requires training in longitudinal statistics, data handling and programming",
+   "relation": "Known record rechecked: R2G01; R2G02, R2G03, R2G07 and R2G08 in the same pool are no longer counted as new",
+   "next": "One EUCLID application with up to 3 projects, plus the Recruitment Form and CV; no separate research proposal required.",
+   "open": "PR-BIRD and the shared rules confirmed today; the other four projects were not reopened one by one. The 1 December Q&A has passed.",
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/precision-retinal-biomarkers-for-inherited-retinal",
+   "more": [
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria",
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria/faq",
+    "https://usher.ed.ac.uk/precision-medicine/student-guide/funding-information"
+   ],
+   "published": "2026-11-04",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA03",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G05",
+   "route": "R2G05",
+   "inst": "University of Bradford / Yorkshire Bioscience DTP",
+   "title": "Quantifying and Correcting the Effects of Ocular Ageing on OCT",
+   "evidence": "Recruitment/window verified open",
+   "degree": "University of Bradford PhD; joint supervision/training with York",
+   "topic": "Ageing-related OCT artefacts, image restoration, simulated data",
+   "people": "Jonathan Denniss; Niall McLoughlin; Zhihong Huang",
+   "deadlineText": "2027-01-06 17:00",
+   "tz": "UK time / GMT (time taken from the EOI verified in the second round on the same day; the project page date rechecked this time)",
+   "iso": "2027-01-06",
+   "isoGuess": false,
+   "intake": "2027-10",
+   "elig": "Bradford allows international applicants to compete for a small number of full-studentship bursaries; the restriction that York-hosted projects do not accept international students does not apply here.",
+   "funding": [
+    [
+     "Funding pool",
+     "YBDTP_2027"
+    ],
+    [
+     "Type",
+     "Competitive studentship"
+    ],
+    [
+     "Amount",
+     "UKRI standard; the GBP21,805 in the advert is the 2026/27 reference, 2027/28 not set"
+    ],
+    [
+     "Duration",
+     "4 years"
+    ],
+    [
+     "International tuition",
+     "Base award covers only the home fee; you must also win one of very few full international bursaries"
+    ],
+    [
+     "Notes",
+     "Visa, IHS, insurance and travel to the UK at your own cost; not every project is funded."
+    ]
+   ],
+   "skills": "Leans towards CS, engineering, mathematics, physics; a medical background needs demonstrable image analysis/programming skills",
+   "relation": "Known record rechecked: R2G05",
+   "next": "Prepare the EOI yourself as required; the website strongly discourages AI-written EOIs; do not read the funded label as full personal funding.",
+   "open": "The EOI was not refilled or entered this round; 17:00 comes from the complete verification already done the same day; the overseas fee difference still needs a written offer.",
+   "url": "https://www.findaphd.com/phds/project/quantifying-and-correcting-the-effects-of-ocular-ageing-on-optical-coherence-tomography/?p201763=",
+   "more": [
+    "https://www.yorkshirebiosciencedtp.ac.uk/apply/",
+    "https://www.yorkshirebiosciencedtp.ac.uk/applying-to-the-bbsrc-ybdtp/"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA04",
+   "status": "open",
+   "region": "eu",
+   "country": "Germany",
+   "entity": "R2G06",
+   "route": "R2G06",
+   "inst": "TUM / Max Planck Institute for Biological Cybernetics / tSCN Unit",
+   "title": "How daylight tunes sensory function",
+   "evidence": "Recruitment/window verified open",
+   "degree": "A clear PhD post; the university that actually registers and awards the degree is still not stated",
+   "topic": "Retinal photoreceptors, psychophysics, pupil and circadian rhythm",
+   "people": "Manuel Spitschan",
+   "deadlineText": "2027-02-26",
+   "tz": "Time/time zone not published",
+   "iso": "2027-02-26",
+   "isoGuess": false,
+   "intake": "from 2027-06-01",
+   "elig": "The advert states no nationality restriction or detailed rules for international applicants; the relevant master’s, human-subject research and R/Python requirements are clear.",
+   "funding": [
+    [
+     "Funding pool",
+     "TSCN_VELUX_DAYLIGHT_2027"
+    ],
+    [
+     "Type",
+     "Employment contract"
+    ],
+    [
+     "Amount",
+     "E13 at 75%; net income not known"
+    ],
+    [
+     "Duration",
+     "4 years"
+    ],
+    [
+     "International tuition",
+     "Unknown; the registering university and fees must be checked"
+    ],
+    [
+     "Notes",
+     "Funded by VELUX STIFTUNG; being clearly open now ≠ your eligibility or the degree route being fully confirmed."
+    ]
+   ],
+   "skills": "Relevant master’s; human experiments, experimental data analysis, R/Python; evening experiments accepted; must be on site",
+   "relation": "Known record rechecked: R2G06 (category B in the second round refers to completeness of information; ‘open’ in this issue means only that the advert is still open)",
+   "next": "Write your own original enquiry/application; the public rules say AI-generated enquiry emails get no reply; no application email is generated for this post.",
+   "open": "Employer/degree-awarding institution, foreign qualifications, tuition and the deadline for obtaining the master’s to be verified.",
+   "url": "https://join.tscnlab.org/jobs.html",
+   "more": [
+    "https://join.tscnlab.org/apply.html"
+   ],
+   "published": "Page updated 2026-12-07",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA05",
+   "status": "route",
+   "region": "na",
+   "country": "United States",
+   "entity": "GLOBAL-18",
+   "route": "R2UAB",
+   "inst": "University of Alabama at Birmingham",
+   "title": "Vision Science PhD",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD in Vision Science",
+   "topic": "ocular biology / systems neuroscience / biomedical optics / patient-based studies",
+   "people": "Admission by committee; three 10-week rotations, and you can choose a supervisor after completing two",
+   "deadlineText": "January 15 each year; the 2027 portal year still not verified",
+   "tz": "Not published",
+   "iso": "2027-01-15",
+   "isoGuess": true,
+   "intake": "Autumn; 2027 to be confirmed on the portal",
+   "elig": "Officially accepts international students; GPA at least 3.0 / health or life sciences background; no GRE required; course-by-course evaluation of external transcripts and English rules to be checked separately.",
+   "funding": [
+    [
+     "Funding pool",
+     "UAB_VSGP"
+    ],
+    [
+     "Type",
+     "Funding assessed with PhD admission"
+    ],
+    [
+     "Amount",
+     "USD35,000 a year, USD36,000 after candidacy"
+    ],
+    [
+     "Duration",
+     "First year from the university; after joining a lab the supervisor is expected to support you until completion; check against the offer"
+    ],
+    [
+     "International tuition",
+     "Admitted PhD students get full tuition, fees and individual health insurance"
+    ],
+    [
+     "Notes",
+     "Does not carry over to the MS; this is not a current advert for a specific project."
+    ]
+   ],
+   "skills": "Research experience, CV, statement, 3 references; clinical experience needs to be turned into research evidence",
+   "relation": "Known record rechecked: GLOBAL-18 / R2UAB",
+   "next": "Check the PhD and Fall 2027 options yourself before preparing materials; you can list 2–3 research topic areas first.",
+   "open": "The portal was not logged into; a recurring date cannot be treated as a post already open for 2027.",
+   "url": "https://www.uab.edu/optometry/home/academics/vision-science-graduate-program",
+   "more": [],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA06",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "QUB-NIADAPT-INTRANASAL-MRNA",
+   "route": "",
+   "inst": "Queen’s University Belfast / NI-ADAPT",
+   "title": "Engineering Intranasal Peptide-Based Nanoparticle Systems for Non-Invasive mRNA Delivery to the Retina",
+   "evidence": "Recruitment/window verified open",
+   "degree": "QUB PhD (in the official application choose Biomedical and Pharmaceutical Translation; admitting school Pharmacy)",
+   "topic": "Mucosal Delivery & Barrier Biology; nose-to-eye mRNA, peptide nanoparticles",
+   "people": "Emma McErlean (lead); Michael O’Hare; Vicky Kett",
+   "deadlineText": "2027-01-15",
+   "tz": "Deadline time/time zone not published; the GMT time zone for interviews cannot be taken as the deadline time zone",
+   "iso": "2027-01-15",
+   "isoGuess": false,
+   "intake": "2027-10 or 2028-01",
+   "elig": "2:1 or above in Biomedical Sciences/Pharmacy/Pharmaceutical Sciences/a related subject; international applicants IELTS 7.0 overall, 6.5 in writing and 5.5 in the others, within the last 2 years; ATAS. Conditional offers allowed for final-year students; equivalence of your master’s/bachelor’s to be assessed.",
+   "funding": [
+    [
+     "Funding pool",
+     "NI_ADAPT_2027_2028"
+    ],
+    [
+     "Type",
+     "Competitive studentship"
+    ],
+    [
+     "Amount",
+     "GBP21,805 a year is the 2026/27 reference; 2027/28 not published"
+    ],
+    [
+     "Duration",
+     "4 years"
+    ],
+    [
+     "International tuition",
+     "This round’s limited international places are only for QUB-hosted projects; the host covers the overseas difference, other support same as home"
+    ],
+    [
+     "Notes",
+     "The original page lists GBP5,000 for training and GBP300 for conferences in years 2–4, paid to the supervisory team; whether these are yearly amounts must be confirmed in the award; visa/IHS not covered; the three ophthalmology projects share one pool."
+    ]
+   ],
+   "skills": "Formulation/nano-characterisation, barrier cell models, RNA expression, imaging",
+   "relation": "Unverified second-round lead upgraded: now traced to the official NI-ADAPT page",
+   "next": "One application only: choose 2 projects under the same theme at the same university, with an optional 3rd from the same theme and university; first get a number in the QUB portal, then submit the NI-ADAPT form; after two 5-month mini-projects you usually choose 1 project. The three ophthalmology projects belong to different themes and cannot be paired with each other freely.",
+   "open": "Nationality, graduation month, English and 2:1 equivalence unknown; you need a second QUB project under the same theme as the chosen ophthalmology project, which may not be in ophthalmology; limited full international awards are not a guarantee of admission.",
+   "url": "https://ni-adapt.org/projects/engineering-intranasal-peptide-based-nanoparticle-systems-d4b6zk",
+   "more": [
+    "https://ni-adapt.org/apply",
+    "https://ni-adapt.org/apply/how-to-apply",
+    "https://ni-adapt.org/apply/timeline-faq",
+    "https://ni-adapt.org/projects"
+   ],
+   "published": "Applications opened 2026-12-01; the article’s publication date is not shown",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA07",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "QUB-NIADAPT-AI-REPURPOSING-DR",
+   "route": "",
+   "inst": "Queen’s University Belfast / NI-ADAPT",
+   "title": "AI-guided drug repurposing and non-invasive ocular delivery: treating early-stage diabetic retinopathy",
+   "evidence": "Recruitment/window verified open",
+   "degree": "QUB PhD (in the official application choose Biomedical and Pharmaceutical Translation; admitting school Pharmacy)",
+   "topic": "Drug Repurposing, AI Tools & Mechanistic Validation; early treatment of diabetic retinopathy and non-invasive drug delivery",
+   "people": "Raj Thakur; Alan Stitt",
+   "deadlineText": "2027-01-15",
+   "tz": "Deadline time/time zone not published; the GMT time zone for interviews cannot be taken as the deadline time zone",
+   "iso": "2027-01-15",
+   "isoGuess": false,
+   "intake": "2027-10 or 2028-01",
+   "elig": "2:1 or above in Biomedical Sciences/Pharmacy/Pharmaceutical Sciences/a related subject; international applicants IELTS 7.0 overall, 6.5 in writing and 5.5 in the others, within the last 2 years; ATAS. Conditional offers allowed for final-year students; equivalence of your master’s/bachelor’s to be assessed.",
+   "funding": [
+    [
+     "Funding pool",
+     "NI_ADAPT_2027_2028"
+    ],
+    [
+     "Type",
+     "Competitive studentship"
+    ],
+    [
+     "Amount",
+     "GBP21,805 a year is the 2026/27 reference; 2027/28 not published"
+    ],
+    [
+     "Duration",
+     "4 years"
+    ],
+    [
+     "International tuition",
+     "This round’s limited international places are only for QUB-hosted projects; the host covers the overseas difference, other support same as home"
+    ],
+    [
+     "Notes",
+     "The original page lists GBP5,000 for training and GBP300 for conferences in years 2–4, paid to the supervisory team; whether these are yearly amounts must be confirmed in the award; visa/IHS not covered; the three ophthalmology projects share one pool."
+    ]
+   ],
+   "skills": "AI/drug data analysis plus cell, ex vivo eye tissue and formulation validation",
+   "relation": "Unverified second-round lead upgraded: now traced to the official NI-ADAPT page",
+   "next": "One application only: choose 2 projects under the same theme at the same university, with an optional 3rd from the same theme and university; first get a number in the QUB portal, then submit the NI-ADAPT form; after two 5-month mini-projects you usually choose 1 project. The three ophthalmology projects belong to different themes and cannot be paired with each other freely.",
+   "open": "Nationality, graduation month, English and 2:1 equivalence unknown; you need a second QUB project under the same theme as the chosen ophthalmology project, which may not be in ophthalmology; limited full international awards are not a guarantee of admission.",
+   "url": "https://ni-adapt.org/projects/ai-guided-drug-repurposing-and-non-jqwesu",
+   "more": [
+    "https://ni-adapt.org/apply",
+    "https://ni-adapt.org/apply/how-to-apply",
+    "https://ni-adapt.org/apply/timeline-faq",
+    "https://ni-adapt.org/projects"
+   ],
+   "published": "Applications opened 2026-12-01; the article’s publication date is not shown",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA08",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "QUB-NIADAPT-RNA-IRD",
+   "route": "",
+   "inst": "Queen’s University Belfast / NI-ADAPT",
+   "title": "RNA based therapeutics and Non-invasive delivery routes for inherited retinal dystrophies",
+   "evidence": "Recruitment/window verified open",
+   "degree": "QUB PhD (in the official application choose Biomedical and Pharmaceutical Translation; admitting school Pharmacy)",
+   "topic": "Advanced Therapeutics & Host Response; CPP/RNA delivery for IRD",
+   "people": "Michael O’Hare (lead); Emma McErlean",
+   "deadlineText": "2027-01-15",
+   "tz": "Deadline time/time zone not published; the GMT time zone for interviews cannot be taken as the deadline time zone",
+   "iso": "2027-01-15",
+   "isoGuess": false,
+   "intake": "2027-10 or 2028-01",
+   "elig": "2:1 or above in Biomedical Sciences/Pharmacy/Pharmaceutical Sciences/a related subject; international applicants IELTS 7.0 overall, 6.5 in writing and 5.5 in the others, within the last 2 years; ATAS. Conditional offers allowed for final-year students; equivalence of your master’s/bachelor’s to be assessed.",
+   "funding": [
+    [
+     "Funding pool",
+     "NI_ADAPT_2027_2028"
+    ],
+    [
+     "Type",
+     "Competitive studentship"
+    ],
+    [
+     "Amount",
+     "GBP21,805 a year is the 2026/27 reference; 2027/28 not published"
+    ],
+    [
+     "Duration",
+     "4 years"
+    ],
+    [
+     "International tuition",
+     "This round’s limited international places are only for QUB-hosted projects; the host covers the overseas difference, other support same as home"
+    ],
+    [
+     "Notes",
+     "The original page lists GBP5,000 for training and GBP300 for conferences in years 2–4, paid to the supervisory team; whether these are yearly amounts must be confirmed in the award; visa/IHS not covered; the three ophthalmology projects share one pool."
+    ]
+   ],
+   "skills": "RPE/iPSC, flow cytometry/confocal, PCR/Western, animal ERG/OCT and retinal histology",
+   "relation": "First included: not in the existing 45+20 records",
+   "next": "One application only: choose 2 projects under the same theme at the same university, with an optional 3rd from the same theme and university; first get a number in the QUB portal, then submit the NI-ADAPT form; after two 5-month mini-projects you usually choose 1 project. The three ophthalmology projects belong to different themes and cannot be paired with each other freely.",
+   "open": "Nationality, graduation month, English and 2:1 equivalence unknown; you need a second QUB project under the same theme as the chosen ophthalmology project, which may not be in ophthalmology; limited full international awards are not a guarantee of admission.",
+   "url": "https://ni-adapt.org/projects/rna-based-therapeutics-and-non-invasive-cun7we",
+   "more": [
+    "https://ni-adapt.org/apply",
+    "https://ni-adapt.org/apply/how-to-apply",
+    "https://ni-adapt.org/apply/timeline-faq",
+    "https://ni-adapt.org/projects"
+   ],
+   "published": "Applications opened 2026-12-01; the article’s publication date is not shown",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA09",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "KINGSTON-VITREOUS-IRCSLO",
+   "route": "",
+   "inst": "Kingston University",
+   "title": "Grading of vitreous degeneration by IRcSLO imaging",
+   "evidence": "Recruitment/window verified open",
+   "degree": "Kingston PhD / Faculty of Engineering, Computing and the Environment",
+   "topic": "Separating dynamic scattering of vitreous opacities and grading them objectively",
+   "people": "Stuart Harmer (the advert shows Harrmer; the spelling differs)",
+   "deadlineText": "2027-03-03 end of day / GMT midnight",
+   "tz": "GMT; submit before the end of 3 March; do not rewrite it as 00:00, 24 hours earlier",
+   "iso": "2027-03-03",
+   "isoGuess": false,
+   "intake": "2027-10; the university page also mentions registration in late September; check against the offer",
+   "elig": "International applicants can apply but must show they can cover the overseas fee difference each year; a specific home-only racial equality award cannot be extended to international students.",
+   "funding": [
+    [
+     "Funding pool",
+     "KINGSTON_PHD_STUDENTSHIPS_2027"
+    ],
+    [
+     "Type",
+     "Competitive; partial coverage for international students"
+    ],
+    [
+     "Amount",
+     "Full home award: 2026/27 reference GBP23,805 a year; partial/fees-only awards also exist"
+    ],
+    [
+     "Duration",
+     "Full home award: 3 years"
+    ],
+    [
+     "International tuition",
+     "Pays only the home fee; 2027/28 international fee GBP18,700, home fee not set, estimated on the website at about 5,400; you raise the difference yourself"
+    ],
+    [
+     "Notes",
+     "The 2026/27 difference of 12,762 is only an old reference; some projects have bench fees of up to 10,000 a year not covered by the award; confirm with the project."
+    ]
+   ],
+   "skills": "Computational image analysis is central; medical knowledge of the fundus helps with clinical interpretation but does not replace programming skills",
+   "relation": "First included",
+   "next": "If you need full international funding, lower its priority; if you can cover the difference, prepare the 500-word Studentship Statement and follow the published project description.",
+   "open": "Specific academic eligibility, bench fee, supervisor’s spelling, international fees and funding amounts must be checked. Another longitudinal image project belongs to the same university award pool and does not count as separate funding.",
+   "url": "https://www.findaphd.com/phds/project/grading-of-vitreous-degeneration-by-ircslo-imaging/?p190467=",
+   "more": [
+    "https://www.kingston.ac.uk/research/research-degrees/phd-studentships",
+    "https://www.findaphd.com/phds/project/seeing-change-over-time-longitudinal-medical-image-analysis-for-early-detection-and-clinical-insight/?p192646="
+   ],
+   "published": "University award advert 2026-12-10 (jobs.ac.uk index); project publication date not shown",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA10",
+   "status": "route",
+   "region": "na",
+   "country": "United States",
+   "entity": "INDIANA-VISION-SCIENCE-PHD",
+   "route": "",
+   "inst": "Indiana University Bloomington",
+   "title": "Vision Science PhD: December 15 annual deadline",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD in Vision Science",
+   "topic": "Visual biology, optics, imaging, neuro-ophthalmology and others",
+   "people": "The internal supervisor/committee arrangement needs further checking; do not treat the Miller lab’s standing page as a specific 2027 post",
+   "deadlineText": "15 December each year; CVNet gives 2026-12-15 for 2027, but the official site does not yet state the year",
+   "tz": "Not published; do not write 23:59 EST yourself",
+   "iso": "2026-12-15",
+   "isoGuess": true,
+   "intake": "Autumn; you must verify the 2027 portal yourself",
+   "elig": "Officially open worldwide; you can apply without a master’s; international applicants must complete the Graduate School and OIS procedures.",
+   "funding": [
+    [
+     "Funding pool",
+     "IU_VISION_SCIENCE"
+    ],
+    [
+     "Type",
+     "Individual funding not confirmed"
+    ],
+    [
+     "Amount",
+     "2027 amount not confirmed"
+    ],
+    [
+     "Duration",
+     "Not confirmed"
+    ],
+    [
+     "International tuition",
+     "The 2025/26 bulletin only says students may be eligible for fee remission/fellowship/assistantship"
+    ],
+    [
+     "Notes",
+     "Do not apply the professional OD loan page or assistantship guarantees from other schools to this PhD."
+    ]
+   ],
+   "skills": "Research interests, evidence of lab research; specific materials and English per the current eApp",
+   "relation": "First included: lead from CVNet, traced to the official page",
+   "next": "The annual deadline is tomorrow: only those with ready materials should check the Fall 2027 portal and the official instructions from iusovs@iu.edu now; others should save it for a future cycle and not cut corners on accuracy.",
+   "open": "The annual date alone does not show that specific 2027 recruitment has been verified; the latest individual funding, language, reference and supervisor rules have not all been checked.",
+   "url": "https://optometry.iu.edu/admissions-academics/vision-science-ms-phd/apply/",
+   "more": [
+    "https://optometry.iu.edu/admissions-academics/vision-science-ms-phd/index.html",
+    "https://graduate.indiana.edu/apply/how-to-apply/index.html",
+    "https://bulletin.iu.edu/iu/optometry/2025-2026/vis_science/financial.shtml",
+    "https://calendar.cvnet.org/"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA11",
+   "status": "route",
+   "region": "na",
+   "country": "United States",
+   "entity": "HOUSTON-VISION-SCIENCE-PHD",
+   "route": "",
+   "inst": "University of Houston",
+   "title": "Physiological Optics / Vision Science PhD",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD in Physiological Optics / Vision Science",
+   "topic": "From ocular cells and pathology to eye movements, visual neuroscience and optics",
+   "people": "Supervisor arrangement after application to be verified; public programme contact phopgrad@optometry.uh.edu",
+   "deadlineText": "Conflict: the department asks for 1 October to 1 February; the graduate school table says March 1; CVNet 2027-01-31",
+   "tz": "None of the three gives a consistent exact time",
+   "iso": "2027-02-01",
+   "isoGuess": true,
+   "intake": "Autumn; 2027 portal not logged into",
+   "elig": "Officially lists medicine and ophthalmology as eligible backgrounds; the international application channel is clear; qualifications and English assessed for the current cycle.",
+   "funding": [
+    [
+     "Funding pool",
+     "UH_PHOP"
+    ],
+    [
+     "Type",
+     "Assistantships and fellowships"
+    ],
+    [
+     "Amount",
+     "TA/RA starting USD28,256 a year (the page does not specify 2027)"
+    ],
+    [
+     "Duration",
+     "GTF for master’s holders entering the PhD lasts up to 4 academic years; funding and progress reviewed each year"
+    ],
+    [
+     "International tuition",
+     "A 50% TA/RA includes tuition support and health insurance, but the exact credit/fee difference depends on the offer; not an unconditional four-year full scholarship"
+    ],
+    [
+     "Notes",
+     "Do not apply the USD40,936 pay for a clinical optometrist appointment to an ordinary international master’s in medicine."
+    ]
+   ],
+   "skills": "Research experience; the department lists GRE, 3 references, statement, CV; the old TOEFL scale page cannot be used as the new rules",
+   "relation": "First included: also seen on CVNet",
+   "next": "Prepare for the earliest date; first check the current formal deadline, GRE, English and international fee coverage yourself; do not apply directly from a calendar.",
+   "open": "The department and graduate school dates conflict, so do not choose the latest; the English page still uses the old TOEFL scale, so check the graduate school’s latest scores; this is not a clinical qualification.",
+   "url": "https://www.opt.uh.edu/education/graduate-programs/how-to-apply.cfm",
+   "more": [
+    "https://www.opt.uh.edu/education/graduate-programs/",
+    "https://www.opt.uh.edu/education/graduate-programs/financial-assistance.cfm",
+    "https://www.uh.edu/graduate-school/admissions/contacts-and-deadlines/",
+    "https://calendar.cvnet.org/"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA12",
+   "status": "lead",
+   "region": "na",
+   "country": "Canada",
+   "entity": "LAVAL-PERNET-OCULAR-DELIVERY",
+   "route": "",
+   "inst": "Université Laval / CHU de Québec research centre",
+   "title": "Developement of a platform for in vivo ophthalmic drug delivery",
+   "evidence": "Lead: key conditions to be verified",
+   "degree": "Doctorate in Molecular Medicine or Neurosciences (the official project lists two doctoral registration routes)",
+   "topic": "Shuttle peptide/protein delivery, neuroprotection and intraocular distribution in the mouse eye",
+   "people": "Vincent Pernet",
+   "deadlineText": "Not given on the university’s project page; Owlindex gives 2026-12-22, not confirmed by the original page",
+   "tz": "Unknown",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "Not published; 2027 not confirmed",
+   "elig": "The website lists international scholarships/additional tuition waivers, but the project states no restriction on international applicants; French and English communication recommended; individual admission eligibility unknown.",
+   "funding": [
+    [
+     "Funding pool",
+     "LAVAL_PERNET_SHUTTLE"
+    ],
+    [
+     "Type",
+     "Research project funding"
+    ],
+    [
+     "Amount",
+     "CAD18,000 a year on the website"
+    ],
+    [
+     "Duration",
+     "3 years"
+    ],
+    [
+     "International tuition",
+     "Tuition not clearly included; university waivers and other awards are only possible sources and cannot be added up into guaranteed funding"
+    ],
+    [
+     "Notes",
+     "Mitacs/Feldan partnership; the project page has no date, so the aggregator’s automatic new-posting and deadline dates cannot be relied on."
+    ]
+   ],
+   "skills": "Biomedical/biochemistry/biology background; animal eye micromanipulation, ERG, visual behaviour, immunofluorescence and Western are advantages",
+   "relation": "First included",
+   "next": "Keep as a highly relevant lead; first check actual 2027 places and current funding, then prepare CV/transcripts, two references and your research interests.",
+   "open": "The original page still says open, but has no publication date or deadline, so a new 2026 round cannot be confirmed; funding year, international fees and intake capacity all need checking.",
+   "url": "https://www.projets-recherche.ulaval.ca/en/project?id=302404",
+   "more": [
+    "https://www.owlindex.com/academic-research-opportunities/phd-developement-platform-vivo-ophthalmic-drug-delivery/4d5beece-14d9-4909-8b0a-65404da86077/"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-01",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "QMUL-TEXTURE-NUMEROSITY-CSC-2027",
+   "route": "",
+   "inst": "Queen Mary University of London",
+   "title": "QMUL: Texture segmentation and numerosity in humans, mice, and machines",
+   "evidence": "Recruitment/window verified open",
+   "degree": "PhD / research doctorate",
+   "topic": "Visual segmentation, numerosity perception, human psychophysics/eye tracking/EEG, mouse visual cortex, computational models",
+   "people": "Emma Stewart; Andrea Benucci",
+   "deadlineText": "2027-01-27",
+   "tz": "Not published / to be verified",
+   "iso": "2027-01-27",
+   "isoGuess": false,
+   "intake": "2027 entry; exact start date not verified",
+   "elig": "The project explicitly requires Chinese citizenship, permanent residence in China and a Chinese passport, and CSC conditions; the applicant’s nationality is unknown. The relevant master’s and academic background requirements need checking; Medicine is not named among the listed relevant subjects.",
+   "funding": [
+    [
+     "",
+     "The university provides full tuition; CSC covers living costs and a return flight; academic admission and CSC funding must be obtained separately; it is not an automatically guaranteed scholarship."
+    ]
+   ],
+   "skills": "Preparation in psychology/neuroscience; biology/mathematics/computer science/engineering backgrounds may be considered; MATLAB/R/Python, psychophysics, eye tracking, electrophysiology or modelling are advantages, and the page states they are not required.",
+   "relation": "New find: this project was not in the 45 first-round or 20 second-round records",
+   "next": "First check nationality, graduation date and CSC applicability, then prepare an application tailored to the project; the project page explicitly allows questions about this project to Emma Stewart. Nobody has been contacted.",
+   "open": "Exact deadline time/time zone not published; Chinese citizenship and residence/passport conditions cannot be inferred from HUST student status.\nWhether a medical degree meets the relevant subject condition, the CSC category/quota for the year, how the project divides human and animal research, and the exact living allowance are to be confirmed.\nThe university advises meeting the English conditions before 2027-03-17 for the CSC timeline; do not turn this suggested date into a hard requirement for all applications.",
+   "url": "https://www.qmul.ac.uk/sbbs/postgraduate/phd-programmes/projects/display-title-2242024-en.html",
+   "more": [
+    "https://calendar.cvnet.org/"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-02",
+   "status": "open",
+   "region": "na",
+   "country": "United States",
+   "entity": "UCSB-BIONIC-VISION-2027",
+   "route": "",
+   "inst": "University of California, Santa Barbara",
+   "title": "UCSB Bionic Vision Lab: plans to take 1–2 PhD students for Fall 2027; the CS route is still open",
+   "evidence": "Recruitment/window verified open",
+   "degree": "PhD / research doctorate",
+   "topic": "Visual prostheses, phosphene modelling, low-vision psychophysics/rehabilitation, active vision, NeuroXR",
+   "people": "Michael Beyeler",
+   "deadlineText": "2026-12-16",
+   "tz": "Not published / to be verified",
+   "iso": "2026-12-16",
+   "isoGuess": false,
+   "intake": "Fall 2027",
+   "elig": "CS admits international applicants; requires an undergraduate background in science/engineering/mathematics or similar; equivalence of a medical degree and computing fundamentals need separate review. An ophthalmology master’s does not directly show you qualify.",
+   "funding": [
+    [
+     "",
+     "CS officially says PhD students are usually supported through fellowships/GSR/TA; the funding amount, duration and later coverage of non-resident tuition for a specific PI’s place are not promised. A TA gives only a partial fee waiver; see the written offer."
+    ]
+   ],
+   "skills": "Interdisciplinary vision research and computational preparation; state your actual programming, modelling and psychophysics skills truthfully.",
+   "relation": "New find: not among the first- or second-round candidates",
+   "next": "If your materials are mostly ready, check fit and the deadline time against the formal CS requirements now; if you are considering contact, read the lab manual first and ask only specific questions about fit. No email has been sent.",
+   "open": "The graduate division’s official programme page confirms the Fall 2027 deadline as 2026-12-16; no exact time/time zone seen.\nThe lab also lists PBS and Dynamical Neuroscience, but those two routes closed on 1 December; do not describe all three as open.\nThe lab’s expected intake does not guarantee admission or separate project funding; there is a real threshold in matching a medical background to CS admission requirements.",
+   "url": "https://bionicvisionlab.org/join/",
+   "more": [
+    "https://engage.graddiv.ucsb.edu/portal/programs?cmd=prog&code=CMPSC-PHD-0",
+    "https://cs.ucsb.edu/education/graduate/how-to-apply"
+   ],
+   "published": "2026-10-14 (lab page last updated)",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-03",
+   "status": "route",
+   "region": "na",
+   "country": "United States",
+   "entity": "RIT-COLOR-SCIENCE-PHD | RIT-IMAGING-SCIENCE-PHD",
+   "route": "",
+   "inst": "Rochester Institute of Technology",
+   "title": "RIT Color Science / Imaging Science research PhD: entry point for the 2027 application season",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD / research doctorate",
+   "topic": "Colour vision/visual psychophysics/displays; imaging, optics and computation; ophthalmology-related supervisors can be screened further",
+   "people": "Project/supervisor to be matched; Color Science contact Christopher Thorstenson; Imaging Science contact David Messinger",
+   "deadlineText": "January 15 (annual standard deadline; current pages show Fall 2027 context)",
+   "tz": "Not published / to be verified",
+   "iso": "2027-01-15",
+   "isoGuess": true,
+   "intake": "Fall 2027 context",
+   "elig": "Officially lists a full-time route for international students; Color Science usually expects a science/engineering/computing undergraduate degree, Imaging Science lists physical sciences/mathematics/computing/engineering. Equivalence of medical qualifications and prerequisites to be reviewed.",
+   "funding": [
+    [
+     "",
+     "The programme page says PhD students usually get full tuition and graduate TA/RA living support; this is not guaranteed to every applicant or to a particular ophthalmology project."
+    ]
+   ],
+   "skills": "Color Science lists calculus, experimental physics (some experimental sciences may substitute), programming, matrix algebra, statistics, psychology and other foundations; the imaging route needs a strong quantitative base.",
+   "relation": "New find: RIT is different from the baseline University of Rochester",
+   "next": "First screen ophthalmology/vision supervisors and degree prerequisites; suits those with quantitative preparation; do not recommend it just because the name contains vision.",
+   "open": "The programme table says only January 15, without a year or time for each entry; the 2027 context comes from the current page and CVNet.\nColor/Imaging research is not necessarily research on eye disease; specific PIs, data/platforms, funding and entry with a medical background not verified.",
+   "url": "https://www.rit.edu/study/color-science-phd",
+   "more": [
+    "https://www.rit.edu/study/imaging-science-phd",
+    "https://www.rit.edu/admissions/graduate-admission-deadlines-and-requirements",
+    "https://calendar.cvnet.org/"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-04",
+   "status": "route",
+   "region": "na",
+   "country": "Canada",
+   "entity": "MONTREAL-VISION-SCIENCE-PHD",
+   "route": "",
+   "inst": "Université de Montréal",
+   "title": "Université de Montréal: Doctorat en sciences de la vision",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD / research doctorate",
+   "topic": "Cellular and molecular mechanisms of eye disease, visual neuroscience/psychophysics, optical imaging, low vision, clinical epidemiology",
+   "people": "Supervisor support must be obtained first; no specific vacancy confirmed this time",
+   "deadlineText": "Not published / to be verified",
+   "tz": "Not published / to be verified",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "Not published / to be verified",
+   "elig": "Accepts a relevant MSc or equivalent, minimum 3.3/4.3 or equivalent; requires sufficient French and English. The specific international application category and equivalence of a master’s in medicine to be verified.",
+   "funding": [
+    [
+     "",
+     "No specific funded places, amounts or guarantees verified this time."
+    ]
+   ],
+   "skills": "Relevant research master’s; interdisciplinary applicants may need to take foundation courses, and some other subjects may be asked to take more; every route needs a supervisor’s letter of support.",
+   "relation": "New find",
+   "next": "Use willingness to work in French as the first filter; verify supervisor support and international application through the official programme office, then look further into PIs.",
+   "open": "Opening the programme home page was blocked; only the search snippet was visible; the full admission regulations could be read.\nThe specific annual deadline, ophthalmology supervisor intake and scholarships are all unverified; the French and English requirement cannot be ignored.",
+   "url": "https://admission.umontreal.ca/programmes/doctorat-en-sciences-de-la-vision/reglements/",
+   "more": [
+    "https://admission.umontreal.ca/programmes/doctorat-en-sciences-de-la-vision/"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-05",
+   "status": "route",
+   "region": "na",
+   "country": "Canada",
+   "entity": "GLOBAL-19",
+   "route": "",
+   "inst": "University of Waterloo",
+   "title": "Waterloo Vision Science PhD: international deadline and supervisor funding requirement rechecked",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD / research doctorate",
+   "topic": "Vision Science; specific direction depends on your preference and supervisor match",
+   "people": "Must confirm a supervisor willing to supervise and provide funding",
+   "deadlineText": "Fall: February 1; Winter: June 1; Spring: October 1 (annual)",
+   "tz": "Not published / to be verified",
+   "iso": "2027-02-01",
+   "isoGuess": true,
+   "intake": "By entry term; 2027 Fall placed from the current application season this time",
+   "elig": "International applicants can apply; they cannot use the late application exception available only to domestic applicants.",
+   "funding": [
+    [
+     "",
+     "Before admission you need a supervisor willing to supervise and fund you; the amount, duration and specific vacancies are not set by the programme page."
+    ]
+   ],
+   "skills": "Meet the Vision Science academic and English conditions; your research preparation to be verified.",
+   "relation": "Known record rechecked: GLOBAL-19",
+   "next": "Baseline record kept, with the annual deadline, the restriction on the international exception and the supervisor funding prerequisite added; not counted as a new university.",
+   "open": "A deadline that repeats every year is not a vacancy just posted by a PI; check the portal time for the year.\nA supervisor having a research direction does not mean having a budget; funding and international tuition coverage must be confirmed in writing.",
+   "url": "https://uwaterloo.ca/optometry-vision-science/vision-science-graduate-studies/how-apply",
+   "more": [
+    "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/science/vision-science-doctor-philosophy-phd",
+    "https://calendar.cvnet.org/"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-06",
+   "status": "route",
+   "region": "asia",
+   "country": "Taiwan",
+   "entity": "TIGP-INTERDISCIPLINARY-NEUROSCIENCE",
+   "route": "",
+   "inst": "Academia Sinica / partner universities",
+   "title": "Taiwan TIGP Interdisciplinary Neuroscience: 2027 admission entry point",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD / research doctorate",
+   "topic": "Interdisciplinary neuroscience; retina/vision research labs need further checking",
+   "people": "Must go through programme/rotation matching; capacity of ophthalmology-related supervisors not confirmed this time",
+   "deadlineText": "2027-02-01 23:59",
+   "tz": "GMT+8",
+   "iso": "2027-02-01",
+   "isoGuess": false,
+   "intake": "2027 admission",
+   "elig": "Officially open to international applicants; academic eligibility of a medical degree and the application category matching nationality/residence to be confirmed by the programme. The requirement for proof of mainland China degrees does not confirm that it applies to mainland Chinese citizens.",
+   "funding": [
+    [
+     "",
+     "Current official TIGP page: NT$40,000 a month tax-free in the first year (34,000+6,000), extendable by one year with satisfactory performance; after that it depends on supervisor support. Do not claim it is guaranteed for the whole PhD or three years; tuition and other fees to be checked separately."
+    ]
+   ],
+   "skills": "Open to bachelor’s or master’s holders; English and research fit; only one TIGP programme can be chosen.",
+   "relation": "New find",
+   "next": "First check the application category and ophthalmology supervisors, then resolve the reference letter conflict, later funding and the degree-awarding university; do not use up your single programme choice just because there is no application fee.",
+   "open": "The INS page says 2 reference letters and the central general requirements say 3; the official pages disagree, so resolve it with the current application system and the programme’s written answer.\nNo specific vision/ophthalmology supervisor or 2027 capacity confirmed; do not describe TIGP as a whole as confirmed ophthalmology places.\nNationality unknown; the regional classification is not a political or personal eligibility judgement.",
+   "url": "https://tigp.sinica.edu.tw/posts/192139",
+   "more": [
+    "https://tigp.apps.sinica.edu.tw/",
+    "https://si.npas.programs.sinica.edu.tw/ins/",
+    "https://si.npas.programs.sinica.edu.tw/ins/admission-02.php",
+    "https://si.npas.programs.sinica.edu.tw/ins/research-02.php",
+    "https://tigp.sinica.edu.tw/posts/164618"
+   ],
+   "published": "2026-11-01 16:05",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-07",
+   "status": "route",
+   "region": "na",
+   "country": "United States",
+   "entity": "NIH-NEI-GRADUATE-PARTNERSHIP",
+   "route": "",
+   "inst": "NIH / National Eye Institute + degree-awarding universities",
+   "title": "NIH/NEI Graduate Partnerships Program: joint research route during the PhD",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD / research doctorate",
+   "topic": "NEI basic/translational ophthalmology; depends on the specific lab",
+   "people": "Specific NEI supervisor/partner university must be verified",
+   "deadlineText": "Not published / to be verified",
+   "tz": "Not published / to be verified",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "Not published / to be verified",
+   "elig": "Some partnership routes allow registered PhD students worldwide (including foreign nationals); each institutional partnership has its own entry and nationality requirements, so do not generalise that all accept direct applications.",
+   "funding": [
+    [
+     "",
+     "Funding for specific partner projects/PIs is separate; no current paid PhD vacancy in ophthalmology verified."
+    ]
+   ],
+   "skills": "An individual partnership usually requires you to become a PhD student at a partner university first and then arrange research collaboration; it does not mean a HUST master’s gets NIH PhD student status directly.",
+   "relation": "New route: not a new independent degree-awarding PhD intake",
+   "next": "Assess it as a research platform after you have PhD admission, or as an entry point through a clear institutional partnership; exclude internships, postdocs and short visits from formal PhD posts.",
+   "open": "The formal degree-awarding body, partnership agreement, research residence, visa and funding depend on the route.\nThe NEI page was cross-checked only through search index information and the full NIH GPP text; labs were not scanned one by one.",
+   "url": "https://www.training.nih.gov/research-training/grads/gpp/",
+   "more": [
+    "https://www.nei.nih.gov/research-and-training/training-opportunities/internships-and-student-programs"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-08",
+   "status": "lead",
+   "region": "eu",
+   "country": "France",
+   "entity": "TOULOUSE-PANDORA-DIGITAL-TWIN",
+   "route": "",
+   "inst": "Centre de Biologie Intégrative, Toulouse / PANDORA network",
+   "title": "CBI Toulouse / PANDORA: PhD lead on a multicellular digital twin of the AMD retina",
+   "evidence": "Lead: key conditions to be verified",
+   "degree": "PhD / research doctorate",
+   "topic": "Multicellular digital model of AMD, systems biology, combined computational and experimental work",
+   "people": "Anna Niarakis",
+   "deadlineText": "Not published / to be verified",
+   "tz": "Not published / to be verified",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "Not published / to be verified",
+   "elig": "MSCA usually requires checking doctoral status and mobility for each post; this lead has no formal post eligibility page yet, so conditions from other PANDORA posts cannot be applied directly.",
+   "funding": [
+    [
+     "",
+     "CORDIS confirms funding for the doctoral network; that funding is not evidence that this individual post is open; salary unknown."
+    ]
+   ],
+   "skills": "Computational systems biology skills are likely relevant, but no formal post requirements were found, so they are not marked as required skills.",
+   "relation": "New lead: same network as GLOBAL-14, a different potential project; deduplicate later by DC number",
+   "next": "Track the employer’s job page, EURAXESS and the network’s doctoral candidate numbers; listed as to be verified for now, not upgraded to a post you can apply to.",
+   "open": "The news says the group will have a PhD student and also host secondments of other students; secondments cannot be counted as recruitment places.\nFormal post, deadline, degree-awarding body, salary and personal eligibility not verified.",
+   "url": "https://cbi-toulouse.fr/en/cbi-joins-pandora-a-new-european-doctoral-network-on-age-related-macular-degeneration-amd/",
+   "more": [
+    "https://cordis.europa.eu/project/id/101312030"
+   ],
+   "published": "2026-12-01",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-09",
+   "status": "closed",
+   "region": "eu",
+   "country": "Spain",
+   "entity": "UPC-ENGIOL-2026-CALL",
+   "route": "",
+   "inst": "Universitat Politècnica de Catalunya",
+   "title": "UPC ENGIOL: PhD in precision ophthalmic engineering and intraocular lenses (closed this round)",
+   "evidence": "Deadline passed (original closed classification kept)",
+   "degree": "PhD / research doctorate",
+   "topic": "Intraocular lenses, vision after cataract surgery, optical measurement/modelling",
+   "people": "Elisabet Pérez Cabré; María Sagrario Millán García Varela",
+   "deadlineText": "2026-11-24 14:00",
+   "tz": "Europe/Madrid",
+   "iso": "2026-11-24",
+   "isoGuess": false,
+   "intake": "Not published / to be verified",
+   "elig": "Equivalence of foreign degrees, UPC doctoral admission and contract conditions follow the formal call; there is a temporary exemption arrangement for Catalan C1, so it should not be treated simply as an absolute exclusion.",
+   "funding": [
+    [
+     "",
+     "The formal call offers a contract of up to 4 years at €25,457 a year before tax, with separate arrangements for doctoral fees and visit funding. These amounts are historical conditions of a closed batch."
+    ]
+   ],
+   "skills": "Optics/engineering and quantitative preparation; fit for a medical background needs review by the project.",
+   "relation": "New find, closed this round",
+   "next": "Moved to history/team watch; upgraded only if a new formal call appears.",
+   "open": "The official directory still says Open, but the more specific formal call has expired; do not judge it as currently open from the directory label.\nWhether there is another round or reserve places has not been checked; do not assume late applications are possible.",
+   "url": "https://talenthub.upc.edu/en/jobs/r1/ajuts-formacio-de-doctors-2026/doctoral-training-grants-2026",
+   "more": [
+    "https://www.photonics.masters.upc.edu/en/phd-job-advertisements",
+    "https://talenthub.upc.edu/en/jobs/r1/ajuts-formacio-de-doctors-2026/fitxes_projectes_pid2025_candidats.pdf"
+   ],
+   "published": "2026-11-20 (discovery board entry)",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-10",
+   "status": "closed",
+   "region": "eu",
+   "country": "France",
+   "entity": "MIC-PANDORA-RETINAL-MICROFLUIDICS",
+   "route": "",
+   "inst": "Microfluidics Innovation Center / Sorbonne University",
+   "title": "MIC Paris / PANDORA: PhD on microfluidic perfusion devices for Retinal Models (closed)",
+   "evidence": "Deadline passed (original closed classification kept)",
+   "degree": "PhD / research doctorate",
+   "topic": "Perfusion of retinal organoids/explants, microfluidic instruments, industrial translation",
+   "people": "Lisa Muiznieks",
+   "deadlineText": "2026-11-13 18:00",
+   "tz": "Europe/Paris",
+   "iso": "2026-11-13",
+   "isoGuess": false,
+   "intake": "2027-04-01",
+   "elig": "Post requirements such as an engineering/physics master’s; MSCA mobility rules and the no-doctorate condition must be checked against this post’s advert; a master’s in medicine does not automatically qualify.",
+   "funding": [
+    [
+     "",
+     "MSCA funded fixed-term 36 months; the salary figures were not fully checked against the primary source this time, and salary from social indexes is not used."
+    ]
+   ],
+   "skills": "Engineering/physics, instrumentation and microfluidics; whether a medical background meets the formal eligibility needs confirming.",
+   "relation": "New find, closed this round: same network as GLOBAL-14, different employer/project",
+   "next": "Kept only as an example of a cross-disciplinary ophthalmic device route and of a company PhD recruitment channel; wait for a new formal advert.",
+   "open": "Public LinkedIn caches still circulate the advert; that does not override the deadline in the original advert, which has passed.\nDo not mistake an expected 2027 start for being still open to applications in 2027.",
+   "url": "https://euraxess.ec.europa.eu/jobs/472196",
+   "more": [
+    "https://fr.linkedin.com/company/microfluidics-innovation-center-fr",
+    "https://cordis.europa.eu/project/id/101312030"
+   ],
+   "published": "2026-10-12",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-11",
+   "status": "closed",
+   "region": "eu",
+   "country": "France",
+   "entity": "GLOBAL-14",
+   "route": "",
+   "inst": "Institut de la Vision / Sorbonne University",
+   "title": "Institut de la Vision / PANDORA complement–AMD PhD (closed, rechecked)",
+   "evidence": "Deadline passed (original closed classification kept)",
+   "degree": "PhD / research doctorate",
+   "topic": "Complement, phagocytes, AMD",
+   "people": "Florian Sennlaub",
+   "deadlineText": "2026-11-30 18:00",
+   "tz": "Europe/Paris",
+   "iso": "2026-11-30",
+   "isoGuess": false,
+   "intake": "2027-02",
+   "elig": "The job index lists all nationalities, a relevant master’s and MSCA conditions; do not apply this project’s eligibility to the whole network.",
+   "funding": [
+    [
+     "",
+     "The past advert offered an MSCA salary plus mobility and, where applicable, family allowances; no longer treated as funding open for applications."
+    ]
+   ],
+   "skills": "Biomedical lab research.",
+   "relation": "Known record rechecked: GLOBAL-14; it was already D (historical), not newly closed this week",
+   "next": "Keep the historical record and track other employers in the network separately.",
+   "open": "Opening the full text was blocked this round; the official domain’s search index shows the dates and conditions; access status partial.\nNo extension notice found; the page still being online does not make it open.",
+   "url": "https://www.institut-vision.org/en/job-offers/phd-position-eu-doctoral-network-pandora",
+   "more": [
+    "https://cordis.europa.eu/project/id/101312030"
+   ],
+   "published": "2026-10-13",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-12",
+   "status": "closed",
+   "region": "asia",
+   "country": "Japan",
+   "entity": "OIST-PHD-2026-NOV-CYCLE",
+   "route": "",
+   "inst": "Okinawa Institute of Science and Technology",
+   "title": "OIST research PhD: the 2026-11 application round has closed; later rounds to be watched",
+   "evidence": "Deadline passed (original closed classification kept)",
+   "degree": "PhD / research doctorate",
+   "topic": "Neuroscience, optics and other fields can overlap, but no specific ophthalmology project is currently confirmed",
+   "people": "Through rotations and later matching; specific vision/ophthalmology supervisors not verified",
+   "deadlineText": "2026-11-15 23:59",
+   "tz": "JST (UTC+9)",
+   "iso": "2026-11-15",
+   "isoGuess": false,
+   "intake": "This round lists entry options such as 2027-05-01 / 2027-09-01 / 2028-01-01",
+   "elig": "Central PhD admission is open to international applicants; degree, English and other conditions need checking; no prior supervisor agreement required.",
+   "funding": [
+    [
+     "",
+     "Officially states that support is provided during the PhD; the allowance changes by stage and has tax/fee arrangements; it was not used this time as proof of funding for a specific ophthalmology vacancy."
+    ]
+   ],
+   "skills": "Research preparation and rotation matching; open to bachelor’s/master’s applicants; skills need to match specific labs.",
+   "relation": "New route; the current round has closed",
+   "next": "Keep watching the central admission and supervisor capacity pages; follow the university’s process, which does not require contacting supervisors in advance, and do not mass-email supervisors.",
+   "open": "The page still showing Apply now is not enough to override the clear deadline.\nThe supervisor capacity table updated on 2026-12-02 is about future thesis supervision capacity, not public individual posts or rotation places for this term.\nNo ophthalmology supervisor or clear deadline for the next round verified.",
+   "url": "https://www.oist.jp/admissions/phd-program/apply-phd",
+   "more": [
+    "https://www.oist.jp/admissions/faq",
+    "https://www.oist.jp/education/student-support",
+    "https://www.oist.jp/admissions/phd-program/phd-supervision-availability"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-13",
+   "status": "closed",
+   "region": "asia",
+   "country": "South Korea",
+   "entity": "SNU-INTERNATIONAL-SPRING-2027",
+   "route": "",
+   "inst": "Seoul National University",
+   "title": "SNU Spring 2027 international graduate application round: deadline rechecked",
+   "evidence": "Deadline passed (original closed classification kept)",
+   "degree": "PhD / research doctorate",
+   "topic": "Ophthalmology research; research degrees and clinical qualifications checked separately",
+   "people": "Specific ophthalmology PI not verified",
+   "deadlineText": "2026-07-09 17:00",
+   "tz": "KST (UTC+9)",
+   "iso": "2026-07-09",
+   "isoGuess": false,
+   "intake": "Spring 2027",
+   "elig": "International categories include conditions on the applicant’s/parents’ nationality or education abroad; HUST student status alone cannot determine the category.",
+   "funding": [
+    [
+     "",
+     "No specific research PhD scholarship in ophthalmology verified this round."
+    ]
+   ],
+   "skills": "The specific degree programme, language and research conditions need checking department by department.",
+   "relation": "Known record rechecked: GLOBAL-28; only the Spring 2027 window is judged closed; the long-term route is not withdrawn",
+   "next": "Closed date added to the baseline; next, check the formal Fall 2027 guide, and do not pass off the old Spring guide as current recruitment.",
+   "open": "The degree option symbols in the ophthalmology row of the 74-page PDF cannot be read from extracted text alone; the table was not checked visually.\nActual Fall 2027 ophthalmology intake, supervisor capacity and funding not confirmed.",
+   "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+   "more": [],
+   "published": "2026-06 (URL path only; exact posting date not verified)",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR01",
+   "status": "route",
+   "region": "other",
+   "country": "South Africa",
+   "entity": "STELLENBOSCH-OPHTHALMOLOGY-PHD",
+   "route": "",
+   "inst": "Stellenbosch University",
+   "title": "PhD in Ophthalmology: 2027 programme admission",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD in Ophthalmology",
+   "topic": "Ophthalmology research; direction must match the supervisor",
+   "people": "Linda Visser / a suitable supervisor to be checked separately",
+   "deadlineText": "2027-03-31",
+   "tz": "Exact time/time zone not confirmed",
+   "iso": "2027-03-31",
+   "isoGuess": false,
+   "intake": "Exact start date to be checked",
+   "elig": "Officially lists separate dates for international applicants; equivalence of qualifications and supervisor capacity assessed individually",
+   "funding": [
+    [
+     "",
+     "No project or scholarship confirmed; cannot be treated as a fully funded post"
+    ]
+   ],
+   "skills": "Requires a statement of research direction, evidence of supervisor contact, CV, motivation and similar; medical qualifications are judged by the university",
+   "relation": "First included",
+   "next": "Keep as an entry point for research PhDs in Africa; invest in an application only after the project, funding and equivalence of qualifications are clear",
+   "open": "Verifiable through the website’s full-text search index; opening the page directly failed; specific projects and funding unknown",
+   "url": "https://www.su.ac.za/xh/programmes/node/26144",
+   "more": [],
+   "published": "Page Last updated 2026-04-01",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR02",
+   "status": "route",
+   "region": "other",
+   "country": "Israel",
+   "entity": "BARILAN-VISION-SCIENCE-PHD",
+   "route": "",
+   "inst": "Bar-Ilan University",
+   "title": "Vision Science PhD in Life Sciences",
+   "evidence": "Standing research PhD route",
+   "degree": "PhD in Life Sciences; research in Vision Science",
+   "topic": "The visual system from retina to brain",
+   "people": "Faculty of Life Sciences / matched by lab",
+   "deadlineText": "2027 deadline not published",
+   "tz": "Exact time/time zone not confirmed",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "Exact start date to be checked",
+   "elig": "This page lists no detailed rules for international applicants; do not convert the local 85 directly into Chinese grades",
+   "funding": [
+    [
+     "",
+     "The page lists a tuition award; a living allowance is only possible, not confirmed full living support"
+    ]
+   ],
+   "skills": "Local requirement of 85 for both the master’s and the thesis; research fit needs a closer look at labs",
+   "relation": "First included",
+   "next": "As a long-term entry point in the Middle East, first check specific ophthalmology teams and funding",
+   "open": "International eligibility, actual capacity, language, funding and admission round unknown",
+   "url": "https://optometrics.biu.ac.il/en/node/908",
+   "more": [],
+   "published": "Website update date as written: 07/09/2026",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR03",
+   "status": "lead",
+   "region": "other",
+   "country": "Brazil",
+   "entity": "USP-RIBEIRAO-OPHTHALMOLOGY-2027-LEAD",
+   "route": "",
+   "inst": "University of São Paulo, Ribeirão Preto",
+   "title": "Research degree notice for Oftalmologia and related fields, first half of 2027",
+   "evidence": "Lead: key conditions to be verified",
+   "degree": "Mestrado / Doutorado / Doutorado Direto listed together",
+   "topic": "Joint research programme in ophthalmology, otorhinolaryngology and head and neck surgery",
+   "people": "Specific supervisor to be confirmed",
+   "deadlineText": "The index says 2026-11-03 to 2027-04-30; later selection batches to be verified",
+   "tz": "Exact time/time zone not confirmed",
+   "iso": "2027-04-30",
+   "isoGuess": true,
+   "intake": "Exact start date to be checked",
+   "elig": "Foreign qualifications, Portuguese or the current international procedure not verified",
+   "funding": [
+    [
+     "",
+     "Not verified; a general admission notice is not a scholarship"
+    ]
+   ],
+   "skills": "The specific ophthalmology supervisor, research plan, language and admission assessment all need checking",
+   "relation": "First included",
+   "next": "Listed as to be verified for now, not as a full international scholarship you can submit to immediately; next time, trace the full notice or the university’s admission instructions",
+   "open": "Direct access to the original PDF failed; the index explains only the first November selection and cannot confirm which round is open now",
+   "url": "https://cpg.fmrp.usp.br/wp-content/uploads/sites/313/2026/10/Edital-Oftalmo.pdf",
+   "more": [],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR04",
+   "status": "lead",
+   "region": "eu",
+   "country": "France",
+   "entity": "IPPARIS-CORNEAL-MECHANICS-LEAD",
+   "route": "",
+   "inst": "Institut Polytechnique de Paris / École polytechnique (from a second-hand advert)",
+   "title": "Mécanique de la cornée: patient-specific refractive surgery",
+   "evidence": "Lead: key conditions to be verified",
+   "degree": "Proposed PhD project; the current official page still to be obtained",
+   "topic": "Corneal mechanics, finite elements, OCE, refractive surgery",
+   "people": "Jean-Marc Allain (to be confirmed by the original notice)",
+   "deadlineText": "Second-hand advert 2027-05-01; not confirmed by a specific official page",
+   "tz": "Exact time/time zone not confirmed",
+   "iso": "2027-05-01",
+   "isoGuess": true,
+   "intake": "Exact start date to be checked",
+   "elig": "Unknown",
+   "funding": [
+    [
+     "",
+     "Not confirmed"
+    ]
+   ],
+   "skills": "The advert stresses a strong background in solid mechanics; a medical background alone is not enough",
+   "relation": "First included",
+   "next": "Trace the original page only if you are interested in mechanical modelling; not counted as a confirmed open opportunity this issue",
+   "open": "Aggregator page only; the original project title and funding fields were not obtained",
+   "url": "",
+   "more": [
+    "https://www.hellowork.com/fr-fr/emplois/86382812.html",
+    "https://doctorat.gouv.fr/"
+   ],
+   "published": "Second-hand advert 2026-12-10",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR05",
+   "status": "lead",
+   "region": "asia",
+   "country": "India",
+   "entity": "CSIR-IICB-RETINAL-BIOLOGY-LEAD",
+   "route": "",
+   "inst": "CSIR-Indian Institute of Chemical Biology",
+   "title": "Retinal biology PhD interest: NET-JRF prerequisite",
+   "evidence": "Lead: key conditions to be verified",
+   "degree": "AcSIR–CSIR-IICB doctoral programme",
+   "topic": "Retinal biology, mechanisms, markers",
+   "people": "Senthil Kumar G",
+   "deadlineText": "Current deadline not published",
+   "tz": "Exact time/time zone not confirmed",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "Exact start date to be checked",
+   "elig": "The official index requires NET-JRF; international applicability/alternative funding not verified",
+   "funding": [
+    [
+     "",
+     "A designated fellowship is required first; this project makes no new full scholarship commitment"
+    ]
+   ],
+   "skills": "Molecular biology, biotechnology, neuroscience, bioinformatics, pharmacy; your training to be assessed",
+   "relation": "First included",
+   "next": "Keep as a lead with restricted eligibility; a public statement that researchers are welcome is not unconditional recruitment",
+   "open": "Page text not extracted; international degree and funding conditions not confirmed",
+   "url": "https://iicb.res.in/faculty/senthil-kumar-g",
+   "more": [],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR-R2G02",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G02",
+   "route": "R2G02",
+   "inst": "University of Edinburgh",
+   "title": "Deciphering the vasoreactivity signature in the human eye for personalised stratification and treatment response in cerebral small vessel disease",
+   "evidence": "Recruitment/window verified open",
+   "degree": "Precision Medicine PhD",
+   "topic": "Retinal vascular reactivity; cerebral small vessel disease; dynamic imaging/signal processing; biomarkers from clinical cohorts and randomised trials",
+   "people": "imaccorm@exseed.ed.ac.uk; formal application through EUCLID",
+   "deadlineText": "2027-01-11",
+   "tz": "Exact time not published",
+   "iso": "2027-01-11",
+   "isoGuess": false,
+   "intake": "September 2027; 13 September on the previous round’s page",
+   "elig": "Same DTP international competition eligibility; your eligibility unknown",
+   "funding": [
+    [
+     "Funding pool",
+     "EDINBURGH_GLASGOW_PRECISION_MEDICINE_2027"
+    ],
+    [
+     "Type",
+     "Competitive studentship"
+    ],
+    [
+     "Notes",
+     "One application with up to three projects from the same pool; international difference per DTP rules; see the shared verification under WEA02"
+    ]
+   ],
+   "skills": "No clause saying medical degrees are automatically accepted; mathematics/signal processing needs to be demonstrated; clinical experience alone does not replace programming; exact time zone/time and the final date for completing the degree to be confirmed",
+   "relation": "Known record rechecked: R2G02",
+   "next": "Compare within the same pool; a formal application can include up to 3 projects; not counted again as a new scholarship pool",
+   "open": "Actual personal eligibility, funding outcome and specific entry arrangements to be confirmed",
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/deciphering-the-vasoreactivity-signature-in-the",
+   "more": [
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR-R2G03",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G03",
+   "route": "R2G03",
+   "inst": "University of Edinburgh",
+   "title": "Free the Hippo: to release Glaucoma Pressure",
+   "evidence": "Recruitment/window verified open",
+   "degree": "Precision Medicine PhD",
+   "topic": "Glaucoma; pressure sensing in trabecular meshwork cells; Hippo mechanism; microfluidics and multi-omics",
+   "people": "Carsten.G.Hansen@ed.ac.uk; formal application through EUCLID",
+   "deadlineText": "2027-01-11",
+   "tz": "Exact time not published",
+   "iso": "2027-01-11",
+   "isoGuess": false,
+   "intake": "September 2027; 13 September on the previous round’s page",
+   "elig": "Same DTP international competition eligibility; your eligibility unknown",
+   "funding": [
+    [
+     "Funding pool",
+     "EDINBURGH_GLASGOW_PRECISION_MEDICINE_2027"
+    ],
+    [
+     "Type",
+     "Competitive studentship"
+    ],
+    [
+     "Notes",
+     "One application with up to three projects from the same pool; international difference per DTP rules; see the shared verification under WEA02"
+    ]
+   ],
+   "skills": "Cell culture/primary cells, quantitative imaging and omics skills unknown; the Karolinska collaboration does not mean a joint degree or a Swedish clinical qualification; this round’s 8 December Q&A has passed and should not be recommended as a future event",
+   "relation": "Known record rechecked: R2G03",
+   "next": "Compare within the same pool; a formal application can include up to 3 projects; not counted again as a new scholarship pool",
+   "open": "Actual personal eligibility, funding outcome and specific entry arrangements to be confirmed",
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/free-the-hippo-to-release-glaucoma-pressure",
+   "more": [
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR-R2G07",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G07",
+   "route": "R2G07",
+   "inst": "University of Edinburgh",
+   "title": "Precision Psychiatry Through the Eye: Retinal Biomarkers for Predicting Lithium Response in Bipolar Disorder",
+   "evidence": "Recruitment/window verified open",
+   "degree": "Precision Medicine PhD",
+   "topic": "OCT quality and confounding by eye disease, interpreting visual function and pupil measurements, interpretability of outcomes",
+   "people": "J.Martinovic@ed.ac.uk; project application through Degree Finder; process enquiries to precision.medicine@ed.ac.uk",
+   "deadlineText": "2027-01-11",
+   "tz": "Exact time not published",
+   "iso": "2027-01-11",
+   "isoGuess": false,
+   "intake": "September 2027; 13 September on the previous round’s page",
+   "elig": "Same DTP international competition eligibility; your eligibility unknown",
+   "funding": [
+    [
+     "Funding pool",
+     "EDINBURGH_GLASGOW_PRECISION_MEDICINE_2027"
+    ],
+    [
+     "Type",
+     "Competitive studentship"
+    ],
+    [
+     "Notes",
+     "One application with up to three projects from the same pool; international difference per DTP rules; see the shared verification under WEA02"
+    ]
+   ],
+   "skills": "Equivalent degree and English; personal eligibility with a master’s in medicine still to be assessed; requires willingness to train in statistics, Python/R and signal analysis",
+   "relation": "Known record rechecked: R2G07",
+   "next": "Compare within the same pool; a formal application can include up to 3 projects; not counted again as a new scholarship pool",
+   "open": "Actual personal eligibility, funding outcome and specific entry arrangements to be confirmed",
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/precision-psychiatry-through-the-eye-retinal",
+   "more": [
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR-R2G08",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G08",
+   "route": "R2G08",
+   "inst": "University of Edinburgh",
+   "title": "Predicting Progression in Multiple Sclerosis Using Wearable Technologies, Retinal Imaging and Blood Biomarkers",
+   "evidence": "Recruitment/window verified open",
+   "degree": "Precision Medicine PhD",
+   "topic": "Interpreting OCT axonal damage, identifying confounders such as optic neuritis, defining clinical outcomes, and longitudinal data quality",
+   "people": "don.mahad@ed.ac.uk; project application through Degree Finder; process enquiries to precision.medicine@ed.ac.uk",
+   "deadlineText": "2027-01-11",
+   "tz": "Exact time not published",
+   "iso": "2027-01-11",
+   "isoGuess": false,
+   "intake": "September 2027; 13 September on the previous round’s page",
+   "elig": "Same DTP international competition eligibility; your eligibility unknown",
+   "funding": [
+    [
+     "Funding pool",
+     "EDINBURGH_GLASGOW_PRECISION_MEDICINE_2027"
+    ],
+    [
+     "Type",
+     "Competitive studentship"
+    ],
+    [
+     "Notes",
+     "One application with up to three projects from the same pool; international difference per DTP rules; see the shared verification under WEA02"
+    ]
+   ],
+   "skills": "Equivalent degree and English; spans neurology, longitudinal statistics and gait/wearable signals; not suitable if you only want ophthalmic imaging and would avoid the project’s main gait component",
+   "relation": "Known record rechecked: R2G08",
+   "next": "Compare within the same pool; a formal application can include up to 3 projects; not counted again as a new scholarship pool",
+   "open": "Actual personal eligibility, funding outcome and specific entry arrangements to be confirmed",
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/collaborative-predicting-progression-in-multiple",
+   "more": [
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+   ],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEAX01",
+   "status": "open",
+   "region": "eu",
+   "country": "Denmark",
+   "entity": "GLOBAL-25",
+   "route": "",
+   "inst": "Aarhus University",
+   "title": "Perception-based rendering for Augmented Reality",
+   "evidence": "Recruitment/window verified open",
+   "degree": "PhD, Computer Science, Graduate School of Natural Sciences, Aarhus University",
+   "topic": "Perception-driven AR rendering, visual cues, human-computer interaction, user studies with AR headsets; the original advert does not specify low-vision patients or assistive medical research",
+   "people": "Tobias Langlotz",
+   "deadlineText": "2027-02-01 23:59",
+   "tz": "CET, UTC+01:00, Europe/Copenhagen; same as Paris time that day",
+   "iso": "2027-02-01",
+   "isoGuess": false,
+   "intake": "May 2027 or later; entry, graduation and admission conditions may affect the start date",
+   "elig": "The advert welcomes applicants from all backgrounds; the graduate school explicitly handles international applications. Requires a master’s in computer science or a related field; whether an ophthalmology master’s in medicine counts as a related field must be confirmed. The graduate school allows applicants who have not yet graduated from their master’s to apply first and submit the degree certificate later.",
+   "funding": [
+    [
+     "Funding pool",
+     "AARHUS_PERAUR_FEB2027"
+    ],
+    [
+     "Type",
+     "PhD fellowship/scholarship; employment at Aarhus University"
+    ],
+    [
+     "Amount",
+     "Salary paid under the applicable collective agreement; no amount in the advert"
+    ],
+    [
+     "Duration",
+     "After a master’s, usually on the 5+3 structure; the contract length for this post to be confirmed in the offer"
+    ],
+    [
+     "International tuition",
+     "Funding for the specific call is arranged by the supervisor; the graduate school requires the admission financing plan to cover scholarship/salary, tuition and research running costs. The post page does not list fees for international students separately; confirm through the financing plan."
+    ],
+    [
+     "Notes",
+     "Do not describe Danish PhDs in general as tuition-free; the graduate school page lists tuition of DKK80,000 a year, usually covered by the financing plan."
+    ]
+   ],
+   "skills": "graphics/AR/VR/perception; C++/C#/Python and real-time rendering, MR/AR prototyping and user studies are advantages; relevant research/project ability must be shown",
+   "relation": "Known record rechecked: GLOBAL-25; a known post missed in the first check has been added back",
+   "next": "Check fit first only if you have demonstrable groundwork in programming, visual computing or human factors research; prepare the application under the February 2027 call, Computer Science, PerAuR option. The post suggests attaching a half-page to one-page specific research idea.",
+   "open": "Eligibility with a medical background, programming/rendering training, master’s graduation and start date, salary and contract length. The supervisor’s past work on visual enhancement does not mean this advert studies low vision.",
+   "url": "https://phd.nat.au.dk/for-applicants/open-calls/february-2027/perception-based-rendering-for-augmented-reality",
+   "more": [
+    "https://phd.nat.au.dk/for-applicants/application-guide/",
+    "https://phd.nat.au.dk/for-applicants/phd-study-structure-and-income"
+   ],
+   "published": "First publication date not shown; page revised 2026-11-19; application system opened 2026-12-01",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEAX02",
+   "status": "route",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "GLOBAL-05",
+   "route": "",
+   "inst": "University College London",
+   "title": "UCL Institute of Ophthalmology MPhil/PhD + Research Excellence Scholarship 2027/28",
+   "evidence": "Standing research PhD route",
+   "degree": "MPhil/PhD, Institute of Ophthalmology, UCL",
+   "topic": "Eye disease mechanisms, ageing, repair and regeneration, visual assessment; determined by the supervisor’s project",
+   "people": "You must find a match and obtain agreement yourself; no specific supervisor vacancy confirmed this time",
+   "deadlineText": "RES central 2027-01-08; the IOO internal date may be earlier. The October 2027 programme entry closes 2027-06-30 17:00 UK; that is only the programme deadline.",
+   "tz": "RES hour not published; UK time in January is GMT. The programme’s June 17:00 is Europe/London summer time, BST.",
+   "iso": "2027-01-08",
+   "isoGuess": true,
+   "intake": "RES from 2027-10-01; the IOO programme has October 2027 / February 2028 / May 2028 entries; how scholarships connect to later entries must be confirmed",
+   "elig": "RES accepts any country, Home/Overseas fee rates; for new students from 2027-10-01, at least a UK 2:1 or equivalent in a relevant bachelor’s. Programme English Level 2.",
+   "funding": [
+    [
+     "Funding pool",
+     "UCL_RES_2027_2028"
+    ],
+    [
+     "Type",
+     "university-wide competitive scholarship; not an IOO reserved studentship"
+    ],
+    [
+     "Amount",
+     "Full international or home tuition plus a living allowance; 2027/28 stipend TBC, GBP23,805 is only the 2026/27 reference; research funds up to GBP1,200 a year"
+    ],
+    [
+     "Duration",
+     "Usually 3 years of full-time research, excluding CRS/writing-up"
+    ],
+    [
+     "International tuition",
+     "Award holders get full Overseas tuition covered; those without an award get no automatic funding. IOO 2027/28 international full-time tuition GBP39,800 a year."
+    ],
+    [
+     "Notes",
+     "Up to 40 awards across the whole university; not 40 places for the IOO."
+    ]
+   ],
+   "skills": "Research experience matching the supervisor, research proposal, academic potential; 2 referees needed",
+   "relation": "Known record rechecked: GLOBAL-05; the funding window is still actionable, specific PhD post not confirmed",
+   "next": "Confirm the IOO internal date and match a supervisor as soon as possible; submit the full degree application and the Research Scholarships cover sheet before the required date. You do not need an offer before applying for RES, but an award requires admission. Do not wait for the programme’s June deadline to apply for this RES round.",
+   "open": "IOO internal deadline, supervisor agreement, programme conditions and equivalence of international qualifications. The programme’s May 2028 entry lists a 2027-01-28 deadline, an obvious timing inconsistency, so do not plan around that entry on this basis.",
+   "url": "https://www.ucl.ac.uk/prospective-students/scholarships/research-excellence-scholarship",
+   "more": [
+    "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/institute-ophthalmology-mphilphd",
+    "https://www.ucl.ac.uk/brain-sciences/ioo/study/postgraduate-research",
+    "https://www.ucl.ac.uk/brain-sciences/ioo/about-us/contact-us"
+   ],
+   "published": "First publication date not confirmed; content is for the 2027/28 round",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEAX03",
+   "status": "route",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "GLOBAL-06",
+   "route": "",
+   "inst": "University of Oxford",
+   "title": "Oxford DPhil in Clinical Neurosciences: ophthalmology pathway; principal scholarship deadline passed",
+   "evidence": "Standing research PhD route",
+   "degree": "Doctor of Philosophy, Nuffield Department of Clinical Neurosciences, University of Oxford",
+   "topic": "The programme explicitly includes ophthalmology and other clinical neuroscience topics",
+   "people": "Support from the proposed supervisor is required; no specific funded vacancy in an ophthalmology team confirmed this time",
+   "deadlineText": "The main scholarships closed on 2026-12-01 at 12:00; the programme still shows Open on 2026-12-14, with at most one week’s notice before closing; no new fixed date published",
+   "tz": "Europe/London; GMT in December, equal to 13:00 Paris time that day",
+   "iso": "2026-12-01",
+   "isoGuess": true,
+   "intake": "2027-10-03",
+   "elig": "There is an Overseas admission/fee route; a relevant bachelor’s at first or strong 2:1 equivalent, master’s not required. English Standard. Project, supervisor resources and applicant eligibility reviewed separately.",
+   "funding": [
+    [
+     "Funding pool",
+     "OXFORD_CLINICAL_NEUROSCIENCES_2027_MAIN_FUNDING_CLOSED"
+    ],
+    [
+     "Type",
+     "competitive Oxford scholarships; main consideration deadline passed"
+    ],
+    [
+     "Amount",
+     "No ophthalmology-specific funding still open to applications confirmed; no amount or full scholarship can be promised"
+    ],
+    [
+     "Duration",
+     "Programme 3–4 years full-time; specific funding depends on the award"
+    ],
+    [
+     "International tuition",
+     "No automatic coverage; 2027/28 full-time Overseas fees GBP36,260 a year. External or separate scholarships must be confirmed one by one."
+    ],
+    [
+     "Notes",
+     "The programme still being Open does not mean the December main scholarship round is still open."
+    ]
+   ],
+   "skills": "First settle the project, research plan and a supervisor who is willing and has resources; usually no rotations",
+   "relation": "Known record rechecked: GLOBAL-06; the general December funding round updated to closed on 1 December",
+   "next": "First confirm whether a specific supervisor accepts 2027 applications and has funding available; if you depend on the main Oxford scholarships, plan for the next round. Without confirmed funding this round, it is not listed as an urgent full scholarship application.",
+   "open": "Remaining places, supervisor resources, whether there is independent/external funding and whether it covers international tuition; the programme being open does not show that funding remains.",
+   "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-clinical-neurosciences",
+   "more": [
+    "https://www.ndcn.ox.ac.uk/study-with-us/graduate-students/prospective-students/Application-Guidance"
+   ],
+   "published": "First publication date not confirmed; the programme page is for 2027/28",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WG01",
+   "status": "route",
+   "region": "asia",
+   "country": "Malaysia",
+   "entity": "MALAYA-OPHTHALMOLOGY-PHD",
+   "route": "",
+   "inst": "Universiti Malaya",
+   "title": "Universiti Malaya Ophthalmology research PhD route",
+   "evidence": "Standing research PhD route",
+   "degree": "Research PhD",
+   "topic": "Clinical ophthalmology, applied and basic science, epidemiology of eye disease",
+   "people": "Supervisor to be verified",
+   "deadlineText": "Not published / to be verified",
+   "tz": "Not published / to be verified",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "Not published / to be verified",
+   "elig": "The department website explicitly opens to national/international research students",
+   "funding": [
+    [
+     "",
+     "unknown; no project funding found this issue"
+    ]
+   ],
+   "skills": "Equivalence of medical and research training, specific direction and English need checking",
+   "relation": "First included",
+   "next": "An additional route in Southeast Asia; first check specific supervisors, tuition and funding; not to be treated as an existing full scholarship",
+   "open": "Supervisor places, funding and the 2027 application deadline not verified",
+   "url": "https://medicine.um.edu.my/ophthalmology-department",
+   "more": [],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WG02",
+   "status": "lead",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "ASTON-DRY-EYE-RETENTION",
+   "route": "",
+   "inst": "Aston University",
+   "title": "Dry eye disease and eye drops: retention of dry eye management formulations in eye",
+   "evidence": "Lead: key conditions to be verified",
+   "degree": "PhD",
+   "topic": "Dry eye, ocular surface, eye drop retention, fluorophotometry, clinical trials",
+   "people": "The supervisor field on the official project page needs further checking",
+   "deadlineText": "Not published on the original page; Owlindex gives 2026-12-22, unconfirmed",
+   "tz": "Not published / to be verified",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "July 2027; 3 years",
+   "elig": "Non-Home applicants can apply but must pay the difference themselves; equivalence of your qualifications to be verified",
+   "funding": [
+    [
+     "Type",
+     "Tuition only"
+    ],
+    [
+     "Living allowance",
+     "None"
+    ],
+    [
+     "Coverage",
+     "Home tuition only"
+    ],
+    [
+     "International fee difference",
+     "GBP17,712 (2026/27 only; 2027/28 unknown)"
+    ]
+   ],
+   "skills": "Relevant bachelor’s at First/2:1 or equivalent as judged by the university; research background and clinical trial methods need checking",
+   "relation": "First included",
+   "next": "Consider further only if you have external funding; check the deadline with the university; do not rank it as a full scholarship",
+   "open": "Deadline and 2027/28 difference unknown; no living costs",
+   "url": "https://www.aston.ac.uk/study/courses/dry-eye-disease-and-eye-drops-retention-dry-eye-management-formulations-eye-phd",
+   "more": [],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WG03",
+   "status": "fund",
+   "region": "au",
+   "country": "Australia",
+   "entity": "GLOBAL-03",
+   "route": "",
+   "inst": "University of Sydney",
+   "title": "Sydney international RTP / USYDIS: 2027 RP3/4 funding window",
+   "evidence": "Recruitment/window verified open",
+   "degree": "HDR, including PhD",
+   "topic": "University funding window that an ophthalmology research PhD can be matched to",
+   "people": "Specific Save Sight supervisor not confirmed",
+   "deadlineText": "2026-12-18",
+   "tz": "The website gives no exact time",
+   "iso": "2026-12-18",
+   "isoGuess": false,
+   "intake": "2027 Research Periods3/4",
+   "elig": "International HDR applicants can compete; no ophthalmology places confirmed",
+   "funding": [
+    [
+     "Type",
+     "Competitive"
+    ],
+    [
+     "Living allowance",
+     "AUD44,293 per year (2027)"
+    ],
+    [
+     "RTP award",
+     "100% tuition offset up to14 research periods and OSHC if awarded"
+    ],
+    [
+     "Duration",
+     "Per the scholarship terms and degree assessment"
+    ]
+   ],
+   "skills": "Complete the degree application materials and submit the scholarship form separately",
+   "relation": "Known record rechecked: GLOBAL-03; university-level funding watched separately; not a new SSI post",
+   "next": "Assess whether to make this round now only if your materials and supervisor groundwork are in place; otherwise follow the next round",
+   "open": "Specific PI/degree admission and personal eligibility not verified",
+   "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+   "more": [],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WG04",
+   "status": "closed",
+   "region": "ukie",
+   "country": "Ireland",
+   "entity": "TRINITY-PANDORA-MITOCHONDRIA",
+   "route": "",
+   "inst": "Trinity College Dublin",
+   "title": "PANDORA: Innovative therapeutic approaches targeting mitochondria",
+   "evidence": "This round’s deadline has passed",
+   "degree": "PhD",
+   "topic": "Dry AMD, mitochondria and cellular bioenergetics, treatment evaluation",
+   "people": "G Jane Farrar; Sophia Millington-Ward; Naomi Chadderton",
+   "deadlineText": "2026-12-07 23:59",
+   "tz": "Europe/Dublin",
+   "iso": "2026-12-07",
+   "isoGuess": false,
+   "intake": "2027-03-01",
+   "elig": "MSCA and degree eligibility must be checked against the original call",
+   "funding": [
+    [
+     "",
+     "MSCA-funded recruitment; this round has passed"
+    ]
+   ],
+   "skills": "Molecular/cell biology, retinal research, data analysis",
+   "relation": "First included",
+   "next": "Kept as history to watch for an extension or the next round; applying as if it were normally open is not recommended now",
+   "open": "No extension found; the Apply now page shell does not show it is still open",
+   "url": "https://euraxess.ec.europa.eu/jobs/477780",
+   "more": [],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WG05",
+   "status": "closed",
+   "region": "ukie",
+   "country": "Ireland",
+   "entity": "EITHNE-WALLS-2026-FUNDING-CALL",
+   "route": "",
+   "inst": "Trinity College Dublin / Royal Victoria Eye and Ear Hospital",
+   "title": "Eithne Walls Fellowship: non-clinical ophthalmology PhD variant",
+   "evidence": "This round’s deadline has passed",
+   "degree": "PhD variant; also separate MD variants",
+   "topic": "Eye disease research",
+   "people": "Joint supervisors await a new call",
+   "deadlineText": "2026-03-31 17:00",
+   "tz": "The page does not state the time zone",
+   "iso": "2026-03-31",
+   "isoGuess": false,
+   "intake": "Not published / to be verified",
+   "elig": "science graduate; international tuition and status await the call",
+   "funding": [
+    [
+     "",
+     "The 4-year non-clinical PhD version may include tuition, stipend and research costs; old round, not a current commitment"
+    ]
+   ],
+   "skills": "The PhD and the clinical MD must be distinguished under the new call",
+   "relation": "First included",
+   "next": "Follow the new call next issue; kept as history, not counted as a current post",
+   "open": "No new 2027 call verified; the general page heading Open to Application is not taken as open",
+   "url": "https://www.tcd.ie/medicine/education/postgraduate/fellowships-open-to-application/",
+   "more": [],
+   "published": "Not published / to be verified",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  }
+ ]
+}

@@ -14,7 +14,7 @@
   const todayISO = (() => { const n = new Date(); return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}-${String(n.getDate()).padStart(2, '0')}`; })();
   const dayNum = iso => Math.round(Date.parse(iso + 'T00:00:00Z') / 864e5);
   const daysTo = iso => dayNum(iso) - dayNum(todayISO);
-  const countText = n => n > 0 ? fill(ui.days, { n }) : n === 0 ? ui.today : ui.passed;
+  const countText = n => n === 1 && ui.day1 ? ui.day1 : n > 0 ? fill(ui.days, { n }) : n === 0 ? ui.today : ui.passed;
   const fmt = new Intl.DateTimeFormat({ zh: 'zh-CN', en: 'en-GB', fr: 'fr-FR' }[cfg.lang], { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
 
   /* ---------- Theme toggle ---------- */
@@ -183,6 +183,7 @@
   function fromHash() {
     const h = decodeURIComponent(location.hash.slice(1));
     if (h.startsWith('r-')) openRoute(h.slice(2));
+    else if (h.startsWith('w-')) openRecord(h.slice(2));
     else if (h.startsWith('s-')) { const s = document.getElementById(h); if (s) { srcInput.value = ''; filterSources(''); setTimeout(() => flash(s), 300); } }
   }
   addEventListener('hashchange', fromHash);
@@ -727,6 +728,79 @@
     }, { passive: false });
     document.addEventListener('pointerdown', e => { if (tip && !tip.contains(e.target) && e.target !== canvas) hideTip(); });
     return { focus, release, filter, setPlace, hideTip, isVisible: () => visible };
+  }
+
+  /* ---------- Weekly ---------- */
+  const wk = $('.sec-weekly');
+  let openRecord = () => false;
+  if (wk) {
+    // Countdowns.
+    $$('.wk-dl[data-deadline]', wk).forEach(el => {
+      const n = daysTo(el.dataset.deadline);
+      el.classList.toggle('is-past', n < 0);
+      $('[data-count]', el).textContent = countText(n);
+    });
+    $$('.wk-urgent>li', wk).forEach(li => li.classList.toggle('is-past', daysTo(li.dataset.deadline) < 0));
+    // Bar grows in when it reaches the screen.
+    const counts = $('.wk-counts', wk), segs = $$('.wk-seg', wk);
+    segs.forEach((s, i) => s.style.setProperty('--i', i));
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { requestAnimationFrame(() => wk.classList.add('is-in')); io.disconnect(); } }, { threshold: 0.4 });
+      io.observe(counts);
+    } else wk.classList.add('is-in');
+    // Records: status, region, text.
+    const rows = $$('.wk-row', wk), wchips = $$('.chip[data-wf]', wk);
+    const wq = $('#w-q'), wShown = $('.wk-shown', wk), wClear = $('.wk-clear', wk), wEmpty = $('.wk-empty', wk);
+    const ws = { status: '', region: '', q: '' };
+    rows.forEach(r => { r._t = norm(r.textContent); });
+    function wRender(animate) {
+      const terms = norm(ws.q).split(/\s+/).filter(Boolean);
+      let n = 0; const shown = [];
+      rows.forEach(r => {
+        const ok = (!ws.status || r.dataset.status === ws.status) && (!ws.region || r.dataset.region === ws.region) && terms.every(t => r._t.includes(t));
+        const was = !r.hidden; r.hidden = !ok; if (ok) { n++; if (!was) shown.push(r); }
+      });
+      wchips.forEach(c => c.setAttribute('aria-pressed', String(ws[c.dataset.wf] === c.dataset.v)));
+      wShown.textContent = fill(cfg.wk.shown, { n, t: rows.length });
+      wClear.hidden = !(ws.status || ws.region || ws.q);
+      wEmpty.hidden = n > 0;
+      if (animate && !reduce) shown.slice(0, 24).forEach((r, i) => r.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 320, delay: i * 18, easing: EASE, fill: 'backwards' }));
+    }
+    wchips.forEach(c => c.addEventListener('click', () => { const f = c.dataset.wf; ws[f] = ws[f] === c.dataset.v ? '' : c.dataset.v; wRender(true); }));
+    wq.addEventListener('input', () => { ws.q = wq.value; wRender(false); });
+    wClear.addEventListener('click', () => { ws.status = ws.region = ws.q = ''; wq.value = ''; wRender(true); });
+    // Stat buttons: hover lights the bar, click filters the records.
+    $$('.wk-stat', wk).forEach(b => {
+      const k = b.dataset.status;
+      b.addEventListener('pointerenter', () => { counts.classList.add('is-hover'); segs.forEach(s => s.classList.toggle('is-on', s.dataset.status === k)); });
+      b.addEventListener('pointerleave', () => counts.classList.remove('is-hover'));
+      b.addEventListener('click', () => { ws.status = k; ws.region = ''; ws.q = ''; wq.value = ''; wRender(true); scrollToEl($('#weekly-all')); });
+    });
+    openRecord = id => {
+      const r = document.getElementById('w-' + id); if (!r) return false;
+      if (r.hidden) { ws.status = ws.region = ws.q = ''; wq.value = ''; wRender(false); }
+      const det = $('.wk-d', r);
+      if (!det.open) animateDetails(det, true);
+      setTimeout(() => { scrollToEl(r); flash(r); }, 30);
+      return true;
+    };
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href^="#w-"]'); if (!a) return;
+      e.preventDefault();
+      const id = a.getAttribute('href').slice(3);
+      history.pushState(null, '', location.pathname + location.search + '#w-' + id);
+      openRecord(id);
+    });
+    // Search boxes for the log and the archive.
+    $$('input[data-filter]', wk).forEach(inp => {
+      const items = $$(inp.dataset.filter, wk), count = inp.parentElement.querySelector('.s-count');
+      items.forEach(x => { x._t = norm(x.textContent); });
+      inp.addEventListener('input', () => {
+        const terms = norm(inp.value).split(/\s+/).filter(Boolean); let n = 0;
+        items.forEach(x => { const ok = terms.every(t => x._t.includes(t)); x.hidden = !ok; if (ok) n++; });
+        count.textContent = terms.length ? `${n} / ${items.length}` : '';
+      });
+    });
   }
 
   render({ animate: false });

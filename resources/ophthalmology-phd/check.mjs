@@ -47,7 +47,7 @@ for (const lang of langs) {
       const leak = await page.evaluate(() => {
         const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
         const hits = [];
-        while (w.nextNode()) { const t = w.currentNode; if (/[㐀-鿿]/.test(t.textContent) && !t.parentElement.closest('[lang^="zh"],.bar-langs,script,style')) hits.push(t.textContent.trim().slice(0, 50)); }
+        while (w.nextNode()) { const t = w.currentNode; if (/[㐀-鿿]/.test(t.textContent) && !t.parentElement.closest('[lang^="zh"],[lang="ja"],.bar-langs,script,style')) hits.push(t.textContent.trim().slice(0, 50)); }
         return [...new Set(hits)].slice(0, 6);
       });
       assert.deepEqual(leak, []);
@@ -119,6 +119,36 @@ for (const lang of langs) {
       await page.waitForTimeout(1300);
       assert.ok(/0:01/.test(await page.locator('.pitch-clock').textContent()));
       await go.click();
+    });
+    await step(tag, 'weekly records', async () => {
+      assert.equal(await page.locator('.wk-row').count(), 50);
+      assert.equal(await page.locator('.wk-log li').count(), 140);
+      assert.equal(await page.locator('.wk-arc tbody tr').count(), 88);
+      await page.locator('.wk-stat[data-status="open"]').click();
+      await page.waitForTimeout(900);
+      assert.equal(await page.locator('.wk-row:visible').count(), 16);
+      await page.locator('.chip[data-wf="region"][data-v="ukie"]').click();
+      await page.waitForTimeout(300);
+      const n = await page.locator('.wk-row:visible').count();
+      assert.ok(n > 1 && n < 16, `open in uk/ie: ${n}`);
+      await page.locator('.wk-clear').click();
+      await page.locator('#w-q').fill('Kingston');
+      await page.waitForTimeout(200);
+      assert.equal(await page.locator('.wk-row:visible').count(), 1);
+      await page.locator('.wk-clear').click();
+      await page.waitForTimeout(200);
+      assert.equal(await page.locator('.wk-row:visible').count(), 50);
+    });
+    await step(tag, 'weekly reference opens a record', async () => {
+      const ref = page.locator('.wk-item a.wref[href="#w-WEA08"]').first();
+      await ref.scrollIntoViewIfNeeded();
+      await ref.click();
+      await page.waitForTimeout(1800);
+      assert.ok(await page.locator('#w-WEA08 .wk-d').evaluate(d => d.open));
+      const top = await page.locator('#w-WEA08').evaluate(e => e.getBoundingClientRect().top);
+      assert.ok(top > -5 && top < 300, `top ${top}`);
+      const card = page.locator('#w-WEA02 a[href="#r-R2G01"]');
+      assert.equal(await card.count(), 1);
     });
     await step(tag, 'sources search', async () => {
       await page.locator('#s-q').fill('Edinburgh');

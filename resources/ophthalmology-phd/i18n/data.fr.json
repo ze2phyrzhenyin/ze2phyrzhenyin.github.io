@@ -2,7 +2,7 @@
  "lang": "fr",
  "title": "Candidatures au doctorat en ophtalmologie",
  "docTitle": "Candidatures au doctorat en ophtalmologie : directeurs de thèse, programmes et dates limites",
- "description": "11 pistes de directeurs de thèse en Nouvelle-Zélande, 9 programmes au Royaume-Uni, en Australie, en Allemagne et aux États-Unis ; dates limites, conditions de financement, canaux de contact et articles à lire avant d’écrire. Recherches arrêtées au 2026-12-14.",
+ "description": "11 pistes de directeurs de thèse en Nouvelle-Zélande, 9 programmes au Royaume-Uni, en Australie, en Allemagne et aux États-Unis ; dates limites, conditions de financement, canaux de contact et articles à lire avant d’écrire. Recherches arrêtées au 2026-12-14. Veille mise à jour chaque lundi.",
  "meta": [
   "Recherches arrêtées au 14 décembre 2026",
   "Établi pour un master d’ophtalmologie en cours à l’université des sciences et technologies de Huazhong",
@@ -3285,6 +3285,10 @@
     "Dates"
    ],
    [
+    "weekly",
+    "Veille"
+   ],
+   [
     "routes",
     "Pistes"
    ],
@@ -3350,6 +3354,7 @@
   "src": "Sources",
   "official": "Page officielle",
   "days": "Encore {n} j",
+  "day1": "Encore 1 j",
   "today": "Aujourd’hui",
   "passed": "Passée",
   "daysAfter": "Il y a {n} j",
@@ -3375,6 +3380,8 @@
   "pct": "%",
   "tz": "Votre fuseau horaire",
   "updated": "Recherches arrêtées au",
+  "wkNext": "Prochain numéro",
+  "wkHero": "{n} projets qui recrutent",
   "version": "Version"
  }
 }

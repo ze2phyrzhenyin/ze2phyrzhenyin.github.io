@@ -2,7 +2,7 @@
  "lang": "en",
  "title": "Ophthalmology PhD applications",
  "docTitle": "Ophthalmology PhD applications: supervisors, programmes and deadlines",
- "description": "11 supervisor routes in New Zealand and 9 programmes in the UK, Australia, Germany and the US; deadlines, funding conditions, contact channels and the papers to read before you get in touch. Researched on 2026-12-14.",
+ "description": "11 supervisor routes in New Zealand and 9 programmes in the UK, Australia, Germany and the US; deadlines, funding conditions, contact channels and the papers to read before you get in touch. Researched on 2026-12-14. Weekly report every Monday.",
  "meta": [
   "Researched on 14 December 2026",
   "Prepared for a current master's student in ophthalmology at Huazhong University of Science and Technology",
@@ -3285,6 +3285,10 @@
     "Deadlines"
    ],
    [
+    "weekly",
+    "Weekly"
+   ],
+   [
     "routes",
     "Routes"
    ],
@@ -3350,6 +3354,7 @@
   "src": "Sources",
   "official": "Official page",
   "days": "{n} days left",
+  "day1": "1 day left",
   "today": "Today",
   "passed": "Passed",
   "daysAfter": "{n} days ago",
@@ -3375,6 +3380,8 @@
   "pct": "%",
   "tz": "Your time zone",
   "updated": "Researched",
+  "wkNext": "Next issue",
+  "wkHero": "{n} recruiting projects",
   "version": "Version"
  }
 }

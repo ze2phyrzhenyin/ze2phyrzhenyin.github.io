@@ -1,6 +1,6 @@
 // Builds zhaoyang.fr/guides/ophthalmology-phd/{zh,en,fr}/ from data.zh.mjs + i18n/*.json.
 // node resources/ophthalmology-phd/build.mjs [--stamp]
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import zhData from './data.zh.mjs';
 
@@ -29,6 +29,12 @@ const assetHash = createHash('sha1').update(css + js).digest('hex').slice(0, 8);
 
 const load = lang => lang === 'zh' ? zhData : JSON.parse(readFileSync(new URL(`i18n/data.${lang}.json`, here)));
 const loadSources = lang => JSON.parse(readFileSync(existsSync(new URL(`i18n/sources.${lang}.json`, here)) ? new URL(`i18n/sources.${lang}.json`, here) : new URL('sources.base.json', here)));
+
+// Weekly issues: weekly/<date>.<lang>.json (text + rows) and weekly/<date>.log.<lang>.json (log + archive).
+const WEEKLY_DIR = new URL('weekly/', here);
+const WEEKS = readdirSync(WEEKLY_DIR).map(f => f.match(/^(\d{4}-\d{2}-\d{2})\.zh\.json$/)?.[1]).filter(Boolean).sort();
+const loadWeek = (date, lang) => ({ ...JSON.parse(readFileSync(new URL(`${date}.${lang}.json`, WEEKLY_DIR))), ...JSON.parse(readFileSync(new URL(`${date}.log.${lang}.json`, WEEKLY_DIR))) });
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
 
 const esc = v => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const attr = esc;
@@ -280,16 +286,93 @@ ${listHTML}
 <ol class="sources">${sources.map(s => `<li id="s-${s.id}" data-id="${s.id}"><span class="s-id">${esc(s.id)}</span><div><a href="${attr(s.url)}" rel="noopener" target="_blank" class="s-title">${esc(s.title)}</a><span class="s-org">${esc(s.org)} · ${esc(s.date)}</span><dl><dt>${esc(u.facts)}</dt><dd>${s.facts.map(esc).join('<br>')}</dd><dt>${esc(u.limit)}</dt><dd>${s.limit.map(esc).join('<br>')}</dd></dl></div></li>`).join('')}</ol>
 </section>`;
 
+  /* ---------- Weekly ---------- */
+  const wkDate = WEEKS[WEEKS.length - 1];
+  const W = loadWeek(wkDate, lang), wt = W.text;
+  const rowById = Object.fromEntries(W.rows.map(r => [r.id, r]));
+  const STATUS = ['open', 'fund', 'route', 'lead', 'closed'];
+  const sCount = W.rows.reduce((m, r) => (m[r.status] = (m[r.status] || 0) + 1, m), {});
+  const wref = ids => (ids && ids.length) ? `<span class="wrefs">${ids.map(id => { if (!rowById[id]) throw new Error(`unknown weekly row ${id}`); return `<a class="wref" href="#w-${id}">${id}</a>`; }).join('')}</span>` : '';
+  const ext = (label, url) => `<a href="${attr(url)}" rel="noopener" target="_blank">${esc(label)}</a>`;
+  const wLinks = links => links && links.length ? ` <span class="wk-links">${links.map(([l, url]) => ext(l, url)).join('')}</span>` : '';
+  const wParas = paras => paras.map(x => `<p>${esc(x.text)}${wLinks(x.links)}</p>`).join('');
+  const cname = c => wt.countries[c] || c;
+  const dl = (iso, guess) => iso ? `<span class="wk-dl" data-deadline="${iso}"><time datetime="${iso}">${esc(shortDate(iso, lang))}${iso.slice(0, 4) !== '2026' ? ` ${iso.slice(0, 4)}` : ''}</time>${guess ? `<span class="wk-guess">${esc(wt.all.earliest)}</span>` : ''}<span class="r-days" data-count></span></span>` : `<span class="wk-dl is-none">${esc(wt.all.noDate)}</span>`;
+  const badge = k => `<span class="wk-badge wk-${k}">${esc(wt.status[k])}</span>`;
+
+  const countsHTML = `<div class="wk-counts">
+<div class="wk-bar" aria-hidden="true">${STATUS.map(k => `<span class="wk-seg wk-${k}" data-status="${k}" style="flex:${sCount[k] || 0}"></span>`).join('')}</div>
+<div class="wk-stats">${STATUS.map(k => `<button type="button" class="wk-stat" data-status="${k}"><span class="wk-key wk-${k}"></span><b>${sCount[k] || 0}</b><span>${esc(wt.statusLong[k])}</span></button>`).join('')}</div>
+<p class="muted">${esc(wt.countNote)}</p></div>`;
+
+  const ug = wt.urgent;
+  const urgentHTML = `<div class="sub"><h3>${esc(ug.title)}</h3><p>${esc(ug.text)}</p><ol class="wk-urgent">${ug.rows.map(r => `<li data-deadline="${r.iso}">
+<div class="wu-when">${dl(r.iso)}</div>
+<div class="wu-body"><h4>${esc(r.name)} ${wref(r.rows)}</h4><p class="wu-time">${esc(r.time)}</p><p>${esc(r.fact)}</p><p class="wu-check"><span>${esc(ug.cols[2])}</span>${esc(r.check)}</p><p class="wk-links">${ext(wt.all.source, r.url)}</p></div></li>`).join('')}</ol></div>`;
+
+  const item = x => `<article class="wk-item"><h4>${esc(x.title)} ${wref(x.rows)}</h4>${x.table ? `<div class="tbl-wrap"><table class="tbl wk-tbl"><thead><tr>${x.table.cols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${x.table.rows.map(r => `<tr><th scope="row"><a href="${attr(r.url)}" rel="noopener" target="_blank">${esc(r.name)}</a><span class="wk-people">${esc(r.people)}</span>${wref([r.row])}</th><td>${esc(r.method)}</td><td>${esc(r.rel)}</td></tr>`).join('')}</tbody></table></div>` : ''}${wParas(x.paras)}</article>`;
+  const vf = wt.verified, rt = wt.routes, nzw = wt.nz, kn = wt.known, cl = wt.closed, me = wt.method, pr = wt.profile, al = wt.all;
+
+  // Upcoming dates first, then rows without a date, then closed or past rows, most recent first.
+  const grp = r => r.status === 'closed' || (r.iso && r.iso < wkDate) ? 2 : r.iso ? 0 : 1;
+  const sorted = [...W.rows].sort((a, b) => grp(a) - grp(b) || (grp(a) === 2 ? (b.iso || '').localeCompare(a.iso || '') : (a.iso || '').localeCompare(b.iso || '')) || a.id.localeCompare(b.id));
+  const F = wt.fields;
+  const field = (k, v) => v && (!Array.isArray(v) || v.length) ? `<dt>${esc(F[k])}</dt><dd>${Array.isArray(v) ? `<ul class="wk-fund">${v.map(([a, b]) => `<li>${a ? `<span>${esc(a)}</span>` : ''}${esc(b)}</li>`).join('')}</ul>` : esc(v)}</dd>` : '';
+  const recordHTML = r => `<li class="wk-row" id="w-${r.id}" data-id="${r.id}" data-status="${r.status}" data-region="${r.region}">
+<details class="wk-d"><summary>${badge(r.status)}<span class="wk-main"><b>${esc(r.title)}</b><span class="wk-sub">${esc(r.inst)} · ${esc(cname(r.country))}</span></span>${dl(r.iso, r.isoGuess)}<span class="wk-id">${r.id}</span></summary>
+<div class="wk-body"><dl class="wk-fields">${field('evidence', r.evidence)}${field('degree', r.degree)}${field('topic', r.topic)}${field('people', r.people)}${field('deadline', r.deadlineText)}${field('tz', r.tz)}${field('intake', r.intake)}${field('elig', r.elig)}${field('funding', r.funding)}${field('skills', r.skills)}${field('relation', r.relation)}${field('next', r.next)}${field('open', r.open)}${field('published', r.published)}${field('first', r.first)}${field('checked', r.checked)}${field('entity', r.entity)}</dl>
+<p class="r-foot">${r.url ? ext(al.source, r.url) : ''}${r.route ? `<a href="#r-${r.route}">${esc(al.card)} ${esc(r.route)}</a>` : ''}${r.more.length ? `<span class="wk-more"><span>${esc(al.more)}</span>${r.more.map(u => ext(host(u), u)).join('')}</span>` : ''}</p></div></details></li>`;
+  const rCount = W.rows.reduce((m, r) => (m[r.region] = (m[r.region] || 0) + 1, m), {});
+  const wchip = (f, v, label, n) => `<button type="button" class="chip" data-wf="${f}" data-v="${v}" aria-pressed="${v === '' ? 'true' : 'false'}">${f === 'status' && v ? `<span class="wk-key wk-${v}"></span>` : ''}${esc(label)}<span>${n}</span></button>`;
+  const allHTML = `<div class="sub" id="weekly-all"><h3>${esc(al.title)}</h3><p>${esc(al.text)}</p>
+<div class="wk-filters">
+<div class="f-group"><span class="f-label">${esc(al.filterStatus)}</span><div class="f-chips">${wchip('status', '', al.all, W.rows.length)}${STATUS.map(k => wchip('status', k, wt.status[k], sCount[k] || 0)).join('')}</div></div>
+<div class="f-group"><span class="f-label">${esc(al.filterRegion)}</span><div class="f-chips">${wchip('region', '', al.all, W.rows.length)}${Object.keys(wt.regions).filter(k => rCount[k]).map(k => wchip('region', k, wt.regions[k], rCount[k])).join('')}</div></div>
+<p class="s-search wk-search"><label for="w-q">${esc(al.search)}</label><input id="w-q" type="search" autocomplete="off" spellcheck="false"></p>
+<p class="f-status"><span class="wk-shown" aria-live="polite">${esc(fill(al.shown, { n: W.rows.length, t: W.rows.length }))}</span><button type="button" class="wk-clear" hidden>${esc(al.clear)}</button></p>
+</div>
+<ol class="wk-rows">${sorted.map(recordHTML).join('\n')}</ol>
+<p class="wk-empty" hidden>${esc(al.empty)}</p></div>`;
+
+  const lg = wt.log, ar = wt.archive;
+  const logHTML = `<details class="shared wk-log-d"><summary>${esc(lg.title)}<span class="muted">${W.log.length}</span></summary><div class="shared-body wk-wide"><p>${esc(lg.text)}</p>
+<p class="s-search"><label for="wl-q">${esc(lg.search)}</label><input id="wl-q" type="search" autocomplete="off" spellcheck="false" data-filter=".wk-log li"><span class="s-count" aria-live="polite"></span></p>
+<ol class="wk-log">${W.log.map(x => `<li id="wl-${x.id}"><span class="s-id">${esc(x.id)}</span><div><b>${esc(x.name)}</b><span class="s-org">${esc(cname(x.region))} · <span class="wk-acc wk-acc-${x.access}">${esc(lg.access[x.access])}</span> · ${esc(x.date)}</span><p>${esc(x.finding)}</p>${x.query ? `<p class="wk-q"><span>${esc(lg.query)}</span>${esc(x.query)}</p>` : ''}${x.urls.length ? `<p class="wk-links">${x.urls.map(u => ext(host(u), u)).join('')}</p>` : ''}</div></li>`).join('')}</ol></div></details>`;
+  const archiveHTML = `<details class="shared wk-arc-d"><summary>${esc(ar.title)}<span class="muted">${W.archive.length}</span></summary><div class="shared-body wk-wide"><p>${esc(ar.text)}</p>
+<p class="s-search"><label for="wa-q">${esc(ar.search)}</label><input id="wa-q" type="search" autocomplete="off" spellcheck="false" data-filter=".wk-arc tbody tr"><span class="s-count" aria-live="polite"></span></p>
+<div class="tbl-wrap"><table class="tbl wk-arc"><thead><tr>${ar.cols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${W.archive.map(x => `<tr><th scope="row">${esc(x.id)}</th><td>${esc(cname(x.country))}</td><td>${x.urls[0] ? ext(x.name, x.urls[0]) : esc(x.name)}<span class="wk-people">${esc(x.inst)} · ${esc(ar.type[x.type] || x.type)}</span></td><td>${esc(ar.recruit[x.recruit] || x.recruit)}</td><td>${esc(ar.entry[x.entry] || x.entry)}</td><td>${esc(ar.fund[x.fund] || x.fund)}</td><td>${esc(x.last)}</td><td>${x.obs ? wref([x.obs]) : ''}${x.route ? ` <a href="#r-${x.route}">${esc(x.route)}</a>` : ''}</td></tr>`).join('')}</tbody></table></div></div></details>`;
+
+  const weeklyHTML = `<section class="sec sec-weekly" id="weekly" aria-labelledby="h-weekly">
+<h2 id="h-weekly">${esc(wt.title)}</h2>
+<p class="wk-meta"><b>${esc(wt.issue)}</b><time datetime="${wkDate}">${esc(fmtDate(wkDate, lang))}</time><span>${esc(u.wkNext)} <time datetime="${wt.next}">${esc(fmtDate(wt.next, lang))}</time></span><span>${esc(wt.cadence)}</span></p>
+<div class="wk-intro">${wt.lead.map(x => `<p>${esc(x)}</p>`).join('')}</div>
+${countsHTML}
+${urgentHTML}
+<div class="sub"><h3>${esc(vf.title)}</h3><p>${esc(vf.text)}</p>${vf.items.map(item).join('')}</div>
+<div class="sub"><h3>${esc(rt.title)}</h3><p>${esc(rt.text)}</p>${rt.items.map(item).join('')}
+<h4 class="wk-h4">${esc(rt.othersTitle)}</h4><dl class="wk-others">${rt.others.map(x => `<dt>${esc(x.name)} ${wref(x.rows)}</dt><dd>${esc(x.text)}${wLinks(x.links)}</dd>`).join('')}</dl></div>
+<div class="sub"><h3>${esc(nzw.title)} ${wref(nzw.rows)}</h3>${wParas(nzw.paras)}<h4 class="wk-h4">${esc(nzw.nextTitle)}</h4><ol class="qs">${nzw.next.map(x => `<li>${esc(x)}</li>`).join('')}</ol><p class="muted">${esc(nzw.foot)}</p></div>
+<div class="sub"><h3>${esc(kn.title)}</h3><p>${esc(kn.text)}</p><div class="tbl-wrap"><table class="tbl wk-tbl"><thead><tr>${kn.cols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${kn.rows.map(r => `<tr><th scope="row">${ext(r.name, r.url)}${wref(r.rows)}</th><td>${esc(r.date)}</td><td>${esc(r.text)}</td></tr>`).join('')}</tbody></table></div><p class="muted">${esc(kn.monash.text)}${wLinks([['Monash', kn.monash.url]])}</p></div>
+<div class="sub"><h3>${esc(cl.title)}</h3><p>${esc(cl.text)}</p><div class="tbl-wrap"><table class="tbl wk-tbl"><thead><tr>${cl.cols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${cl.rows.map(r => `<tr><th scope="row">${ext(r.name, r.url)}${wref(r.rows)}</th><td>${esc(r.text)}</td></tr>`).join('')}</tbody></table></div>
+<p>${esc(cl.aston.text)} ${wref(cl.aston.rows)}${wLinks([['Aston', cl.aston.url]])}</p><p>${esc(cl.leads.text)} ${wref(cl.leads.rows)}</p></div>
+${allHTML}
+<div class="sub"><h3>${esc(pr.title)}</h3><p>${esc(pr.text)} <span class="wk-links"><a href="#profile">${esc(m.profile.title)}</a></span></p><ol class="qs">${pr.items.map(x => `<li>${esc(x)}</li>`).join('')}</ol><p>${esc(pr.then)}</p></div>
+<div class="sub"><h3>${esc(me.title)}</h3>${me.paras.map(x => `<p>${esc(x).replace('博士後期課程', '<span lang="ja">博士後期課程</span>')}</p>`).join('')}<p>${esc(me.scope)}</p><div class="wk-cover">${[['regionsTitle', 'regions'], ['topicsTitle', 'topics']].map(([t, k]) => `<div><h4 class="wk-h4">${esc(me[t])}</h4><ul class="wk-tags">${me[k].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div><h4 class="wk-h4">${esc(me.limitsTitle)}</h4><ul class="notes">${me.limits.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>${esc(me.schedule)}</p>
+${logHTML}
+${archiveHTML}</div>
+</section>`;
+
   /* ---------- Page ---------- */
   const nav = u.nav.map(([id, label]) => `<a href="#${id}" data-nav="${id}">${esc(label)}</a>`).join('');
   const langs = LANGS.map(l => `<a href="${ROUTE}${l}/" hreflang="${HREFLANG[l]}" lang="${HTML_LANG[l]}"${l === lang ? ' aria-current="page"' : ''}>${LANG_LABEL[l]}</a>`).join('');
   const themeLabels = { zh: ['切换到亮色模式', '切换到深色模式', '亮色', '深色'], en: ['Switch to light mode', 'Switch to dark mode', 'Light', 'Dark'], fr: ['Passer au mode clair', 'Passer au mode sombre', 'Clair', 'Sombre'] }[lang];
   const config = {
     lang, places: Object.fromEntries(Object.entries(PLACES).map(([k, v]) => [k, [...v, d.places[k]]])), home: 'wuhan',
-    ui: { shown: u.shown, days: u.days, today: u.today, passed: u.passed, daysAfter: u.daysAfter, routesOn: u.routesOn, copied: u.copied, open: u.open, limit: u.limit, theme: themeLabels, mapHint: u.mapHint },
+    ui: { shown: u.shown, days: u.days, day1: u.day1, today: u.today, passed: u.passed, daysAfter: u.daysAfter, routesOn: u.routesOn, copied: u.copied, open: u.open, limit: u.limit, theme: themeLabels, mapHint: u.mapHint },
     interests: Object.fromEntries(d.interests.map(i => [i.id, i.routes])),
     rows: Object.fromEntries(tl.rows.map(r => [r.id, r.label])),
     names: Object.fromEntries(d.routes.map(r => [r.id, r.name])),
+    wk: { shown: wt.all.shown },
     land: LAND
   };
   const canonical = `${ORIGIN}${ROUTE}${lang}/`;
@@ -330,11 +413,13 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${HREFLANG[l]}" href="${ORIGIN
 <h1>${esc(d.title)}</h1>
 <ul class="hero-meta">${d.meta.map(x => `<li>${esc(x)}</li>`).join('')}<li>${esc(u.version)} ${esc(version.v)} · <time datetime="${stampISO(stamp)}">${esc(stampText(stamp, lang))}</time></li></ul>
 <p class="hero-note">${esc(d.unknowns)}</p>
+<a class="hero-weekly" href="#weekly"><b>${esc(wt.title)}</b><span>${esc(wt.issue)} · ${esc(fmtDate(wkDate, lang))}</span><span>${esc(fill(u.wkHero, { n: sCount.open }))}</span></a>
 <ul class="hero-countries">${Object.entries(d.countries).map(([k, v]) => `<li><a href="#routes" data-country="${k}"><b>${cCount[k]}</b>${esc(v)}</a></li>`).join('')}</ul>
 </div>
 <div class="globe hero-globe" data-hint="${attr(u.mapHint)}"><div class="globe-labels" aria-hidden="true"></div></div>
 </header>
 ${timelineHTML}
+${weeklyHTML}
 ${findingsHTML}
 ${routesHTML}
 ${materialsHTML}

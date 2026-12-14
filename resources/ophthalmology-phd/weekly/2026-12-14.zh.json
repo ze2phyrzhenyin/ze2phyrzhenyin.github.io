@@ -1,0 +1,3061 @@
+{
+ "lang": "zh",
+ "text": {
+  "title": "周报",
+  "issue": "第 1 期",
+  "date": "2026-12-14",
+  "next": "2026-12-21",
+  "cadence": "每周一更新，巴黎时间上午。",
+  "lead": [
+   "前两轮找的是学校、导师和课题。周报每周一复查这些记录，再在全球找新的招募，新西兰优先。下面分开写现在能行动的、只是研究方向的、本轮已经错过的。",
+   "「第一次核实」指第一次进入已核记录，不说明广告是这周发的。公告开放、你符合条件、拿到国际全额资助，要分三次确认。"
+  ],
+  "countsTitle": "本期记录",
+  "countNote": "记录数不是名额数。QUB 三个课题共用一个资金池，Edinburgh Precision Medicine 五个课题也共用一个；RIT 一条记录含两个学位。来源日志 140 条，记了 197 个网址，其中 23 条遇到访问、动态页面或档案限制，并不都读到了全文。前两轮的 65 行经 11 处别名合并后是 54 个实体，加上本期新增，长期档案共 88 个项目、路线或轮次。",
+  "urgent": {
+   "title": "最近的截止",
+   "text": "材料还没成熟，不要因为日期近就缴费，或者写进没有证据的能力。",
+   "cols": [
+    "项目",
+    "截止",
+    "先确认"
+   ],
+   "rows": [
+    {
+     "rows": [
+      "WEA01"
+     ],
+     "name": "UEF / PANDORA 视网膜靶向玻璃体内递药博士",
+     "iso": "2026-12-14",
+     "time": "23:59 赫尔辛基时间，即巴黎 22:59",
+     "fact": "雇主原广告比 EURAXESS 的结构字段早一小时，按原广告算。12 月 10 日修订后的待遇约每月税前 €4,190，含流动补助；符合家庭补助条件的约 €4,738；岗位三年。旧版金额不要再用，从工资也推不出注册费是否覆盖。",
+     "check": "硕士学位什么时候拿到、证书和论文、推荐材料、MSCA 流动规则。硕士在读不等于能按时入职。",
+     "url": "https://uef.varbi.com/en/what:job/jobID:988006/"
+    },
+    {
+     "rows": [
+      "WEA10"
+     ],
+     "name": "Indiana Vision Science PhD",
+     "iso": "2026-12-15",
+     "time": "官网写每年 12 月 15 日；CVNet 写本周期 2026-12-15；官方门户的年份和具体时刻还没核实",
+     "fact": "这是年度截止，没有确认 2027 年有具体的带资助课题。",
+     "check": "只有材料已经齐了，才去核 Fall 2027 入口和正式说明。",
+     "url": "https://optometry.iu.edu/admissions-academics/vision-science-ms-phd/apply/"
+    },
+    {
+     "rows": [
+      "LT-02"
+     ],
+     "name": "UCSB Bionic Vision Lab，走 Computer Science PhD 申请",
+     "iso": "2026-12-16",
+     "time": "研究生院确认 Fall 2027 截止，时刻和时区没写",
+     "fact": "实验室另外两条 12 月 1 日截止的路径已经错过，日期不能混用。",
+     "check": "计算和研究准备够不够。",
+     "url": "https://engage.graddiv.ucsb.edu/portal/programs?cmd=prog&code=CMPSC-PHD-0"
+    },
+    {
+     "rows": [
+      "WG03"
+     ],
+     "name": "Sydney 国际 RTP / USYDIS，2027 RP3/4",
+     "iso": "2026-12-18",
+     "time": "正式资金页确认，时刻没公布",
+     "fact": "这是学校的资金窗口，Save Sight Institute 没有新公布眼科岗位。官方列 2027 年生活津贴 AUD44,293/年；拿到 RTP 奖后有学费 offset 和 OSHC，学费 offset 最多 14 个 research periods，实际期限按奖项和学位条款。奖项是竞争性的，不保证给到个人。",
+     "check": "学位申请、导师支持和奖学金材料是否已经能提交。SSI 的具体导师有没有新名额，没有确认。",
+     "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+    }
+   ]
+  },
+  "verified": {
+   "title": "第一次核实的在招项目",
+   "text": "六项：QUB 三项，Kingston、QMUL、UCSB 各一项。QUB 有两项是前一轮的未核线索，这次追到了原页。六项也不是六份独立的全额奖学金。",
+   "items": [
+    {
+     "rows": [
+      "WEA06",
+      "WEA07",
+      "WEA08"
+     ],
+     "title": "Queen’s University Belfast / NI-ADAPT：三个眼科课题，一个资金池",
+     "table": {
+      "cols": [
+       "课题和导师",
+       "方法和你的背景",
+       "和前几轮的关系"
+      ],
+      "rows": [
+       {
+        "row": "WEA06",
+        "name": "鼻-眼 mRNA 肽纳米颗粒递送",
+        "people": "Emma McErlean、Michael O’Hare、Vicky Kett",
+        "method": "配方和纳米表征、屏障细胞模型、RNA 表达、成像。眼病知识有用，还要看制剂实验的准备。",
+        "rel": "前一轮未核线索升级",
+        "url": "https://ni-adapt.org/projects/engineering-intranasal-peptide-based-nanoparticle-systems-d4b6zk"
+       },
+       {
+        "row": "WEA07",
+        "name": "AI 药物重定位和早期糖网的非侵入递药",
+        "people": "Raj Thakur、Alan Stitt",
+        "method": "计算筛选之外还有细胞、离体眼组织和配方验证，不是只分析临床数据的题目。",
+        "rel": "前一轮未核线索升级",
+        "url": "https://ni-adapt.org/projects/ai-guided-drug-repurposing-and-non-jqwesu"
+       },
+       {
+        "row": "WEA08",
+        "name": "遗传性视网膜病的 RNA 治疗和非侵入递送",
+        "people": "Michael O’Hare、Emma McErlean",
+        "method": "RPE/iPSC、分子和成像验证、动物 ERG/OCT 和组织学。有眼科基础实验训练的可以重点比较。",
+        "rel": "本期新增",
+        "url": "https://ni-adapt.org/projects/rna-based-therapeutics-and-non-invasive-cun7we"
+       }
+      ]
+     },
+     "paras": [
+      {
+       "text": "本轮 12 月 1 日开放，2027 年 1 月 15 日截止，小时和时区没公布；四年制，2027 年 10 月或 2028 年 1 月入学。要求生物医学、药学、制药科学或相关学科的相应学历，你的医学学位是否接受要个别评估。国际生的英语、ATAS 和最终毕业条件也要同时满足。",
+       "links": [
+        [
+         "申请和资格",
+         "https://ni-adapt.org/apply"
+        ]
+       ]
+      },
+      {
+       "text": "国际资助名额有限，本轮只给 QUB 承载的项目；拿到国际奖的人，海外学费差额由学校补。广告里的 £21,805/年是 2026/27 的参考数，2027/28 的津贴还没公布；签证费和 IHS 不含。同一网络其他学校的眼科题，不能套用这项国际覆盖。",
+       "links": []
+      },
+      {
+       "text": "选题规则最容易出错：只交一份申请，必须选同一个 theme、同一所学校的两个课题，可以再加一个同 theme 同校的第三个。这三个眼科题分属不同的 theme，不能凑在一起。所以先选最合适的方法主题，再在同主题同校里找一个搭配题，第二个题可能不是眼科。第一年两个题各做五个月 mini-project，之后通常选一个做主课题。流程是先拿到 QUB 申请编号，再交 NI-ADAPT 的表。",
+       "links": [
+        [
+         "正式流程",
+         "https://ni-adapt.org/apply/how-to-apply"
+        ],
+        [
+         "时间表和 FAQ",
+         "https://ni-adapt.org/apply/timeline-faq"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "rows": [
+      "WEA09"
+     ],
+     "title": "Kingston：玻璃体影像分级，国际学费要算清楚",
+     "paras": [
+      {
+       "text": "IRcSLO 玻璃体退变分级研究，想从动态散射信息里分离并量化玻璃体混浊，核心方法是计算图像分析。临床眼科知识能帮助解释结局和图像，替代不了编程证据。学校的官方奖学金页写明，这个学院通过指定的预批准项目参与校奖竞争，课题广告可以据此对上。",
+       "links": [
+        [
+         "官方校奖条款",
+         "https://www.kingston.ac.uk/research/research-degrees/phd-studentships"
+        ],
+        [
+         "课题广告",
+         "https://www.findaphd.com/phds/project/grading-of-vitreous-degeneration-by-ircslo-imaging/?p190467="
+        ]
+       ]
+      },
+      {
+       "text": "截止 2027 年 3 月 3 日。广告写的是 end of day / GMT midnight，具体提交时刻以门户说明为准，最好提前交。奖项分几个层级；就算拿到覆盖 home fee 的完整奖，国际生还要补海外学费差额。学校列 2027/28 国际学费 £18,700，home fee 没定，估计约 £5,400；£23,805 生活津贴是 2026/27 的参考数。有的项目还有奖项不覆盖的 bench fee，这个题要不要交需要核实。如果你只能接受国际全额资助，这条排在已明确补齐海外学费的渠道后面。",
+       "links": []
+      }
+     ]
+    },
+    {
+     "rows": [
+      "LT-01"
+     ],
+     "title": "QMUL：视觉认知、计算和动物实验，学校录取和 CSC 要分别拿到",
+     "paras": [
+      {
+       "text": "Emma Stewart 和 Andrea Benucci 的项目 Texture segmentation and numerosity in humans, mice, and machines，截止 2027 年 1 月 27 日。方法包括人类心理物理、眼动和 EEG、小鼠视觉皮层、计算模型，临床疾病的成分比一些眼科机制题少。编程、眼动、电生理或建模在页面上是加分项，不要求都会。",
+       "links": [
+        [
+         "官方项目",
+         "https://www.qmul.ac.uk/sbbs/postgraduate/phd-programmes/projects/display-title-2242024-en.html"
+        ]
+       ]
+      },
+      {
+       "text": "学校出学费，CSC 出生活费和往返机票，学术录取和 CSC 资助要分别拿到。项目明确要求中国公民、在中国永久居住、持中国护照，华科学籍推不出这一条。医学学位算不算相关专业、你愿不愿意做一般的视觉认知，也要先想清楚。学校录取不等于 CSC 已经批准。",
+       "links": []
+      }
+     ]
+    },
+    {
+     "rows": [
+      "LT-02"
+     ],
+     "title": "UCSB Bionic Vision Lab：视觉假体和康复，走 CS 博士申请",
+     "paras": [
+      {
+       "text": "实验室公开说 Fall 2027 打算招 1 到 2 名博士，方向包括视觉假体和光幻视建模、低视力心理物理和康复、主动视觉和 NeuroXR。医学问题和计算方法在这里能接上；但现在还赶得上的是 CS 路径，要求科学、工程或数学方面的学术准备，医学学位是否等效、计算训练够不够，要分别确认。",
+       "links": [
+        [
+         "实验室招募",
+         "https://bionicvisionlab.org/join/"
+        ],
+        [
+         "CS 申请要求",
+         "https://cs.ucsb.edu/education/graduate/how-to-apply"
+        ]
+       ]
+      },
+      {
+       "text": "「预计招生」不保证录取；院系写的「博士通常获得支持」，也不是对每个人承诺固定的资金包。要看书面 offer 里的年限、津贴和非居民学费后续是否覆盖。想咨询的话，先读实验室的 manual，只问具体的匹配问题；没收到回复，也不代表不能走正式申请。",
+       "links": []
+      }
+     ]
+    }
+   ]
+  },
+  "routes": {
+   "title": "新路线和待核课题",
+   "text": "值得继续看，但还不能当作全奖名额。",
+   "items": [
+    {
+     "rows": [
+      "WAP-02",
+      "WAP-03",
+      "WAP-04"
+     ],
+     "title": "PolyU：两条研究线索和 2027 总入口",
+     "paras": [
+      {
+       "text": "Danli Shi 的 Agentic AI in Ophthalmology/Optometry 和 Ellen Tan 的 NMOSD 相关视神经炎机制，都在学院公开招研究生的目录里。前者列眼科、视光和计算相关背景，后者列 Medicine、Ophthalmology、Neuroscience、Immunology 等背景，值得进一步了解。目录写 open until filled，但没有逐题写明是不是博士、2027/28 招几个、经费是否完整，所以仍算待核。",
+       "links": [
+        [
+         "学院逐题目录",
+         "https://www.polyu.edu.hk/so/study/research-postgraduate-programme/projects-recruiting-research-students/"
+        ]
+       ]
+      },
+      {
+       "text": "两个题在同一个网址上，但不是同一个课题；2027 学位总入口是另一条上级路线。学院 2027 年 9 月入学，2027 年 4 月 30 日截止，普通 studentship 名额有限，续期有条件。HKPFS 本轮已过；Residency Research Stream 要求香港认可的 Part I 视光资格，不适用于眼科医学硕士。",
+       "links": [
+        [
+         "2027 研究学位入口",
+         "https://www.polyu.edu.hk/study/pg/rpg/2027/so"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "rows": [
+      "LT-06"
+     ],
+     "title": "TIGP：招生窗口明确，眼科导师和资金年限还要落实",
+     "paras": [
+      {
+       "text": "TIGP 2027 中央申请截止 2027 年 2 月 1 日 23:59，GMT+8。Interdisciplinary Neuroscience 可以作为视觉神经科学的入口，但这一期没有确认具体眼科导师的名额，你的国籍和证件属于哪一类也没定。只能选一个项目，先解决匹配再申请。",
+       "links": [
+        [
+         "中央 call",
+         "https://tigp.sinica.edu.tw/posts/192139"
+        ],
+        [
+         "INS 要求",
+         "https://si.npas.programs.sinica.edu.tw/ins/admission-02.php"
+        ]
+       ]
+      },
+      {
+       "text": "官方现行资金页：首年每月 NT$40,000 免税，表现合格可以延长一年，之后看导师支持，不能写成整个博士都有保证。INS 页面写 2 封推荐信，中央通用要求写 3 封，这是官方页面之间的真实冲突，以当期系统和项目的书面答复为准。",
+       "links": [
+        [
+         "奖助说明",
+         "https://tigp.sinica.edu.tw/posts/164618"
+        ],
+        [
+         "中央要求",
+         "https://tigp.sinica.edu.tw/pages/2758"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "rows": [
+      "WEA11"
+     ],
+     "title": "Houston：明确接受医学背景，但三处日期不一致",
+     "paras": [
+      {
+       "text": "University of Houston 的 Physiological Optics / Vision Science PhD 明确把 medicine 和 ophthalmology 列为可以申请的背景。院系写完整申请在 10 月 1 日到 2 月 1 日之间，研究生院的表写 3 月 1 日，CVNet 写 2027 年 1 月 31 日。不要挑最晚的那个，按最早的日期准备，再核正式周期。英语页面有部分沿用旧标准，GRE 等要求也要确认。",
+       "links": [
+        [
+         "院系申请",
+         "https://www.opt.uh.edu/education/graduate-programs/how-to-apply.cfm"
+        ],
+        [
+         "研究生院日期表",
+         "https://www.uh.edu/graduate-school/admissions/contacts-and-deadlines/"
+        ]
+       ]
+      },
+      {
+       "text": "官网写 TA/RA 起始支持 USD28,256/年，没有注明年份；学费和医保支持有任用条件。硕士入读 PhD 的学费资助最长四个学年，每年评估，不能说成无条件的四年国际全奖。",
+       "links": [
+        [
+         "官方资金",
+         "https://www.opt.uh.edu/education/graduate-programs/financial-assistance.cfm"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "othersTitle": "其他补充入口",
+   "others": [
+    {
+     "rows": [
+      "LT-03"
+     ],
+     "name": "RIT Color Science / Imaging Science",
+     "text": "两个研究博士项目，年度标准截止 1 月 15 日；RIT 不是 University of Rochester。色觉、成像和视觉方法有交叉，定量先修课和医学学位能否准入要核，目前没有确认眼科导师有空缺。",
+     "links": [
+      [
+       "Color Science",
+       "https://www.rit.edu/study/color-science-phd"
+      ],
+      [
+       "Imaging Science",
+       "https://www.rit.edu/study/imaging-science-phd"
+      ]
+     ]
+    },
+    {
+     "rows": [
+      "LT-04"
+     ],
+     "name": "Université de Montréal Vision Science",
+     "text": "有正式的研究博士，要求导师支持，需要足够的法语和英语。当前的资金和截止没有落实。",
+     "links": [
+      [
+       "招生条例",
+       "https://admission.umontreal.ca/programmes/doctorat-en-sciences-de-la-vision/reglements/"
+      ]
+     ]
+    },
+    {
+     "rows": [
+      "LT-05"
+     ],
+     "name": "Waterloo",
+     "text": "已知路线复核：秋季入学每年 2 月 1 日截止；录取前要有愿意指导并资助的导师，国际生不能用国内申请者的延迟例外。",
+     "links": [
+      [
+       "申请说明",
+       "https://uwaterloo.ca/optometry-vision-science/vision-science-graduate-studies/how-apply"
+      ]
+     ]
+    },
+    {
+     "rows": [
+      "WG01"
+     ],
+     "name": "Universiti Malaya",
+     "text": "眼科系明确向国际研究生开放研究博士，是东南亚的补充路线；这一期没有核到资金、课题名额和 2027 截止。",
+     "links": [
+      [
+       "眼科系官方页",
+       "https://medicine.um.edu.my/ophthalmology-department"
+      ]
+     ]
+    }
+   ]
+  },
+  "nz": {
+   "title": "新西兰",
+   "rows": [
+    "WAP-07"
+   ],
+   "paras": [
+    {
+     "text": "这一期对 Auckland、Otago 和新西兰其余六所大学做了限定域检索，没有确认新的、现在开放、有明确项目资金的眼科博士岗位。常设导师页、校奖和旧广告不能当作已确认的名额；没被索引的内部名额，这样也查不到。",
+     "links": []
+    },
+    {
+     "text": "Auckland 要分单位：School of Optometry and Vision Science 有公开的博士研究建议入口；Ophthalmology 不回复一般的潜在岗位询问，只按具体公开广告的渠道办。一个单位欢迎咨询，不代表另一个也欢迎。",
+     "links": [
+      [
+       "SOVS 博士入口",
+       "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/optometry-vision-science/doctoral.html"
+      ],
+      [
+       "Ophthalmology 公告和联系限制",
+       "https://www.auckland.ac.nz/en/fmhs/about-the-faculty/som/departments/Ophthalmology/ophthalmology-teaching-learning/doctoral-and-postdoctoral-research-opportunities-in-ophthalmolog.html"
+      ]
+     ]
+    },
+    {
+     "text": "前几轮整理的视网膜、近视、视觉计算、眼健康公平、OCT 和光学、Otago 眼科临床量化路线都保留：不因为这周没有新广告就删，也不因为导师有研究成果就升级成已承诺招生。Auckland 部分院系概览页和 2027 正式资金条款的年份不同，以对应年度的正式规则为准。Otago 校奖仍可以竞争，按季度评审；Cullington 眼科奖要求新西兰公民或 Residence Class Visa，不能默认你符合。",
+     "links": [
+      [
+       "Auckland 国际博士奖",
+       "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/scholarships-for-international-students/doctoral-scholarships-for-international-students.html"
+      ],
+      [
+       "Otago 校奖",
+       "https://www.otago.ac.nz/courses/scholarships/university-of-otago-doctoral-scholarship"
+      ],
+      [
+       "Cullington 条件",
+       "https://www.otago.ac.nz/courses/scholarships/the-dr-stella-cullington-postgraduate-scholarship-in-ophthalmology"
+      ]
+     ]
+    }
+   ],
+   "nextTitle": "下一期先查",
+   "next": [
+    "有没有新广告，已有项目有没有延期。",
+    "方向匹配的导师有没有公布 2027/28 的名额。",
+    "校奖、CSC 或项目经费能不能覆盖具体的入学安排。"
+   ],
+   "foot": "没有得到允许不群发联系；公开指定的项目，可以准备真实、有针对性的研究摘要。"
+  },
+  "known": {
+   "title": "已知项目的复核",
+   "text": "继续追踪，不算新增。",
+   "cols": [
+    "项目或路线",
+    "日期",
+    "限制和要做的事"
+   ],
+   "rows": [
+    {
+     "rows": [
+      "WAP-06"
+     ],
+     "name": "NUS Medicine 八月入学",
+     "date": "每年 12 月 31 日，这一轮对应 2027 年 8 月入学；门户年份要自己核",
+     "text": "奖学金和申请一起评审，导师意见、研究准备和英语都要齐。",
+     "url": "https://medicine.nus.edu.sg/graduatestudies/application-procedures/"
+    },
+    {
+     "rows": [
+      "WEA03"
+     ],
+     "name": "Bradford / YBDTP OCT 老化",
+     "date": "2027-01-06，17:00 GMT",
+     "text": "国际全奖 bursary 很少，基础只覆盖 home fee；EOI 要你自己按要求写。",
+     "url": "https://www.yorkshirebiosciencedtp.ac.uk/apply/"
+    },
+    {
+     "rows": [
+      "WEAX02"
+     ],
+     "name": "UCL IOO + RES",
+     "date": "中央 2027-01-08；IOO 内部可能更早",
+     "text": "全校奖项，IOO 没有保留名额；2027/28 津贴没定；不要等课程 6 月的截止。",
+     "url": "https://www.ucl.ac.uk/prospective-students/scholarships/research-excellence-scholarship"
+    },
+    {
+     "rows": [
+      "WEA02",
+      "WR-R2G02",
+      "WR-R2G03",
+      "WR-R2G07",
+      "WR-R2G08"
+     ],
+     "name": "Edinburgh Precision Medicine：PR-BIRD 和四个眼相关交叉题",
+     "date": "2027-01-11，时刻没公布",
+     "text": "一份申请最多选 3 个题，同一个资金池；国际名额最多 30%，获奖者的海外学费差额按 DTP 规则免除。",
+     "url": "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+    },
+    {
+     "rows": [
+      "WEA05"
+     ],
+     "name": "UAB Vision Science",
+     "date": "每年 1 月 15 日，2027 门户待核",
+     "text": "长期的 PhD 和轮转路线，不算新课题。",
+     "url": "https://www.uab.edu/optometry/home/academics/vision-science-graduate-program"
+    },
+    {
+     "rows": [
+      "WAP-05"
+     ],
+     "name": "Duke-NUS IBM/QBM 和眼相关导师",
+     "date": "每年 1 月 15 日，官网有 2027 日程，门户还要核",
+     "text": "WES、至少 3 封推荐信、track 要匹配；IBM/QBM 的资助不能套到 CTS。",
+     "url": "https://www.duke-nus.edu.sg/admissions/phd/how-to-apply"
+    },
+    {
+     "rows": [
+      "WEAX01"
+     ],
+     "name": "Aarhus 感知驱动 AR 渲染",
+     "date": "2027-02-01 23:59 CET",
+     "text": "明确在招，但核心是计算和 HCI，没有指定眼病或低视力患者；医学背景默认匹配较弱。",
+     "url": "https://phd.nat.au.dk/for-applicants/open-calls/february-2027/perception-based-rendering-for-augmented-reality"
+    },
+    {
+     "rows": [
+      "WEA04"
+     ],
+     "name": "tSCN / TUM daylight",
+     "date": "2027-02-26，时刻没公布",
+     "text": "E13 75%，四年；注册授位和你的国际条件还要核；要求本人写的原创咨询。",
+     "url": "https://join.tscnlab.org/jobs.html"
+    },
+    {
+     "rows": [
+      "WAP-01"
+     ],
+     "name": "Macquarie 视网膜神经保护纳米治疗",
+     "date": "2027-03-01，时刻没公布",
+     "text": "官方写国际生可申；学费 offset 加网页现列的 AUD39,700/年（indexed，没标明 2027 年度），最多四年。化学和纳米合成方法是关键门槛。",
+     "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/nanotherapeutics-for-neuronal-and-retinal-protection"
+    }
+   ],
+   "monash": {
+    "text": "Monash 官方把 2027 国际 R1 截止从 3 月 31 日提前到 2 月 28 日。这一期没有核到这一轮有具体的眼科名额，只作资金日历提醒。",
+    "url": "https://www.monash.edu/graduate-research/study/apply"
+   }
+  },
+  "closed": {
+   "title": "截止已过和误报",
+   "text": "「关闭」指公布的截止已过。不知道内部是否已经招满，也不排除以后发新一轮。",
+   "cols": [
+    "项目",
+    "情况"
+   ],
+   "rows": [
+    {
+     "rows": [],
+     "name": "CERA next-generation gene therapy",
+     "text": "原页 2026-05-15 截止；目录还在展示，不代表重开。",
+     "url": "https://www.cera.org.au/careers-and-study/student-opportunities/revolutionising-eye-disease-treatment-with-next-generation-gene-therapy/"
+    },
+    {
+     "rows": [],
+     "name": "CERA Usher 1B / Stargardt",
+     "text": "官方索引 2026-05-05 截止；不能当作今天新开放的全奖。",
+     "url": "https://www.cera.org.au/careers-and-study/student-opportunities/restoring-vision-in-usher-1b-and-stargardts-disease-using-next-generation-gene-therapies/"
+    },
+    {
+     "rows": [
+      "LT-09"
+     ],
+     "name": "UPC ENGIOL 人工晶状体工程",
+     "text": "目录还标 Open，但正式 call 已于 2026-11-24 14:00 马德里时间截止。",
+     "url": "https://talenthub.upc.edu/en/jobs/r1/ajuts-formacio-de-doctors-2026/doctoral-training-grants-2026"
+    },
+    {
+     "rows": [
+      "LT-12"
+     ],
+     "name": "OIST 当前博士轮次",
+     "text": "2026-11-15 23:59 JST 已过；Apply now 按钮和新的导师容量表改变不了这个日期。",
+     "url": "https://www.oist.jp/admissions/phd-program/apply-phd"
+    },
+    {
+     "rows": [
+      "WEAX03"
+     ],
+     "name": "Oxford Clinical Neurosciences",
+     "text": "学位页面还开放，但主要的 Oxford 奖学金 2026-12-01 中午 12:00 英国时间已截止；没有确认还有可申的眼科专项资金。",
+     "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-clinical-neurosciences"
+    },
+    {
+     "rows": [
+      "LT-10",
+      "LT-11",
+      "WG04"
+     ],
+     "name": "PANDORA 的几个欧洲项目",
+     "text": "网络拿到经费，不等于所有职位都开放。MIC Paris 11 月 13 日、Institut de la Vision 11 月 30 日、Trinity 线粒体和 AMD 12 月 7 日，都已过各自的截止。",
+     "url": "https://euraxess.ec.europa.eu/jobs/472196"
+    },
+    {
+     "rows": [
+      "WG05"
+     ],
+     "name": "爱尔兰 Eithne Walls 旧轮",
+     "text": "非临床 PhD 和临床 MD 要分开；查到的旧轮 3 月 31 日截止。总页写 open to application，也不等于有 2027 年的新 call。",
+     "url": "https://www.tcd.ie/medicine/education/postgraduate/fellowships-open-to-application/"
+    }
+   ],
+   "aston": {
+    "rows": [
+     "WG02"
+    ],
+    "text": "Aston 干眼课题的资金容易看错：原页写 2027 年 7 月入学，资助只有 Home tuition，没有生活津贴。国际生 2026/27 的学费差额是 £17,712，2027/28 未知；聚合站写的 12 月 22 日截止在原页没有证实。有外部经费的话可以留作眼表研究线索，不能放进国际全奖清单，也不能把聚合站日期当正式截止。",
+    "url": "https://www.aston.ac.uk/study/courses/dry-eye-disease-and-eye-drops-retention-dry-eye-management-formulations-eye-phd"
+   },
+   "leads": {
+    "rows": [
+     "WAP-08",
+     "LT-08",
+     "WEA12"
+    ],
+    "text": "CERA 神经血管青光眼 EOI、Toulouse 的 PANDORA 多细胞 digital twin 新闻、Laval 眼内递药，研究上有价值，但年份、名额、截止或资金没有完全落实，继续列为待核。新发表的论文、获批的 grant、访问学生 secondment 和可以投递的博士岗位，要分开记。"
+   }
+  },
+  "method": {
+   "title": "周报怎么做",
+   "paras": [
+    "每期先复核临近截止、已知项目的变化和新西兰的核心入口，再按地区和研究方法在全球补漏。发现的记录都要追到雇主或大学的正式页面，核对学位、申请轮次、个人资格、资金覆盖和联系规则；社交平台、邮件列表和聚合站只当线索。正式页面读不到时，标明证据只到索引，不猜字段。",
+    "每期固定写六部分：第一次核实的招募，已有记录的变化，未来 30 天的日期，已截止和不对口的项目，还没解决的冲突，下一步最值得做的事。每条记录保留原网址、核验日、截止原文和时区、资金年份、国际学费是否覆盖、是否同一个资金池，以及和前几轮的对应关系。",
+    "渠道包括大学和医院的招聘页、正式校奖、EURAXESS 和 MSCA 网络、FindAPhD 这类平台、ARVO 和 ISER 学会渠道、VISIONLIST 和 CVNet、公开的实验室和社交索引。按视网膜、角膜和眼表、青光眼、近视、免疫、AI 和成像、工程和康复等方向组合检索，也用当地语言的称谓搜：doctoral candidate、studentship、doctorat、Doktorand、博士後期課程。"
+   ],
+   "scope": "这一期是有边界的首期基线：16 个地区单元都有实际检索，13 个主题都有触达；一些主题的独立广搜和部分国家的逐校深查还没做完。54 个已有实体里，这一期单独复核了 18 个，其余沿用前两轮同一天的记录，没有逐个刷新导师名额。",
+   "regionsTitle": "每期检索的地区",
+   "regions": [
+    "新西兰",
+    "澳大利亚",
+    "英国和爱尔兰",
+    "欧洲大陆",
+    "美国",
+    "加拿大",
+    "中国香港",
+    "新加坡",
+    "中国台湾",
+    "日本",
+    "韩国",
+    "非洲",
+    "中东",
+    "拉美和加勒比",
+    "南亚",
+    "东南亚其他国家（不含新加坡）"
+   ],
+   "topicsTitle": "每期检索的主题",
+   "topics": [
+    "视网膜、黄斑、遗传性眼病",
+    "青光眼、视神经",
+    "角膜、眼表、干眼、接触镜",
+    "白内障、晶状体、屈光",
+    "近视、视觉发育、斜弱视、双眼视、儿童视觉",
+    "神经眼科、视觉康复、视觉假体",
+    "葡萄膜炎、免疫、感染、眼肿瘤",
+    "眼遗传、基因治疗、干细胞、类器官",
+    "眼药、递送、纳米材料",
+    "OCT、OCTA、自适应光学、光声成像",
+    "眼动、瞳孔、心理物理",
+    "眼科 AI、统计、多模态数据",
+    "眼健康流行病学、服务、公平性"
+   ],
+   "limitsTitle": "这一期没查到的",
+   "limits": [
+    "ARVO 和 ISER 的招聘板没有完整读到。",
+    "CVNet 的会员邮件档案没有登录。",
+    "VISIONLIST 只筛了公开的年度标题，没有逐封读完。",
+    "X 和微信公众号搜索没有找到能核实的原帖。",
+    "有的网页只读到搜索索引，有的申请门户没有登录。",
+    "日本、韩国、拉美和非洲的补充路线，导师、国籍和资金还有缺口；找到常设路线不等于这个地区查完了。"
+   ],
+   "schedule": "下一期计划在 2026 年 12 月 21 日，周一巴黎时间上午 9 点左右，时间可能浮动。临近截止的项目，仍然要你自己在正式门户核对，并保存提交回执。"
+  },
+  "profile": {
+   "title": "补这六项，清单能排得更准",
+   "text": "公开信息的监测不用等这些，会照常进行。可以用「材料」里的自我情况表来写。",
+   "items": [
+    "国籍和常住地、学硕还是专硕、预计毕业月份、希望哪一年入学。",
+    "最想做的两个方向，以及明确不想做的实验或方法。",
+    "做过的研究：问题、样本或数据、你负责的步骤、会的方法、成果的真实状态；没发表也可以写。",
+    "统计、代码、图像分析，细胞、动物、分子实验，临床队列：哪些独立做过，哪些只是旁观过。",
+    "英语成绩或考试计划；资金是否要求学费和生活费都覆盖，考不考虑 CSC。",
+    "新西兰是不是必须，还能接受哪些地区，职业目标和生活上的限制。"
+   ],
+   "then": "有了这些，清单可以分成三组：近期可以投、补强后可以投、继续观察。不需要为了任何一条广告，把自己写成另一个人。"
+  },
+  "all": {
+   "title": "本期全部记录",
+   "text": "50 条，按截止日期排，已截止的在最后。日期旁标「最早」的，是年度截止或几处日期冲突时最早的那个。",
+   "search": "搜索记录",
+   "filterStatus": "状态",
+   "filterRegion": "地区",
+   "all": "全部",
+   "shown": "显示 {n} / {t} 条",
+   "empty": "没有符合的记录",
+   "clear": "清除筛选",
+   "earliest": "最早",
+   "noDate": "没有日期",
+   "card": "本页路线卡片",
+   "source": "原页",
+   "more": "其他来源"
+  },
+  "status": {
+   "open": "在招",
+   "fund": "资金窗口",
+   "route": "常设路线",
+   "lead": "待核线索",
+   "closed": "已截止"
+  },
+  "statusLong": {
+   "open": "在招的具体项目",
+   "fund": "校级资金窗口",
+   "route": "常设博士路线",
+   "lead": "待核线索",
+   "closed": "截止已过"
+  },
+  "regions": {
+   "nz": "新西兰",
+   "au": "澳大利亚",
+   "ukie": "英国和爱尔兰",
+   "eu": "欧洲大陆",
+   "na": "美国和加拿大",
+   "asia": "亚洲",
+   "other": "其他地区"
+  },
+  "fields": {
+   "evidence": "证据状态",
+   "degree": "学位",
+   "topic": "方向",
+   "people": "导师",
+   "deadline": "截止原文",
+   "tz": "时刻和时区",
+   "intake": "入学",
+   "elig": "国际资格",
+   "funding": "资金和缺口",
+   "skills": "技能条件",
+   "relation": "和前几轮的关系",
+   "next": "下一步",
+   "open": "还没确认",
+   "published": "原始发布日",
+   "first": "第一次发现",
+   "checked": "核验日",
+   "entity": "档案编号"
+  },
+  "countries": {
+   "Africa": "非洲",
+   "Australia": "澳大利亚",
+   "Brazil": "巴西",
+   "Canada": "加拿大",
+   "Denmark": "丹麦",
+   "Europe": "欧洲",
+   "Finland": "芬兰",
+   "France": "法国",
+   "Germany": "德国",
+   "Global": "全球",
+   "Global themes: cataract/lens/refraction": "全球主题：白内障、晶状体、屈光",
+   "Global themes: cornea/ocular surface/dry eye": "全球主题：角膜、眼表、干眼",
+   "Global themes: ocular immunity/infection/tumour": "全球主题：眼免疫、感染、肿瘤",
+   "Hong Kong": "中国香港",
+   "India": "印度",
+   "Ireland": "爱尔兰",
+   "Israel": "以色列",
+   "Japan": "日本",
+   "Latin America / Caribbean": "拉美和加勒比",
+   "Latin America / Spain": "拉美和西班牙",
+   "Mainland China": "中国内地",
+   "Mainland China / overseas links": "中国内地和海外合作",
+   "Malaysia": "马来西亚",
+   "Middle East": "中东",
+   "Middle East / Africa / Latin America": "中东、非洲、拉美",
+   "Netherlands": "荷兰",
+   "New Zealand": "新西兰",
+   "North America": "北美",
+   "Other Southeast Asia": "东南亚其他国家",
+   "Singapore": "新加坡",
+   "South Africa": "南非",
+   "South Asia": "南亚",
+   "South Korea": "韩国",
+   "Spain": "西班牙",
+   "Sweden": "瑞典",
+   "Switzerland": "瑞士",
+   "Taiwan": "中国台湾",
+   "UK / cornea": "英国：角膜",
+   "UK / infection / cornea": "英国：感染、角膜",
+   "United Kingdom": "英国",
+   "United States": "美国",
+   "United States / Global": "美国和全球"
+  },
+  "log": {
+   "title": "来源和检索日志",
+   "text": "140 条，按编号排。同一个网址可能出现在几条里；有的只是一次检索，不是读过的页面。",
+   "search": "搜索日志",
+   "query": "检索",
+   "finding": "结论和局限",
+   "access": {
+    "full": "读到原页",
+    "index": "只读到索引",
+    "partial": "部分受限",
+    "none": "没有符合的结果"
+   }
+  },
+  "archive": {
+   "title": "长期档案",
+   "text": "88 个项目、路线或轮次，包括前两轮的记录。这不是现在开放的名额数；没有本期复核日的，沿用以前的核验范围。",
+   "search": "搜索档案",
+   "cols": [
+    "编号",
+    "国家或地区",
+    "项目或路线",
+    "招聘状态",
+    "招生入口",
+    "资金窗口",
+    "最后核验",
+    "本期记录"
+   ],
+   "type": {
+    "doctoral_route": "博士路线",
+    "specific_project": "具体课题",
+    "project_or_research_lead": "课题或研究线索",
+    "research_team": "研究团队",
+    "admission_cycle": "招生轮次",
+    "conflicting_lead": "信息冲突的线索",
+    "aggregate_route_policy_monitor": "跨单位政策",
+    "recruiting_lab_with_degree_route": "在招实验室和学位路线",
+    "partnership_route": "合作培养路线",
+    "historical_funding_call": "历史资金轮"
+   },
+   "recruit": {
+    "not_applicable": "不适用",
+    "open_confirmed": "已核开放",
+    "unverified_or_undated": "未核实或没有日期",
+    "no_confirmed_current_advertisement": "没有确认的当前广告",
+    "deadline_passed": "截止已过",
+    "deadline_passed_as_baseline": "截止已过（基线记录）"
+   },
+   "entry": {
+    "route_exists_current_window_unconfirmed": "有路线，当前窗口未确认",
+    "unknown": "未知",
+    "linked_degree_application_requires_qualification_review": "走学位申请，资格待评估",
+    "route_or_later_cycle_not_determined": "路线或后续轮次未定",
+    "current_programme_application_window_listed": "列出了当前申请窗口",
+    "specified_intake_deadline_passed": "这一批次截止已过",
+    "open_official_course_entry": "正式课程入口开放",
+    "open_as_checked": "核验时开放",
+    "unit_routes_and_contact_policy_checked_only": "只核了单位路线和联系政策",
+    "future_window_unconfirmed": "未来窗口未确认"
+   },
+   "fund": {
+    "unknown": "未知",
+    "open_competition": "开放竞争",
+    "funded_position_application_open": "带资助岗位开放申请",
+    "open_confirmed": "已核开放",
+    "central_open_department_deadline_unconfirmed": "中央开放，院系截止未确认",
+    "main_round_deadline_passed": "主要轮次已截止",
+    "specified_round_deadline_passed": "这一轮已截止"
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "WAP-01",
+   "status": "open",
+   "region": "au",
+   "country": "Australia",
+   "entity": "R2G04",
+   "route": "R2G04",
+   "inst": "Macquarie University",
+   "title": "Nanotherapeutics for neuronal and retinal protection",
+   "evidence": "招募/窗口已核开放",
+   "degree": "PhD / MRes+PhD；直接MRes另列，需逐人资格评估",
+   "topic": "纳米合成、递送与视网膜神经保护",
+   "people": "Vivek Gupta",
+   "deadlineText": "2027-03-01",
+   "tz": "未公布时刻/时区；不得推定午夜",
+   "iso": "2027-03-01",
+   "isoGuess": false,
+   "intake": "未公布；须与本人毕业和项目协调",
+   "elig": "官方明确Domestic、International；个人入学资格未知",
+   "funding": [
+    [
+     "",
+     "tuition fee offset + AUD39,700/年（full-time,indexed），最多4年；具体路线、OSHC与award条款须核"
+    ]
+   ],
+   "skills": "强背景重点在chemistry/materials/nanotechnology；纳米合成及表征经验重要，医学硕士不自动适配",
+   "relation": "已知记录复核：第二轮 R2G04",
+   "next": "本人有相关方法证据时，按官方vivek.gupta@mq.edu.au先发EOI，含CV、成绩、2名推荐人信息；本期未发送。",
+   "open": "入学月份\n奖学金具体保险/期限\n本人纳米材料技能",
+   "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/nanotherapeutics-for-neuronal-and-retinal-protection",
+   "more": [],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-02",
+   "status": "lead",
+   "region": "asia",
+   "country": "Hong Kong",
+   "entity": "POLYU-AGENTIC-AI",
+   "route": "",
+   "inst": "The Hong Kong Polytechnic University, School of Optometry",
+   "title": "Agentic AI in Ophthalmology/Optometry",
+   "evidence": "线索：关键条件待核",
+   "degree": "目录未逐题限定；学院PhD/MPhil入口存在",
+   "topic": "眼科/视光Agentic AI",
+   "people": "Danli Shi",
+   "deadlineText": "open until filled；PhD/MPhil 2027入学总入口2027-04-30",
+   "tz": "未公布具体时刻",
+   "iso": "2027-04-30",
+   "isoGuess": true,
+   "intake": "目标2027-09可问，非本题已承诺起始日",
+   "elig": "项目页未列国籍限制；非本地学位和奖项资格另核",
+   "funding": [
+    [
+     "",
+     "具体项目资助未列；不能由学院有studentship推定本题全奖"
+    ]
+   ],
+   "skills": "公告接受BS/MS Optometry/Ophthalmology或CS/AI等；具体编程门槛需问",
+   "relation": "首次纳入",
+   "next": "可由本人向公开danli.shi@polyu.edu.hk问PhD容量、经费与临床研究贡献，先附真实研究方法摘要。",
+   "open": "是否收PhD及2027/28仍有位\n国际生学生津贴/学费\n研究与AI开发的任务分工",
+   "url": "https://www.polyu.edu.hk/so/study/research-postgraduate-programme/projects-recruiting-research-students/",
+   "more": [
+    "https://www.polyu.edu.hk/study/pg/rpg/2027/so"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-03",
+   "status": "lead",
+   "region": "asia",
+   "country": "Hong Kong",
+   "entity": "POLYU-NMOSD-OPTIC-NEURITIS",
+   "route": "",
+   "inst": "The Hong Kong Polytechnic University, School of Optometry",
+   "title": "Mechanism of Neuromyelitis Optica Spectrum Disorder-related Optic Neuritis",
+   "evidence": "线索：关键条件待核",
+   "degree": "目录未逐题限定；学院PhD/MPhil入口存在",
+   "topic": "NMOSD相关视神经炎机制",
+   "people": "Ellen Tan",
+   "deadlineText": "open until filled；2027研究学位总入口2027-04-30",
+   "tz": "未公布具体时刻",
+   "iso": "2027-04-30",
+   "isoGuess": true,
+   "intake": "具体项目入学月未知",
+   "elig": "项目列Medicine、Ophthalmology、Neuroscience、Immunology等背景；国际身份条款未列",
+   "funding": [
+    [
+     "",
+     "未列项目专项资助；学院一般studentship有限"
+    ]
+   ],
+   "skills": "要求相关学位、英文及协作；湿实验/免疫/动物具体门槛尚未列明",
+   "relation": "首次纳入",
+   "next": "本人若对神经眼科/免疫感兴趣，可按shaoying.tan@polyu.edu.hk核PhD资格与项目方法要求。",
+   "open": "PhD层次与国际生容量\n主项目资金\n可接受临床型还是机制型研究训练",
+   "url": "https://www.polyu.edu.hk/so/study/research-postgraduate-programme/projects-recruiting-research-students/",
+   "more": [
+    "https://www.polyu.edu.hk/study/pg/rpg/2027/so"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-04",
+   "status": "route",
+   "region": "asia",
+   "country": "Hong Kong",
+   "entity": "POLYU-OPTOMETRY-RESEARCH-DEGREES",
+   "route": "",
+   "inst": "The Hong Kong Polytechnic University",
+   "title": "PolyU Optometry PhD / MPhil: September 2027",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD；MPhil为另一选项，不自动建议重读硕士",
+   "topic": "近视、眼老龄、干眼、青光眼、视网膜退变等",
+   "people": "按研究主题匹配；so.rpg@polyu.edu.hk为公开学术事务入口",
+   "deadlineText": "2027-04-30",
+   "tz": "该项目页未列时刻；须确认",
+   "iso": "2027-04-30",
+   "isoGuess": false,
+   "intake": "September 2027",
+   "elig": "有非本地/国际奖项路径，具体学历等同与所选奖项需学院审查",
+   "funding": [
+    [
+     "",
+     "一般studentship名额有限、按年复核并有教学服务；HKPFS当轮已截止；普通资助不保证"
+    ]
+   ],
+   "skills": "需学术、研究与沟通能力；先与导师发展proposal",
+   "relation": "首次纳入",
+   "next": "先核普通PhD资助。不要把需香港Part I视光资格的Residency Research Stream套给眼科医学硕士。",
+   "open": "具体导师空位\n非本地普通资助\n中国眼科学硕/专硕如何归类",
+   "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/so",
+   "more": [
+    "https://www.polyu.edu.hk/so/study/research-postgraduate-programme/?sc_lang=en"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-05",
+   "status": "route",
+   "region": "asia",
+   "country": "Singapore",
+   "entity": "GLOBAL-21",
+   "route": "",
+   "inst": "Duke-NUS Medical School (NUS) / SERI research partners",
+   "title": "Duke-NUS IBM/QBM PhD with eye-research / SERI pathway",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD in Integrated Biology and Medicine / Quantitative Biology and Medicine",
+   "topic": "眼病基础转化、定量/数据研究",
+   "people": "获准IBM/QBM mentors；具体眼科导师待选",
+   "deadlineText": "每年1月15日；当前2027日程支持本周期，门户年次仍须本人确认",
+   "tz": "页面未列截止时刻；Singapore UTC+8仅为所在地时区",
+   "iso": "2027-01-15",
+   "isoGuess": true,
+   "intake": "2027周期；精确入学日以录取为准",
+   "elig": "官方明确处理海外本科申请与WES要求；个人成绩、英文、研究训练待审",
+   "funding": [
+    [
+     "",
+     "IBM/QBM入读者4年100%学费和杂费+月津贴；本次费用页未列金额。PhD一般无service commitment；CTS与SERI专项条款另核"
+    ]
+   ],
+   "skills": "至少3份推荐；海外本科WES ICAP course-by-course要求；英文和研究能力须核",
+   "relation": "已知记录复核：GLOBAL-21",
+   "next": "若材料成熟，先核2027门户与眼科导师track，尽早安排推荐与认证；不能把IBM/QBM资助套给CTS。",
+   "open": "所选导师属于哪一track\nWES耗时\n项目容量\nSERI旧版奖条款是否适用",
+   "url": "https://www.duke-nus.edu.sg/admissions/phd/how-to-apply",
+   "more": [
+    "https://www.snec.com.sg/research-innovation/about-seri/phd-programmes",
+    "https://www.duke-nus.edu.sg/admissions/phd/admissions-requirements",
+    "https://www.duke-nus.edu.sg/admissions/why-duke-nus/tuition-scholarships"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-06",
+   "status": "route",
+   "region": "asia",
+   "country": "Singapore",
+   "entity": "GLOBAL-22",
+   "route": "",
+   "inst": "National University of Singapore, Yong Loo Lin School of Medicine",
+   "title": "NUS Medicine PhD: August intake application checkpoint",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD",
+   "topic": "眼病转化、视网膜、AI/人群健康",
+   "people": "按眼科研究主题/Thesis Advisor列表匹配",
+   "deadlineText": "年度12月31日对应下一年8月；本期拟2026-12-31→2027-08，须本人核门户",
+   "tz": "页面未列时刻；所在地Singapore UTC+8",
+   "iso": "2026-12-31",
+   "isoGuess": true,
+   "intake": "August 2027（年度规则映射，门户待核）",
+   "elig": "网页列国际申请人语言与轮转规则；个人资格未知",
+   "funding": [
+    [
+     "",
+     "NUS Research Scholarship / PGF与主申请同交，竞争；本期未重新核金额，不保证获奖"
+    ]
+   ],
+   "skills": "相关本硕良好GPA、研究提案和拟导师意见；IELTS7或适用TOEFL等要求",
+   "relation": "已知记录复核：GLOBAL-22",
+   "next": "只有材料成熟且导师方向明确时考虑近期窗口；否则规划下一合适轮次，不为了12月31日仓促付费。",
+   "open": "门户具体年次\n个人语言适用要求\n导师与奖学金",
+   "url": "https://medicine.nus.edu.sg/graduatestudies/application-procedures/",
+   "more": [
+    "https://medicine.nus.edu.sg/medoph/research-master-n-phd-programme.html"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-07",
+   "status": "route",
+   "region": "nz",
+   "country": "New Zealand",
+   "entity": "AUCKLAND-UNIT-ROUTES-MONITOR",
+   "route": "",
+   "inst": "University of Auckland",
+   "title": "Auckland Optometry and Vision Science doctoral route / Ophthalmology notice",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD",
+   "topic": "视觉科学、近视、眼动、弱视、视网膜、眼健康公平",
+   "people": "SOVS按主题匹配；Monica Acosta为公开通用咨询入口",
+   "deadlineText": "未公布 / 待核",
+   "tz": "不适用",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "2027/28意向与毕业月份待本人确认",
+   "elig": "国际学历/研究量/英文按大学与学院审核；既有HUST背景不足以确定资格",
+   "funding": [
+    [
+     "",
+     "校奖/CSC/项目分别竞争；此入口没有具体带资助博士招聘承诺"
+    ]
+   ],
+   "skills": "依主题核临床研究、统计、湿实验或工程方法",
+   "relation": "已知记录复核：NZ01–NZ11 和第二轮 NZ2-01–07",
+   "next": "SOVS可按允许渠道咨询；Ophthalmology一般潜在岗位询问不受理，监测其广告并按广告渠道办理。",
+   "open": "2027/28导师容量\n项目资金\n入学月份",
+   "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/optometry-vision-science/doctoral.html",
+   "more": [
+    "https://www.auckland.ac.nz/en/fmhs/about-the-faculty/som/departments/Ophthalmology/ophthalmology-teaching-learning/doctoral-and-postdoctoral-research-opportunities-in-ophthalmolog.html"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WAP-08",
+   "status": "lead",
+   "region": "au",
+   "country": "Australia",
+   "entity": "CERA-GLAUCOMA-NEUROVASCULAR",
+   "route": "",
+   "inst": "Centre for Eye Research Australia / University of Melbourne route to confirm",
+   "title": "CERA glaucoma visual neurovascular research EOI",
+   "evidence": "线索：关键条件待核",
+   "degree": "网页含PhD，正式注册单位与路线须确认",
+   "topic": "青光眼神经血管功能、IPTNTs、两光子显微",
+   "people": "Luis Alarcon-Martinez; Anna Wang",
+   "deadlineText": "未公布；不能将常驻EOI页面视为已证2027名额",
+   "tz": "未公布",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "未公布",
+   "elig": "具体页未明确国际资格，不能从欢迎PhD推定国际资助",
+   "funding": [
+    [
+     "",
+     "目录称CERA PhD stipend可用，具体页未列金额、学费和保险；存在目录信息复用错误，须书面核"
+    ]
+   ],
+   "skills": "基础神经血管、成像与实验方法；本人经历未知",
+   "relation": "已知路线下的新课题：GLOBAL-01",
+   "next": "按公开lalarcon@cera.org.au确认当前PhD容量与完整资助，不把目录标题作为全奖承诺。",
+   "open": "EOI是否仍接受2027/28\n国际学费offset\nstipend金额与年限\n具体实验技能",
+   "url": "https://www.cera.org.au/careers-and-study/student-opportunities/neurovascular-dysfunction-along-the-visual-pathway-in-glaucoma/",
+   "more": [
+    "https://www.cera.org.au/careers-and-study/student-opportunities/"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA01",
+   "status": "open",
+   "region": "eu",
+   "country": "Finland",
+   "entity": "GLOBAL-26",
+   "route": "",
+   "inst": "University of Eastern Finland",
+   "title": "PANDORA: retinal-targeted intravitreal drug formulations",
+   "evidence": "招募/窗口已核开放",
+   "degree": "UEF Doctoral Programme of Health Sciences；签合同时须已注册",
+   "topic": "AMD；水凝胶/纳米制剂；眼药代动力学",
+   "people": "Arto Urtti",
+   "deadlineText": "2026-12-14 23:59",
+   "tz": "Europe/Helsinki，UTC+02:00；等于Paris 22:59、UTC21:59",
+   "iso": "2026-12-14",
+   "isoGuess": false,
+   "intake": "2027-02-01或协商；页尾仍写at latest，须确认",
+   "elig": "任何国籍；无博士；入职前36个月在芬兰主要居住/活动不得超过12个月。须生命科学/化学等相关硕士；正在读硕士能否按时取得证书须单独确认。",
+   "funding": [
+    [
+     "资金池",
+     "PANDORA_UEF_DC"
+    ],
+    [
+     "类型",
+     "雇佣合同"
+    ],
+    [
+     "金额",
+     "约EUR4,190/月税前，含mobility；符合family条款约EUR4,738"
+    ],
+    [
+     "期限",
+     "3年"
+    ],
+    [
+     "国际学费",
+     "岗位正文未逐项列注册/学费；不能自行写国际学费全包"
+    ],
+    [
+     "备注",
+     "12月10日调整工资；不得沿用EURAXESS旧额。"
+    ]
+   ],
+   "skills": "定量化学、生物实验、细胞/眼生物；动物、制剂、计算药理为优势",
+   "relation": "已知记录复核：GLOBAL-26",
+   "next": "今天截止，仅材料及毕业时点已成熟者核实申请；其他人保留团队与PANDORA后续轮次。",
+   "open": "EURAXESS结构字段22:59 UTC比雇主正文晚1小时，以较早雇主正文办理；硕士证/论文、两封推荐为申请附件。",
+   "url": "https://uef.varbi.com/en/what:job/jobID:988006/",
+   "more": [
+    "https://euraxess.ec.europa.eu/jobs/479811"
+   ],
+   "published": "2026-11-10；2026-12-10薪酬修订",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA02",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G01",
+   "route": "R2G01",
+   "inst": "University of Edinburgh",
+   "title": "Precision Retinal Biomarkers for Inherited Retinal Diseases (PR-BIRD)",
+   "evidence": "招募/窗口已核开放",
+   "degree": "PhD with Integrated Study / Precision Medicine",
+   "topic": "IRD纵向影像、基因型、视觉功能和临床试验终点",
+   "people": "Roly Megaw；Tom MacGillivray；Chloe Stanton",
+   "deadlineText": "2027-01-11",
+   "tz": "具体截止时刻与时区未写",
+   "iso": "2027-01-11",
+   "isoGuess": false,
+   "intake": "2027年9月（前轮核实9月13日；本次未重开Degree Finder）",
+   "elig": "国际生可申，DTP国际比例上限30%；需相应2:1等值学历，个人成绩/研究背景待评估。",
+   "funding": [
+    [
+     "资金池",
+     "EDINBURGH_GLASGOW_PRECISION_MEDICINE_2027"
+    ],
+    [
+     "类型",
+     "竞争性 studentship"
+    ],
+    [
+     "金额",
+     "当前FAQ至少GBP21,805/年，2027/28最终按UKRI/offer"
+    ],
+    [
+     "期限",
+     "3.5或4年等个体路线，按最终award period"
+    ],
+    [
+     "国际学费",
+     "成功国际studentship获home fee支付及overseas差额豁免"
+    ],
+    [
+     "备注",
+     "与R2G02/03/07/08等共一个池；不能按项目数累加奖学金。"
+    ]
+   ],
+   "skills": "临床眼病/影像有价值；需纵向统计、数据整理与编程训练",
+   "relation": "已知记录复核：R2G01；同池R2G02,R2G03,R2G07,R2G08不再作为新增",
+   "next": "一份EUCLID最多3项目，附Recruitment Form和CV，不另要求研究计划。",
+   "open": "今天确认PR-BIRD与共同规则；其他四课题未逐个重新打开。12月1日Q&A已过去。",
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/precision-retinal-biomarkers-for-inherited-retinal",
+   "more": [
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria",
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria/faq",
+    "https://usher.ed.ac.uk/precision-medicine/student-guide/funding-information"
+   ],
+   "published": "2026-11-04",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA03",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G05",
+   "route": "R2G05",
+   "inst": "University of Bradford / Yorkshire Bioscience DTP",
+   "title": "Quantifying and Correcting the Effects of Ocular Ageing on OCT",
+   "evidence": "招募/窗口已核开放",
+   "degree": "University of Bradford PhD；York共同指导/训练",
+   "topic": "OCT老化伪影、图像恢复、模拟数据",
+   "people": "Jonathan Denniss；Niall McLoughlin；Zhihong Huang",
+   "deadlineText": "2027-01-06 17:00",
+   "tz": "UK time / GMT（时刻沿用本日第二轮已核EOI；本次项目页重核日期）",
+   "iso": "2027-01-06",
+   "isoGuess": false,
+   "intake": "2027-10",
+   "elig": "Bradford允许国际申请者竞争少量full-studentship bursary；不能套用York-hosted项目不接受国际生的限制。",
+   "funding": [
+    [
+     "资金池",
+     "YBDTP_2027"
+    ],
+    [
+     "类型",
+     "竞争性 studentship"
+    ],
+    [
+     "金额",
+     "UKRI标准；广告GBP21,805为2026/27参考，2027/28未定"
+    ],
+    [
+     "期限",
+     "4年"
+    ],
+    [
+     "国际学费",
+     "基础仅home fee，必须另获极少量国际全奖bursary"
+    ],
+    [
+     "备注",
+     "签证、IHS、保险、赴英交通自理；非每个项目都获资助。"
+    ]
+   ],
+   "skills": "偏CS、工程、数学、物理；医学背景需可展示图像分析/编程能力",
+   "relation": "已知记录复核：R2G05",
+   "next": "本人按EOI要求准备；官网强烈不鼓励AI代写EOI；不把funded标签理解为个人全额资助。",
+   "open": "本轮未重新填写/进入EOI；17:00来自同日既有完整核验；海外费差额仍须书面offer。",
+   "url": "https://www.findaphd.com/phds/project/quantifying-and-correcting-the-effects-of-ocular-ageing-on-optical-coherence-tomography/?p201763=",
+   "more": [
+    "https://www.yorkshirebiosciencedtp.ac.uk/apply/",
+    "https://www.yorkshirebiosciencedtp.ac.uk/applying-to-the-bbsrc-ybdtp/"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA04",
+   "status": "open",
+   "region": "eu",
+   "country": "Germany",
+   "entity": "R2G06",
+   "route": "R2G06",
+   "inst": "TUM / Max Planck Institute for Biological Cybernetics / tSCN Unit",
+   "title": "How daylight tunes sensory function",
+   "evidence": "招募/窗口已核开放",
+   "degree": "明确PhD岗位；实际授位注册校仍未写明",
+   "topic": "视网膜光感受器、心理物理、瞳孔与昼夜节律",
+   "people": "Manuel Spitschan",
+   "deadlineText": "2027-02-26",
+   "tz": "未公布时刻/时区",
+   "iso": "2027-02-26",
+   "isoGuess": false,
+   "intake": "from 2027-06-01",
+   "elig": "广告未明确国籍限制或国际申请细则；相关硕士、人类受试者研究和R/Python要求明确。",
+   "funding": [
+    [
+     "资金池",
+     "TSCN_VELUX_DAYLIGHT_2027"
+    ],
+    [
+     "类型",
+     "雇佣合同"
+    ],
+    [
+     "金额",
+     "E13 75%；非已知净收入"
+    ],
+    [
+     "期限",
+     "4年"
+    ],
+    [
+     "国际学费",
+     "未知，注册大学及费用须核"
+    ],
+    [
+     "备注",
+     "VELUX STIFTUNG资助；明确当前开放≠个人资格或授位路径已完整确认。"
+    ]
+   ],
+   "skills": "相关硕士；人体实验、实验数据分析、R/Python；接受晚间实验；须在场",
+   "relation": "已知记录复核：R2G06（第二轮的 B 类指信息完整度；本期「开放」只指公告仍开放）",
+   "next": "本人原创咨询/申请；公开规则不回复AI生成咨询邮件；不生成该岗位申请邮件。",
+   "open": "雇主/授位机构、境外资格、学费和硕士取得期限待核。",
+   "url": "https://join.tscnlab.org/jobs.html",
+   "more": [
+    "https://join.tscnlab.org/apply.html"
+   ],
+   "published": "网页更新2026-12-07",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA05",
+   "status": "route",
+   "region": "na",
+   "country": "United States",
+   "entity": "GLOBAL-18",
+   "route": "R2UAB",
+   "inst": "University of Alabama at Birmingham",
+   "title": "Vision Science PhD",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD in Vision Science",
+   "topic": "ocular biology / systems neuroscience / biomedical optics / patient-based studies",
+   "people": "委员会录取；三次10周轮转，可完成两次后选导师",
+   "deadlineText": "年度January 15；2027门户年次仍未核实",
+   "tz": "未公布",
+   "iso": "2027-01-15",
+   "isoGuess": true,
+   "intake": "秋季；2027需门户确认",
+   "elig": "官方接受国际生；GPA至少3.0/健康或生命科学背景；无需GRE；外校成绩逐门认证和英语规则另核。",
+   "funding": [
+    [
+     "资金池",
+     "UAB_VSGP"
+    ],
+    [
+     "类型",
+     "随博士录取评定的资助"
+    ],
+    [
+     "金额",
+     "USD35,000/年，candidacy后USD36,000"
+    ],
+    [
+     "期限",
+     "第一年学校，入实验室后导师预计支持至完成；须offer核对"
+    ],
+    [
+     "国际学费",
+     "录取PhD全学费、fees、单人医保"
+    ],
+    [
+     "备注",
+     "MS不可沿用；并非当前具体课题广告。"
+    ]
+   ],
+   "skills": "科研经历、CV、陈述、3推荐；临床经历需转化为科研证据",
+   "relation": "已知记录复核：GLOBAL-18 / R2UAB",
+   "next": "本人核对PhD及Fall 2027选项后准备材料；研究主题可先列2–3类。",
+   "open": "未登录门户，不能把循环日期当2027已开放岗位。",
+   "url": "https://www.uab.edu/optometry/home/academics/vision-science-graduate-program",
+   "more": [],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA06",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "QUB-NIADAPT-INTRANASAL-MRNA",
+   "route": "",
+   "inst": "Queen’s University Belfast / NI-ADAPT",
+   "title": "Engineering Intranasal Peptide-Based Nanoparticle Systems for Non-Invasive mRNA Delivery to the Retina",
+   "evidence": "招募/窗口已核开放",
+   "degree": "QUB PhD（官方申请选择Biomedical and Pharmaceutical Translation；招生校Pharmacy）",
+   "topic": "Mucosal Delivery & Barrier Biology；鼻-眼mRNA、肽纳米颗粒",
+   "people": "Emma McErlean（主）；Michael O’Hare；Vicky Kett",
+   "deadlineText": "2027-01-15",
+   "tz": "未公布截止时刻/时区；面试时区GMT不能推成截止时区",
+   "iso": "2027-01-15",
+   "isoGuess": false,
+   "intake": "2027-10或2028-01",
+   "elig": "2:1或以上Biomedical Sciences/Pharmacy/Pharmaceutical Sciences/相关学科；国际IELTS7.0总分，写作6.5、其他5.5，近2年；ATAS。允许在读最终年条件录取，个人硕士/学士等值待评估。",
+   "funding": [
+    [
+     "资金池",
+     "NI_ADAPT_2027_2028"
+    ],
+    [
+     "类型",
+     "竞争性 studentship"
+    ],
+    [
+     "金额",
+     "GBP21,805/年为2026/27参考；2027/28未公布"
+    ],
+    [
+     "期限",
+     "4年"
+    ],
+    [
+     "国际学费",
+     "本轮有限国际名额仅用于QUB-hosted项目；host承担overseas差额，其他支持同home"
+    ],
+    [
+     "备注",
+     "原页列培训GBP5,000、会议GBP300在第2–4年给导师组；是否为每年额度须award核实；不包签证/IHS；三眼科项目共一个池。"
+    ]
+   ],
+   "skills": "配方/纳米表征、屏障细胞模型、RNA表达、成像",
+   "relation": "第二轮未核线索升级：现追到官方NI-ADAPT原页",
+   "next": "只可一份申请：选同theme、同学校2个项目，可加同theme/校第3；先QUB portal取得编号再NI-ADAPT form，两个5个月mini-project后通常选1题。三眼科题分别属于不同theme，不能彼此随意配对。",
+   "open": "国籍、毕业月份、英语及2:1等值未知；需为所选眼科主题找到同theme/QUB第二项目，可能不是眼科；有限国际全奖不能等同保证录取。",
+   "url": "https://ni-adapt.org/projects/engineering-intranasal-peptide-based-nanoparticle-systems-d4b6zk",
+   "more": [
+    "https://ni-adapt.org/apply",
+    "https://ni-adapt.org/apply/how-to-apply",
+    "https://ni-adapt.org/apply/timeline-faq",
+    "https://ni-adapt.org/projects"
+   ],
+   "published": "申请2026-12-01开放；具体文章发布日期未显示",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA07",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "QUB-NIADAPT-AI-REPURPOSING-DR",
+   "route": "",
+   "inst": "Queen’s University Belfast / NI-ADAPT",
+   "title": "AI-guided drug repurposing and non-invasive ocular delivery: treating early-stage diabetic retinopathy",
+   "evidence": "招募/窗口已核开放",
+   "degree": "QUB PhD（官方申请选择Biomedical and Pharmaceutical Translation；招生校Pharmacy）",
+   "topic": "Drug Repurposing, AI Tools & Mechanistic Validation；糖网早期治疗与非侵入递药",
+   "people": "Raj Thakur；Alan Stitt",
+   "deadlineText": "2027-01-15",
+   "tz": "未公布截止时刻/时区；面试时区GMT不能推成截止时区",
+   "iso": "2027-01-15",
+   "isoGuess": false,
+   "intake": "2027-10或2028-01",
+   "elig": "2:1或以上Biomedical Sciences/Pharmacy/Pharmaceutical Sciences/相关学科；国际IELTS7.0总分，写作6.5、其他5.5，近2年；ATAS。允许在读最终年条件录取，个人硕士/学士等值待评估。",
+   "funding": [
+    [
+     "资金池",
+     "NI_ADAPT_2027_2028"
+    ],
+    [
+     "类型",
+     "竞争性 studentship"
+    ],
+    [
+     "金额",
+     "GBP21,805/年为2026/27参考；2027/28未公布"
+    ],
+    [
+     "期限",
+     "4年"
+    ],
+    [
+     "国际学费",
+     "本轮有限国际名额仅用于QUB-hosted项目；host承担overseas差额，其他支持同home"
+    ],
+    [
+     "备注",
+     "原页列培训GBP5,000、会议GBP300在第2–4年给导师组；是否为每年额度须award核实；不包签证/IHS；三眼科项目共一个池。"
+    ]
+   ],
+   "skills": "AI/药物数据分析加细胞、离体眼组织和制剂验证",
+   "relation": "第二轮未核线索升级：现追到官方NI-ADAPT原页",
+   "next": "只可一份申请：选同theme、同学校2个项目，可加同theme/校第3；先QUB portal取得编号再NI-ADAPT form，两个5个月mini-project后通常选1题。三眼科题分别属于不同theme，不能彼此随意配对。",
+   "open": "国籍、毕业月份、英语及2:1等值未知；需为所选眼科主题找到同theme/QUB第二项目，可能不是眼科；有限国际全奖不能等同保证录取。",
+   "url": "https://ni-adapt.org/projects/ai-guided-drug-repurposing-and-non-jqwesu",
+   "more": [
+    "https://ni-adapt.org/apply",
+    "https://ni-adapt.org/apply/how-to-apply",
+    "https://ni-adapt.org/apply/timeline-faq",
+    "https://ni-adapt.org/projects"
+   ],
+   "published": "申请2026-12-01开放；具体文章发布日期未显示",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA08",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "QUB-NIADAPT-RNA-IRD",
+   "route": "",
+   "inst": "Queen’s University Belfast / NI-ADAPT",
+   "title": "RNA based therapeutics and Non-invasive delivery routes for inherited retinal dystrophies",
+   "evidence": "招募/窗口已核开放",
+   "degree": "QUB PhD（官方申请选择Biomedical and Pharmaceutical Translation；招生校Pharmacy）",
+   "topic": "Advanced Therapeutics & Host Response；IRD的CPP/RNA递送",
+   "people": "Michael O’Hare（主）；Emma McErlean",
+   "deadlineText": "2027-01-15",
+   "tz": "未公布截止时刻/时区；面试时区GMT不能推成截止时区",
+   "iso": "2027-01-15",
+   "isoGuess": false,
+   "intake": "2027-10或2028-01",
+   "elig": "2:1或以上Biomedical Sciences/Pharmacy/Pharmaceutical Sciences/相关学科；国际IELTS7.0总分，写作6.5、其他5.5，近2年；ATAS。允许在读最终年条件录取，个人硕士/学士等值待评估。",
+   "funding": [
+    [
+     "资金池",
+     "NI_ADAPT_2027_2028"
+    ],
+    [
+     "类型",
+     "竞争性 studentship"
+    ],
+    [
+     "金额",
+     "GBP21,805/年为2026/27参考；2027/28未公布"
+    ],
+    [
+     "期限",
+     "4年"
+    ],
+    [
+     "国际学费",
+     "本轮有限国际名额仅用于QUB-hosted项目；host承担overseas差额，其他支持同home"
+    ],
+    [
+     "备注",
+     "原页列培训GBP5,000、会议GBP300在第2–4年给导师组；是否为每年额度须award核实；不包签证/IHS；三眼科项目共一个池。"
+    ]
+   ],
+   "skills": "RPE/iPSC、流式/共聚焦、PCR/Western、动物ERG/OCT和视网膜组织学",
+   "relation": "首次纳入：既有45+20记录未收录",
+   "next": "只可一份申请：选同theme、同学校2个项目，可加同theme/校第3；先QUB portal取得编号再NI-ADAPT form，两个5个月mini-project后通常选1题。三眼科题分别属于不同theme，不能彼此随意配对。",
+   "open": "国籍、毕业月份、英语及2:1等值未知；需为所选眼科主题找到同theme/QUB第二项目，可能不是眼科；有限国际全奖不能等同保证录取。",
+   "url": "https://ni-adapt.org/projects/rna-based-therapeutics-and-non-invasive-cun7we",
+   "more": [
+    "https://ni-adapt.org/apply",
+    "https://ni-adapt.org/apply/how-to-apply",
+    "https://ni-adapt.org/apply/timeline-faq",
+    "https://ni-adapt.org/projects"
+   ],
+   "published": "申请2026-12-01开放；具体文章发布日期未显示",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA09",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "KINGSTON-VITREOUS-IRCSLO",
+   "route": "",
+   "inst": "Kingston University",
+   "title": "Grading of vitreous degeneration by IRcSLO imaging",
+   "evidence": "招募/窗口已核开放",
+   "degree": "Kingston PhD / Faculty of Engineering, Computing and the Environment",
+   "topic": "玻璃体混浊动态散射分离与客观分级",
+   "people": "Stuart Harmer（广告显示Harrmer，拼写有差异）",
+   "deadlineText": "2027-03-03 end of day / GMT midnight",
+   "tz": "GMT；按3月3日结束前提交，不改写为早24小时的00:00",
+   "iso": "2027-03-03",
+   "isoGuess": false,
+   "intake": "2027-10；校页也写late September注册，须offer核对",
+   "elig": "国际生可申，但需证明逐年补足海外费差额；不能把特定home-only种族平等奖项泛化给国际生。",
+   "funding": [
+    [
+     "资金池",
+     "KINGSTON_PHD_STUDENTSHIPS_2027"
+    ],
+    [
+     "类型",
+     "竞争性，国际生部分覆盖"
+    ],
+    [
+     "金额",
+     "full-home奖2026/27参考GBP23,805/年；另有partial/fees-only"
+    ],
+    [
+     "期限",
+     "full-home奖3年"
+    ],
+    [
+     "国际学费",
+     "只付home fee；2027/28国际GBP18,700，home未定、官网估约5,400；差额自行筹集"
+    ],
+    [
+     "备注",
+     "2026/27差额12,762只是旧参考；部分项目bench fee可至10,000/年且奖不包，需项目确认。"
+    ]
+   ],
+   "skills": "计算图像分析为核心；医学眼底知识能帮助临床解释，不能替代编程能力",
+   "relation": "首次纳入",
+   "next": "若必须国际全额资助则降低优先级；若可补差额，再按500词Studentship Statement及公布项目说明准备。",
+   "open": "具体学术资格、bench fee、导师拼写、国际费和资助数额须核。另一个longitudinal image课题属同校奖池，不另算独立资金。",
+   "url": "https://www.findaphd.com/phds/project/grading-of-vitreous-degeneration-by-ircslo-imaging/?p190467=",
+   "more": [
+    "https://www.kingston.ac.uk/research/research-degrees/phd-studentships",
+    "https://www.findaphd.com/phds/project/seeing-change-over-time-longitudinal-medical-image-analysis-for-early-detection-and-clinical-insight/?p192646="
+   ],
+   "published": "校奖广告2026-12-10（jobs.ac.uk索引）；项目发布日期未显示",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA10",
+   "status": "route",
+   "region": "na",
+   "country": "United States",
+   "entity": "INDIANA-VISION-SCIENCE-PHD",
+   "route": "",
+   "inst": "Indiana University Bloomington",
+   "title": "Vision Science PhD: December 15 annual deadline",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD in Vision Science",
+   "topic": "视觉生物学、光学、影像、神经眼科等",
+   "people": "院内导师/委员会机制须进一步核实；不把Miller实验室常驻页面当2027特定岗",
+   "deadlineText": "年度12月15日；CVNet标2026-12-15用于2027，但官方尚未写年次",
+   "tz": "未公布，不能自行写23:59EST",
+   "iso": "2026-12-15",
+   "isoGuess": true,
+   "intake": "秋季；2027门户需本人核验",
+   "elig": "官方明确面向全球；无需硕士即可申请；国际申请须完成Graduate School及OIS相关流程。",
+   "funding": [
+    [
+     "资金池",
+     "IU_VISION_SCIENCE"
+    ],
+    [
+     "类型",
+     "个人资助未确认"
+    ],
+    [
+     "金额",
+     "未确认2027金额"
+    ],
+    [
+     "期限",
+     "未确认"
+    ],
+    [
+     "国际学费",
+     "2025/26 bulletin仅写may be eligible for fee remission/fellowship/assistantship"
+    ],
+    [
+     "备注",
+     "不能把专业OD贷款页或其他学院assistantship保证套到本PhD。"
+    ]
+   ],
+   "skills": "研究兴趣、实验研究证据；具体材料与英语取当期eApp",
+   "relation": "首次纳入：线索来自 CVNet，已追到官方页",
+   "next": "明天临近年度截止：仅已准备成熟者立即核Fall 2027门户及iusovs@iu.edu官方说明；其他人存未来周期，不压缩真实性。",
+   "open": "不能仅凭年度日期宣布当前2027具体招聘已核；最新个体资金、语言、推荐/导师规则未全核。",
+   "url": "https://optometry.iu.edu/admissions-academics/vision-science-ms-phd/apply/",
+   "more": [
+    "https://optometry.iu.edu/admissions-academics/vision-science-ms-phd/index.html",
+    "https://graduate.indiana.edu/apply/how-to-apply/index.html",
+    "https://bulletin.iu.edu/iu/optometry/2025-2026/vis_science/financial.shtml",
+    "https://calendar.cvnet.org/"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA11",
+   "status": "route",
+   "region": "na",
+   "country": "United States",
+   "entity": "HOUSTON-VISION-SCIENCE-PHD",
+   "route": "",
+   "inst": "University of Houston",
+   "title": "Physiological Optics / Vision Science PhD",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD in Physiological Optics / Vision Science",
+   "topic": "从眼细胞、病理到眼动、视觉神经、光学",
+   "people": "申请后导师机制待核；项目公开联系phopgrad@optometry.uh.edu",
+   "deadlineText": "冲突：院系要求10月1日至2月1日；研究生院表March1；CVNet 2027-01-31",
+   "tz": "三处均未给一致具体时刻",
+   "iso": "2027-02-01",
+   "isoGuess": true,
+   "intake": "秋季，2027门户未登录",
+   "elig": "官方列medicine和ophthalmology可入申请背景；国际申请通道明确；学历/英语需当期评估。",
+   "funding": [
+    [
+     "资金池",
+     "UH_PHOP"
+    ],
+    [
+     "类型",
+     "assistantship 和 fellowship"
+    ],
+    [
+     "金额",
+     "TA/RA starting USD28,256/年（网页未指定2027）"
+    ],
+    [
+     "期限",
+     "硕士入PhD的GTF最长4学年；每年资金/进展审核"
+    ],
+    [
+     "国际学费",
+     "50% TA/RA有tuition support与医保，但具体credit/fees差额须offer；不是无条件四年全奖"
+    ],
+    [
+     "备注",
+     "不把USD40,936临床optometrist appointment待遇套用普通国际医学硕士。"
+    ]
+   ],
+   "skills": "研究经历；院系列GRE、3推荐、陈述、CV；旧TOEFL量尺页不可当新版规则",
+   "relation": "首次纳入：也见于 CVNet",
+   "next": "按最早日期前准备，先由本人核当期正式截止/GRE/英语/国费覆盖；不直接用日历申请。",
+   "open": "院系与研究生院日期冲突，不能选最晚；英文页TOEFL仍旧量尺，应核研究生院最新分数；不等于临床资格。",
+   "url": "https://www.opt.uh.edu/education/graduate-programs/how-to-apply.cfm",
+   "more": [
+    "https://www.opt.uh.edu/education/graduate-programs/",
+    "https://www.opt.uh.edu/education/graduate-programs/financial-assistance.cfm",
+    "https://www.uh.edu/graduate-school/admissions/contacts-and-deadlines/",
+    "https://calendar.cvnet.org/"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEA12",
+   "status": "lead",
+   "region": "na",
+   "country": "Canada",
+   "entity": "LAVAL-PERNET-OCULAR-DELIVERY",
+   "route": "",
+   "inst": "Université Laval / CHU de Québec research centre",
+   "title": "Developement of a platform for in vivo ophthalmic drug delivery",
+   "evidence": "线索：关键条件待核",
+   "degree": "Doctorate in Molecular Medicine 或 Neurosciences（官方项目列两条博士注册路线）",
+   "topic": "Shuttle肽/蛋白递送，鼠眼神经保护与眼内分布",
+   "people": "Vincent Pernet",
+   "deadlineText": "原校项目页未给；Owlindex标2026-12-22，未由原页证实",
+   "tz": "未知",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "未公布，2027未证实",
+   "elig": "官网列国际奖学金/额外学费减免，但项目没有明确国际申请限制；法语与英语沟通推荐；个体入学资格未知。",
+   "funding": [
+    [
+     "资金池",
+     "LAVAL_PERNET_SHUTTLE"
+    ],
+    [
+     "类型",
+     "研究项目资助"
+    ],
+    [
+     "金额",
+     "官网CAD18,000/年"
+    ],
+    [
+     "期限",
+     "3年"
+    ],
+    [
+     "国际学费",
+     "未明确包含学费；校级减免/其他奖只是可能渠道，不能相加为保证资助"
+    ],
+    [
+     "备注",
+     "Mitacs/Feldan合作；项目页无日期，不能采信聚合站自动新发布/截止。"
+    ]
+   ],
+   "skills": "生物医学/生化/生物背景；动物眼显微操作、ERG、视觉行为、免疫荧光、Western优势",
+   "relation": "首次纳入",
+   "next": "保留高相关线索，先核2027实际名额与现行资金，再准备CV/成绩、两推荐与本人研究兴趣。",
+   "open": "原页当前仍称open，但无发布日期/截止，不能确认2026新一轮；资金年份、国际费、接收容量均需核。",
+   "url": "https://www.projets-recherche.ulaval.ca/en/project?id=302404",
+   "more": [
+    "https://www.owlindex.com/academic-research-opportunities/phd-developement-platform-vivo-ophthalmic-drug-delivery/4d5beece-14d9-4909-8b0a-65404da86077/"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-01",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "QMUL-TEXTURE-NUMEROSITY-CSC-2027",
+   "route": "",
+   "inst": "Queen Mary University of London",
+   "title": "QMUL：Texture segmentation and numerosity in humans, mice, and machines",
+   "evidence": "招募/窗口已核开放",
+   "degree": "PhD / research doctorate",
+   "topic": "视觉分割、数量知觉、人类心理物理/眼动/EEG、小鼠视觉皮层、计算模型",
+   "people": "Emma Stewart; Andrea Benucci",
+   "deadlineText": "2027-01-27",
+   "tz": "未公布 / 待核",
+   "iso": "2027-01-27",
+   "isoGuess": false,
+   "intake": "2027 entry；具体入学日未核实",
+   "elig": "项目明确要求中国公民、在中国永久居住且持中国护照，并满足CSC条件；申请者国籍未知。相关硕士与学术背景要求需核，Medicine未在列举的相关学科中明示。",
+   "funding": [
+    [
+     "",
+     "学校提供全额学费；CSC负责生活费与往返机票，须分别获得学术录取与CSC资助；不是自动保证的奖学金。"
+    ]
+   ],
+   "skills": "心理学/神经科学相关准备；生物/数学/计算机/工程背景可考虑；MATLAB/R/Python、心理物理、眼动、电生理或建模为加分项，页面明确并非必需。",
+   "relation": "新发现：首轮45条及第二轮20条未见该项目",
+   "next": "先核国籍、毕业时间及CSC适用性，再准备项目化申请；项目页明确允许向Emma Stewart询问本项目。没有联系任何人。",
+   "open": "未公布截止具体时刻/时区；中国公民与居住/护照条件不可由HUST学籍推断。\n医学学位是否满足相关专业条件、CSC当年类别/名额、课题如何分配人类与动物研究、具体生活补助待确认。\n学校建议在2027-03-17前准备英语条件用于CSC时间线；勿把建议日期泛化为所有申请的硬门槛。",
+   "url": "https://www.qmul.ac.uk/sbbs/postgraduate/phd-programmes/projects/display-title-2242024-en.html",
+   "more": [
+    "https://calendar.cvnet.org/"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-02",
+   "status": "open",
+   "region": "na",
+   "country": "United States",
+   "entity": "UCSB-BIONIC-VISION-2027",
+   "route": "",
+   "inst": "University of California, Santa Barbara",
+   "title": "UCSB Bionic Vision Lab：Fall 2027拟招1–2名博士；CS路径仍开放",
+   "evidence": "招募/窗口已核开放",
+   "degree": "PhD / research doctorate",
+   "topic": "视觉假体、磷光感建模、低视力心理物理/康复、主动视觉、NeuroXR",
+   "people": "Michael Beyeler",
+   "deadlineText": "2026-12-16",
+   "tz": "未公布 / 待核",
+   "iso": "2026-12-16",
+   "isoGuess": false,
+   "intake": "Fall 2027",
+   "elig": "CS招收国际申请者；要求科学/工程/数学本科等学术准备，医学学位等效性和计算机基础需单独审查。不能据眼科硕士直接判断符合。",
+   "funding": [
+    [
+     "",
+     "CS官方称博士通常通过fellowship/GSR/TA获得支持；具体PI名额的资助金额、年限、非居民学费后续覆盖未承诺。TA仅部分费用减免，须看书面offer。"
+    ]
+   ],
+   "skills": "跨学科视觉科研与计算准备；实际编程、建模、心理物理技能须如实说明。",
+   "relation": "新发现：未见首轮/第二轮候选",
+   "next": "如材料已基本就绪，立即按正式CS要求核适配与截止时刻；若考虑联系，先读实验室manual并只问具体匹配问题。没有发送邮件。",
+   "open": "研究生院正式项目页确认Fall2027截止2026-12-16，未见具体时刻/时区。\n该实验室同时列PBS、Dynamical Neuroscience，但两条路径12月1日已过；不能整体写成三条均开放。\n实验室预期招生数不是保证录取或保证单独项目资金；医学背景与CS招生条件的适配有实际门槛。",
+   "url": "https://bionicvisionlab.org/join/",
+   "more": [
+    "https://engage.graddiv.ucsb.edu/portal/programs?cmd=prog&code=CMPSC-PHD-0",
+    "https://cs.ucsb.edu/education/graduate/how-to-apply"
+   ],
+   "published": "2026-10-14 (lab page last updated)",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-03",
+   "status": "route",
+   "region": "na",
+   "country": "United States",
+   "entity": "RIT-COLOR-SCIENCE-PHD | RIT-IMAGING-SCIENCE-PHD",
+   "route": "",
+   "inst": "Rochester Institute of Technology",
+   "title": "RIT Color Science / Imaging Science研究博士：2027申请季入口",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD / research doctorate",
+   "topic": "色觉/视觉心理物理/显示；成像、光学与计算，可进一步筛眼科相关导师",
+   "people": "项目/导师待匹配；Color Science联系人Christopher Thorstenson；Imaging Science联系人David Messinger",
+   "deadlineText": "January 15 (annual standard deadline; current pages show Fall 2027 context)",
+   "tz": "未公布 / 待核",
+   "iso": "2027-01-15",
+   "isoGuess": true,
+   "intake": "Fall 2027 context",
+   "elig": "官方列全日制国际学生路径；Color Science通常科学/工程/计算机本科，Imaging Science列物理科学/数学/计算机/工程。医学学历与先修课等效性待审核。",
+   "funding": [
+    [
+     "",
+     "项目页称博士通常获全学费和研究生助教/助研生活支持；不是每位申请人或某眼科项目的保证。"
+    ]
+   ],
+   "skills": "Color Science列微积分、实验物理（部分实验科学可替代）、编程、矩阵代数、统计、心理学等基础；成像路线需较强定量基础。",
+   "relation": "新发现：RIT不同于基线University of Rochester",
+   "next": "先筛眼科/视觉方向导师与学位先修课；适合有量化准备者，不能仅按名称含vision就推荐。",
+   "open": "项目表只写January15，未在该表逐项标年份/时刻；2027语境来自现页面和CVNet。\nColor/Imaging研究不必然眼科疾病研究；具体PI、数据/平台、资金及医学背景准入未核。",
+   "url": "https://www.rit.edu/study/color-science-phd",
+   "more": [
+    "https://www.rit.edu/study/imaging-science-phd",
+    "https://www.rit.edu/admissions/graduate-admission-deadlines-and-requirements",
+    "https://calendar.cvnet.org/"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-04",
+   "status": "route",
+   "region": "na",
+   "country": "Canada",
+   "entity": "MONTREAL-VISION-SCIENCE-PHD",
+   "route": "",
+   "inst": "Université de Montréal",
+   "title": "Université de Montréal：Doctorat en sciences de la vision",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD / research doctorate",
+   "topic": "眼病细胞分子机制、视觉神经科学/心理物理、光学成像、低视力、临床流行病学",
+   "people": "须先取得导师支持；本次未确认具体空缺",
+   "deadlineText": "未公布 / 待核",
+   "tz": "未公布 / 待核",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "未公布 / 待核",
+   "elig": "接受相关MSc或等效学历，最低3.3/4.3等效；要求足够法语与英语。国际具体申请类别和医学硕士等效待核。",
+   "funding": [
+    [
+     "",
+     "本次未核到特定资助名额、金额或保证。"
+    ]
+   ],
+   "skills": "相关研究硕士；跨学科申请可能需补基础课程，部分其他学科可被要求较多补修；所有路径需导师支持信。",
+   "relation": "新发现",
+   "next": "将法语意愿作为前置筛选；通过官方项目管理入口核实导师支持及国际申请，再深入PI。",
+   "open": "项目主页open受阻，仅搜索摘要可见；招生条例全文可读。\n具体年度截止、眼科导师招生和奖学金均未核实；法英双语要求不可忽略。",
+   "url": "https://admission.umontreal.ca/programmes/doctorat-en-sciences-de-la-vision/reglements/",
+   "more": [
+    "https://admission.umontreal.ca/programmes/doctorat-en-sciences-de-la-vision/"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-05",
+   "status": "route",
+   "region": "na",
+   "country": "Canada",
+   "entity": "GLOBAL-19",
+   "route": "",
+   "inst": "University of Waterloo",
+   "title": "Waterloo Vision Science PhD：国际生截止与导师资金要求复核",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD / research doctorate",
+   "topic": "Vision Science，具体方向待本人偏好及导师匹配",
+   "people": "须确认愿意指导并提供资助的导师",
+   "deadlineText": "Fall: February 1; Winter: June 1; Spring: October 1 (annual)",
+   "tz": "未公布 / 待核",
+   "iso": "2027-02-01",
+   "isoGuess": true,
+   "intake": "按入学季；本次2027 Fall由当前申请季语境定位",
+   "elig": "国际申请者可申请；不能使用仅国内申请者可用的延迟申请例外。",
+   "funding": [
+    [
+     "",
+     "录取前须有愿意指导并资助的导师；金额/期限/具体招生空缺未由项目页确定。"
+    ]
+   ],
+   "skills": "满足Vision Science学术与英语条件；个人研究准备待核。",
+   "relation": "已知记录复核：GLOBAL-19",
+   "next": "保留基线记录并补年度截止、国际生例外限制和导师资金前提；不算新增学校。",
+   "open": "年年重复的截止不是某PI刚发布空缺；需核当年portal时刻。\n导师有研究方向不代表有预算，必须书面核资助与国际学费覆盖。",
+   "url": "https://uwaterloo.ca/optometry-vision-science/vision-science-graduate-studies/how-apply",
+   "more": [
+    "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/science/vision-science-doctor-philosophy-phd",
+    "https://calendar.cvnet.org/"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-06",
+   "status": "route",
+   "region": "asia",
+   "country": "Taiwan",
+   "entity": "TIGP-INTERDISCIPLINARY-NEUROSCIENCE",
+   "route": "",
+   "inst": "Academia Sinica / partner universities",
+   "title": "Taiwan TIGP Interdisciplinary Neuroscience：2027招生入口",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD / research doctorate",
+   "topic": "跨学科神经科学；需进一步验证视网膜/视觉研究实验室",
+   "people": "须经项目/轮转匹配；本次未确认眼科相关导师容量",
+   "deadlineText": "2027-02-01 23:59",
+   "tz": "GMT+8",
+   "iso": "2027-02-01",
+   "isoGuess": false,
+   "intake": "2027 admission",
+   "elig": "官方面向国际申请；医学学位学术资格、国籍/居留对应申请类别待项目确认。中国大陆学位证明要求不等于已确认中国大陆公民适用。",
+   "funding": [
+    [
+     "",
+     "TIGP官方现页：首年NT$40,000/月免税（34,000+6,000），表现合格可延长一年；以后依导师支持。不能声称全程或三年保证，学费及其他费用须另核。"
+    ]
+   ],
+   "skills": "本科或硕士可申，英语及研究匹配；仅可选一个TIGP项目。",
+   "relation": "新发现",
+   "next": "先核申请类别与眼科导师，再解决推荐信冲突、后续资金和授位大学；不应因免申请费而盲目提交唯一项目选择。",
+   "open": "INS页写2封推荐信、中央通用要求写3封，官方不一致，须以当前申请系统及项目书面答复解决。\n未确认特定视觉/眼科导师及2027容量；不能把整项TIGP写为已确认眼科名额。\n国籍未知；区域分类不等于作任何政治或个人资格判断。",
+   "url": "https://tigp.sinica.edu.tw/posts/192139",
+   "more": [
+    "https://tigp.apps.sinica.edu.tw/",
+    "https://si.npas.programs.sinica.edu.tw/ins/",
+    "https://si.npas.programs.sinica.edu.tw/ins/admission-02.php",
+    "https://si.npas.programs.sinica.edu.tw/ins/research-02.php",
+    "https://tigp.sinica.edu.tw/posts/164618"
+   ],
+   "published": "2026-11-01 16:05",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-07",
+   "status": "route",
+   "region": "na",
+   "country": "United States",
+   "entity": "NIH-NEI-GRADUATE-PARTNERSHIP",
+   "route": "",
+   "inst": "NIH / National Eye Institute + degree-awarding universities",
+   "title": "NIH/NEI Graduate Partnerships Program：博士阶段联合研究路径",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD / research doctorate",
+   "topic": "NEI基础/转化眼科；依具体实验室",
+   "people": "具体NEI导师/合作大学须核实",
+   "deadlineText": "未公布 / 待核",
+   "tz": "未公布 / 待核",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "未公布 / 待核",
+   "elig": "个别合作路径允许全球已注册博士生（包括外国国籍）；不同institutional partnership入学/国籍要求独立，不能概括均可直申。",
+   "funding": [
+    [
+     "",
+     "具体合作项目/PI资助独立；没有核实当期眼科博士有薪空缺。"
+    ]
+   ],
+   "skills": "Individual partnership一般先成为合作大学博士生，再安排研究合作；不等于HUST硕士直接获NIH博士学籍。",
+   "relation": "新路线：不是新增独立授位博士招生",
+   "next": "作为取得博士录取后的研究平台或明确institutional partnership入口来评估；排除实习/博士后/短访学混入正式PhD职位。",
+   "open": "正式学位授予方、合作协议、研究驻留、签证与资金依路径。\nNEI页仅搜索索引信息与NIH GPP全文交叉核验，未逐个实验室扫描。",
+   "url": "https://www.training.nih.gov/research-training/grads/gpp/",
+   "more": [
+    "https://www.nei.nih.gov/research-and-training/training-opportunities/internships-and-student-programs"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-08",
+   "status": "lead",
+   "region": "eu",
+   "country": "France",
+   "entity": "TOULOUSE-PANDORA-DIGITAL-TWIN",
+   "route": "",
+   "inst": "Centre de Biologie Intégrative, Toulouse / PANDORA network",
+   "title": "CBI Toulouse / PANDORA：AMD视网膜多细胞digital twin博士线索",
+   "evidence": "线索：关键条件待核",
+   "degree": "PhD / research doctorate",
+   "topic": "AMD多细胞数字模型、系统生物学、计算与实验协同",
+   "people": "Anna Niarakis",
+   "deadlineText": "未公布 / 待核",
+   "tz": "未公布 / 待核",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "未公布 / 待核",
+   "elig": "MSCA通常须逐职位核doctoral status和mobility；本线索尚无正式职位资格页，不能直接套用其他PANDORA岗位条件。",
+   "funding": [
+    [
+     "",
+     "CORDIS确认博士网络经费；经费不是该个体职位已开放的证据，薪资未知。"
+    ]
+   ],
+   "skills": "计算系统生物学能力预计相关，但未找到正式岗位要求，不标作已要求技能。",
+   "relation": "新线索：与GLOBAL-14同网络、不同潜在项目，需按DC编号后续去重",
+   "next": "追踪雇主职位页、EURAXESS和网络doctoral candidate编号；目前列待核，不推进为可投递岗位。",
+   "open": "新闻写该组将有博士生、还接收其他学生secondments；不能把secondment也计作招聘名额。\n未核正式职位/截止/学位方/工资/个人资格。",
+   "url": "https://cbi-toulouse.fr/en/cbi-joins-pandora-a-new-european-doctoral-network-on-age-related-macular-degeneration-amd/",
+   "more": [
+    "https://cordis.europa.eu/project/id/101312030"
+   ],
+   "published": "2026-12-01",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-09",
+   "status": "closed",
+   "region": "eu",
+   "country": "Spain",
+   "entity": "UPC-ENGIOL-2026-CALL",
+   "route": "",
+   "inst": "Universitat Politècnica de Catalunya",
+   "title": "UPC ENGIOL：精密眼科工程与人工晶状体博士（本轮已截止）",
+   "evidence": "截止已过（保留原始关闭分类）",
+   "degree": "PhD / research doctorate",
+   "topic": "人工晶状体、白内障术后视觉、光学测量/建模",
+   "people": "Elisabet Pérez Cabré; María Sagrario Millán García Varela",
+   "deadlineText": "2026-11-24 14:00",
+   "tz": "Europe/Madrid",
+   "iso": "2026-11-24",
+   "isoGuess": false,
+   "intake": "未公布 / 待核",
+   "elig": "外国学位等效、UPC博士准入及合同条件依正式call；Catalan C1有临时豁免安排，不可简单当绝对排除条件。",
+   "funding": [
+    [
+     "",
+     "正式call合约最高4年，年税前€25,457；另有博士费用/访问经费安排。此金额是关闭批次历史条件。"
+    ]
+   ],
+   "skills": "光学/工程和量化准备；医学背景适配需项目审查。",
+   "relation": "新发现，本轮已截止",
+   "next": "归历史/团队观察；后续只在有新正式call后升级。",
+   "open": "官方目录仍写Open，但更具体正式call已到期；不可按目录标签判当前开放。\n有没有另一期或替补名额未核，不能猜测可以逾期申请。",
+   "url": "https://talenthub.upc.edu/en/jobs/r1/ajuts-formacio-de-doctors-2026/doctoral-training-grants-2026",
+   "more": [
+    "https://www.photonics.masters.upc.edu/en/phd-job-advertisements",
+    "https://talenthub.upc.edu/en/jobs/r1/ajuts-formacio-de-doctors-2026/fitxes_projectes_pid2025_candidats.pdf"
+   ],
+   "published": "2026-11-20 (discovery board entry)",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-10",
+   "status": "closed",
+   "region": "eu",
+   "country": "France",
+   "entity": "MIC-PANDORA-RETINAL-MICROFLUIDICS",
+   "route": "",
+   "inst": "Microfluidics Innovation Center / Sorbonne University",
+   "title": "MIC Paris / PANDORA：Retinal Models微流控灌注器械博士（已截止）",
+   "evidence": "截止已过（保留原始关闭分类）",
+   "degree": "PhD / research doctorate",
+   "topic": "视网膜类器官/外植体灌流、微流控仪器、产业转化",
+   "people": "Lisa Muiznieks",
+   "deadlineText": "2026-11-13 18:00",
+   "tz": "Europe/Paris",
+   "iso": "2026-11-13",
+   "isoGuess": false,
+   "intake": "2027-04-01",
+   "elig": "工程/物理硕士等岗位要求；MSCA流动规则及无博士学位条件须以本职广告核；医学硕士不当然符合。",
+   "funding": [
+    [
+     "",
+     "MSCA funded fixed-term 36 months；本次未以主源完整核对薪资数字，不使用社交索引薪资。"
+    ]
+   ],
+   "skills": "工程/物理、仪器与微流控；需要确认医学背景是否满足正式资格。",
+   "relation": "新发现，本轮已截止：与GLOBAL-14同网络不同雇主/项目",
+   "next": "仅作为眼科器械交叉路线与企业PhD招聘渠道案例；等待新的正式招聘。",
+   "open": "公开LinkedIn缓存仍传播招聘，不能覆盖原广告已过去的截止。\n不要把预计2027开始误当2027仍可申请。",
+   "url": "https://euraxess.ec.europa.eu/jobs/472196",
+   "more": [
+    "https://fr.linkedin.com/company/microfluidics-innovation-center-fr",
+    "https://cordis.europa.eu/project/id/101312030"
+   ],
+   "published": "2026-10-12",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-11",
+   "status": "closed",
+   "region": "eu",
+   "country": "France",
+   "entity": "GLOBAL-14",
+   "route": "",
+   "inst": "Institut de la Vision / Sorbonne University",
+   "title": "Institut de la Vision / PANDORA complement–AMD博士（已截止复核）",
+   "evidence": "截止已过（保留原始关闭分类）",
+   "degree": "PhD / research doctorate",
+   "topic": "补体、吞噬细胞、AMD",
+   "people": "Florian Sennlaub",
+   "deadlineText": "2026-11-30 18:00",
+   "tz": "Europe/Paris",
+   "iso": "2026-11-30",
+   "isoGuess": false,
+   "intake": "2027-02",
+   "elig": "岗位索引列全世界国籍、相关硕士及MSCA条件；不得将本项目资格套用整个网络。",
+   "funding": [
+    [
+     "",
+     "历史广告为MSCA工资加流动/适用家庭补助；不再视为当前可申请资金。"
+    ]
+   ],
+   "skills": "生物医学相关实验研究。",
+   "relation": "已知记录复核：GLOBAL-14；原先即D历史，非本周新关闭",
+   "next": "维持历史记录，单独追踪网络其他雇主。",
+   "open": "本轮全文open受阻；官方域名搜索索引能见日期与条件，访问状态partial。\n未发现延期通知，不能据页面仍在线视为开放。",
+   "url": "https://www.institut-vision.org/en/job-offers/phd-position-eu-doctoral-network-pandora",
+   "more": [
+    "https://cordis.europa.eu/project/id/101312030"
+   ],
+   "published": "2026-10-13",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-12",
+   "status": "closed",
+   "region": "asia",
+   "country": "Japan",
+   "entity": "OIST-PHD-2026-NOV-CYCLE",
+   "route": "",
+   "inst": "Okinawa Institute of Science and Technology",
+   "title": "OIST研究博士：2026-11申请轮已关闭；后续轮次观察",
+   "evidence": "截止已过（保留原始关闭分类）",
+   "degree": "PhD / research doctorate",
+   "topic": "神经科学/光学等可交叉，但当前没有确认眼科具体项目",
+   "people": "通过轮转和后续匹配；具体视觉/眼科导师未核",
+   "deadlineText": "2026-11-15 23:59",
+   "tz": "JST (UTC+9)",
+   "iso": "2026-11-15",
+   "isoGuess": false,
+   "intake": "该轮列2027-05-01 / 2027-09-01 / 2028-01-01等入学选择",
+   "elig": "博士中央招生面向国际申请者；学位与英语等需核；不需先取得导师同意。",
+   "funding": [
+    [
+     "",
+     "官方宣称提供博士阶段支持；补助随阶段变化且有税务/费用安排，本次没有用其作为具体眼科空缺资金证明。"
+    ]
+   ],
+   "skills": "研究准备及轮转匹配；本科/硕士申请，具体实验室能力需匹配。",
+   "relation": "新路线，当前轮次已截止",
+   "next": "保留中央招生和导师容量页监测；遵学校无须预先套磁的流程，不群发导师。",
+   "open": "网页仍显示Apply now，不足以推翻明确截止。\n2026-12-02更新的导师容量表是未来thesis supervision能力，不是公开个人职位或当季轮转名额。\n未核到眼科导师与下一期明确截止。",
+   "url": "https://www.oist.jp/admissions/phd-program/apply-phd",
+   "more": [
+    "https://www.oist.jp/admissions/faq",
+    "https://www.oist.jp/education/student-support",
+    "https://www.oist.jp/admissions/phd-program/phd-supervision-availability"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "LT-13",
+   "status": "closed",
+   "region": "asia",
+   "country": "South Korea",
+   "entity": "SNU-INTERNATIONAL-SPRING-2027",
+   "route": "",
+   "inst": "Seoul National University",
+   "title": "SNU Spring 2027国际研究生申请轮：截止复核",
+   "evidence": "截止已过（保留原始关闭分类）",
+   "degree": "PhD / research doctorate",
+   "topic": "眼科研究；研究学位和临床资格分开核",
+   "people": "具体眼科PI未核",
+   "deadlineText": "2026-07-09 17:00",
+   "tz": "KST (UTC+9)",
+   "iso": "2026-07-09",
+   "isoGuess": false,
+   "intake": "Spring 2027",
+   "elig": "国际类别含申请者/父母国籍或境外教育条件等；仅凭HUST学籍无法确定类别。",
+   "funding": [
+    [
+     "",
+     "本轮未核具体眼科研究博士奖学金。"
+    ]
+   ],
+   "skills": "具体学位项目/语言/研究条件需逐系核。",
+   "relation": "已知记录复核：GLOBAL-28；只将Spring2027窗口判关闭，不撤销长期路线",
+   "next": "基线增加已关闭日期；下一步查Fall2027正式指南，不能用Spring旧指南冒充现招。",
+   "open": "74页PDF中的眼科行学位选项符号不能仅依抽取文本判读；未做对应表格视觉核验。\nFall2027眼科实际招生、导师容量和资金未确认。",
+   "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+   "more": [],
+   "published": "2026-06 (URL path only; exact posting date not verified)",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR01",
+   "status": "route",
+   "region": "other",
+   "country": "South Africa",
+   "entity": "STELLENBOSCH-OPHTHALMOLOGY-PHD",
+   "route": "",
+   "inst": "Stellenbosch University",
+   "title": "PhD in Ophthalmology: 2027 programme admission",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD in Ophthalmology",
+   "topic": "眼科研究；方向须与导师匹配",
+   "people": "Linda Visser / 合适导师另核",
+   "deadlineText": "2027-03-31",
+   "tz": "未确认具体时刻/时区",
+   "iso": "2027-03-31",
+   "isoGuess": false,
+   "intake": "具体入学日需核",
+   "elig": "官方分别列国际申请日期；学历等值及导师容量个别评估",
+   "funding": [
+    [
+     "",
+     "未确认项目或奖学金；不能作为全奖岗位"
+    ]
+   ],
+   "skills": "需研究方向说明、导师联系证据、CV、动机等；医学相关资格由校方认定",
+   "relation": "首次纳入",
+   "next": "保留非洲研究博士入口；明确课题、经费与学历等值后再投入申请",
+   "open": "官网全文搜索索引可核，直接打开失败；具体课题与资金未知",
+   "url": "https://www.su.ac.za/xh/programmes/node/26144",
+   "more": [],
+   "published": "页面Last updated 2026-04-01",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR02",
+   "status": "route",
+   "region": "other",
+   "country": "Israel",
+   "entity": "BARILAN-VISION-SCIENCE-PHD",
+   "route": "",
+   "inst": "Bar-Ilan University",
+   "title": "Vision Science PhD in Life Sciences",
+   "evidence": "常设研究博士路线",
+   "degree": "PhD in Life Sciences；研究为Vision Science",
+   "topic": "视网膜至大脑视觉系统",
+   "people": "Faculty of Life Sciences / 按实验室匹配",
+   "deadlineText": "未公布2027截止",
+   "tz": "未确认具体时刻/时区",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "具体入学日需核",
+   "elig": "本页未列国际申请细则；不得把本地85直接换算中国成绩",
+   "funding": [
+    [
+     "",
+     "页面列学费奖；生活津贴仅可能，非已确认全额生活资助"
+    ]
+   ],
+   "skills": "硕士和论文各85的当地要求；研究匹配需进一步看实验室",
+   "relation": "首次纳入",
+   "next": "作为中东长线入口，先核具体眼科团队与资助",
+   "open": "国际资格、实际容量、语言、资金和入学轮次未知",
+   "url": "https://optometrics.biu.ac.il/en/node/908",
+   "more": [],
+   "published": "官网更新日原样07/09/2026",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR03",
+   "status": "lead",
+   "region": "other",
+   "country": "Brazil",
+   "entity": "USP-RIBEIRAO-OPHTHALMOLOGY-2027-LEAD",
+   "route": "",
+   "inst": "University of São Paulo, Ribeirão Preto",
+   "title": "Oftalmologia及相关学科2027上半年研究学位公告",
+   "evidence": "线索：关键条件待核",
+   "degree": "Mestrado / Doutorado / Doutorado Direto混列",
+   "topic": "眼科、耳鼻喉和头颈外科联合研究项目",
+   "people": "待具体导师确认",
+   "deadlineText": "索引称2026-11-03至2027-04-30；后续选择批次待核",
+   "tz": "未确认具体时刻/时区",
+   "iso": "2027-04-30",
+   "isoGuess": true,
+   "intake": "具体入学日需核",
+   "elig": "未核实外国学历、葡语或当期国际程序",
+   "funding": [
+    [
+     "",
+     "未核实；一般招生公告不等于奖学金"
+    ]
+   ],
+   "skills": "眼科具体导师、研究计划、语言与招生考核均需核",
+   "relation": "首次纳入",
+   "next": "暂列待核，不作为可立即提交的国际全奖；下次追完整公告或学校招生说明",
+   "open": "原始PDF直接访问失败；索引只解释首批11月选择，不能确认此刻可进入哪轮",
+   "url": "https://cpg.fmrp.usp.br/wp-content/uploads/sites/313/2026/10/Edital-Oftalmo.pdf",
+   "more": [],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR04",
+   "status": "lead",
+   "region": "eu",
+   "country": "France",
+   "entity": "IPPARIS-CORNEAL-MECHANICS-LEAD",
+   "route": "",
+   "inst": "Institut Polytechnique de Paris / École polytechnique（来自二级广告）",
+   "title": "Mécanique de la cornée: patient-specific refractive surgery",
+   "evidence": "线索：关键条件待核",
+   "degree": "拟议博士课题；官方当期原页待取得",
+   "topic": "角膜力学、有限元、OCE、屈光手术",
+   "people": "Jean-Marc Allain（待原公告确认）",
+   "deadlineText": "二级广告2027-05-01；未由官方具体页确认",
+   "tz": "未确认具体时刻/时区",
+   "iso": "2027-05-01",
+   "isoGuess": true,
+   "intake": "具体入学日需核",
+   "elig": "未知",
+   "funding": [
+    [
+     "",
+     "未确认"
+    ]
+   ],
+   "skills": "广告强调强固体力学背景；医学背景本身不足",
+   "relation": "首次纳入",
+   "next": "有力学建模兴趣才追原页；本期不计已确认开放机会",
+   "open": "仅聚合页，原始具体题目和funding字段未取得",
+   "url": "",
+   "more": [
+    "https://www.hellowork.com/fr-fr/emplois/86382812.html",
+    "https://doctorat.gouv.fr/"
+   ],
+   "published": "二级广告2026-12-10",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR05",
+   "status": "lead",
+   "region": "asia",
+   "country": "India",
+   "entity": "CSIR-IICB-RETINAL-BIOLOGY-LEAD",
+   "route": "",
+   "inst": "CSIR-Indian Institute of Chemical Biology",
+   "title": "Retinal biology PhD interest: NET-JRF prerequisite",
+   "evidence": "线索：关键条件待核",
+   "degree": "AcSIR–CSIR-IICB doctoral programme",
+   "topic": "视网膜生物学、机制、标志物",
+   "people": "Senthil Kumar G",
+   "deadlineText": "未公布当期截止",
+   "tz": "未确认具体时刻/时区",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "具体入学日需核",
+   "elig": "官方索引要求持NET-JRF；国际适用/替代资助未核",
+   "funding": [
+    [
+     "",
+     "须先有指定fellowship；本项目没有新全奖承诺"
+    ]
+   ],
+   "skills": "分子生物、生物技术、神经、生信、药学；个人训练待评估",
+   "relation": "首次纳入",
+   "next": "保留资格受限线索，不把公开欢迎研究者当作无条件招聘",
+   "open": "网页正文未提取；国际学位与资助条件未确认",
+   "url": "https://iicb.res.in/faculty/senthil-kumar-g",
+   "more": [],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR-R2G02",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G02",
+   "route": "R2G02",
+   "inst": "University of Edinburgh",
+   "title": "Deciphering the vasoreactivity signature in the human eye for personalised stratification and treatment response in cerebral small vessel disease",
+   "evidence": "招募/窗口已核开放",
+   "degree": "Precision Medicine PhD",
+   "topic": "视网膜血管反应；脑小血管病；动态影像/信号处理；临床队列与随机试验生物标志物",
+   "people": "imaccorm@exseed.ed.ac.uk；正式申请EUCLID",
+   "deadlineText": "2027-01-11",
+   "tz": "未公布具体时刻",
+   "iso": "2027-01-11",
+   "isoGuess": false,
+   "intake": "2027年9月；前轮页面9月13日",
+   "elig": "同一DTP国际竞争资格；本人资格未知",
+   "funding": [
+    [
+     "资金池",
+     "EDINBURGH_GLASGOW_PRECISION_MEDICINE_2027"
+    ],
+    [
+     "类型",
+     "竞争性 studentship"
+    ],
+    [
+     "备注",
+     "同池最多三个课题一份申请；国际差额按DTP规则；见WEA02共同核验"
+    ]
+   ],
+   "skills": "未给医学专业自动可接受条款；数学/信号处理需要验证；纯临床经验不足以替代编程；具体时区时刻与最终补学位日待确认",
+   "relation": "已知记录复核：R2G02",
+   "next": "同池比较，正式申请最多3项目；不重复计为新奖学金池",
+   "open": "实际个人资格、资助结果及具体入学安排待确认",
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/deciphering-the-vasoreactivity-signature-in-the",
+   "more": [
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR-R2G03",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G03",
+   "route": "R2G03",
+   "inst": "University of Edinburgh",
+   "title": "Free the Hippo: to release Glaucoma Pressure",
+   "evidence": "招募/窗口已核开放",
+   "degree": "Precision Medicine PhD",
+   "topic": "青光眼；小梁网细胞压力感知；Hippo机制；微流控与多组学",
+   "people": "Carsten.G.Hansen@ed.ac.uk；正式申请EUCLID",
+   "deadlineText": "2027-01-11",
+   "tz": "未公布具体时刻",
+   "iso": "2027-01-11",
+   "isoGuess": false,
+   "intake": "2027年9月；前轮页面9月13日",
+   "elig": "同一DTP国际竞争资格；本人资格未知",
+   "funding": [
+    [
+     "资金池",
+     "EDINBURGH_GLASGOW_PRECISION_MEDICINE_2027"
+    ],
+    [
+     "类型",
+     "竞争性 studentship"
+    ],
+    [
+     "备注",
+     "同池最多三个课题一份申请；国际差额按DTP规则；见WEA02共同核验"
+    ]
+   ],
+   "skills": "细胞培养/原代细胞、定量成像、组学技能未知；Karolinska合作不代表联合学位或瑞典临床资格；本轮12月8日Q&A已过去，不应当未来活动推荐",
+   "relation": "已知记录复核：R2G03",
+   "next": "同池比较，正式申请最多3项目；不重复计为新奖学金池",
+   "open": "实际个人资格、资助结果及具体入学安排待确认",
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/free-the-hippo-to-release-glaucoma-pressure",
+   "more": [
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR-R2G07",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G07",
+   "route": "R2G07",
+   "inst": "University of Edinburgh",
+   "title": "Precision Psychiatry Through the Eye: Retinal Biomarkers for Predicting Lithium Response in Bipolar Disorder",
+   "evidence": "招募/窗口已核开放",
+   "degree": "Precision Medicine PhD",
+   "topic": "OCT质量与眼病混杂、视功能与瞳孔测量解释、结局可解释性",
+   "people": "J.Martinovic@ed.ac.uk；项目申请经Degree Finder；流程咨询precision.medicine@ed.ac.uk",
+   "deadlineText": "2027-01-11",
+   "tz": "未公布具体时刻",
+   "iso": "2027-01-11",
+   "isoGuess": false,
+   "intake": "2027年9月；前轮页面9月13日",
+   "elig": "同一DTP国际竞争资格；本人资格未知",
+   "funding": [
+    [
+     "资金池",
+     "EDINBURGH_GLASGOW_PRECISION_MEDICINE_2027"
+    ],
+    [
+     "类型",
+     "竞争性 studentship"
+    ],
+    [
+     "备注",
+     "同池最多三个课题一份申请；国际差额按DTP规则；见WEA02共同核验"
+    ]
+   ],
+   "skills": "相应学位等值与英语；医学硕士个人资格仍需评估；要求愿意接受统计、Python/R、信号分析训练",
+   "relation": "已知记录复核：R2G07",
+   "next": "同池比较，正式申请最多3项目；不重复计为新奖学金池",
+   "open": "实际个人资格、资助结果及具体入学安排待确认",
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/precision-psychiatry-through-the-eye-retinal",
+   "more": [
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WR-R2G08",
+   "status": "open",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "R2G08",
+   "route": "R2G08",
+   "inst": "University of Edinburgh",
+   "title": "Predicting Progression in Multiple Sclerosis Using Wearable Technologies, Retinal Imaging and Blood Biomarkers",
+   "evidence": "招募/窗口已核开放",
+   "degree": "Precision Medicine PhD",
+   "topic": "OCT神经轴索损伤的解释、视神经炎等混杂识别、临床结局定义与纵向数据质量",
+   "people": "don.mahad@ed.ac.uk；项目申请经Degree Finder；流程咨询precision.medicine@ed.ac.uk",
+   "deadlineText": "2027-01-11",
+   "tz": "未公布具体时刻",
+   "iso": "2027-01-11",
+   "isoGuess": false,
+   "intake": "2027年9月；前轮页面9月13日",
+   "elig": "同一DTP国际竞争资格；本人资格未知",
+   "funding": [
+    [
+     "资金池",
+     "EDINBURGH_GLASGOW_PRECISION_MEDICINE_2027"
+    ],
+    [
+     "类型",
+     "竞争性 studentship"
+    ],
+    [
+     "备注",
+     "同池最多三个课题一份申请；国际差额按DTP规则；见WEA02共同核验"
+    ]
+   ],
+   "skills": "相应学位等值与英语；需跨神经学、纵向统计、步态/可穿戴信号；不能只愿意做眼科影像而排斥项目主要步态部分",
+   "relation": "已知记录复核：R2G08",
+   "next": "同池比较，正式申请最多3项目；不重复计为新奖学金池",
+   "open": "实际个人资格、资助结果及具体入学安排待确认",
+   "url": "https://usher.ed.ac.uk/precision-medicine-doctoral-training-programme/collaborative-predicting-progression-in-multiple",
+   "more": [
+    "https://usher.ed.ac.uk/precision-medicine/app-process-eligibility-criteria"
+   ],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEAX01",
+   "status": "open",
+   "region": "eu",
+   "country": "Denmark",
+   "entity": "GLOBAL-25",
+   "route": "",
+   "inst": "Aarhus University",
+   "title": "Perception-based rendering for Augmented Reality",
+   "evidence": "招募/窗口已核开放",
+   "degree": "PhD, Computer Science, Graduate School of Natural Sciences, Aarhus University",
+   "topic": "感知驱动AR渲染、视觉线索、人机交互、AR头显用户研究；原广告并未指定低视力患者或辅助医疗研究",
+   "people": "Tobias Langlotz",
+   "deadlineText": "2027-02-01 23:59",
+   "tz": "CET, UTC+01:00, Europe/Copenhagen；与当日Paris同时间",
+   "iso": "2027-02-01",
+   "isoGuess": false,
+   "intake": "2027年5月或以后；入境、毕业和录取条件可能影响起始日",
+   "elig": "广告欢迎所有背景申请；研究生院明确处理国际申请。须计算机科学或相关领域硕士，眼科医学硕士是否属于related field须获确认。研究生院允许硕士未毕业者先申请，后补毕业证。",
+   "funding": [
+    [
+     "资金池",
+     "AARHUS_PERAUR_FEB2027"
+    ],
+    [
+     "类型",
+     "PhD fellowship/scholarship; employment at Aarhus University"
+    ],
+    [
+     "金额",
+     "按适用集体协议支付工资，广告未列金额"
+    ],
+    [
+     "期限",
+     "硕士毕业后通常按5+3结构；该岗位具体合同期限待offer确认"
+    ],
+    [
+     "国际学费",
+     "具体call资金由导师落实；研究生院要求录取融资计划覆盖奖学金/工资、学费和研究运行等。岗位页未另列国际生收费明细，须以融资计划确认。"
+    ],
+    [
+     "备注",
+     "不要把丹麦博士统一写成无学费；研究生院页列学费DKK80,000/年，通常由融资计划覆盖。"
+    ]
+   ],
+   "skills": "graphics/AR/VR/perception；C++/C#/Python和实时渲染、MR/AR原型、用户研究有优势；须展示相关科研/项目能力",
+   "relation": "已知记录复核：GLOBAL-25；补回首期漏查的已知岗位",
+   "next": "仅有可证明编程/视觉计算/人因研究基础者优先核适配；按February2027 call、Computer Science、PerAuR选项准备申请。岗位建议附半页至一页具体研究设想。",
+   "open": "医学背景资格、编程/渲染训练、硕士毕业与开工时间、工资和合同期限。导师曾做视觉增强不代表本广告以低视力为研究对象。",
+   "url": "https://phd.nat.au.dk/for-applicants/open-calls/february-2027/perception-based-rendering-for-augmented-reality",
+   "more": [
+    "https://phd.nat.au.dk/for-applicants/application-guide/",
+    "https://phd.nat.au.dk/for-applicants/phd-study-structure-and-income"
+   ],
+   "published": "未显示初次发布时间；页面修订2026-11-19，申请系统2026-12-01开放",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEAX02",
+   "status": "route",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "GLOBAL-05",
+   "route": "",
+   "inst": "University College London",
+   "title": "UCL Institute of Ophthalmology MPhil/PhD + Research Excellence Scholarship 2027/28",
+   "evidence": "常设研究博士路线",
+   "degree": "MPhil/PhD, Institute of Ophthalmology, UCL",
+   "topic": "眼病机制、衰老、修复再生、视觉评估；依导师项目确定",
+   "people": "须自行匹配并取得同意；本次未确认具体导师空缺",
+   "deadlineText": "RES中央2027-01-08；IOO内部可能更早。October2027课程入口2027-06-30 17:00 UK，仅课程截止。",
+   "tz": "RES小时未公布；UK1月GMT。课程6月17:00为Europe/London夏令时BST。",
+   "iso": "2027-01-08",
+   "isoGuess": true,
+   "intake": "RES2027-10-01起；IOO课程有October2027 / February2028 / May2028入口，较晚入学的奖学金衔接须确认",
+   "elig": "RES允许任何国家、Home/Overseas费率；2027-10-01起的新生，相关本科至少UK2:1或等同。课程英语Level2。",
+   "funding": [
+    [
+     "资金池",
+     "UCL_RES_2027_2028"
+    ],
+    [
+     "类型",
+     "university-wide competitive scholarship; not an IOO reserved studentship"
+    ],
+    [
+     "金额",
+     "国际或本土全学费+生活津贴；2027/28津贴TBC，GBP23,805仅2026/27参考；研究经费至多GBP1,200/年"
+    ],
+    [
+     "期限",
+     "通常全日制研究阶段3年，不含CRS/writing-up"
+    ],
+    [
+     "国际学费",
+     "获奖者覆盖Overseas全学费；未获奖者不获自动资助。IOO2027/28国际全日制学费GBP39,800/年。"
+    ],
+    [
+     "备注",
+     "全校至多40个奖，不能视作IOO40个名额。"
+    ]
+   ],
+   "skills": "匹配导师的研究经验、研究提案、学术潜力；需2位推荐人",
+   "relation": "已知记录复核：GLOBAL-05；资金窗口仍可行动，具体PhD岗位未确认",
+   "next": "尽快确认IOO内部时间并匹配导师；在要求日期前交完整学位申请及Research Scholarships cover sheet。申请RES无需先获offer，但获奖须有录取。不可等至课程6月截止再申请本轮RES。",
+   "open": "IOO内部截止、导师同意、课程条件及国际学历等值。课程May2028入口却列2027-01-28截止存在明显时间不一致，不据此安排该入口。",
+   "url": "https://www.ucl.ac.uk/prospective-students/scholarships/research-excellence-scholarship",
+   "more": [
+    "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/institute-ophthalmology-mphilphd",
+    "https://www.ucl.ac.uk/brain-sciences/ioo/study/postgraduate-research",
+    "https://www.ucl.ac.uk/brain-sciences/ioo/about-us/contact-us"
+   ],
+   "published": "未确认初次发布时间；内容为2027/28轮",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WEAX03",
+   "status": "route",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "GLOBAL-06",
+   "route": "",
+   "inst": "University of Oxford",
+   "title": "Oxford DPhil in Clinical Neurosciences: ophthalmology pathway; principal scholarship deadline passed",
+   "evidence": "常设研究博士路线",
+   "degree": "Doctor of Philosophy, Nuffield Department of Clinical Neurosciences, University of Oxford",
+   "topic": "课程明确包括ophthalmology及其他临床神经科学主题",
+   "people": "须已获拟导师支持；本次未确认眼科团队具体资助空缺",
+   "deadlineText": "主要奖学金2026-12-01 12:00已过；课程2026-12-14仍显示Open，关闭前最多一周通知，未公布新固定日",
+   "tz": "Europe/London；12月GMT，等于当天Paris13:00",
+   "iso": "2026-12-01",
+   "isoGuess": true,
+   "intake": "2027-10-03",
+   "elig": "有Overseas招生/收费路径；相关本科学位达到first或strong2:1等值，硕士非必需。英语Standard。项目、导师资源及申请人资格另审。",
+   "funding": [
+    [
+     "资金池",
+     "OXFORD_CLINICAL_NEUROSCIENCES_2027_MAIN_FUNDING_CLOSED"
+    ],
+    [
+     "类型",
+     "competitive Oxford scholarships; main consideration deadline passed"
+    ],
+    [
+     "金额",
+     "未确认仍可申请的眼科专项资助；不可承诺金额或全奖"
+    ],
+    [
+     "期限",
+     "课程全日制3–4年；具体资助依award"
+    ],
+    [
+     "国际学费",
+     "无自动覆盖；2027/28全日制Overseas费用GBP36,260/年。外部或另行奖学金需逐条确认。"
+    ],
+    [
+     "备注",
+     "课程仍Open不代表12月主奖学金轮仍开放。"
+    ]
+   ],
+   "skills": "先确定项目、研究计划和愿意且有资源的导师；通常不轮转",
+   "relation": "已知记录复核：GLOBAL-06；把笼统12月资金轮更新为已于12月1日截止",
+   "next": "优先确认具体导师是否接受2027申请并已有可用资金；若依赖Oxford主奖学金，转下轮规划。本轮无已确认资助时不列为紧急全奖申请。",
+   "open": "剩余名额、导师资源、是否有独立/外部资金和其国际学费覆盖；不可据课程开放推断资金仍在。",
+   "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-clinical-neurosciences",
+   "more": [
+    "https://www.ndcn.ox.ac.uk/study-with-us/graduate-students/prospective-students/Application-Guidance"
+   ],
+   "published": "未确认初次发布时间；课程页为2027/28",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WG01",
+   "status": "route",
+   "region": "asia",
+   "country": "Malaysia",
+   "entity": "MALAYA-OPHTHALMOLOGY-PHD",
+   "route": "",
+   "inst": "Universiti Malaya",
+   "title": "Universiti Malaya Ophthalmology research PhD route",
+   "evidence": "常设研究博士路线",
+   "degree": "Research PhD",
+   "topic": "临床眼科、应用与基础科学、眼病流行病学",
+   "people": "导师待核",
+   "deadlineText": "未公布 / 待核",
+   "tz": "未公布 / 待核",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "未公布 / 待核",
+   "elig": "系官网明确向national/international研究生开放",
+   "funding": [
+    [
+     "",
+     "unknown；未查到本期项目资助"
+    ]
+   ],
+   "skills": "医学及研究训练等值、具体方向与英语需核",
+   "relation": "首次纳入",
+   "next": "作为东南亚补充路线；先查具体导师、学费和资金，不能当现有全奖",
+   "open": "导师名额、资助、2027申请截止未核",
+   "url": "https://medicine.um.edu.my/ophthalmology-department",
+   "more": [],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WG02",
+   "status": "lead",
+   "region": "ukie",
+   "country": "United Kingdom",
+   "entity": "ASTON-DRY-EYE-RETENTION",
+   "route": "",
+   "inst": "Aston University",
+   "title": "Dry eye disease and eye drops: retention of dry eye management formulations in eye",
+   "evidence": "线索：关键条件待核",
+   "degree": "PhD",
+   "topic": "干眼、眼表、滴眼液滞留、荧光光度测量、临床试验",
+   "people": "官方项目导师栏需进一步核",
+   "deadlineText": "原页未公布；Owlindex标2026-12-22未证",
+   "tz": "未公布 / 待核",
+   "iso": "",
+   "isoGuess": false,
+   "intake": "July 2027；3年",
+   "elig": "非Home可申请但须自付差额；个人学历等值待核",
+   "funding": [
+    [
+     "类型",
+     "只含学费"
+    ],
+    [
+     "生活津贴",
+     "无"
+    ],
+    [
+     "覆盖",
+     "Home tuition only"
+    ],
+    [
+     "国际学费差额",
+     "GBP17,712 (2026/27 only; 2027/28 unknown)"
+    ]
+   ],
+   "skills": "相关本科First/2:1或校方等值；研究背景和临床试验方法需核",
+   "relation": "首次纳入",
+   "next": "有外部经费才进一步考虑；向学校核截止，勿按全奖排序",
+   "open": "截止及2027/28差额未知；无生活费",
+   "url": "https://www.aston.ac.uk/study/courses/dry-eye-disease-and-eye-drops-retention-dry-eye-management-formulations-eye-phd",
+   "more": [],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WG03",
+   "status": "fund",
+   "region": "au",
+   "country": "Australia",
+   "entity": "GLOBAL-03",
+   "route": "",
+   "inst": "University of Sydney",
+   "title": "Sydney international RTP / USYDIS: 2027 RP3/4 funding window",
+   "evidence": "招募/窗口已核开放",
+   "degree": "HDR, including PhD",
+   "topic": "眼科研究博士可匹配的校级资金窗口",
+   "people": "Save Sight具体导师未确认",
+   "deadlineText": "2026-12-18",
+   "tz": "官网未给具体时刻",
+   "iso": "2026-12-18",
+   "isoGuess": false,
+   "intake": "2027 Research Periods3/4",
+   "elig": "国际HDR可竞争；不确认眼科名额",
+   "funding": [
+    [
+     "类型",
+     "竞争性"
+    ],
+    [
+     "生活津贴",
+     "AUD44,293 per year (2027)"
+    ],
+    [
+     "RTP 奖",
+     "100% tuition offset up to14 research periods and OSHC if awarded"
+    ],
+    [
+     "期限",
+     "按奖学金条款及学位评估"
+    ]
+   ],
+   "skills": "完成学位申请材料并另交奖学金表",
+   "relation": "已知记录复核：GLOBAL-03；校级资金单独观察，非SSI新职位",
+   "next": "仅材料和导师基础已齐时立即评估赶此轮；否则追下一轮",
+   "open": "具体PI/学位录取和个人资格未核",
+   "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+   "more": [],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WG04",
+   "status": "closed",
+   "region": "ukie",
+   "country": "Ireland",
+   "entity": "TRINITY-PANDORA-MITOCHONDRIA",
+   "route": "",
+   "inst": "Trinity College Dublin",
+   "title": "PANDORA: Innovative therapeutic approaches targeting mitochondria",
+   "evidence": "本轮截止已过",
+   "degree": "PhD",
+   "topic": "干性AMD、线粒体和细胞生物能、治疗评估",
+   "people": "G Jane Farrar; Sophia Millington-Ward; Naomi Chadderton",
+   "deadlineText": "2026-12-07 23:59",
+   "tz": "Europe/Dublin",
+   "iso": "2026-12-07",
+   "isoGuess": false,
+   "intake": "2027-03-01",
+   "elig": "MSCA与学历资格须按原call核",
+   "funding": [
+    [
+     "",
+     "MSCA资助招聘；本轮已过"
+    ]
+   ],
+   "skills": "分子/细胞生物学，视网膜研究，数据分析",
+   "relation": "首次纳入",
+   "next": "保留历史用于追延期或下一轮；当前不建议按正常开放投递",
+   "open": "未发现延期；不能因Apply now页壳推仍开放",
+   "url": "https://euraxess.ec.europa.eu/jobs/477780",
+   "more": [],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "WG05",
+   "status": "closed",
+   "region": "ukie",
+   "country": "Ireland",
+   "entity": "EITHNE-WALLS-2026-FUNDING-CALL",
+   "route": "",
+   "inst": "Trinity College Dublin / Royal Victoria Eye and Ear Hospital",
+   "title": "Eithne Walls Fellowship: non-clinical ophthalmology PhD variant",
+   "evidence": "本轮截止已过",
+   "degree": "PhD variant; also separate MD variants",
+   "topic": "眼科疾病研究",
+   "people": "联合导师待新call",
+   "deadlineText": "2026-03-31 17:00",
+   "tz": "页面未明确时区",
+   "iso": "2026-03-31",
+   "isoGuess": false,
+   "intake": "未公布 / 待核",
+   "elig": "science graduate；国际学费与身份待call",
+   "funding": [
+    [
+     "",
+     "4年非临床PhD版本可含学费、stipend与研究费；旧轮，不是当期承诺"
+    ]
+   ],
+   "skills": "需按新call区分PhD与临床MD",
+   "relation": "首次纳入",
+   "next": "下期追新call；保留历史而不计当前岗位",
+   "open": "未核到2027新call，不把总页标题Open to Application当开放",
+   "url": "https://www.tcd.ie/medicine/education/postgraduate/fellowships-open-to-application/",
+   "more": [],
+   "published": "未公布 / 待核",
+   "first": "2026-12-14",
+   "checked": "2026-12-14"
+  }
+ ]
+}

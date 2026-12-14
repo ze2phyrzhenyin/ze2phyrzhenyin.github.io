@@ -8,7 +8,7 @@ export default {
   lang: 'zh',
   title: '眼科博士申请',
   docTitle: '眼科博士申请：导师、项目与截止日期',
-  description: '新西兰 11 条导师路线，英国、澳大利亚、德国、美国 9 个项目；截止日期、资金条件、联系渠道和联系前要读的论文。研究日 2026-12-14。',
+  description: '新西兰 11 条导师路线，英国、澳大利亚、德国、美国 9 个项目；截止日期、资金条件、联系渠道和联系前要读的论文。研究日 2026-12-14；周报每周一更新。',
   meta: [
     '研究日 2026 年 12 月 14 日',
     '按华中科技大学眼科学硕士在读的情况整理',
@@ -1099,7 +1099,7 @@ export default {
   sourcesText: '95 条证据记录，按编号排；同一个网址支持不同主题时会出现多次，也包括历史和排除的线索，不是 95 个招生公告。研究构想、方法准备和优先顺序是本页的建议。',
 
   ui: {
-    nav: [['timeline', '截止'], ['routes', '路线'], ['materials', '材料'], ['contact', '联系'], ['offer', '录取前'], ['sources', '来源']],
+    nav: [['timeline', '截止'], ['weekly', '周报'], ['routes', '路线'], ['materials', '材料'], ['contact', '联系'], ['offer', '录取前'], ['sources', '来源']],
     home: '攻略总页',
     langName: '中文',
     skip: '跳到内容',
@@ -1145,6 +1145,7 @@ export default {
     src: '来源',
     official: '官方页面',
     days: '还有 {n} 天',
+    day1: '还有 1 天',
     today: '今天',
     passed: '已过',
     daysAfter: '{n} 天前',
@@ -1170,6 +1171,8 @@ export default {
     pct: '%',
     tz: '你所在时区',
     updated: '研究日',
+    wkNext: '下一期',
+    wkHero: '{n} 个在招的具体项目',
     version: '版本'
   }
 };
