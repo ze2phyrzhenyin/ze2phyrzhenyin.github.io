@@ -52,6 +52,15 @@ if (personalOnly) {
       if (localized !== source) await writeFile(file, localized);
     }
   }
+  // 分镜室（演示版） has a Beijing copy at zhauyoung.com/fenjing/: its card and its project page open that one.
+  for (const prefix of ['', 'zh/', 'fr/']) {
+    for (const page of ['projects/index.html', 'projects/rex-storyboard/index.html']) {
+      const file = new URL(`../dist/${prefix}${page}`, import.meta.url);
+      const source = await readFile(file, 'utf8');
+      const localized = source.replaceAll('href="https://demos.rex31.com/fenjing/', 'href="/fenjing/');
+      if (localized !== source) await writeFile(file, localized);
+    }
+  }
   console.log(`Excluded ${zhaoyangOnlyRoutes.length} zhaoyang.fr-only routes from the personal-site mirror.`);
 } else {
   await Promise.all(zhauyoungOnlyRoutes.map((route) => (
