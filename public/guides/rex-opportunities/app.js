@@ -15,7 +15,7 @@
   const sort = $('#sort');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const animations = new WeakMap();
-  const windows = ['7','14','30','all'];
+  const windows = ['7','14','30','focus','all'];
   const positionKey = 'rex-opportunities-position';
   let view = 'all', deadlineWindow = '7', saved = new Set(), toastTimer;
   try {
@@ -202,7 +202,7 @@
   function filterDeadlines(window) {
     deadlineWindow=window;
     deadlineButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.window===window)));
-    document.querySelectorAll('.deadline-list li').forEach(li=>{li.hidden=window!=='all' && Number(li.dataset.days)>Number(window);});
+    document.querySelectorAll('.deadline-list li').forEach(li=>{li.hidden = window === 'focus' ? !li.hasAttribute('data-focus') : window !== 'all' && Number(li.dataset.days) > Number(window);});
   }
   deadlineButtons.forEach(b=>b.addEventListener('click',()=>{filterDeadlines(b.dataset.window);syncURL();}));
   filterDeadlines(deadlineWindow);

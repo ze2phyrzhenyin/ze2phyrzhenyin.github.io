@@ -119,12 +119,14 @@ export async function render() {
     });
     const notices = data.notices.map((notice, index) => ({
       ...notice,
+      submitted: notice.kind === '已提交',
       kind: term('kind', notice.kind, `notices.${index}.kind`)[lang],
       label: translate(lang, notice.label, `notices.${index}.label`),
       note: translate(lang, notice.note, `notices.${index}.note`),
     }));
     return {
       lang, locale, t, events, notices,
+      checklist: t.focusReminders(notices.filter(n => n.focus && n.submitted).length, notices.filter(n => n.focus).length),
       report: stamp(data.reportDate), revised: isRevised ? stamp(data.revisedDate) : null, base: stamp(baseDate), next: stamp(data.nextReport),
       period: data.period.map(stamp), scope: translate(lang, data.scope, 'scope'), prompt: prompts[lang],
       actions: issue.actions.map(item => ({ id: item.id, text: own(item[lang]) })),
@@ -153,7 +155,7 @@ export async function render() {
 <span class="event-availability"><span>${esc(e.status)}</span><small>${esc(e.when)}</small></span><span class="priority priority-${grade.split('/')[0]}" title="${t.priorities[grade]}">${grade}<span class="sr-only"> ${t.priorities[grade]}</span></span><span class="disclosure">${chevron}</span></summary>
 <div class="event-body"><p class="event-value">${esc(e.text.value)}</p><div class="event-actions">${external(e.sources[0])}<button type="button" class="save-event" data-id="${esc(event.id)}" aria-pressed="false" hidden>${bookmark}<span>${t.saveEvent}</span></button><a class="permalink" href="#${event.id}">${t.permalink}</a></div><dl>${fieldOrder.filter(field => field !== 'value' && e.text[field]).map(field => `<div><dt>${t.labels[field]}</dt><dd>${esc(e.text[field])}</dd></div>`).join('')}</dl><div class="sources">${e.sources.slice(1).map(external).join('')}</div></div></details>`;
     };
-    const noticeHTML = n => `<li data-days="${dayDiff(n.date)}"><time datetime="${n.date}"><strong>${locale.date.notice(n.date)}</strong>${n.time ? `<small>${n.time}</small>` : ''}</time><div><a href="#${n.event}">${esc(n.label)}</a><span class="notice-kind">${esc(n.kind)}</span><p>${esc(n.note)}</p></div></li>`;
+    const noticeHTML = n => `<li data-days="${dayDiff(n.date)}"${n.focus ? ' data-focus' : ''}><time datetime="${n.date}"><strong>${locale.date.notice(n.date)}</strong>${n.time ? `<small>${n.time}</small>` : ''}</time><div><a href="#${n.event}">${esc(n.label)}</a><span class="notice-kind">${esc(n.kind)}</span><p>${esc(n.note)}</p></div></li>`;
     const alternates = languages.map(other => `<link rel="alternate" hreflang="${locales[other].hreflang}" href="${site}${base}${other}/">`).join('') + `<link rel="alternate" hreflang="x-default" href="${site}${base}en/">`;
     const switcher = languages.map(other => `<a href="../${other}/" lang="${other}" hreflang="${locales[other].hreflang}" data-language="${other}"${other === lang ? ' aria-current="page"' : ''}>${locales[other].languageName}</a>`).join('');
     const script = JSON.stringify({
@@ -191,7 +193,7 @@ export async function render() {
 <div class="filter-footer"><span id="filter-summary">${t.filterSummary}</span><button type="reset">${t.clearFilters}</button></div></form>
 <div class="list-tools"><p id="result-count" role="status" aria-live="polite">${t.resultCount.replace('{count}', v.events.length)}</p><div><label class="sort-label" hidden>${t.sort}<select id="sort"><option value="date">${t.sortDate}</option><option value="priority">${t.sortPriority}</option><option value="deadline">${t.sortDeadline}</option></select></label><button id="expand" type="button" hidden>${t.expand}</button></div></div>
 <div id="event-list">${v.events.map(eventHTML).join('\n')}</div><div id="empty" class="empty" hidden><h3>${t.emptyHeading}</h3><p>${t.emptyText}</p><button id="empty-reset" type="button">${t.clearFilters}</button></div><p class="list-footnote">${t.listFootnote}</p></section>
-<section id="deadlines"><div class="section-heading"><h2>${t.deadlinesHeading}</h2><span>${t.deadlinesFrom(v.base, v.revised)}</span></div><div class="deadline-tabs" hidden aria-label="${t.deadlineRange}"><button type="button" data-window="7" aria-pressed="true">${t.within7}</button><button type="button" data-window="14" aria-pressed="false">${t.within14}</button><button type="button" data-window="30" aria-pressed="false">${t.within30}</button><button type="button" data-window="all" aria-pressed="false">${t.allReminders}</button></div><ol class="deadline-list">${v.notices.map(noticeHTML).join('')}</ol><p class="minor">${t.deadlinesNote}</p></section>
+<section id="deadlines"><div class="section-heading"><h2>${t.deadlinesHeading}</h2><span>${t.deadlinesFrom(v.base, v.revised)}</span></div><div class="deadline-tabs" hidden aria-label="${t.deadlineRange}"><button type="button" data-window="7" aria-pressed="true">${t.within7}</button><button type="button" data-window="14" aria-pressed="false">${t.within14}</button><button type="button" data-window="30" aria-pressed="false">${t.within30}</button><button type="button" data-window="focus" aria-pressed="false">${esc(v.checklist)}</button><button type="button" data-window="all" aria-pressed="false">${t.allReminders}</button></div><ol class="deadline-list">${v.notices.map(noticeHTML).join('')}</ol><p class="minor">${t.deadlinesNote}</p></section>
 <section id="schedule"><div class="section-heading"><h2>${t.scheduleHeading}</h2></div><div class="plan-list">${v.plans.map(([time, title, text]) => `<article><span>${time}</span><div><h3>${esc(title)}</h3><p>${esc(text)}</p></div></article>`).join('')}</div><h3 class="conflict-heading">${t.conflictsHeading}</h3><div class="conflicts">${v.conflicts.map(({ ended, text: [date, title, text] }) => `<details><summary><time>${date}${ended ? ` · ${t.ended}` : ''}</time><span>${esc(title)}</span>${chevron}</summary><p>${esc(text)}</p></details>`).join('')}</div></section>
 <section id="materials"><div class="section-heading"><h2>${t.materialsHeading}</h2></div><p>${t.materialsIntro}</p><div class="materials">${v.materials.map(({ events, text: [title, demo, question, pilot] }) => `<article><h3>${esc(title)}</h3><p class="minor">${events}</p><dl><div><dt>${t.materialDemo}</dt><dd>${esc(demo)}</dd></div><div><dt>${t.materialQuestion}</dt><dd>${esc(question)}</dd></div><div><dt>${t.materialPilot}</dt><dd>${esc(pilot)}</dd></div></dl></article>`).join('')}</div><p class="minor">${t.materialsNote}</p></section>
 <section id="profile"><div class="section-heading"><h2>${t.profileHeading}</h2></div><div class="profile-list">${t.profiles.map(([title, text]) => `<div><h3>${esc(title)}</h3><p>${esc(text)}</p></div>`).join('')}</div><p class="minor">${t.profileNote}</p></section>
@@ -227,7 +229,9 @@ ${v.plans.map(row => r.plan(...row)).join('\n')}
 
 ## ${r.notices}
 
-${v.notices.map(n => r.notice(`${n.date}${n.time ? ' ' + n.time : ''}`, n.kind, n.label, n.note, `${site}${base}${lang}/#${n.event}`)).join('\n')}
+★ ${v.checklist}
+
+${v.notices.map(n => r.notice(`${n.date}${n.time ? ' ' + n.time : ''}`, n.kind, n.focus ? `★ ${n.label}` : n.label, n.note, `${site}${base}${lang}/#${n.event}`)).join('\n')}
 
 ## ${r.conflicts}
 

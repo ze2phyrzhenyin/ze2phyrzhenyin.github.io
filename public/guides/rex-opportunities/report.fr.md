@@ -1,59 +1,77 @@
-# Rapport hebdomadaire REX : événements professionnels et opportunités clients · N° 4
+# Rapport hebdomadaire REX : événements professionnels et opportunités clients · N° 5
 
-Données au 2026-12-07 (Europe/Paris). Période couverte : du 2026-12-07 au 2027-06-07.
+Données au 2026-12-14 (Europe/Paris). Période couverte : du 2026-12-14 au 2027-06-14.
 
-Périmètre : Salons et rencontres en France, en Espagne, en Allemagne, en Belgique, aux Pays-Bas, au Luxembourg et au Portugal, et offres de coopération d’entreprises européennes.
+Périmètre : Rencontres professionnelles, défis technologiques, salons, appels à intervenants et R&D collaborative en France et en Europe, dont des demandes suisses et italiennes.
 
-N° 4 du 7 décembre, comparé au n° 3 du 30 novembre. Les fiches reprises indiquent la date de leur source. Les événements passés figurent dans les archives.
+Le n° 5 ajoute 23 fiches depuis le 7 décembre. Priorités de REX : trouver un deuxième client payant en France, nouer des partenariats industriels et partager son expérience technique. La note A invite à agir rapidement. Les déplacements dépendent des rendez-vous.
 
-Un client français a signé et le logiciel de contrôle est utilisé en interne. Suivre sur six mois la R&D sur les bras robotisés, les intégrateurs et les pilotes agroalimentaires. Les notes orientent les priorités. Vérifier inscriptions, déplacements et places au cas par cas.
+Synthèse du rapport du 14 décembre. Vérifier le total TTC du SITL et le tarif anticipé d’Hispack au paiement car les pages divergent. Les fiches reprises conservent leur date de référence. Les conditions, langues, prix et places n’ont pas tous été revérifiés. Transport, hébergement et formalités d’entrée restent à vérifier.
 
-Selon le rythme du lundi déjà en place, le prochain numéro est attendu le 14 décembre vers 08:00, heure de Paris.
+Aucun nouveau marché public de logiciels ne justifie une démarche immédiate. Le hackathon d’Angers reste exclu. Aucune inscription, aucun achat ni contact dans le cadre de cette mise à jour. Le calendrier de recherche hebdomadaire est maintenu.
 
-Chaque fiche indique les champs vérifiés en dernier et la date. [Télécharger le rapport du 30 novembre (en chinois)](https://zhaoyang.fr/guides/rex-opportunities/archive/2026-11-30/report.md).
+Selon le rythme du lundi déjà en place, le prochain numéro est attendu le 21 décembre vers 08:00, heure de Paris.
+
+Chaque fiche précise la source ou la date de vérification. [Télécharger le rapport du 7 décembre (en chinois)](https://zhaoyang.fr/guides/rex-opportunities/archive/2026-12-07/report.md).
 
 A : à traiter en priorité ; B : à envisager sous conditions ; C : à surveiller. Les prix sont indiqués HT ou TTC selon la source. Démonstrations, entretiens et pilotes sont des suggestions, pas des besoins d’achat publiés.
 
 ## Actions à court terme
 
-- 9 décembre · [Vinackathon ou EnerGaïa](https://zhaoyang.fr/guides/rex-opportunities/fr/#vinackathon). Si un créneau de pitch est confirmé, un partenaire va à Lattes et l’autre au salon de l’énergie. Sinon, privilégier EnerGaïa à Montpellier.
-- 15 décembre · [Rencontrer les industriels de la robotique chez ITOPP](https://zhaoyang.fr/guides/rex-opportunities/fr/#itopp-robotics). Apporter une fiche de contrôle pour discuter du transfert des mesures vers le logiciel de stock. Le 16 décembre à Vergèze, relever les essais proposés par les PME alimentaires.
-- Rendez-vous à préparer · [Rencontres agroalimentaires à Anuga FoodTec](https://zhaoyang.fr/guides/rex-opportunities/fr/#anuga-foodtec). Décrire les besoins d’intégration en anglais et solliciter transformateurs, conditionneurs et logisticiens. Conserver le CFIA de Rennes si les rendez-vous ne se concrétisent pas.
+- Clôture le 15 janvier à 23:59 · [Préparer sa candidature au réseau des Ambassadeurs IA](https://zhaoyang.fr/guides/rex-opportunities/fr/#ambassadeurs-ia). Obtenir l’accord de sa structure. Montrer aux PME comment repérer et corriger les erreurs sur un exemple de catalogue diffusable. La mission est bénévole.
+- Ouverture le 16 décembre · [Sélectionner les défis techniques du MWC](https://zhaoyang.fr/guides/rex-opportunities/fr/#mwc-challenge). Chercher des besoins précis en extraction de catalogues, contrôle et ordres de travail. Vérifier la TVA et les critères techniques. Les rendez-vous en ligne sont indépendants du dossier ENGAGE.EU déposé le 8 décembre.
+- 14 janvier, 18:30–23:30 · [S’inscrire aux vœux des forces économiques](https://zhaoyang.fr/guides/rex-opportunities/fr/#cci-voeux). Vérifier les places et les tarifs au MEETT. L’associé mène les échanges, le responsable technique apporte trois démos sur téléphone. Partir des tâches encore gérées sur Excel pour trouver un deuxième client payant.
 
-- 7 déc. · Vérifier deux conditions. Demander à l’université de vérifier le rôle de cofondateur et l’incubation, et au Vinackathon de confirmer l’accès prestataire.
-- 8 déc. · Préparer un cas client. Préparer en français la démo catalogue et commandes. Cibler domaines viticoles ou entreprises de l’énergie.
-- 9–10 déc. · Montpellier et Lattes. Relever interfaces et doubles saisies. Le partenaire commercial identifie le contact et le prochain rendez-vous.
-- 11–14 déc. · Prototype pour la demande allemande en maintenance. Sur une fiche, montrer transcription allemande, relecture par le salarié et recherche. Lister les modèles européens et le matériel mains libres à tester.
-- 15 déc. · ITOPP · Thégra. Apporter un rapport de contrôle. Interroger les intégrateurs sur les interfaces et les conditions d’un essai sur site.
-- 16 déc. · AD’OCC · Vergèze. Confirmer l’accès prestataire avant le déplacement. À 11:00, recueillir les essais proposés par les PME alimentaires.
-- 17–20 déc. · Relancer les pilotes et préparer une intervention. Fixer le périmètre de l’essai et un prochain échange. Rédiger le résumé pour Devoxx et vérifier les éléments que le client autorise à montrer.
+- 14–15 déc. · Suivre le dossier 4YFN et la rencontre robotique. Surveiller les messages sur l’évaluation d’anglais et la sélection d’ici le 17. Confirmer sa place à Thégra et apporter une fiche de contrôle aux intégrateurs.
+- 16 déc. · Examiner les défis du MWC et les essais agroalimentaires. Consulter le portail prestataires. Confirmer l’accès avant de se rendre à Vergèze pour les échanges de 11:00 sur les essais d’IA.
+- 17 déc. · Vérifier les critères Eurostars. Vérifier les conditions françaises d’aide et d’autofinancement et les droits de partage des données agricoles avec le projet suisse.
+- 18–20 déc. · Finaliser la proposition de conférence en ligne. Suivre une erreur de catalogue de sa source à sa correction après contrôle humain. Dépôt avant le 20 décembre à 23:59.
+- 21–24 déc. · Préparer le dossier Ambassadeurs IA. Obtenir l’accord de la structure, documenter les cas clients et les usages en entrepôt. Préparer un atelier bénévole pour les PME françaises.
+- 25–27 déc. · Préparer Devoxx et la liste de prospects. Présenter l’architecture de traitement multimodal de 8 000 pages PDF. Classer prospects et partenaires par filière pour 2027 en ménageant du temps pour les études et les livraisons.
 
-## Dates limites et rappels d’ouverture
+## Candidatures, événements et échéances
 
-- 2026-12-08 23:59 CET · Date limite · ENGAGE.EU / 4YFN. Vérifier le statut de cofondateur et le parcours d’incubation auprès de l’université. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#engage)
-- 2026-12-10 · Date limite · Occitanie Invest. À engager seulement avec un produit, un chiffre d’affaires et un plan de financement précis. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#occitanie-invest)
+★ Sélection · 1/12 traité
+
+- 2026-12-14 23:59 CET · Dossier déposé · ★ ENGAGE.EU / 4YFN. Dossier déposé le 8 décembre. Clôture repoussée au 14 décembre. Suivre l’évaluation d’anglais et la sélection. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#engage)
 - 2026-12-15 · Fin de l’offre · Remise exposant MIDI MAT. Vérifier d’abord l’intérêt du secteur ; rien ne presse pour payer. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#midi-mat)
+- 2026-12-16 · Ouverture · ★ MWC Open Innovation Challenge. Examiner les défis et les critères de TVA et de solution technique. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#mwc-challenge)
+- 2026-12-17 · Ouverture · ★ Eurostars · Call 12. Vérifier le financement français et les partenaires étrangers. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#eurostars-12)
+- 2026-12-17 · Résultats attendus · ENGAGE.EU / 4YFN. Résultat attendu d’ici cette date. Consulter sa messagerie universitaire sans redéposer de dossier. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#engage)
 - 2026-12-18 · Date limite · EEN · RDRDE20261118013. Manifestations d’intérêt pour le pilote en cybersécurité industrielle. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#een-industrial-cyber)
-- 2027-01-03 · Fin de l’offre · WAICF · Expo Pass. Fin de l’offre gratuite Expo Pass. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#waicf)
+- 2026-12-20 23:59 · Date limite · ★ AI Community Days Virtual · CFP. Déposer le résumé en français ou en anglais et vérifier les droits de diffusion. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#ai-community-days)
+- 2026-12-31 · Date limite · ★ EEN · RDRCH20261102001. Vérifier les droits sur les données ou les compétences en économie agricole avant de se manifester. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#een-swiss-farm)
+- 2027-01-03 · Fin de l’offre · ★ WAICF · Expo Pass. Fin de l’offre gratuite Expo Pass. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#waicf)
 - 2027-01-03 · Fin de l’offre · E-commerce Berlin Expo. Tarif anticipé prestataire, sous réserve de disponibilité. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#ecommerce-berlin)
-- 2027-01-04 · Date limite · WAICF · Future AI Leaders. Vérifier l’expérience requise et la recommandation. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#waicf)
-- 2027-01-10 · Date limite · Devoxx France · CFP. Préparer le résumé de la démo et un cas autorisé à la diffusion. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#devoxx)
+- 2027-01-04 · Date limite · ★ WAICF · Future AI Leaders. Vérifier l’expérience requise et la recommandation. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#waicf)
+- 2027-01-04 · Date limite · ★ Agri Sud-Ouest Innovation · 1. Déposer le dossier en amont pour l’évaluation du 2027-01-28. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#agri-labellisation)
+- 2027-01-10 · Date limite · ★ Devoxx France · CFP. Préparer le résumé de la démo et un cas autorisé à la diffusion. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#devoxx)
+- 2027-01-12 08:30–10:30 · Événement · ★ Digital 113. Gratuit pour les non-adhérents. Vérifier l’adresse à l’inscription. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#digital113)
+- 2027-01-14 18:30–23:30 · Événement · ★ CCI Toulouse · Soirée des Vœux. Confirmer les places et le coût. Préparer trois démonstrations. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#cci-voeux)
+- 2027-01-15 23:59 · Date limite · ★ Ambassadeurs IA 2027–2028. Obtenir l’accord de la structure et présenter son projet de sensibilisation bénévole. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#ambassadeurs-ia)
+- 2027-01-22 · Date limite · Agri Sud-Ouest Innovation · 2. Déposer le dossier en amont pour l’évaluation du 2027-02-16. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#agri-labellisation)
 - 2027-01-31 · Date limite · Pavillon régional medFEL. Distinct de l’inscription gratuite des visiteurs professionnels. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#medfel)
 - 2027-02-02 · Date limite · Fournisseurs de technologie ISE. Date limite propre aux fournisseurs ; l’en-tête de la page affiche une autre date, générale. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#ise)
 - 2027-02-07 23:59:59 CET · Date limite · Appel à intervenants Advanced Factories. Préparer le processus réel, les résultats d’usage et les limites. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#advanced-factories)
 - 2027-02-22 · Échéance conseillée · Anuga FoodTec · B2B. Retenir la date EEN, antérieure au 26 février affiché par la plateforme. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#anuga-foodtec)
+- 2027-02-22 · Date limite · Agri Sud-Ouest Innovation · 3. Déposer le dossier en amont pour l’évaluation du 2027-03-18. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#agri-labellisation)
 - 2027-02-25 23:59 CET · Date limite · CONTACT Leipzig. Rencontres industrielles gratuites sur rendez-vous. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#contact-leipzig)
+- 2027-02-25 · Échéance conseillée · MWC · b2match. Retenir la première date. Une autre page indique le 12 mars. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#mwc-challenge)
+- 2027-03-04 14:00 · Date limite · Eurostars · Call 12. Clôture des candidatures internationales de R&D. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#eurostars-12)
+- 2027-03-08 · Fin de l’offre · SITL. Contrôler le total TTC au préalable. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#sitl)
+- 2027-04-05 · Date limite · Agri Sud-Ouest Innovation · 4. Déposer le dossier en amont pour l’évaluation du 2027-04-29. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#agri-labellisation)
+- 2027-04-06 12:00 · Date limite · France 2030 · Défi Flagships. Examiner un rôle technique en consortium. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#flagships)
 - 2027-05-04 · Date limite · Circular Valley Match. Un billet du congrès est nécessaire. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#circular-valley)
 - 2027-05-31 · Fin de l’offre · EMAF. Vérifier l’édition du formulaire gratuit pour les professionnels. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#emaf)
 
 ## Arbitrages de déplacement
 
-- 9 déc. · Vinackathon · EnerGaïa : Se répartir les visites si le créneau prestataire est confirmé. EnerGaïa se poursuit le 10 décembre.
-- 9–11 mars · CFIA · Nexus Luxembourg : Prévoir Rennes pour les deux partenaires. Se répartir les déplacements si des rendez-vous sont confirmés au Luxembourg.
-- 15–19 mars · Global Industrie · LogiMAT · FIGAN : Le responsable technique choisit Lyon ou Stuttgart selon les rendez-vous. Le partenaire agricole se rend à FIGAN. Réserver le 18 mars à Toulouse si le dossier de financement est retenu.
-- 31 mars–2 avr. · Advanced Factories · Printemps du Numérique : Si la proposition est retenue, le responsable technique intervient à Barcelone. Son partenaire peut rencontrer les PME à Toulouse.
-- 4–7 mai · Hispack · Circular Valley Match : Privilégier Barcelone pour les clients de l’emballage. Envisager Düsseldorf pour des rendez-vous confirmés en reconditionnement.
-- 19 mai–4 juin · Tech for Industry Show · EMAF : Décider séparément du badge parisien et du déplacement au Portugal, suivant les rendez-vous. Un seul partenaire peut se déplacer.
+- 2–5 févr. · ISE · FRUIT LOGISTICA · Occitanie Innov : Le responsable technique privilégie ISE en ligne et Alès sur rendez-vous. L’associé se rend au salon de Berlin.
+- 1er–4 mars · 4YFN · MWC · CONTACT : Aller à Barcelone en cas de sélection ou de rendez-vous. L’associé va à Leipzig sur rendez-vous. Échanges en ligne du 8 au 12 mars.
+- 15–19 mars · Global Industrie · LogiMAT · FIGAN : Choisir Lyon ou Stuttgart selon les rendez-vous industriels ou logistiques. L’associé se rend à Saragosse.
+- 23–26 mars · SITL · Machineering : Le responsable technique privilégie Paris. L’associé le rejoint ou choisit Bruxelles selon les rendez-vous.
+- 26–27 mai · Expo FoodTech · Advanced Engineering : Choisir Bilbao si la conférence est retenue ou Gand pour des rendez-vous matériels. L’associé suit les partenariats agroalimentaires.
+- 2–3 juin · DELIVER Europe · EMAF : Répartir Amsterdam et la région de Porto selon le coût fournisseur, les entretiens logistiques et les objectifs industriels.
 
 ## Supports à préparer
 
@@ -71,7 +89,7 @@ Pilote : Une catégorie de produits, un entrepôt, un processus. Tant que le mo
 
 ### Entreposage et logistique
 
-Pour : CONTACT · SITL · LogiMAT · transport logistic
+Pour : CCI Toulouse · CONTACT · SITL · LogiMAT · DELIVER Europe
 
 Démonstration : Réception, identification des produits, résultats de contrôle, emplacements et stocks, commandes, sorties et suivi des expéditions.
 
@@ -81,7 +99,7 @@ Pilote : Un seul sujet parmi : import des commandes, édition des documents de
 
 ### Interventions et candidatures de startup
 
-Pour : Devoxx France · Advanced Factories · Food 4 Future · ENGAGE.EU
+Pour : Ambassadeurs IA · AI Community Days · Devoxx France · Advanced Factories · CRECE
 
 Démonstration : Le problème métier, le processus d’origine, les fonctions réalisées, le périmètre d’usage réel, les résultats mesurés et les limites.
 
@@ -91,77 +109,27 @@ Pilote : Apporter des preuves distinctes pour l’usage interne, les essais par
 
 ## Événements et opportunités
 
-### Club Jeunes Entreprises · Elevator Pitch
-
-7 déc. 2026 · 18:00–21:00 · France · Toulouse · Palais Consulaire · B (à envisager sous conditions)
-Objectifs : prospection, partenariats. Statut : inscriptions closes le 2 décembre. Évolution : nouveau dans ce numéro.
-
-- Intérêt : Une minute pour présenter son entreprise. Réservé aux dirigeants qui ont créé ou repris une entreprise il y a moins de trois ans. Séance à prévoir pour les personnes déjà inscrites.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
-
-[CCI Toulouse](https://www.toulouse.cci.fr/evenement/club-des-jeunes-entreprises-elevator-pitch-2)
-
-### AI Product Sprint
-
-8 déc. 2026 · France · Toulouse · C (à surveiller)
-Objectifs : visibilité, partenariats. Statut : atelier. Évolution : suivi des éditions précédentes.
-
-- Intérêt : Atelier de La Mêlée sur le prototypage avec Softr et l’IA pour étudiants entrepreneurs.
-- Sources et vérifications : D’après le rapport du 30 novembre (n° 3).
-
-[La Mêlée](https://lamelee.com/evenement/masterclass-entrepreneuriale-ai-product-sprint-toulouse/)
-
-### EnerGaïa
-
-9–10 déc. 2026 · France · Montpellier · A (à traiter en priorité)
-Objectifs : prospection, partenariats. Statut : ouvert. Évolution : priorité revue.
-
-- Intérêt : Énergies renouvelables dans l’industrie, le bâtiment et l’agriculture ; adapté aux bons d’intervention, à l’exploitation-maintenance et aux tableaux de bord de données d’équipements.
-- Qui y va, à quel titre : Répartir les visites selon les prospects. Si le créneau du Vinackathon est confirmé, un partenaire peut aller à Lattes.
-- Inscription et dates limites : Inscription gratuite pour les visiteurs professionnels. Billet distinct pour la soirée anniversaire du 9 décembre à 18:00.
-- Tarifs : Gratuit pour les visiteurs ; tarif de la soirée non vérifié.
-- Prochaine étape : Aborder en priorité les entreprises qui ont besoin de processus de maintenance, de registres d’équipements et de gestion des bons d’intervention.
-- Interlocuteurs à rencontrer : Exploitants et responsables de maintenance d’équipements énergétiques, porteurs de projets d’énergie agricole.
-- Démonstration : Registre des équipements, rondes d’inspection, bons de réparation et historique des interventions.
-- Question d’accroche : Lors d’une panne, où sont consignés aujourd’hui le signalement, l’affectation de l’intervention et la réception des travaux ?
-- Périmètre du pilote : Limiter le périmètre aux bons d’intervention d’une catégorie d’équipements ; évaluer à part la collecte matérielle des données et le déploiement sur site.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
-
-[Inscription visiteurs](https://www.energaia.fr/fr/content/votre-profil-visiteur) · [Présentation du forum](https://www.energaia.fr/fr/content/decouvrez-le-forum)
-
-### Vinackathon
-
-9 déc. 2026 · 08:30–18:00 · France · Lattes · Mas de Saporta · A (à traiter en priorité)
-Objectifs : prospection, partenariats. Statut : places prestataires à confirmer. Évolution : nouveau dans ce numéro.
-
-- Intérêt : Les domaines apportent un problème de terrain. Les prestataires présentent leurs solutions à 13:00 et les équipes à 16:30.
-- Inscription et dates limites : Le lien partenaire mène au formulaire start-up. Vérifier auprès d’elodie.ledrean@agence-adocc.com que les dossiers sont acceptés, le tarif et la disponibilité pour le pitch de 13:00.
-- Périmètre du pilote : Montrer le catalogue du distributeur et le suivi des commandes. Demander comment le domaine rapproche stocks et ventes en ligne. Tester sur un seul catalogue.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
-
-[La Mêlée](https://lamelee.com/evenement/vinackathon-2026-3e-edition/) · [AD’OCC](https://www.agence-adocc.com/-evenements-/vinackathon-2026/) · [Vinackathon](https://lamelee.com/vinackathon/) · [Vinackathon 2026 · Inscription Startups](https://lamelee.fillout.com/t/huMgPmYkWKus)
-
-### JS&Co · Défier les GAFAM dans l’automobile
-
-10 déc. 2026 · 19:00–22:00 · France · Toulouse · B (à envisager sous conditions)
-Objectifs : prospection, partenariats. Statut : rencontre technique. Évolution : nouveau dans ce numéro.
-
-- Intérêt : Échanges à La Cantine sur le logiciel automobile et la dépendance aux plateformes.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
-
-[La Mêlée](https://lamelee.com/evenement/meetup-jsco-defier-les-gafam-dans-lautomobile/)
-
 ### Électronique de puissance et robotique chez ITOPP
 
 15 déc. 2026 · 13:30–17:30 · France · Thégra · ITOPP, 1160 route de Miers · A (à traiter en priorité)
-Objectifs : prospection, partenariats. Statut : inscription obligatoire, places limitées. Évolution : nouveau dans ce numéro.
+Objectifs : prospection, partenariats. Statut : inscription obligatoire, places limitées. Évolution : suivi des éditions précédentes.
 
 - Intérêt : AD’OCC, Cauvaldex et Mecanic Vallée réunissent Power’Occ, le CEA avec démonstration et Captronic. Point sur la robotique régionale et visite d’ITOPP à 16:00.
 - Inscription et dates limites : La page donne accès au formulaire et au covoiturage. Tarif et places restantes à confirmer.
 - Périmètre du pilote : Présenter le logiciel de contrôle et de suivi des interventions aux intégrateurs. Étudier l’acquisition des mesures, le rapport et l’écriture en base. La commande du bras, l’électricité et la certification relèvent de partenaires spécialisés.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [AD’OCC](https://www.agence-adocc.com/-evenements-/rdv-de-leco-osez-lautoconsommation-collective-796/) · [AD’OCC · Microsoft Forms](https://forms.cloud.microsoft/pages/responsepage.aspx?id=5hE9daj35UiPieK-rk0yUgrXV1BR_clMp79DfXMlv0RUMDhUSjZCMVpIMTkwMUpJQjlKSDNKRExQMy4u&route=shorturl)
+
+### La Mêlée · Petit déjeuner des adhérents
+
+15 déc. 2026 · France · Montpellier · C (à surveiller)
+Objectifs : partenariats. Statut : vérifier les conditions d’adhésion. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Confirmer l’accès et les places avant de se déplacer.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[La Mêlée · Agenda](https://lamelee.com/evenements/)
 
 ### IA et performance des PME agroalimentaires
 
@@ -170,30 +138,43 @@ Objectifs : prospection, partenariats. Statut : accès des prestataires à con
 
 - Intérêt : AD’OCC et AREA Occitanie présentent des retours industriels et l’EDIH OccitanIA. À 11:00, les entreprises identifient les essais souhaités. Visite du caveau à 12:00.
 - Inscription et dates limites : Formulaire disponible. Tarif et accès des prestataires à vérifier auprès d’elodie.ledrean@agence-adocc.com ou d’anne.chassang@areaoccitanie.com.
+- Prochaine étape : Formulaire accessible. Confirmer l’accès prestataire et les places restantes. À 11:00, relever les essais d’IA proposés par les PME.
 - Périmètre du pilote : Répartir les échanges techniques et métier entre les deux partenaires. Montrer les stocks, contrôles et anomalies. Tester un enregistrement manuel dans un atelier.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [AD’OCC](https://www.agence-adocc.com/-evenements-/rdv-de-leco-ia-et-performance-des-pme-agroalimentaires-des-solutions-concretes-pour-vos-metiers/) · [AD’OCC · Microsoft Forms](https://forms.cloud.microsoft/pages/responsepage.aspx?id=5hE9daj35UiPieK-rk0yUgrXV1BR_clMp79DfXMlv0RUREUzVk1HQTlRMFRHUktQRkdNU0VFUTNHNy4u&route=shorturl)
 
 ### JS&Co · Optimiser son SEO
 
 16 déc. 2026 · 19:00–22:00 · France · Toulouse · B (à envisager sous conditions)
-Objectifs : prospection, partenariats. Statut : rencontre gratuite. Évolution : nouveau dans ce numéro.
+Objectifs : prospection, partenariats. Statut : rencontre gratuite. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Soirée à La Cantine sur le référencement des sites d’entreprise. Vérifier le temps de trajet après la rencontre près de Montpellier.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [La Mêlée](https://lamelee.com/evenement/meetup-jsco-optimiser-son-seo-par-sami-touihri/)
 
 ### Masterclass · Trouver ses premiers clients
 
 17 déc. 2026 · France · Toulouse · B (à envisager sous conditions)
-Objectifs : prospection, partenariats. Statut : formation payante. Évolution : nouveau dans ce numéro.
+Objectifs : prospection, partenariats. Statut : formation payante. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Formation à la prospection pour créateurs d’entreprise, 90 € HT soit 108 € TTC.
 - Sources et vérifications : D’après le rapport du 7 décembre (n° 4).
 
 [CCI Toulouse](https://www.toulouse.cci.fr/produit/masterclass-trouver-ses-premiers-clients)
+
+### Agri Sud-Ouest Innovation · Labellisation
+
+Premier dépôt avant le 4 janv. 2027 · France · En ligne · B (à envisager sous conditions)
+Objectifs : financement, partenariats. Statut : quatre sessions d’évaluation. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Les experts du pôle évaluent les projets agroalimentaires, proposent des améliorations et identifient partenaires et financements. La labellisation ne garantit aucune aide.
+- Inscription et dates limites : Dépôt avant les 4 janvier, 22 janvier, 22 février ou 5 avril 2027 pour les évaluations respectives des 28 janvier, 16 février, 18 mars et 29 avril.
+- Tarifs : Gratuit pour les adhérents. Vérifier l’accès des non-adhérents et les cotisations.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[Agri Sud-Ouest Innovation](https://agrisudouest.com/labelliser-son-projet/)
 
 ### SIVAL
 
@@ -209,6 +190,17 @@ Objectifs : prospection, partenariats. Statut : inscription gratuite. Évoluti
 - Sources et vérifications : Badge visiteur professionnel gratuit et dates du 12 au 14 janvier vérifiés le 24 novembre. Les catégories de visiteurs sont celles relevées dans le formulaire le 16 novembre.
 
 [Inscription officielle 2027](https://angers.a-p-c-t.net/SIVAL/2027/preenregistrement?lang=fr) · [Informations de l’organisateur](https://www.sival-angers.com/demandez-votre-badge-pour-le-sival/)
+
+### Digital 113 · Quoi de neuf cluster : spécial plan d’action 2027
+
+12 janv. 2027 · 08:30–10:30 · France · Toulouse · A (à traiter en priorité)
+Objectifs : prospection, partenariats. Statut : gratuit, ouvert aux non-adhérents. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Au petit déjeuner sur le plan 2027, se renseigner sur les mises en relation, les projets industriels et les partenariats techniques avant d’adhérer.
+- Inscription et dates limites : Confirmer l’adresse à l’inscription. La rencontre des adhérents du 26 janvier est distincte.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[Digital 113 · Inscription](https://www.digital113.fr/event/quoi-de-neuf-cluster-special-plan-daction-2027-188/register)
 
 ### Agriflanders
 
@@ -239,6 +231,33 @@ Objectifs : prospection, partenariats. Statut : sur validation. Évolution : 
 
 [Événement et conditions d’inscription](https://www.clublr.pro/evenements/afterwork-pitch-elevator-entrepreneur-janvier-2027)
 
+### Soirée des Vœux des Forces Économiques 2027
+
+14 janv. 2027 · 18:30–23:30 · France · Toulouse · MEETT, Aussonne · A (à traiter en priorité)
+Objectifs : prospection, partenariats. Statut : lien d’inscription publié. Évolution : nouveau dans ce numéro.
+
+- Intérêt : La CCI Toulouse Haute-Garonne, le MEDEF, l’UIMM Occitanie et la FBTP31 réunissent dirigeants, décideurs et associations. Rencontrer les responsables de production, du contrôle qualité, des matériaux et des devis.
+- Qui y va, à quel titre : Y aller à deux. L’associé mène les échanges commerciaux en français. Le responsable technique montre sur téléphone les ordres de travail, le passage du catalogue au devis et la vérification des documents traités par IA.
+- Tarifs : Tarifs, places et conditions d’accès à confirmer.
+- Question d’accroche : Quels processus gérez-vous encore manuellement ou avec Excel aujourd’hui ?
+- Périmètre du pilote : Proposer un essai payant limité à un processus dans un service ou à un type de document.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[CCI Toulouse · MEETT](https://www.toulouse.cci.fr/evenement/soiree-des-voeux-des-forces-economiques-2027) · [CCI · Agenda](https://www.toulouse.cci.fr/evenements) · [CCI · Inscription](https://urlr.me/wgrVNS)
+
+### Ambassadeurs IA 2027–2028 · France
+
+Clôture le 15 janv. 2027 à 23:59 · France · En ligne · A (à traiter en priorité)
+Objectifs : visibilité, partenariats. Statut : candidatures individuelles ouvertes. Évolution : nouveau dans ce numéro.
+
+- Intérêt : La DGE a lancé l’appel le 11 décembre. Aider les PME à repérer les usages utiles de l’IA et les orienter vers des ressources techniques et des aides publiques. Développer son réseau local et sa pratique de l’oral.
+- Qui y va, à quel titre : Candidater au titre des responsabilités techniques et produit réellement exercées chez REX, avec l’accord de la structure.
+- Conditions d’accès : Il faut appartenir à une entreprise, une association ou un organisme public. La personne et sa structure doivent justifier de pratiques en IA, de compétences en transformation et d’un ancrage local ou sectoriel. Vérifier le formulaire complet. La page publique ne mentionne ni nationalité française, ni participation au capital, ni doctorat.
+- Prochaine étape : Préparer des exemples diffusables de contrôle en entrepôt, d’extraction de catalogues, de traitement documentaire et d’entrepreneuriat étudiant. La mission est bénévole et non commerciale. Éviter la promotion exclusive et toute revendication de certification publique. Aucun financement direct identifié.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[DGE · Osez l’IA](https://www.entreprises.gouv.fr/espace-entreprises/appels-a-projets-et-appels-a-manifestation-d-interet/plan-osez-lia-ambassadeurs)
+
 ### Rolling Stock Days
 
 19–20 janv. 2027 · France · Strasbourg · B (à envisager sous conditions)
@@ -263,6 +282,16 @@ Objectifs : prospection, partenariats. Statut : sur validation. Évolution : 
 
 [Site de l’événement](https://www.sirha-lyon.com/fr) · [Billetterie officielle](https://pass.sirha-lyon.com/) · [FAQ](https://www.sirha-lyon.com/fr/content/faq)
 
+### La Mêlée · Transformation numérique des collectivités
+
+21 janv. 2027 · France · En ligne · B (à envisager sous conditions)
+Objectifs : partenariats. Statut : rencontre en ligne. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Identifier les besoins logiciels et les difficultés de coordination entre services publics.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[La Mêlée · Agenda](https://lamelee.com/evenements/)
+
 ### SEPEM Rouen
 
 26–28 janv. 2027 · France · Rouen · B (à envisager sous conditions)
@@ -272,6 +301,26 @@ Objectifs : prospection, partenariats. Statut : conditions visiteurs à vérif
 - Sources et vérifications : D’après le rapport du 30 novembre (n° 3).
 
 [SEPEM Rouen](https://www.sepem-industries.com/)
+
+### Digital Apéro des Vœux à Toulouse
+
+26 janv. 2027 · 12:00–14:00 · France · Toulouse · C (à surveiller)
+Objectifs : visibilité, partenariats. Statut : réservé aux adhérents. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Les nouveaux adhérents présentent leur activité. Pour les non-adhérents, privilégier le petit déjeuner du 12 janvier.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[Digital 113](https://www.digital113.fr/event/digital-apero-des-voeux-a-toulouse-178/register)
+
+### AD’OCC · Gestion des risques dans les filières agri-agro
+
+28 janv. 2027 · France · En ligne · B (à envisager sous conditions)
+Objectifs : partenariats. Statut : webinaire. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Étudier comment les exploitations anticipent et consignent les risques de production et d’approvisionnement.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[AD’OCC](https://www.agence-adocc.com/-evenements-/webinaire-filieres-agri-agro-comment-anticiper-et-gerer-les-risques/)
 
 ### FOSDEM 2027
 
@@ -312,14 +361,14 @@ Objectifs : prospection, partenariats. Statut : inscription fournisseurs ouver
 Objectifs : prospection, partenariats. Statut : billetterie ouverte. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Fruits et légumes, technologies agricoles et logistique réunis sur un même salon ; l’occasion de vérifier l’intérêt de notre association agriculture, entreposage à l’étranger et logiciel.
-- Qui y va, à quel titre : À faire à deux de préférence, après avoir choisi entre la distribution agricole et les processus d’entrepôt.
+- Qui y va, à quel titre : L’associé rencontre les entreprises de fruits et légumes et les logisticiens à Berlin. Le responsable technique privilégie les rendez-vous ISE en ligne.
 - Inscription et dates limites : Salon réservé aux professionnels ; billets vendus uniquement en ligne.
 - Tarifs : Tarifs TTC : 49 € la journée, 89 € les trois jours, 19 € les trois jours pour les étudiants. La promotion de novembre est terminée.
 - Conditions d’accès : Statut étudiant ou professionnel selon la situation réelle de chacun ; tout module agricole inachevé est présenté comme un prototype.
 - Prochaine étape : Lister d’abord les entreprises cibles et les rendez-vous ; présenter un flux traçable de la réception à l’expédition, en passant par la transformation et le stock.
 - Question d’accroche : Du fournisseur à l’entrepôt, puis à la transformation et à l’expédition, quelles données de lot et de quantité faut-il encore saisir plusieurs fois ?
 - Périmètre du pilote : Se limiter à une catégorie de produits, un entrepôt et un processus, et consigner la façon dont sont traités les litiges de quantité et de qualité.
-- Sources et vérifications : D’après le rapport du 30 novembre (n° 3).
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [Billets officiels](https://www.fruitlogistica.com/en/trade-visitors/tickets)
 
@@ -337,6 +386,17 @@ Objectifs : visibilité, partenariats. Statut : places à confirmer. Évolutio
 - Sources et vérifications : Repris du rapport hebdomadaire du 16 novembre fourni par l’utilisateur ; statut et tarifs sont ceux relevés à cette date.
 
 [Formule Startup World](https://www.fruitlogistica.com/en/exhibit/startup-world) · [État des inscriptions de stands](https://www.fruitlogistica.com/en/exhibitors/registration)
+
+### Occitanie Innov · Rencontres entreprises
+
+4 févr. 2027 · 08:30–17:00 · France · Alès · IMT Mines Alès · A (à traiter en priorité)
+Objectifs : partenariats. Statut : diagnostic et rencontres techniques. Évolution : nouveau dans ce numéro.
+
+- Intérêt : IMT Mines Alès, Alès Myriapolis, Le Gard Rhodanien et AD’OCC mettent en relation entreprises et chercheurs. Aborder avec Diag’Innov la vision industrielle, les logiciels de bras robotisés, les plateformes de données et l’automatisation agricole.
+- Inscription et dates limites : Coût, modalités de rendez-vous et places à confirmer.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[AD’OCC](https://www.agence-adocc.com/-evenements-/occitanie-innov-sinvite-aux-rencontres-entreprises/)
 
 ### SIPRHO
 
@@ -364,9 +424,9 @@ Objectifs : visibilité, partenariats. Statut : expo Pass et Future AI Leaders
 - Tarifs : L’Expo Pass est gratuit pendant l’offre, puis affiché à 50 €. Le programme jeunes propose un nombre limité de Delegate Pass.
 - Conditions d’accès : Le M1 ne remplit pas le critère de dernière année. Vérifier la voie jeune professionnel avec un à quatre ans d’expérience pertinente en IA et une recommandation.
 - Prochaine étape : Préparer d’abord un cas métier précis ; n’envisager le déplacement qu’une fois l’intervention retenue ou des rendez-vous pris avec des entreprises identifiées.
-- Sources et vérifications : D’après le rapport du 7 décembre (n° 4).
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
-[Candidature officielle des intervenants](https://waicf.com/conference-speakers/submit-speaker/) · [Expo Pass](https://waicf.com/explore-passes/expo-pass/) · [Future AI Leaders](https://waicf.com/future-ai-leaders/)
+[Expo Pass](https://waicf.com/explore-passes/expo-pass/) · [Future AI Leaders](https://waicf.com/future-ai-leaders/) · [Candidature officielle des intervenants](https://waicf.com/conference-speakers/submit-speaker/)
 
 ### E-commerce Berlin Expo
 
@@ -381,27 +441,37 @@ Objectifs : prospection, partenariats. Statut : billet prestataire à tarif an
 ### Anuga FoodTec · Match & Innovate
 
 23–26 févr. 2027 · Allemagne · Cologne · Kölnmesse · A (à traiter en priorité)
-Objectifs : prospection, partenariats. Statut : rendez-vous B2B ouverts. Évolution : nouveau dans ce numéro.
+Objectifs : prospection, partenariats. Statut : rendez-vous B2B ouverts. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Exposants et visiteurs professionnels peuvent réserver des rendez-vous de 20 minutes avec un profil en anglais. Prendre rendez-vous avec des entreprises d’emballage alimentaire, d’automatisation ou d’intégration avant de réserver le voyage.
 - Inscription et dates limites : L’EEN indique le 22 février et b2match le 26 février. Retenir la première date pour les démarches.
 - Tarifs : Les rencontres sont gratuites. Un billet est nécessaire pour le salon. Les participants actifs peuvent en demander un à NRW.Europa. KUKA propose un formulaire distinct aux nouveaux clients. Vérifier l’attribution avant le départ.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [b2match](https://www.b2match.com/e/anuga-foodtec-2027/components/76052/info) · [EEN](https://een.ec.europa.eu/events/match-innovate-anuga-foodtec-2027) · [Koelnmesse](https://www.anugafoodtec.com/trade-fair/tickets/) · [KUKA](https://www.kuka.com/fr-fr/notre-entreprise/evenements-et-webinaires/%C3%A9v%C3%A8nements/2026/11/anuga-foodtec-2027/anuga-foodtec-2027-registration/anuga-foodtec-2027-new-customer-registration) · [b2match · Meetings](https://www.b2match.com/e/anuga-foodtec-2027/components/76052/how-it-works)
+
+### La Mêlée · Gestion des données des collectivités
+
+25 févr. 2027 · France · En ligne · B (à envisager sous conditions)
+Objectifs : partenariats. Statut : rencontre en ligne. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Étudier les besoins des services publics en qualité, partage et traçabilité des données.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[La Mêlée · Agenda](https://lamelee.com/evenements/)
 
 ### ENGAGE.EU / 4YFN
 
 1er–4 mars 2027 · Espagne · Barcelone · A (à traiter en priorité)
-Objectifs : visibilité, partenariats, financement. Statut : sur validation. Évolution : conditions mises à jour.
+Objectifs : visibilité, partenariats, financement. Statut : dossier déposé le 8 décembre, en attente. Évolution : statut actualisé.
 
-- Intérêt : Ressources universitaires pour l’entrepreneuriat, partenariats internationaux et pitchs ; il faut d’abord confirmer que nous remplissons la condition d’incubation universitaire.
+- Intérêt : Le Growth Pathway universitaire propose des pitchs, des démonstrations et des rencontres internationales. Les défis du MWC ont leur propre procédure.
 - Qui y va, à quel titre : Je me renseigne sur l’éligibilité à mon titre réel : étudiant en M1 MIAGE à l’UT Capitole et développeur chez REX. C’est à l’université ou à l’organisateur de dire si cela correspond à la définition de cofondateur actif.
-- Inscription et dates limites : Échéance affichée le 8 décembre à 23:59 CET. Le tableau clôt la phase de dépôt le 3 décembre. Vérifier auprès de l’université si eJourney accepte encore les dossiers.
+- Inscription et dates limites : Candidatures prolongées au 14 décembre à 23:59 CET. Sélection attendue d’ici le 17 décembre. Les 4YFN Awards ont clôturé le 26 octobre. La date initiale pour les conférences était le 5 novembre.
 - Tarifs : Les projets retenus reçoivent un billet de quatre jours ; une aide au déplacement n’est qu’une possibilité. Le rapport d’origine relevait un billet ordinaire à ses frais à 399 € TTC ; revérifier le prix avant tout achat.
 - Conditions d’accès : Le cofondateur actif doit être rattaché à l’université ; l’équipe doit justifier d’un passage par l’incubation ou l’accélération de l’établissement, d’un MVP utilisable, d’une validation réelle et d’un anglais courant. Je ne suis pas actionnaire de REX à ce jour ; participer au développement et être inscrit à l’UT Capitole ne font pas d’office de moi un « active co-founder ». Demander à Léa ou à l’université de confirmer l’équipe candidate et les rôles.
-- Prochaine étape : Vérifier auprès de l’université le rôle de cofondateur actif et le parcours d’incubation interne. Préparer en anglais les preuves de MVP et de validation du marché.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
+- Prochaine étape : Suivre l’évaluation d’anglais et la réponse du jury sans déposer un second dossier.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [Règlement et candidature ENGAGE](https://www.engageuniversity.eu/engage-eu-startup-growth-pathway-4yfn-barcelona-2027/) · [Site de 4YFN](https://www.4yfn.com/)
 
@@ -419,15 +489,41 @@ Objectifs : partenariats. Statut : ouvert. Évolution : suivi des éditions p
 
 [Formulaire d’inscription 2027](https://event.talentarena.tech/TalentArena27General/en/registration) · [Types de billets](https://talentarena.tech/tickets-talent-arena/)
 
+### MWC Open Innovation Challenge 2027
+
+1er–4 mars 2027 · Espagne · Barcelone · A (à traiter en priorité)
+Objectifs : prospection, partenariats. Statut : ouverture aux prestataires le 16 décembre. Évolution : nouveau dans ce numéro.
+
+- Intérêt : ACCIÓ et EEN publient les défis des entreprises. Une fois admis, les prestataires sollicitent des entretiens de 30 minutes que l’entreprise peut accepter ou refuser. Ce parcours est indépendant de la sélection ENGAGE.EU.
+- Inscription et dates limites : Sur place du 1er au 4 mars, en ligne du 8 au 12 mars. Retenir le 25 février indiqué en page d’accueil même si d’autres rubriques mentionnent le 12 mars.
+- Tarifs : Les rendez-vous sont gratuits. Vérifier séparément l’accès au salon.
+- Conditions d’accès : Il faut un numéro de TVA et une solution technique adaptée au défi. Le conseil, le marketing ou le seul développement sur mesure ne suffisent pas.
+- Prochaine étape : Cibler l’extraction de catalogues, les contrôles en entrepôt et ordres de travail ou la visualisation interactive. Préciser le degré de maturité et distinguer le sur-mesure des produits standard. Les rendez-vous en ligne restent accessibles sans sélection universitaire.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[ACCIÓ · b2match](https://www.b2match.com/e/mwc-open-innovation-challenge-2027)
+
 ### CONTACT · Business Meetings
 
 3 mars 2027 · 10:00–17:00 · Allemagne · Leipzig · Congress Center Leipzig · A (à traiter en priorité)
 Objectifs : prospection, partenariats. Statut : rencontres B2B gratuites. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Les prestataires industriels peuvent réserver des rendez-vous de 30 minutes en fabrication, contrôle, automatisation et logistique. Cinq rendez-vous pertinents constituent un repère interne pour décider du déplacement.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [b2match](https://www.b2match.com/e/contact2027) · [EEN](https://een.ec.europa.eu/events/contact-business-meetings-2027)
+
+### Eurostars · 12e appel
+
+Clôture le 4 mars 2027 à 14:00 · Europe · En ligne · B (à envisager sous conditions)
+Objectifs : financement, partenariats. Statut : ouverture le 17 décembre. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Envisager la R&D transnationale et la commercialisation en vision industrielle, logiciels pour bras robotisés ou données agricoles. Le développement web courant se prête peu à cet appel.
+- Tarifs : Selon ce numéro, le soutien aux PME françaises éligibles peut atteindre 40 % des dépenses de R&D admissibles. Contacter en amont le chargé d’innovation régional de Bpifrance et vérifier les règles nationales et le financement du solde.
+- Conditions d’accès : Une PME innovante pilote un consortium d’au moins deux entités indépendantes issues d’au moins deux pays éligibles, autour d’une innovation technologique précise.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[Eureka · Eurostars 12](https://www.eurekanetwork.org/programmes-and-calls/eurostars/eurostars-call-12-for-projects-deadline-march-2027/) · [MyEurekaProject](https://myeurekaproject.org/competition/31/overview)
 
 ### CFIA Rennes
 
@@ -440,14 +536,14 @@ Objectifs : prospection, partenariats. Statut : badge gratuit. Évolution : s
 - Tarifs : Gratuit pour les visiteurs professionnels ; exposition sur devis.
 - Conditions d’accès : Vérifier d’abord la catégorie fournisseur du formulaire ; la visite gratuite ne vaut pas exposition gratuite.
 - Prochaine étape : Sélectionner des entreprises de transformation alimentaire et d’emballage, et préparer un cas sur les lots et les enregistrements de production.
-- Sources et vérifications : Page du badge visiteur gratuit confirmée sur le site du CFIA le 24 novembre. Les catégories du formulaire d’inscription restent à vérifier.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [Demande de badge officielle](https://pass.rennes.cfiaexpo.com/form/accueil) · [Site du salon](https://www.rennes.cfiaexpo.com/en)
 
 ### Nexus Luxembourg · GO International Business Meetings
 
 9–10 mars 2027 · Luxembourg · Luxembourg-ville · Luxexpo The Box · B (à envisager sous conditions)
-Objectifs : prospection, partenariats. Statut : rencontres annoncées. Évolution : nouveau dans ce numéro.
+Objectifs : prospection, partenariats. Statut : rencontres annoncées. Évolution : suivi des éditions précédentes.
 
 - Intérêt : La chambre annonce deux jours de rendez-vous avec un billet pour la conférence. Le CFIA de Rennes a lieu en même temps. Privilégier Nexus si des rendez-vous transfrontaliers sont confirmés. Modalités à vérifier.
 - Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
@@ -475,15 +571,15 @@ Objectifs : prospection, partenariats. Statut : tarifs publiés. Évolution :
 Objectifs : prospection, partenariats, visibilité. Statut : accès visiteur gratuit annoncé. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Notre principal rendez-vous pour la prospection dans l’industrie : logiciel industriel, IA, maintenance de production, logistique et intégration d’équipements. N’engager le déplacement qu’après avoir obtenu des rendez-vous avec des entreprises cibles.
-- Qui y va, à quel titre : Nous visitons à deux, comme fournisseur de logiciels et comme exploitant d’entrepôt, ou nous étudions une présence commune.
-- Inscription et dates limites : Le n° 3 signale deux démarches distinctes pour le badge visiteur gratuit et le stand.
+- Qui y va, à quel titre : Le responsable technique choisit Lyon ou Stuttgart selon les rendez-vous. L’associé peut aller à FIGAN.
+- Inscription et dates limites : Le badge professionnel gratuit et la liste des exposants sont disponibles. Les stands font l’objet d’une demande distincte.
 - Tarifs : Badge visiteur gratuit. Stand sur devis.
 - Prochaine étape : Choisir Lyon pour les industriels ou Stuttgart pour l’intralogistique selon les rendez-vous. Le partenaire agricole peut se rendre à FIGAN.
 - Interlocuteurs à rencontrer : Responsables de production, de qualité, de maintenance, de logistique et d’informatique en usine, ainsi que fabricants d’équipements et intégrateurs de systèmes.
 - Démonstration : Relevés de contrôle, état des stocks et bons de réparation reliés entre eux.
 - Question d’accroche : Après un incident qualité, pouvez-vous retrouver directement, à partir du lot, les contrôles, les stocks et les actions menées ?
 - Périmètre du pilote : Piloter sur les enregistrements d’une catégorie d’équipements ou d’une ligne de production, en précisant les responsabilités sur les interfaces machines et la livraison sur site.
-- Sources et vérifications : D’après le rapport du 30 novembre (n° 3).
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [Site officiel et inscription exposants](https://www.global-industrie.com/) · [Concours de startups (clos)](https://www.global-industrie.com/concours-des-startups)
 
@@ -493,24 +589,24 @@ Objectifs : prospection, partenariats, visibilité. Statut : accès visiteur g
 Objectifs : prospection, partenariats. Statut : accès visiteurs et exposants publiés. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Le partenaire agricole peut rencontrer éleveurs et équipementiers. Montrer un prototype de lecture seule et aborder interfaces, alertes et collecte. La commande à distance nécessite des partenaires sur site.
-- Sources et vérifications : D’après le rapport du 30 novembre (n° 3).
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [Feria de Zaragoza](https://www.feriazaragoza.es/figan)
 
 ### LogiMAT
 
 16–18 mars 2027 · Allemagne · Stuttgart · Messe Stuttgart · A (à traiter en priorité)
-Objectifs : prospection, partenariats. Statut : conditions visiteurs à vérifier. Évolution : suivi des éditions précédentes.
+Objectifs : prospection, partenariats. Statut : billetterie ouverte. Évolution : billetterie actualisée.
 
 - Intérêt : Intralogistique, stocks, gestion des processus et automatisation ; on y cherche des fabricants d’équipements et des partenaires d’intégration logicielle.
 - Qui y va, à quel titre : Le responsable technique peut présenter le contrôle en entrepôt aux éditeurs WMS et intégrateurs pendant que le partenaire agricole participe à FIGAN.
 - Inscription et dates limites : Le 18 mars, on accède au CareerDay par l’entrée ICS du parc des expositions de Stuttgart ; après échange du billet sur place, on peut visiter LogiMAT ce jour-là. Les inscriptions au CareerDay ouvrent en février 2027.
-- Tarifs : Tarif standard non vérifié.
+- Tarifs : Le billet visiteur coûte 34 € pour une journée ou 70 € pour trois jours.
 - Conditions d’accès : Le CareerDay admet étudiants et demandeurs d’emploi ; l’entrée gratuite suppose une inscription préalable et ne vaut que pour le 18 mars.
 - Prochaine étape : Prioritaire si la cible est le système d’entrepôt et l’intégration d’équipements ; arbitrer avec Global Industrie à Lyon selon l’orientation retenue.
-- Sources et vérifications : D’après le rapport du 30 novembre (n° 3).
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
-[Site du salon](https://www.logimat-messe.de/en) · [Règles d’inscription au CareerDay](https://www.logimat-messe.de/en/fair/accompanying-programme/logimat-careerday)
+[LogiMAT · Tickets](https://www.logimat-messe.de/en/node/7458) · [Site du salon](https://www.logimat-messe.de/en) · [Règles d’inscription au CareerDay](https://www.logimat-messe.de/en/fair/accompanying-programme/logimat-careerday)
 
 ### Maintenance Antwerp
 
@@ -525,32 +621,42 @@ Objectifs : prospection, partenariats. Statut : conditions visiteurs à vérif
 ### Occitanie Invest
 
 18 mars 2027 · France · Toulouse · B (à envisager sous conditions)
-Objectifs : financement, visibilité. Statut : sur validation. Évolution : critères de financement mis à jour.
+Objectifs : financement, visibilité. Statut : candidatures au financement closes. Évolution : statut actualisé.
 
 - Intérêt : Préparation à la levée de fonds, pitch et entretiens avec des investisseurs en région ; à n’engager qu’avec un produit à financer et un emploi des fonds bien définis.
 - Qui y va, à quel titre : Un représentant habilité de REX, qui candidate sur la base du chiffre d’affaires et des comptes propres de REX.
-- Inscription et dates limites : La sélection des entreprises indique le 10 décembre. L’inscription aux rendez-vous relève d’une autre phase. Évaluer le besoin de financement à partir des comptes du candidat.
+- Inscription et dates limites : L’appel aux entreprises a pris fin le 10 décembre. Les rendez-vous d’affaires ont une inscription distincte.
 - Tarifs : Tarif non vérifié.
 - Conditions d’accès : Il faut un produit ou service différencié, du chiffre d’affaires, des finances saines et un plan de financement précis ; une startup doit disposer d’au moins six mois de trésorerie. L’édition vise officiellement des levées de 500 000 € à 15 millions d’euros. Les revenus d’une autre entité ne peuvent pas tenir lieu de justificatifs pour REX.
-- Prochaine étape : Avant le 10 décembre, arrêter le produit, le chiffre d’affaires et l’emploi des fonds ; si l’objectif principal est de décrocher des commandes de développement sur mesure, aller d’abord sur les salons de prospection.
-- Sources et vérifications : D’après le rapport du 7 décembre (n° 4).
+- Prochaine étape : Surveiller les rendez-vous à venir. Privilégier les salons professionnels pour la prospection.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [Modalités de candidature des entreprises](https://www.occitanie-invest.com/entreprises/) · [Appel à candidatures AD’OCC](https://www.agence-adocc.com/presse/communique-de-presse-occitanie-invest-ouverture-de-lappel-a-candidatures/)
 
 ### SITL
 
 23–25 mars 2027 · France · Paris · Porte de Versailles · A (à traiter en priorité)
-Objectifs : prospection, partenariats. Statut : billetterie visiteurs pas encore ouverte. Évolution : suivi des éditions précédentes.
+Objectifs : prospection, partenariats. Statut : tarif anticipé professionnel disponible. Évolution : billetterie actualisée.
 
 - Intérêt : Prospection dans l’entreposage et la logistique en France : stocks, commandes, interfaces et automatisation des documents.
-- Qui y va, à quel titre : Nous y allons à deux et présentons l’exploitation réelle avec les flux logiciels.
-- Inscription et dates limites : La billetterie visiteurs n’est pas ouverte, mais on peut s’abonner aux notifications ; les demandes exposants sont possibles.
-- Tarifs : Prévente 100 € HT, sur place 200 € HT. La billetterie n’était pas ouverte lors du n° 3.
-- Conditions d’accès : S’abonner aux notifications ne vaut pas obtention d’un badge.
-- Prochaine étape : Dresser d’abord la liste des entreprises cibles ; une fois les règles publiées, choisir entre visite et exposition.
-- Sources et vérifications : D’après le rapport du 30 novembre (n° 3).
+- Qui y va, à quel titre : Le responsable technique privilégie Paris. Son associé le rejoint selon les rendez-vous clients.
+- Inscription et dates limites : La billetterie 2027 est ouverte. Vérifier le tarif anticipé avant le 8 mars.
+- Tarifs : La billetterie affiche 100 € TTC. L’ancienne page visiteurs indique encore 100 € HT et une ouverture à venir. Vérifier le total TTC avant paiement.
+- Conditions d’accès : Les visiteurs éligibles peuvent demander des rendez-vous sur MySITL. Le billet ne garantit aucun entretien.
+- Prochaine étape : Cibler les entrepôts et transporteurs avant d’engager les frais.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
-[FAQ officielle](https://www.sitl.eu/fr-fr/infos-pratiques/faq.html) · [Informations visiteurs](https://www.sitl.eu/fr-fr/participer/decouvrir-le-salon.html) · [SITL · Visite](https://www.sitl.eu/fr-fr/infos-pratiques/preparer-votre-visite.html)
+[SITL · Billetterie 2027](https://www.sitl.eu/fr-fr/billetterie.html) · [FAQ officielle](https://www.sitl.eu/fr-fr/infos-pratiques/faq.html) · [Informations visiteurs](https://www.sitl.eu/fr-fr/participer/decouvrir-le-salon.html) · [SITL · Visite](https://www.sitl.eu/fr-fr/infos-pratiques/preparer-votre-visite.html)
+
+### Machineering
+
+24–26 mars 2027 · Belgique · Bruxelles · Brussels Expo · B (à envisager sous conditions)
+Objectifs : prospection, partenariats. Statut : billetterie visiteurs à confirmer. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Présenter la gestion de stock, les fiches de contrôle et les interfaces logicielles aux responsables achats, production, maintenance, qualité et logistique. Stand sur devis.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[Machineering](https://www.machineering.eu/en/home/)
 
 ### Advanced Factories
 
@@ -565,14 +671,14 @@ Objectifs : visibilité, prospection, partenariats. Statut : sur validation. �
 - Prochaine étape : Le cas du contrôle de produits électroniques peut être proposé : expliquer comment les résultats de contrôle sont reliés aux stocks et aux entrées-sorties, et indiquer le périmètre d’usage réel, les résultats mesurés et les limites.
 - Démonstration : Sujet envisagé : dans un entrepôt de produits électroniques, comment relier contrôle, stocks et entrées-sorties en un flux traçable.
 - Périmètre du pilote : N’exposer que les fonctions et les résultats étayés par des preuves ; distinguer la logique métier classique, l’automatisation et ce qui relève réellement de l’IA.
-- Sources et vérifications : Page de l’appel et date limite du 7 février à 23:59:59 CET vérifiées auprès de l’organisateur le 24 novembre. Les limites des pièces jointes viennent du premier relevé ; consulter le règlement de l’édition avant de déposer.
+- Sources et vérifications : Le n° 5 indique une clôture le 7 février. Revérifier les limites de pièces jointes des éditions précédentes.
 
 [Appel à intervenants](https://www.advancedfactories.com/en/congress/call-speakers-advancedfactories/) · [Dépôt des propositions](https://www.advancedfactories.com/en/congress/call-speakers-application-advancedfactories/) · [Règlement de l’édition (PDF)](https://www.advancedfactories.com/app/uploads/sites/3/2026/10/cfs_af27_en.pdf)
 
 ### Food Hotel Tech
 
 31 mars au 1er avr. 2027 · France · Paris · Paris Expo, Hall 7.1 · C (à surveiller)
-Objectifs : prospection, partenariats. Statut : préinscription visiteurs. Évolution : nouveau dans ce numéro.
+Objectifs : prospection, partenariats. Statut : préinscription visiteurs. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Gestion des commandes, IA et exploitation dans l’hôtellerie-restauration. La liste d’intérêt visiteurs est distincte du concours de start-up, dont le règlement reste à publier.
 - Sources et vérifications : D’après le rapport du 7 décembre (n° 4).
@@ -597,7 +703,7 @@ Objectifs : prospection, partenariats. Statut : badge gratuit. Évolution : s
 ### Printemps du Numérique
 
 1er–2 avr. 2027 · France · Toulouse · Palais Consulaire · A (à traiter en priorité)
-Objectifs : prospection, partenariats. Statut : gratuit, inscriptions à venir. Évolution : nouveau dans ce numéro.
+Objectifs : prospection, partenariats. Statut : gratuit, inscriptions à venir. Évolution : suivi des éditions précédentes.
 
 - Intérêt : La CCI accueille les dirigeants et salariés de PME pour plus de 60 ateliers. Proposer une intervention sur l’automatisation d’un processus à partir d’un cas client. Appel public à intervenants à confirmer.
 - Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
@@ -619,13 +725,25 @@ Objectifs : prospection, partenariats. Statut : billetterie à confirmer. Évo
 
 [Billetterie officielle](https://www.hannovermesse.de/en/for-visitors/tickets/index-2)
 
+### France 2030 · Défi Flagships
+
+Clôture le 6 avr. 2027 à 12:00 · France · En ligne · C (à surveiller)
+Objectifs : financement, partenariats. Statut : surveiller les consortiums. Évolution : nouveau dans ce numéro.
+
+- Intérêt : R&D sur les sous-systèmes innovants pour la robotique, les équipements intelligents et les drones. Examiner un rôle de partenaire technique avec le CEA, des intégrateurs ou des universités.
+- Tarifs : La première phase prévoit de 50 000 € à 100 000 € pour le montage. La seconde porte généralement sur des projets collaboratifs de plusieurs millions d’euros.
+- Conditions d’accès : Le consortium doit associer grande entreprise ou ETI, entreprise émergente et organisme de recherche. Une intégration classique ne suffit pas. Privilégier un rôle de partenaire pour REX.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[DGE · Défi Flagships](https://www.entreprises.gouv.fr/espace-entreprises/appels-a-projets-et-appels-a-manifestation-d-interet/defi-flagships-sous) · [Bpifrance](https://www.bpifrance.fr/nos-appels-a-projets-concours/appel-a-projets-defi-flagships)
+
 ### Devoxx France
 
 7–9 avr. 2027 · France · Paris · Palais des Congrès · A (à traiter en priorité)
 Objectifs : visibilité. Statut : appel à conférences ouvert. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Proposer une démo Tools-in-Action de 30 minutes sur la conversion de 8 000 pages PDF en base produits vérifiable. Montrer extraction multimodale, revue, reprises, coûts et contrôle humain. Obtenir l’autorisation du client pour toute donnée présentée.
-- Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [Devoxx France](https://www.devoxx.fr/presenter) · [CFP](https://devoxxfr2027.cfp.dev)
 
@@ -643,6 +761,18 @@ Objectifs : prospection, partenariats. Statut : billetterie visiteurs pas enco
 - Sources et vérifications : Repris du rapport hebdomadaire du 16 novembre fourni par l’utilisateur ; statut et tarifs sont ceux relevés à cette date.
 
 [Inscription visiteurs officielle](https://www.webwinkelvakdagen.nl/bezoekers/gratis-tickets)
+
+### AI Community Days Virtual · Responsible AI & the EU AI Act
+
+13 avr. 2027 · En ligne · En ligne · Microsoft Teams · A (à traiter en priorité)
+Objectifs : visibilité. Statut : clôture le 20 décembre. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Illustrer la gouvernance, la transparence, la traçabilité des erreurs et le contrôle humain par l’extraction multimodale de catalogues.
+- Inscription et dates limites : Dépôt avant le 20 décembre à 23:59. La conférence de 30 minutes en français ou en anglais sera enregistrée et publiée. Anonymiser les données clients ou obtenir une autorisation de diffusion.
+- Démonstration : Titre proposé en anglais : Building Reliable AI Workflows for SMEs : Human Validation, Traceability and Data Quality.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[AI Community Days · CFP](https://aicommunitydays.ai/cfp/aicd-virtual-08)
 
 ### Empack
 
@@ -697,7 +827,7 @@ Objectifs : prospection, partenariats, visibilité. Statut : billetterie visit
 - Démonstration : Recherche croisée entre lots, commandes, entrées-sorties et preuves de livraison.
 - Question d’accroche : Lors d’un transfert entre entrepôts ou d’une remise au transporteur, quelle partie des informations de lot se perd le plus facilement ?
 - Périmètre du pilote : Tester le suivi dans un entrepôt, sur un type de fruits ou de légumes ; évaluer à part le matériel de chaîne du froid et les interfaces.
-- Sources et vérifications : D’après le rapport du 30 novembre (n° 3).
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [Badge visiteur](https://medfel.com/entree-gratuite/) · [Pavillon AD’OCC](https://www.agence-adocc.com/-evenements-/medfel-2027/)
 
@@ -714,20 +844,20 @@ Objectifs : prospection, partenariats. Statut : rencontres ouvertes. Évolutio
 ### Hispack
 
 4–7 mai 2027 · Espagne · Barcelone · A (à traiter en priorité)
-Objectifs : prospection, partenariats, visibilité. Statut : à confirmer. Évolution : suivi des éditions précédentes.
+Objectifs : prospection, partenariats, visibilité. Statut : inscription pro en ligne, prix à confirmer. Évolution : billetterie actualisée.
 
 - Intérêt : Rendez-vous important pour la prospection dans l’entreposage et la logistique : emballage, étiquetage, logistique, automatisation et robotique ; on y trouve des fabricants d’équipements et des intégrateurs.
 - Qui y va, à quel titre : Nous visitons à deux, comme exploitant d’entrepôt et comme fournisseur de logiciels, ou nous étudions une présence commune.
-- Inscription et dates limites : La page de contact et de candidature exposants est ouverte ; inscription et tarifs visiteurs non vérifiés.
-- Tarifs : Tarifs visiteurs non vérifiés ; stands sur devis.
-- Prochaine étape : Préparer le cas d’entreposage et la liste des partenaires visés, puis attendre l’ouverture des inscriptions visiteurs ou des rendez-vous d’affaires ; ne pas acheter de stand pour l’instant.
+- Inscription et dates limites : La page visiteurs comporte encore des dates provisoires. Les exposants ont un autre formulaire.
+- Tarifs : Deux tarifs anticipés apparaissent, 0 € et 9 €. Prévoir la possibilité d’un billet payant.
+- Prochaine étape : Vérifier le tarif final de cette édition et contacter les équipementiers et intégrateurs.
 - Interlocuteurs à rencontrer : Fabricants de matériel d’emballage, intégrateurs d’automatisation d’entrepôt, responsables d’exploitation logistique et d’informatique.
 - Démonstration : Étiquetage, contrôle, entrée en stock, préparation de commandes et sortie, enchaînés dans un même suivi.
 - Question d’accroche : Comment les données produites par vos équipements arrivent-elles aujourd’hui dans les systèmes de stock et de commande ?
 - Périmètre du pilote : Commencer par raccorder les données d’un type d’étiquette ou d’une machine ; évaluer la documentation d’interface, la mise au point sur site et les limites de la maintenance.
-- Sources et vérifications : D’après le rapport du 30 novembre (n° 3).
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
-[Site de l’événement](https://www.hispack.com/en/) · [Contact exposants](https://www.hispack.com/en/participation-form/)
+[Hispack · Register](https://www.hispack.com/en/register/) · [Site de l’événement](https://www.hispack.com/en/) · [Contact exposants](https://www.hispack.com/en/participation-form/)
 
 ### EU-Startups Summit
 
@@ -744,16 +874,38 @@ Objectifs : financement, visibilité. Statut : candidatures en décembre. Évo
 
 [Site officiel du Summit](https://www.eu-startups.com/summit/)
 
+### Transports & Logistics Intralogistics 360
+
+18–20 mai 2027 · Pays-Bas · Amsterdam · Beurs van Berlage · B (à envisager sous conditions)
+Objectifs : prospection, partenariats. Statut : accès professionnel sur validation. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Rendez-vous individuels autour de projets d’achat en entreposage et transport. Entrée gratuite sur demande pour les visiteurs professionnels. Les éditeurs doivent demander les tarifs des stands et rendez-vous.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[Weyou Group](https://www.transports-logistics-storage-one-to-one-meetings.nl/en/) · [Visit](https://www.transports-logistics-storage-one-to-one-meetings.nl/en/visit/)
+
 ### Tech for Industry Show
 
 19–20 mai 2027 · France · Paris · Paris Expo, Hall 7.1 · B (à envisager sous conditions)
-Objectifs : prospection, partenariats. Statut : billetterie publiée. Évolution : nouveau dans ce numéro.
+Objectifs : prospection, partenariats. Statut : billetterie publiée. Évolution : suivi des éditions précédentes.
 
 - Intérêt : IA industrielle, robotique, MES, ERP et logistique. Prendre rendez-vous avec des industriels en qualité de prestataire logiciel avant l’achat.
 - Tarifs : Badge standard à 352 € TTC. L’accès gratuit des décideurs industriels dépend de la fonction exercée. Salon professionnel.
 - Sources et vérifications : Page de l’organisateur consultée le 7 décembre. Les places disponibles restent à confirmer auprès de lui.
 
 [Tech for Industry Show](https://www.techforindustryshow.com/e/2027/fr/content/ticketing) · [Viparis](https://www.viparis.com/en/news-events/events/tech-for-industry-show-2)
+
+### CRECE · Concours Régional des Étudiants Créateurs d’Entreprises
+
+25 mai 2027 · France · Toulouse · Palais Consulaire de Toulouse · A (à traiter en priorité)
+Objectifs : financement, visibilité. Statut : finale confirmée, inscriptions à venir. Évolution : nouveau dans ce numéro.
+
+- Intérêt : La 26e édition se déroule de janvier à la finale du 25 mai. La dotation globale dépasse 20 000 € sans garantie de gain individuel.
+- Conditions d’accès : Étudiants et jeunes diplômés des établissements partenaires peuvent concourir seuls ou en équipe, avant ou après création. Confirmer l’éligibilité en M1 MIAGE avec le SNEE auprès d’UT Capitole.
+- Prochaine étape : Présenter un projet réellement porté par le candidat. Le travail de développement ne confère pas le statut juridique de fondateur de REX SAS.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[CCI Toulouse · CRECE](https://www.toulouse.cci.fr/produit/crece-concours-regional-des-etudiants-createurs-dentreprises)
 
 ### Expo FoodTech / Food 4 Future World Summit
 
@@ -765,10 +917,20 @@ Objectifs : visibilité, partenariats. Statut : appel à conférences ouvert. 
 
 [Expo FoodTech](https://www.expofoodtech.com/congress/call-for-speakers-application/) · [Bilbao Exhibition Centre](https://bilbaoexhibitioncentre.com/en/eventos/food-4-future-2027/)
 
+### Advanced Engineering
+
+26–27 mai 2027 · Belgique · Gand · Flanders Expo · B (à envisager sous conditions)
+Objectifs : partenariats. Statut : gratuité à confirmer. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Rencontrer les spécialistes des capteurs, du logiciel embarqué et du prototypage pour les bras robotisés, les tests matériels et la vision industrielle. Le site reprend aussi des informations de 2025 et 2026.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[Advanced Engineering](https://www.ae-expo.be/en/) · [Register](https://www.ae-expo.be/en/register/)
+
 ### EMAF
 
 1er–4 juin 2027 · Portugal · Matosinhos · Exponor · B (à envisager sous conditions)
-Objectifs : prospection, partenariats. Statut : liste des exposants publiée. Évolution : nouveau dans ce numéro.
+Objectifs : prospection, partenariats. Statut : liste des exposants publiée. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Parmi les exposants figurent AMMA AUTOMATION, Albipack, Cachapuz, 4Lean, Bresimar Automação et Atlas Copco. Pistes respectives : automatisation, emballage, pesage, amélioration des processus, intégration et maintenance. Besoins d’achat à vérifier.
 - Tarifs : L’accès professionnel est annoncé gratuit jusqu’au 31 mai. Le bas de page conserve d’anciennes dates. Vérifier l’édition du formulaire et la confirmation avant de réserver.
@@ -776,10 +938,32 @@ Objectifs : prospection, partenariats. Statut : liste des exposants publiée. 
 
 [Exponor](https://exponor.pt/en/emaf/exhibitor-list/) · [Exponor · Bilhetes](https://exponor.pt/en/emaf/ticket-office/)
 
+### DELIVER Europe
+
+2–3 juin 2027 · Pays-Bas · Région d’Amsterdam · TAETS Art & Event Park · B (à envisager sous conditions)
+Objectifs : prospection, visibilité, partenariats. Statut : partenariat sur devis. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Rendez-vous avec les décideurs du commerce, du e-commerce et de la logistique. Montrer les contrôles en entrepôt, la synchronisation des stocks, les commandes et l’extraction de données produit.
+- Conditions d’accès : Le programme Hosted Buyer exige un budget et des responsabilités d’achat dans la distribution. L’expérience en entrepôt à l’étranger ne suffit pas pour obtenir la prise en charge du voyage.
+- Prochaine étape : Demander un devis pour les rendez-vous, les démonstrations et les interventions. Si le coût est élevé, privilégier SITL ou LogiMAT.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[DELIVER · Sponsors](https://www.deliver.events/europe/sponsors)
+
+### EPHJ
+
+8–11 juin 2027 · Suisse · Genève · Palexpo · B (à envisager sous conditions)
+Objectifs : partenariats, prospection. Statut : billets et liste des exposants prévus en mars. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Cibler la mécanique de précision, les microtechnologies, l’horlogerie et le matériel médical pour le contrôle visuel, les tests d’équipements et la traçabilité.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[EPHJ · Visit](https://www.ephj.ch/en/visit/) · [EPHJ · Exposer](https://www.ephj.ch/exposer/)
+
 ### Plateforme B2B industrielle allemande
 
 Recherche de partenaires · Allemagne · En ligne · B (à envisager sous conditions)
-Objectifs : partenariats. Statut : recherche de partenaires. Évolution : nouveau dans ce numéro.
+Objectifs : partenariats. Statut : recherche de partenaires. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Recherche des partenaires pour une plateforme multilingue et des flux IA. La France ne figure pas dans les pays ciblés. Vérifier l’éligibilité.
 - Sources et vérifications : D’après le rapport du 7 décembre (n° 4).
@@ -799,7 +983,7 @@ Objectifs : partenariats. Statut : recherche de partenaires. Évolution : sui
 ### Pilote allemand en cybersécurité industrielle et IA
 
 Recherche de partenaires · Allemagne · En ligne · C (à surveiller)
-Objectifs : partenariats. Statut : recherche de partenaires. Évolution : nouveau dans ce numéro.
+Objectifs : partenariats. Statut : recherche de partenaires. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Les PME industrielles françaises et allemandes peuvent tester les outils. Les fournisseurs doivent disposer de composants matures. Conditions d’établissement et de contrôle dans l’UE ou l’EEE. Manifestations d’intérêt avant le 18 décembre.
 - Sources et vérifications : D’après le rapport du 7 décembre (n° 4).
@@ -809,7 +993,7 @@ Objectifs : partenariats. Statut : recherche de partenaires. Évolution : nou
 ### Codéveloppement logiciel en Italie
 
 Recherche de partenaires · Italie · En ligne · B (à envisager sous conditions)
-Objectifs : partenariats. Statut : recherche de partenaires. Évolution : nouveau dans ce numéro.
+Objectifs : partenariats. Statut : recherche de partenaires. Évolution : suivi des éditions précédentes.
 
 - Intérêt : La France est ciblée. Pistes de codéveloppement, de test et de livraison en logistique, tourisme et services industriels. Budget à négocier.
 - Sources et vérifications : D’après le rapport du 7 décembre (n° 4).
@@ -824,7 +1008,7 @@ Objectifs : partenariats. Statut : recherche de partenaires. Évolution : sui
 - Intérêt : TRDE20260723020. L’entreprise veut conserver les savoirs des techniciens proches de la retraite. Un essai concluant pourrait être étendu à trois autres entreprises.
 - Conditions d’accès : Capture mains libres, transcription et recherche en allemand, intégration bureautique et modèles européens interchangeables. Validation par les salariés avant diffusion. Éviter la captation en continu.
 - Périmètre du pilote : Tester sur une intervention autorisée : capture, transcription, validation par le salarié et recherche. Chercher un partenaire matériel. Budget et engagement d’achat à confirmer.
-- Sources et vérifications : Cahier des besoins consulté le 7 décembre auprès du réseau EEN.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [EEN](https://een.ec.europa.eu/partnering-opportunities/northern-german-company-machinery-maintenance-sector-seeking-digital) · [EEN GalacteaPlus](https://www.galacteaplus.es/servicios/detalle.php?ceneo=TRDE20260723020)
 
@@ -838,6 +1022,28 @@ Objectifs : partenariats. Statut : recherche de partenaires. Évolution : sui
 
 [EEN](https://een.ec.europa.eu/partnering-opportunities/maltese-company-seeks-technology-partners-rd-institutions-or-domain)
 
+### R&D suisse sur les filières agricoles · RDRCH20261102001
+
+Manifestation d’intérêt avant fin décembre 2026 (31/12) · Suisse · En ligne · A (à traiter en priorité)
+Objectifs : partenariats. Statut : r&D collaborative Eurostars. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Une PME suisse modélise le coût de la réduction des émissions dans les filières végétales et animales, des coûts de production aux prix. La recherche de partenaires n’engage aucune commande.
+- Conditions d’accès : L’équipe recherche des spécialistes de l’économie agricole ou des partenaires pouvant autoriser l’usage de données réelles d’exploitation, de coûts et de filière et valider le modèle. Les seules compétences logicielles ne suffisent pas.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[EEN · RDRCH20261102001](https://een.ec.europa.eu/partnering-opportunities/seeking-eurostars-partners-farm-economics-expertise-and-real-farm-supply)
+
+### Partenariat italien en suivi environnemental agricole et industriel
+
+Échéance à confirmer · Italie · En ligne · B (à envisager sous conditions)
+Objectifs : partenariats. Statut : recherche de partenaires commerciaux et intégrateurs. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Une PME italienne cherche des distributeurs et intégrateurs de solutions modulaires de suivi environnemental pour l’agriculture, l’élevage, l’agroalimentaire et l’industrie.
+- Périmètre du pilote : Étudier une intégration de leurs équipements par REX via API. Clarifier les droits en France, le coût d’achat, la pose, le SAV et la propriété intellectuelle. Aucun accord conclu.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[EEN](https://een.ec.europa.eu/partnering-opportunities/italian-sme-seeking-commercial-agreements-modular-solution-environmental)
+
 ### World FIRA
 
 2027 · dates à annoncer · France · Région toulousaine · C (à surveiller)
@@ -848,9 +1054,19 @@ Objectifs : prospection, partenariats, visibilité. Statut : à confirmer. Év
 - Inscription et dates limites : Le site annonce un retour en 2027, sans date précise ; on ne peut donc pas le compter dans la période de six mois couverte ici.
 - Tarifs : Non publié.
 - Prochaine étape : Attendre les dates et les règles d’inscription et d’exposition.
-- Sources et vérifications : Données du premier relevé du 15 novembre.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [Annonce officielle](https://world-fira.com/fr/home-fr/)
+
+### Breakbulk Europe
+
+Clôture des propositions à vérifier · À confirmer · À confirmer · B (à envisager sous conditions)
+Objectifs : visibilité. Statut : intervention à confirmer. Évolution : nouveau dans ce numéro.
+
+- Intérêt : Envisager une intervention sur la logistique internationale. Vérifier l’ouverture, les dates et les modalités de dépôt.
+- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+
+[Breakbulk · Agenda](https://europe.breakbulk.com/live-agenda)
 
 ## Prompt de recherche complet
 

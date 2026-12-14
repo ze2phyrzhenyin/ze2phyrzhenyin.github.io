@@ -57,7 +57,7 @@ try {
     ok(`${lang} ${width}: no overflow with every event open`, await overflow(page) <= 1, String(await overflow(page)));
     await page.evaluate(() => document.querySelectorAll('details').forEach(e => { e.open = true; }));
     ok(`${lang} ${width}: no overflow with prompt and notes open`, await overflow(page) <= 1, String(await overflow(page)));
-    if (shots) { await page.locator('#vinackathon').scrollIntoViewIfNeeded(); await page.screenshot({ path: `${shots}/rex-${lang}-${width}-event.png`, animations: 'disabled' }); }
+    if (shots) { await page.locator('#ambassadeurs-ia').scrollIntoViewIfNeeded(); await page.screenshot({ path: `${shots}/rex-${lang}-${width}-event.png`, animations: 'disabled' }); }
     // Theme toggle: switches, relabels in the page's language, persists after a reload.
     const toggle = page.locator('#theme-toggle');
     const before = await toggle.textContent();
@@ -96,6 +96,10 @@ try {
     await page.locator('[data-view="all"]').click();
     await page.locator('[data-window="7"]').click();
     ok(`${lang}: 7-day reminders`, await page.locator('.deadline-list li:not([hidden])').count() === dueCount(7));
+    await page.locator('[data-window="focus"]').click();
+    const checklist = await page.locator('.deadline-list li:not([hidden]) a').evaluateAll(nodes => nodes.map(n => n.hash.slice(1)));
+    assert.deepEqual(checklist, data.notices.filter(n => n.focus).map(n => n.event));
+    ok(`${lang}: checklist includes both January reminders`, checklist.length === 12 && checklist.at(-1) === 'ambassadeurs-ia' && new URL(page.url()).searchParams.get('due') === 'focus');
     await page.locator('[data-window="30"]').click();
     ok(`${lang}: 30-day reminders`, await page.locator('.deadline-list li:not([hidden])').count() === dueCount(30) && new URL(page.url()).searchParams.get('due') === '30');
     await page.locator('[data-window="7"]').click();
@@ -158,10 +162,10 @@ try {
   await page.waitForFunction(() => document.getElementById('country')?.value === 'DE');
   ok('legacy URL: redirects to English with query and anchor', new URL(page.url()).hash === '#logimat');
   ok('legacy URL: label values resolve to filter keys', (await visible(page)).length === germanLogistics && new URL(page.url()).searchParams.get('sector') === 'logistics');
-  await page.goto(`${base}?lang=zh&view=new#vinackathon`);
+  await page.goto(`${base}?lang=zh&view=new#ambassadeurs-ia`);
   await page.waitForURL(url => url.pathname.endsWith('/rex-opportunities/zh/'));
   await page.locator('#filters').waitFor({ state: 'visible' });
-  ok('legacy URL: lang=zh opens Chinese', page.url().endsWith('/zh/?view=new#vinackathon') && (await visible(page)).length === additions);
+  ok('legacy URL: lang=zh opens Chinese', page.url().endsWith('/zh/?view=new#ambassadeurs-ia') && (await visible(page)).length === additions);
   await page.close();
   await context.close();
 

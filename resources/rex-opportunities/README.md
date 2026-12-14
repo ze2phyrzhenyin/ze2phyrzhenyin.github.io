@@ -53,10 +53,13 @@ Before replacing a dated snapshot, retain its events, report and prompt under
 `archive/YYYY-MM-DD/`, then update `issue` in `locales.mjs` (priorities, calendar,
 plans, clashes, materials, archive rows) for the three languages.
 
-Issue 4 (7 December 2026) covers 7 December 2026 to 7 June 2027. The Chinese
-research notes for issues 3 and 4 and the 24 November revision are available in
-the archive. The current guide integrates both weeks, with 59 records, including
-6 published partnership requests and 15 additions since issue 3, and 15 reminders.
+Issue 5 covers 14 December 2026 to 14 June 2027. The Chinese archive has
+the issue 4 snapshot and the issue 5 research notes. Of 77 entries, 23 are
+new since issue 4, and eight are published partnership requests. Of 30 dated
+reminders, 12 have `focus: true` for the editorial checklist (`?due=focus#deadlines`).
+The submitted count reflects the report date. Opening dates are separate from
+application deadlines. For calls without a meeting, the labelled submission
+deadline is used for sorting. The regular weekly prompt remains unchanged.
 For EEN calls, `type: "partnership"` enables the business requests filter. Keep
 the event date empty and distinguish a response deadline from profile validity.
 
@@ -97,13 +100,12 @@ GUIDE_URL=http://127.0.0.1:4328 GUIDE_PLAYWRIGHT_MODULE=<playwright module> \
 `public/`): overflow with everything collapsed and expanded, theme toggle and
 persistence, filters, accent-insensitive search, favourites, reminder ranges, prompt
 download equality, language switching with state, the legacy root URL and a no-JavaScript
-pass. On 2026-11-26 it passed 141 checks with Playwright 1.65 and Chromium headless shell 1254;
-layouts were also reviewed at 320 and 768 px.
+pass. On 2026-12-14 it passed 144 checks with Playwright 1.65 and Chromium headless shell 1254.
 
 `scripts/tests/rex-opportunities-browser.js` is the earlier in-page test function for
 the Chinese page (evaluate its source in a preview tab).
 
 Publish after committing and pushing through the inventory-backed `siteweb-rex`
-deployer, followed by public content checks and required rex-ovh cleanup. This
+deployer, followed by public content checks and required cleanup on rex-cli and rex-ovh. This
 standalone change does not require a second personal-site origin release or a
 business-service restart.
