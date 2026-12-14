@@ -80,6 +80,13 @@ The first issue (2026-12-14) was checked against its PDF, docx and md report and
 - Edit the Chinese file, then have en/fr updated and run `node process/check-i18n.mjs en` and `fr`. The Chinese draft to the graduate office stays in Chinese in every language.
 - Left out on purpose: the report's prompt and framework file, who asked for it and their own background, section 10 (what the round covered), CSV/JSON ledgers that were not supplied.
 
+## Programmes worldwide (全球项目, `#programmes`)
+
+`programmes/<date>.{zh,en,fr}.json` holds the expansion package of 2026-12-14 (report, opportunity register, search framework): 74 records (69 entry points, 5 watch lines) in six regions, the dated-window sheet, 6 CERA projects, 28 Asian supervisor leads, a method shortlist, the search rounds and query templates, and what could not be confirmed. Records carry their own official links (`urls`) and `see` ids that point at existing `#r-`/`#w-` items; `#x-ID` opens a record. `state` is open / annual / closed / route / watch; `iso` is only a date with an explicit year. Block `src` may hold an official URL (shown as a host chip).
+
+- Left out on purpose: the master prompt (it describes the requester), anything about who asked, the report's notes on the old site, "new vs deepened" counts.
+- Edit the Chinese file, update en/fr, run `node programmes/check-i18n.mjs en` and `fr`.
+
 ## Layout (2026-12-14 restructure)
 
 See `DESIGN.md`. The contents are a logarithmic visual acuity chart: chapter i sits on row 4.0 + i/10, optotype size 64 × 10^(−i/10) px. Adding a chapter means adding it to `ui.nav` in all three languages and to `chartFact` in `build.mjs`; `ROW_O`/`ROW_N` already cover ten rows. Optician Sans (OFL, `fonts/`) is inlined as base64 for the acuity values and step codes only.

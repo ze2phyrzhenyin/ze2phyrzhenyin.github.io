@@ -184,6 +184,7 @@
     const h = decodeURIComponent(location.hash.slice(1));
     if (h.startsWith('r-')) openRoute(h.slice(2));
     else if (h.startsWith('w-')) openRecord(h.slice(2));
+    else if (h.startsWith('x-')) openProgramme(h.slice(2));
     else if (h.startsWith('s-')) { const s = document.getElementById(h); if (s) { srcInput.value = ''; filterSources(''); setTimeout(() => flash(s), 300); } }
   }
   addEventListener('hashchange', fromHash);
@@ -292,7 +293,7 @@
   let popFor = null;
   function closePop() { if (!popFor) return; popFor.setAttribute('aria-expanded', 'false'); popFor = null; pop.hidden = true; }
   document.addEventListener('click', e => {
-    const a = e.target.closest('a.src');
+    const a = e.target.closest('a.src:not(.src-ext)');
     if (!a) { if (popFor && !pop.contains(e.target)) closePop(); return; }
     if (e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault();
@@ -730,7 +731,7 @@
 
   /* ---------- Weekly ---------- */
   const wk = $('.sec-weekly');
-  let openRecord = () => false;
+  let openRecord = () => false, openProgramme = () => false;
   if (wk) {
     // Countdowns.
     $$('.wk-dl[data-deadline]', wk).forEach(el => {
@@ -798,6 +799,52 @@
         items.forEach(x => { const ok = terms.every(t => x._t.includes(t)); x.hidden = !ok; if (ok) n++; });
         count.textContent = terms.length ? `${n} / ${items.length}` : '';
       });
+    });
+  }
+
+  /* ---------- Programmes worldwide ---------- */
+  const xg = $('.sec-prog');
+  if (xg) {
+    $$('.wk-dl[data-deadline]', xg).forEach(el => {
+      const n = daysTo(el.dataset.deadline);
+      el.classList.toggle('is-past', n < 0);
+      $('[data-count]', el).textContent = countText(n);
+    });
+    $$('.x-dates>li', xg).forEach(li => li.classList.toggle('is-past', daysTo(li.dataset.deadline) < 0));
+    const rows = $$('.x-row', xg), chips = $$('.chip[data-xf]', xg);
+    const q = $('#x-q'), shownEl = $('.x-shown', xg), clear = $('.x-clear', xg), empty = $('.x-empty', xg);
+    const xs = { state: '', region: '', q: '' };
+    rows.forEach(r => { r._t = norm(r.textContent); });
+    function xRender(animate) {
+      const terms = norm(xs.q).split(/\s+/).filter(Boolean);
+      let n = 0; const shown = [];
+      rows.forEach(r => {
+        const ok = (!xs.state || r.dataset.state === xs.state) && (!xs.region || r.dataset.region === xs.region) && terms.every(t => r._t.includes(t));
+        const was = !r.hidden; r.hidden = !ok; if (ok) { n++; if (!was) shown.push(r); }
+      });
+      chips.forEach(c => c.setAttribute('aria-pressed', String(xs[c.dataset.xf] === c.dataset.v)));
+      shownEl.textContent = fill(cfg.x.shown, { n, t: rows.length });
+      clear.hidden = !(xs.state || xs.region || xs.q);
+      empty.hidden = n > 0;
+      if (animate && !reduce) shown.slice(0, 24).forEach((r, i) => r.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 320, delay: i * 18, easing: EASE, fill: 'backwards' }));
+    }
+    chips.forEach(c => c.addEventListener('click', () => { const f = c.dataset.xf; xs[f] = xs[f] === c.dataset.v ? '' : c.dataset.v; xRender(true); }));
+    q.addEventListener('input', () => { xs.q = q.value; xRender(false); });
+    clear.addEventListener('click', () => { xs.state = xs.region = xs.q = ''; q.value = ''; xRender(true); });
+    openProgramme = id => {
+      const r = document.getElementById('x-' + id); if (!r) return false;
+      if (r.hidden) { xs.state = xs.region = xs.q = ''; q.value = ''; xRender(false); }
+      const det = $('.wk-d', r);
+      if (!det.open) animateDetails(det, true);
+      setTimeout(() => { scrollToEl(r); flash(r); }, 30);
+      return true;
+    };
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href^="#x-"]'); if (!a) return;
+      e.preventDefault();
+      const id = a.getAttribute('href').slice(3);
+      history.pushState(null, '', location.pathname + location.search + '#x-' + id);
+      openProgramme(id);
     });
   }
 

@@ -1097,8 +1097,8 @@ export default {
   sourcesText: '95 条证据记录，按编号排；同一个网址支持不同主题时会出现多次，也包括历史和排除的线索，不是 95 个招生公告。研究构想、方法准备和优先顺序是本页的建议。',
 
   ui: {
-    nav: [['timeline', '截止'], ['weekly', '在招'], ['routes', '路线'], ['materials', '材料'], ['csc', 'CSC 和语言'], ['contact', '联系'], ['offer', '录取后'], ['plan', '备选'], ['sources', '来源']],
-    chart: {'timeline': '{n} 个截止日期', 'weekly': '{n} 个在招项目', 'routes': '{n} 条路线，{c} 个国家', 'materials': 'CV、研究意向、{n} 项任务', 'csc': '学校推荐、CSC 渠道、语言分数', 'contact': '{n} 封邮件模板', 'offer': '{n} 个国家的办理顺序', 'plan': '到 2028 年入学', 'sources': '{n} 条来源', 'chartLabel': '目录', 'va': '视力'},
+    nav: [['timeline', '截止'], ['weekly', '在招'], ['routes', '路线'], ['programmes', '全球项目'], ['materials', '材料'], ['csc', 'CSC 和语言'], ['contact', '联系'], ['offer', '录取后'], ['plan', '备选'], ['sources', '来源']],
+    chart: {'timeline': '{n} 个截止日期', 'weekly': '{n} 个在招项目', 'routes': '{n} 条路线，{c} 个国家', 'programmes': '{n} 个申请入口，{c} 个地区', 'materials': 'CV、研究意向、{n} 项任务', 'csc': '学校推荐、CSC 渠道、语言分数', 'contact': '{n} 封邮件模板', 'offer': '{n} 个国家的办理顺序', 'plan': '到 2028 年入学', 'sources': '{n} 条来源', 'chartLabel': '目录', 'va': '视力'},
     home: '攻略总页',
     langName: '中文',
     skip: '跳到内容',

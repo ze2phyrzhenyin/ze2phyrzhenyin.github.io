@@ -378,7 +378,7 @@ mark{background:var(--acc-soft);color:var(--acc-ink);border-radius:3px;padding:0
 .first li::before{content:counter(fi);display:block;font-size:28px;font-weight:700;color:var(--ink);line-height:1;margin-bottom:10px;font-variant-numeric:tabular-nums}
 
 /* ---------- Sources ---------- */
-.s-search{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0}
+.s-search{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:18px 0}
 .s-search label{font-size:13px;color:var(--mute)}
 .s-search input{font:inherit;font-size:14px;padding:7px 12px;border:1px solid var(--line2);border-radius:10px;background:var(--paper);color:var(--ink);width:min(340px,100%)}
 .s-count{font-size:13px;color:var(--mute)}
@@ -681,3 +681,16 @@ p.wk-links{display:flex;margin:6px 0 0}
   .p-tabs .tpl-tabs button[aria-selected=true]{border-bottom-color:var(--ink)}
 }
 @media (hover:none){.chart:has(a:hover) a:not(:hover){filter:none;opacity:1}}
+
+/* ---------- Programmes worldwide ---------- */
+.x-open{--k:var(--go)}.x-annual{--k:var(--acc-line)}.x-route{--k:var(--ink)}.x-closed{--k:var(--line2)}.x-watch{--k:transparent}
+.wk-key.x-watch,.wk-badge.x-watch::before{background:repeating-linear-gradient(135deg,var(--mute) 0 1.5px,transparent 1.5px 4px);box-shadow:inset 0 0 0 1px var(--line2)}
+.wk-badge.x-open{border-color:var(--go-line);color:var(--go);background:var(--go-soft)}
+.wk-badge.x-closed,.wk-badge.x-watch{color:var(--mute)}
+.x-state{margin:2px 0 10px;color:var(--ink);max-width:80ch}
+.x-row .wk-fields dd .wref{margin-right:4px}
+.p-tbl th .wk-people{display:block;font-weight:400;font-size:12.5px;color:var(--mute);margin:2px 0 0}
+.p-tbl th .wref{vertical-align:1px}
+.tab-n{margin-left:6px;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.x-empty{padding:30px 0;color:var(--mute)}
+.sec-prog .p-draft .tpl-body{white-space:pre-wrap;font-size:12.5px}

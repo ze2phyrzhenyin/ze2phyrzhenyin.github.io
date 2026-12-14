@@ -38,7 +38,7 @@ for (const lang of langs) {
       assert.equal(await page.locator('.route').count(), 20);
       assert.equal(await page.locator('.tl-row').count(), 9);
       assert.equal(await page.locator('.sources li').count(), 95 + 127);
-      assert.equal(await page.locator('.chart li').count(), 9);
+      assert.equal(await page.locator('.chart li').count(), 10);
       for (const id of ['timeline', 'weekly', 'routes', 'materials', 'csc', 'contact', 'offer', 'plan', 'sources']) assert.ok(await page.locator(`#${id} > h2 .va`).count() === 1, id);
       assert.equal(await page.locator('.guide-navigation a[hreflang]').count(), 3);
       assert.equal(await page.getAttribute('.guide-navigation [data-guide-home]', 'href'), `/guides/${lang}/`);
@@ -128,6 +128,27 @@ for (const lang of langs) {
       assert.ok((await page.locator('.pop').textContent()).includes('NZ'));
       await page.keyboard.press('Escape');
     });
+    await step(tag, 'programmes: filters, tabs, deep link', async () => {
+      const total = await page.locator('.x-row').count();
+      assert.ok(total >= 70, `programme rows ${total}`);
+      const au = page.locator('#tab-xg-au');
+      await au.scrollIntoViewIfNeeded(); await au.click(); await page.waitForTimeout(200);
+      assert.ok(await page.locator('#xg-au').isVisible());
+      assert.ok(await page.locator('#xg-us').isHidden());
+      const chip = page.locator('.chip[data-xf=region][data-v=sg]');
+      await chip.scrollIntoViewIfNeeded(); await chip.click(); await page.waitForTimeout(200);
+      const shown = await page.locator('.x-row:not([hidden])').count();
+      assert.ok(shown > 0 && shown < total, `sg rows ${shown}`);
+      assert.ok(await page.$$eval('.x-row:not([hidden])', rs => rs.every(r => r.dataset.region === 'sg')));
+      await page.locator('.x-clear').click(); await page.waitForTimeout(200);
+      assert.equal(await page.locator('.x-row:not([hidden])').count(), total);
+      const ref = page.locator('#xg-au a.wref[href^="#x-"]').first();
+      const id = (await ref.getAttribute('href')).slice(3);
+      await ref.click(); await page.waitForTimeout(700);
+      assert.ok(await page.locator(`#x-${id} .wk-d`).evaluate(d => d.open), 'programme opened from link');
+      const leak = await page.locator('#programmes').textContent();
+      for (const w of ['华中', '华科', 'HUST', 'Huazhong', '原站', '现站', '本次深化', '不计新增', '申请者目前']) assert.ok(!leak.includes(w), `programmes text has ${w}`);
+    });
     await step(tag, 'template tabs and copy', async () => {
       await page.locator('#tab-C').scrollIntoViewIfNeeded();
       await page.locator('#tab-C').click();
@@ -149,24 +170,24 @@ for (const lang of langs) {
       await go.click();
     });
     await step(tag, 'weekly records', async () => {
-      assert.equal(await page.locator('.wk-row').count(), 50);
+      assert.equal(await page.locator('#weekly .wk-row').count(), 50);
       assert.equal(await page.locator('.wk-log li').count(), 0);
       for (const w of ['周报', '本期', '下一期', 'Weekly report', 'this issue', 'next issue', 'Bulletin hebdomadaire', 'ce numéro', 'prochain numéro']) assert.ok(!(await page.locator('main').textContent()).includes(w), w);
       assert.equal(await page.locator('.wk-arc tbody tr').count(), 88);
       await page.locator('.wk-stat[data-status="open"]').click();
       await page.waitForTimeout(900);
-      assert.equal(await page.locator('.wk-row:visible').count(), 16);
+      assert.equal(await page.locator('#weekly .wk-row:visible').count(), 16);
       await page.locator('.chip[data-wf="region"][data-v="ukie"]').click();
       await page.waitForTimeout(300);
-      const n = await page.locator('.wk-row:visible').count();
+      const n = await page.locator('#weekly .wk-row:visible').count();
       assert.ok(n > 1 && n < 16, `open in uk/ie: ${n}`);
       await page.locator('.wk-clear').click();
       await page.locator('#w-q').fill('Kingston');
       await page.waitForTimeout(200);
-      assert.equal(await page.locator('.wk-row:visible').count(), 1);
+      assert.equal(await page.locator('#weekly .wk-row:visible').count(), 1);
       await page.locator('.wk-clear').click();
       await page.waitForTimeout(200);
-      assert.equal(await page.locator('.wk-row:visible').count(), 50);
+      assert.equal(await page.locator('#weekly .wk-row:visible').count(), 50);
     });
     await step(tag, 'weekly reference opens a record', async () => {
       const ref = page.locator('.wk-item a.wref[href="#w-WEA08"]').first();

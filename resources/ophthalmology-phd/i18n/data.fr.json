@@ -3291,6 +3291,10 @@
     "Pistes"
    ],
    [
+    "programmes",
+    "Programmes"
+   ],
+   [
     "materials",
     "Dossier"
    ],
@@ -3319,6 +3323,7 @@
    "timeline": "{n} dates limites",
    "weekly": "{n} projets qui recrutent",
    "routes": "{n} pistes dans {c} pays",
+   "programmes": "{n} portes d’entrée, {c} régions",
    "materials": "CV, intérêt de recherche, {n} tâches",
    "csc": "Avis de l’établissement, voies CSC, scores de langue",
    "contact": "{n} modèles d’e-mail",

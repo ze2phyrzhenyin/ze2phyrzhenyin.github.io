@@ -3291,6 +3291,10 @@
     "路线"
    ],
    [
+    "programmes",
+    "全球项目"
+   ],
+   [
     "materials",
     "材料"
    ],
@@ -3319,6 +3323,7 @@
    "timeline": "{n} 个截止日期",
    "weekly": "{n} 个在招项目",
    "routes": "{n} 条路线，{c} 个国家",
+   "programmes": "{n} 个申请入口，{c} 个地区",
    "materials": "CV、研究意向、{n} 项任务",
    "csc": "学校推荐、CSC 渠道、语言分数",
    "contact": "{n} 封邮件模板",

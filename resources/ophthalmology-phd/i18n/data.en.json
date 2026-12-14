@@ -3291,6 +3291,10 @@
     "Routes"
    ],
    [
+    "programmes",
+    "Programmes"
+   ],
+   [
     "materials",
     "Materials"
    ],
@@ -3319,6 +3323,7 @@
    "timeline": "{n} deadlines",
    "weekly": "{n} recruiting projects",
    "routes": "{n} routes in {c} countries",
+   "programmes": "{n} entry points in {c} regions",
    "materials": "CV, research interest, {n} tasks",
    "csc": "School endorsement, CSC channels, test scores",
    "contact": "{n} email templates",

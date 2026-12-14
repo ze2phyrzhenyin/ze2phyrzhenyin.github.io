@@ -39,6 +39,8 @@ const loadWeek = (date, lang) => ({ ...JSON.parse(readFileSync(new URL(`${date}.
 // Application process: process/<date>.<lang>.json (modules + their own source list).
 const PROCESS_DIR = new URL('process/', here);
 const PROC_DATE = readdirSync(PROCESS_DIR).map(f => f.match(/^(\d{4}-\d{2}-\d{2})\.zh\.json$/)?.[1]).filter(Boolean).sort().pop();
+const PROG_DATE = readdirSync(new URL('programmes/', here)).map(f => f.match(/^(\d{4}-\d{2}-\d{2})\.zh\.json$/)?.[1]).filter(Boolean).sort().pop();
+const loadProgrammes = lang => JSON.parse(readFileSync(new URL(`programmes/${PROG_DATE}.${lang}.json`, here)));
 const loadProcess = lang => JSON.parse(readFileSync(new URL(`${PROC_DATE}.${lang}.json`, PROCESS_DIR)));
 
 // Contents as a logarithmic visual acuity chart (GB 11533): one row per chapter, 4.0 upward,
@@ -244,6 +246,7 @@ ${listHTML}
   const P = loadProcess(lang), pu = P.ui;
   const pIds = new Set(P.sources.map(s => s.id));
   const pChips = list => (list && list.length) ? ` <span class="srcs">${list.map(id => {
+    if (/^https?:/.test(id)) return `<a class="src src-ext" href="${attr(id)}" rel="noopener" target="_blank">${esc(host(id))}</a>`;
     if (!pIds.has(id)) throw new Error(`unknown process source ${id}`);
     return `<a class="src" href="#s-${id}" data-src="${id}">${id}</a>`;
   }).join('')}</span>` : '';
@@ -426,6 +429,52 @@ ${archiveHTML}
 <div class="sub"><h3>${esc(me.title)}</h3>${me.paras.filter((x, i) => i !== 1).map(x => `<p>${esc(x).replace('博士後期課程', '<span lang="ja">博士後期課程</span>')}</p>`).join('')}<p>${esc(me.scope)}</p><div class="wk-cover">${[['regionsTitle', 'regions'], ['topicsTitle', 'topics']].map(([t, k]) => `<div><h4 class="wk-h4">${esc(me[t])}</h4><ul class="wk-tags">${me[k].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div><h4 class="wk-h4">${esc(me.limitsTitle)}</h4><ul class="notes">${me.limits.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
 </section>`;
 
+  /* ---------- Programmes worldwide (programmes/<date>.<lang>.json) ---------- */
+  const G = loadProgrammes(lang), gu = G.ui;
+  const recs = G.regions.flatMap(rg => rg.records.map(r => ({ ...r, region: rg.id })));
+  const recById = Object.fromEntries(recs.map(r => [r.id, r]));
+  const GSTATE = ['open', 'annual', 'closed', 'route', 'watch'];
+  const gCount = recs.reduce((m, r) => (m[r.state] = (m[r.state] || 0) + 1, m), {});
+  const xref = id => { if (!recById[id]) throw new Error(`unknown programme ${id}`); return `<a class="wref" href="#x-${id}">${id}</a>`; };
+  const seeLinks = ids => ids.map(id => rowById[id] ? `<a class="wref" href="#w-${id}">${id}</a>` : routeById[id] ? `<a class="wref" href="#r-${id}">${id}</a>` : (() => { throw new Error(`unknown see ${id}`); })()).join('');
+  const gBadge = k => `<span class="wk-badge x-${k}">${esc(gu.state[k])}</span>`;
+  const gField = (k, v) => v ? `<dt>${esc(gu.fields[k])}</dt><dd>${esc(v)}</dd>` : '';
+  const gGrp = r => r.state === 'closed' || r.state === 'watch' ? 2 : r.iso && r.iso >= wkDate ? 0 : 1;
+  const gSorted = [...recs].sort((a, b) => gGrp(a) - gGrp(b) || (a.iso || '9').localeCompare(b.iso || '9') || G.regions.findIndex(x => x.id === a.region) - G.regions.findIndex(x => x.id === b.region) || a.id.localeCompare(b.id, 'en', { numeric: true }));
+  const gRecord = r => `<li class="wk-row x-row" id="x-${r.id}" data-id="${r.id}" data-state="${r.state}" data-region="${r.region}">
+<details class="wk-d"><summary>${gBadge(r.state)}<span class="wk-main"><b>${esc(r.inst)}</b><span class="wk-sub">${esc(r.entry)} · ${esc(r.country)}</span></span>${r.iso ? dl(r.iso) : `<span class="wk-dl is-none">${esc(gu.noDate)}</span>`}<span class="wk-id">${r.id}</span></summary>
+<div class="wk-body"><p class="x-state">${esc(r.stateText)}</p><dl class="wk-fields">${gField('topic', r.topic)}${gField('deadline', r.deadline)}${gField('elig', r.elig)}${gField('funding', r.funding)}${gField('how', r.how)}${gField('next', r.next)}${gField('open', r.open)}${r.see.length ? `<dt>${esc(gu.fields.see)}</dt><dd>${seeLinks(r.see)}</dd>` : ''}</dl>
+<p class="r-foot">${r.urls.map((u, i) => ext(i ? host(u) : gu.source, u)).join('')}</p></div></details></li>`;
+  const regCount = Object.fromEntries(G.regions.map(rg => [rg.id, rg.records.length]));
+  const xchip = (f, v, label, n) => `<button type="button" class="chip" data-xf="${f}" data-v="${v}" aria-pressed="${v === '' ? 'true' : 'false'}">${f === 'state' && v ? `<span class="wk-key x-${v}"></span>` : ''}${esc(label)}<span>${n}</span></button>`;
+  const supRows = G.supervisors.rows;
+  const regionPanel = rg => {
+    const sup = supRows.filter(x => recById[x.entry.split(/\s*\/\s*/)[0]]?.region === rg.id);
+    return `${rg.blocks.map(block).join('\n')}${rg.projects ? `<h4 class="p-h">${esc(rg.projects.title)}</h4><p>${esc(rg.projects.text)}</p><div class="tbl-wrap"><table class="tbl p-tbl"><thead><tr>${gu.projectCols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${rg.projects.rows.map(x => `<tr><th scope="row"><a href="${attr(x.url)}" rel="noopener" target="_blank">${esc(x.title)}</a> ${xref(x.parent)}</th><td data-label="${attr(gu.projectCols[1])}">${esc(x.who)}</td><td data-label="${attr(gu.projectCols[2])}">${esc(x.topic)}</td><td data-label="${attr(gu.projectCols[3])}">${esc(x.state)} ${esc(x.funding)}</td></tr>`).join('')}</tbody></table></div>` : ''}${sup.length ? `<h4 class="p-h">${esc(G.supervisors.title)}</h4><p>${esc(G.supervisors.text)}</p><div class="tbl-wrap"><table class="tbl p-tbl"><thead><tr>${gu.supCols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${sup.map(x => `<tr><th scope="row"><a href="${attr(x.url)}" rel="noopener" target="_blank">${esc(x.who)}</a><span class="wk-people">${esc(x.inst)} ${x.entry.split(/\s*\/\s*/).map(xref).join(' ')}</span></th><td data-label="${attr(gu.supCols[1])}">${esc(x.topic)}</td><td data-label="${attr(gu.supCols[2])}">${esc(x.evidence)}</td><td data-label="${attr(gu.supCols[3])}">${esc(x.state)}</td></tr>`).join('')}</tbody></table></div>` : ''}`;
+  };
+  const gTabs = `<div class="tabs p-tabs"><div class="tpl-tabs" role="tablist" aria-label="${attr(gu.regions)}">${G.regions.map((rg, i) => `<button type="button" role="tab" id="tab-xg-${rg.id}" aria-controls="xg-${rg.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}"><span>${esc(rg.label)}</span><span class="tab-n">${rg.records.length}</span></button>`).join('')}</div>
+<div class="tpl-panels">${G.regions.map((rg, i) => `<div class="tpl p-panel" role="tabpanel" id="xg-${rg.id}" aria-labelledby="tab-xg-${rg.id}"${i ? ' hidden' : ''}>${regionPanel(rg)}</div>`).join('')}</div></div>`;
+  const gDates = `<ol class="wk-urgent x-dates">${G.dates.rows.map(r => `<li data-deadline="${r.iso}"><div class="wu-when">${dl(r.iso)}</div><div class="wu-body"><h4>${esc(r.name)} ${r.ref ? (recById[r.ref] ? xref(r.ref) : rowById[r.ref] ? `<a class="wref" href="#w-${r.ref}">${r.ref}</a>` : (() => { throw new Error(`unknown date ref ${r.ref}`); })()) : ''}</h4><p class="wu-time">${[r.region, r.evidence, r.round].filter(Boolean).map(esc).join(' · ')}</p><p>${esc(r.cond)}</p>${r.url ? `<p class="wk-links">${ext(gu.source, r.url)}</p>` : ''}</div></li>`).join('')}</ol>`;
+  const sr = G.search;
+  const programmesHTML = `<section class="sec sec-prog" id="programmes" aria-labelledby="h-programmes">
+${H2('programmes', gu.title)}
+<div class="wk-intro">${G.intro.map(x => `<p>${esc(x)}</p>`).join('')}</div>
+<div class="sub"><h3>${esc(G.dates.title)}</h3>${gDates}</div>
+<div class="sub"><h3>${esc(gu.regionNotes)}</h3>${gTabs}</div>
+<div class="sub" id="programmes-all"><h3>${esc(gu.allTitle)}</h3>
+<div class="wk-filters">
+<div class="f-group"><span class="f-label">${esc(gu.filterState)}</span><div class="f-chips">${xchip('state', '', gu.all, recs.length)}${GSTATE.filter(k => gCount[k]).map(k => xchip('state', k, gu.state[k], gCount[k])).join('')}</div></div>
+<div class="f-group"><span class="f-label">${esc(gu.regions)}</span><div class="f-chips">${xchip('region', '', gu.all, recs.length)}${G.regions.map(rg => xchip('region', rg.id, rg.label, regCount[rg.id])).join('')}</div></div>
+<p class="s-search wk-search"><label for="x-q">${esc(gu.search)}</label><input id="x-q" type="search" autocomplete="off" spellcheck="false"></p>
+<p class="f-status"><span class="x-shown" aria-live="polite">${esc(fill(gu.shown, { n: recs.length, t: recs.length }))}</span><button type="button" class="x-clear" hidden>${esc(gu.clear)}</button></p>
+</div>
+<ol class="wk-rows">${gSorted.map(gRecord).join('\n')}</ol>
+<p class="x-empty" hidden>${esc(gu.empty)}</p></div>
+<div class="sub"><h3>${esc(G.byMethod.title)}</h3>${pTable({ cols: G.byMethod.cols || gu.methodCols, rows: G.byMethod.rows.map(r => ({ cells: r })) })}${G.byMethod.foot ? `<p class="muted">${esc(G.byMethod.foot)}</p>` : ''}</div>
+<div class="sub"><h3>${esc(sr.title)}</h3><p>${esc(sr.text)}</p>${pTable({ cols: sr.rounds.cols, rows: sr.rounds.rows.map(r => ({ cells: r })) })}${pTable({ cols: sr.regions.cols, rows: sr.regions.rows.map(r => ({ cells: r })) })}<h4 class="p-h">${esc(gu.topics)}</h4><ul class="wk-tags">${sr.topics.map(x => `<li>${esc(x)}</li>`).join('')}</ul><h4 class="p-h">${esc(gu.queries)}</h4><div class="tpl-doc p-draft"><pre class="tpl-body" lang="en">${esc(sr.queries.join('\n'))}</pre>${copyBtn(sr.queries.join('\n'), u.copyAll)}</div></div>
+<div class="sub"><h3>${esc(gu.limitsTitle)}</h3><ul class="notes">${G.limits.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+</section>`;
+
   /* ---------- Page ---------- */
   /* ---------- Contents chart ---------- */
   const ch = u.chart;
@@ -434,6 +483,7 @@ ${archiveHTML}
     timeline: fill(ch.timeline, { n: tl.rows.length }),
     weekly: fill(ch.weekly, { n: sCount.open }),
     routes: fill(ch.routes, { n: d.routes.length, c: Object.keys(d.countries).length }),
+    programmes: fill(ch.programmes, { n: recs.length, c: G.regions.length }),
     materials: fill(ch.materials, { n: m.tasks.items.length }),
     csc: ch.csc,
     contact: fill(ch.contact, { n: c.templates.items.length }),
@@ -456,6 +506,7 @@ ${archiveHTML}
     rows: Object.fromEntries(tl.rows.map(r => [r.id, r.label])),
     names: Object.fromEntries(d.routes.map(r => [r.id, r.name])),
     wk: { shown: wt.all.shown },
+    x: { shown: gu.shown },
     land: LAND
   };
   const canonical = `${ORIGIN}${ROUTE}${lang}/`;
@@ -505,6 +556,7 @@ ${chartHTML}
 ${timelineHTML}
 ${weeklyHTML}
 ${routesHTML}
+${programmesHTML}
 ${materialsHTML}
 ${cscHTML}
 ${contactHTML}

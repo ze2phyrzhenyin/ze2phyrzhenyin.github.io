@@ -24,14 +24,15 @@ table of contents and as its only ornament.
 | Row | id | 中文 | content |
 |---|---|---|---|
 | 4.0 | timeline | 截止 | deadline timeline |
-| 4.1 | weekly | 周报 | latest weekly issue |
-| 4.2 | routes | 路线 | main findings, route explorer with globe |
-| 4.3 | materials | 材料 | first three things, four weeks, four documents, profile, CV, interest, personal statement, tasks |
-| 4.4 | csc | CSC 和语言 | CSC and school endorsement, language tests |
-| 4.5 | contact | 联系 | contact rules, templates, interview, supervisor and student interviews, official story pages |
-| 4.6 | offer | 录取后 | one-page offer check, five-country steps (tabs), PhD systems |
-| 4.7 | plan | 备选 | not admitted / no funding / 2028, open questions, what is still unknown |
-| 4.8 | sources | 来源 | guide sources, process sources |
+| 4.1 | weekly | 在招 | open positions (weekly data, never called a weekly report) |
+| 4.2 | routes | 路线 | main findings, route explorer |
+| 4.3 | programmes | 全球项目 | 74 entry points in the US, Europe, Australia, Hong Kong, Macau, Singapore: dated windows, region notes (tabs), filterable list, method shortlist, search frame |
+| 4.4 | materials | 材料 | first three things, four weeks, four documents, profile, CV, interest, personal statement, tasks |
+| 4.5 | csc | CSC 和语言 | CSC and school endorsement, language tests |
+| 4.6 | contact | 联系 | contact rules, templates, interview, supervisor and student interviews, official story pages |
+| 4.7 | offer | 录取后 | one-page offer check, five-country steps (tabs), PhD systems |
+| 4.8 | plan | 备选 | not admitted / no funding / 2028, open questions, what is still unknown |
+| 4.9 | sources | 来源 | guide sources, process sources |
 
 ## Rules kept
 
