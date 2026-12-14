@@ -44,7 +44,7 @@ export default {
 
   countries: { nz: '新西兰', uk: '英国', au: '澳大利亚', de: '德国', us: '美国' },
   places: {
-    wuhan: '武汉', auckland: '奥克兰', dunedin: '达尼丁', edinburgh: '爱丁堡', bradford: '布拉德福德',
+    china: '中国', auckland: '奥克兰', dunedin: '达尼丁', edinburgh: '爱丁堡', bradford: '布拉德福德',
     sydney: '悉尼', munich: '慕尼黑', birmingham: '伯明翰（阿拉巴马）'
   },
 
@@ -1105,6 +1105,9 @@ export default {
     findings: '这一轮新确认的',
     tiersTitle: '分类',
     routesTitle: '路线',
+    routesMore: '这里是写到导师、邮箱和要读的论文的 {n} 条路线。美国、欧洲、澳大利亚、港澳和新加坡的博士项目在{p}，正在招人的岗位在{w}。',
+    routesMoreProg: '全球项目（{n} 个入口）',
+    routesMoreWk: '在招（{n} 条）',
     filterAll: '全部',
     filterCountry: '国家',
     filterTier: '分类',
@@ -1161,7 +1164,7 @@ export default {
     open: '打开原页面',
     mapHint: '拖动地球；点地名筛选',
     mapReset: '回到全部',
-    from: '武汉',
+    from: '中国',
     routesOn: '{n} 条路线',
     searchSources: '搜索来源',
     limit: '局限',

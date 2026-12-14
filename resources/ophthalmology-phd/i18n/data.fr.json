@@ -164,7 +164,7 @@
   "us": "États-Unis"
  },
  "places": {
-  "wuhan": "Wuhan",
+  "china": "Chine",
   "auckland": "Auckland",
   "dunedin": "Dunedin",
   "edinburgh": "Édimbourg",
@@ -3339,6 +3339,9 @@
   "findings": "Confirmé lors de ce tour",
   "tiersTitle": "Catégories",
   "routesTitle": "Pistes",
+  "routesMore": "Voici les {n} pistes décrites jusqu’au directeur, à l’adresse e-mail et aux articles à lire. Les programmes doctoraux aux États-Unis, en Europe, en Australie, à Hong Kong, à Macao et à Singapour sont dans {p} ; les postes ouverts en ce moment sont dans {w}.",
+  "routesMoreProg": "Programmes ({n} portes d’entrée)",
+  "routesMoreWk": "Postes ({n})",
   "filterAll": "Tout",
   "filterCountry": "Pays",
   "filterTier": "Catégorie",
@@ -3395,7 +3398,7 @@
   "open": "Ouvrir la page d’origine",
   "mapHint": "Faites tourner le globe ; touchez un lieu pour filtrer",
   "mapReset": "Tout afficher",
-  "from": "Wuhan",
+  "from": "Chine",
   "routesOn": "Pistes : {n}",
   "searchSources": "Rechercher dans les sources",
   "limit": "Limites",

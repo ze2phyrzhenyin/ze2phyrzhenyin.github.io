@@ -702,3 +702,5 @@ p.wk-links{display:flex;margin:6px 0 0}
   .sec-prog .p-draft .tpl-body{font-size:12px}
 }
 @media (hover:none){.tbl tbody tr:hover,.p-tbl tbody tr:hover{background:transparent}}
+.f-more{font-size:13px;color:var(--mute);margin:8px 0 0;max-width:46ch;line-height:1.55}
+.f-more a{color:var(--ink2)}

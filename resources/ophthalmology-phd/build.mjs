@@ -60,7 +60,7 @@ const fill = (t, o) => t.replace(/\{(\w+)\}/g, (_, k) => o[k] ?? '');
 
 // Places on the globe: [lon, lat].
 const PLACES = {
-  wuhan: [114.36, 30.52], auckland: [174.77, -36.85], dunedin: [170.50, -45.87], edinburgh: [-3.19, 55.95],
+  china: [104.2, 35.0], auckland: [174.77, -36.85], dunedin: [170.50, -45.87], edinburgh: [-3.19, 55.95],
   bradford: [-1.75, 53.79], sydney: [151.11, -33.77], munich: [11.58, 48.14], birmingham: [-86.80, 33.50]
 };
 
@@ -217,6 +217,7 @@ ${head}
   const chip = (group, value, label, count) => `<button type="button" class="chip" data-f="${group}" data-v="${value}" aria-pressed="${value === '' ? 'true' : 'false'}">${esc(label)}${count != null ? `<span>${count}</span>` : ''}</button>`;
   const filtersHTML = `<div class="filters" role="group" aria-label="${attr(u.routesTitle)}">
 <div class="f-group"><span class="f-label">${esc(u.filterCountry)}</span><div class="f-chips">${chip('country', '', u.filterAll, d.routes.length)}${Object.entries(d.countries).map(([k, v]) => chip('country', k, v, cCount[k])).join('')}</div></div>
+<p class="f-more">${fill(esc(u.routesMore), { n: d.routes.length, p: `<a href="#programmes-all">${esc(fill(u.routesMoreProg, { n: loadProgrammes(lang).regions.reduce((t, rg) => t + rg.records.length, 0) }))}</a>`, w: `<a href="#weekly-all">${esc(fill(u.routesMoreWk, { n: loadWeek(WEEKS[WEEKS.length - 1], lang).rows.length }))}</a>` })}</p>
 <div class="f-group"><span class="f-label">${esc(u.filterTier)}</span><div class="f-chips">${chip('tier', '', u.filterAll)}${['A', 'B', 'C'].map(k => `<button type="button" class="chip chip-tier" data-f="tier" data-v="${k}" aria-pressed="false">${tierBadge(k)}${esc(d.tiers.find(t => t.k === k).name)}<span>${tCount[k] || 0}</span></button>`).join('')}</div></div>
 <div class="f-group f-interest"><span class="f-label">${esc(u.filterInterest)}</span><div class="f-chips f-stack">${chip('interest', '', u.filterAll)}${d.interests.map(i => `<button type="button" class="chip chip-interest" data-f="interest" data-v="${i.id}" aria-pressed="false" data-gap="${attr(i.gap)}">${esc(i.label)}<span>${i.routes.length}</span></button>`).join('')}</div><p class="f-gap" aria-live="polite"></p></div>
 <p class="f-status"><span class="f-shown" aria-live="polite">${esc(fill(u.shown, { n: d.routes.length, t: d.routes.length }))}</span><button type="button" class="f-clear" hidden>${esc(u.clear)}</button></p>
@@ -500,7 +501,7 @@ ${H2('programmes', gu.title)}
   const langs = LANGS.map(l => `<a href="${ROUTE}${l}/" hreflang="${HREFLANG[l]}" lang="${HTML_LANG[l]}"${l === lang ? ' aria-current="page"' : ''}>${LANG_LABEL[l]}</a>`).join('');
   const themeLabels = { zh: ['切换到亮色模式', '切换到深色模式', '亮色', '深色'], en: ['Switch to light mode', 'Switch to dark mode', 'Light', 'Dark'], fr: ['Passer au mode clair', 'Passer au mode sombre', 'Clair', 'Sombre'] }[lang];
   const config = {
-    lang, places: Object.fromEntries(Object.entries(PLACES).map(([k, v]) => [k, [...v, d.places[k]]])), home: 'wuhan',
+    lang, places: Object.fromEntries(Object.entries(PLACES).map(([k, v]) => [k, [...v, d.places[k]]])), home: 'china',
     ui: { shown: u.shown, days: u.days, day1: u.day1, today: u.today, passed: u.passed, daysAfter: u.daysAfter, routesOn: u.routesOn, copied: u.copied, open: u.open, limit: u.limit, theme: themeLabels, mapHint: u.mapHint },
     interests: Object.fromEntries(d.interests.map(i => [i.id, i.routes])),
     rows: Object.fromEntries(tl.rows.map(r => [r.id, r.label])),

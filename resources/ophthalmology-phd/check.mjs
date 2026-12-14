@@ -44,6 +44,8 @@ for (const lang of langs) {
       assert.equal(await page.getAttribute('.guide-navigation [data-guide-home]', 'href'), `/guides/${lang}/`);
       const leakText = await page.evaluate(() => [...document.querySelectorAll('main > header, main > section:not(#csc):not(#sources)')].map(e => e.textContent).join(' '));
       for (const w of ['华中', '华科', 'HUST', 'Huazhong', '还没有联系', '都还没填', 'has been contacted', 'n’a encore été contacté', 'not sent', 'non envoyé']) assert.ok(!leakText.includes(w), `personal wording: ${w}`);
+      const html = await page.content();
+      for (const w of ['武汉', 'Wuhan']) assert.ok(!html.includes(w), `place of the asker in page: ${w}`);
       const dead = await page.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href')).filter(h => h.length > 1 && !document.getElementById(decodeURIComponent(h.slice(1)))));
       assert.deepEqual(dead, []);
     });
@@ -147,7 +149,7 @@ for (const lang of langs) {
       await ref.click(); await page.waitForTimeout(700);
       assert.ok(await page.locator(`#x-${id} .wk-d`).evaluate(d => d.open), 'programme opened from link');
       const leak = await page.locator('#programmes').textContent();
-      for (const w of ['华中', '华科', 'HUST', 'Huazhong', '原站', '现站', '本次深化', '不计新增', '申请者目前']) assert.ok(!leak.includes(w), `programmes text has ${w}`);
+      for (const w of ['华中', '华科', 'HUST', 'Huazhong', '武汉', 'Wuhan', '原站', '现站', '本次深化', '不计新增', '申请者目前']) assert.ok(!leak.includes(w), `programmes text has ${w}`);
     });
     await step(tag, 'template tabs and copy', async () => {
       await page.locator('#tab-C').scrollIntoViewIfNeeded();

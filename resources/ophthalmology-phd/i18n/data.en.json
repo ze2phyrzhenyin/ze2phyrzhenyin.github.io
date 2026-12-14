@@ -164,7 +164,7 @@
   "us": "United States"
  },
  "places": {
-  "wuhan": "Wuhan",
+  "china": "China",
   "auckland": "Auckland",
   "dunedin": "Dunedin",
   "edinburgh": "Edinburgh",
@@ -3339,6 +3339,9 @@
   "findings": "New in this round",
   "tiersTitle": "Categories",
   "routesTitle": "Routes",
+  "routesMore": "These are the {n} routes written down to the supervisor, the email address and the papers to read. PhD programmes in the US, Europe, Australia, Hong Kong, Macau and Singapore are under {p}; positions recruiting now are under {w}.",
+  "routesMoreProg": "Programmes ({n} entry points)",
+  "routesMoreWk": "Openings ({n})",
   "filterAll": "All",
   "filterCountry": "Country",
   "filterTier": "Category",
@@ -3395,7 +3398,7 @@
   "open": "Open original page",
   "mapHint": "Drag the globe; click a place name to filter",
   "mapReset": "Show all",
-  "from": "Wuhan",
+  "from": "China",
   "routesOn": "{n} routes",
   "searchSources": "Search sources",
   "limit": "Limits",
