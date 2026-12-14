@@ -15,6 +15,21 @@
   const dayNum = iso => Math.round(Date.parse(iso + 'T00:00:00Z') / 864e5);
   const daysTo = iso => dayNum(iso) - dayNum(todayISO);
   const countText = n => n === 1 && ui.day1 ? ui.day1 : n > 0 ? fill(ui.days, { n }) : n === 0 ? ui.today : ui.passed;
+  const agoText = n => n === 1 && cfg.lang === 'en' ? '1 day ago' : fill(ui.daysAfter, { n });
+  // Short date; the year is left out only for the current year.
+  const shortDate = iso => {
+    const d = new Date(iso + 'T12:00:00Z');
+    const t = cfg.lang === 'zh' ? `${d.getUTCMonth() + 1} 月 ${d.getUTCDate()} 日` : new Intl.DateTimeFormat({ en: 'en-GB', fr: 'fr-FR' }[cfg.lang], { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(d);
+    return iso.slice(0, 4) !== todayISO.slice(0, 4) ? `${t} ${iso.slice(0, 4)}` : t;
+  };
+  $$('.wk-dl time[datetime]').forEach(t => { t.textContent = shortDate(t.dateTime); });
+  // How long ago the research was done.
+  $$('[data-since]').forEach(el => { const n = -daysTo(el.dataset.since); el.textContent = n > 0 ? ' · ' + agoText(n) : ''; });
+  // Everything below that depends on the date reads the visitor's clock: day counts, past deadlines,
+  // statuses and sort order change by themselves. The static HTML carries the state on the day of checking.
+  const isPast = iso => !!iso && daysTo(iso) < 0;
+  // Put list items whose date has passed after the others, keeping their order.
+  const pastLast = list => { if (list) $$(':scope>li[data-deadline]', list).filter(li => isPast(li.dataset.deadline)).forEach(li => list.append(li)); };
   const fmt = new Intl.DateTimeFormat({ zh: 'zh-CN', en: 'en-GB', fr: 'fr-FR' }[cfg.lang], { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
 
   /* ---------- Theme toggle ---------- */
@@ -102,6 +117,18 @@
 
   /* ---------- Routes and filters ---------- */
   const routes = $$('.route');
+  // A specific open project (tier A) whose firm deadline has passed becomes history (tier D).
+  routes.forEach(r => {
+    const dl = $('.r-deadline[data-deadline]', r);
+    if (r.dataset.tier !== 'A' || !dl || dl.hasAttribute('data-uncertain') || !isPast(dl.dataset.deadline)) return;
+    r.dataset.tier = 'D';
+    const t = $('.r-meta .tier', r); t.className = 'tier tier-D'; t.textContent = 'D'; t.title = cfg.tierD;
+  });
+  $$('.chip-tier').forEach(c => {
+    const k = routes.filter(r => r.dataset.tier === c.dataset.v).length;
+    c.lastElementChild.textContent = k;
+    c.hidden = !k;
+  });
   const byId = Object.fromEntries(routes.map(r => [r.dataset.id, r]));
   const groups = $$('.r-group[data-group]');
   const state = { country: '', tier: '', interest: '', place: '', row: '' };
@@ -271,7 +298,7 @@
       const iso = new Date(day * 864e5).toISOString().slice(0, 10);
       const n = daysTo(iso);
       hover.style.left = (ar.left - tr.left + x) + 'px';
-      hoverText.textContent = fmt.format(new Date(iso + 'T12:00:00Z')) + (n > 0 ? ' · ' + fill(ui.days, { n }) : n < 0 ? ' · ' + fill(ui.daysAfter, { n: -n }) : ' · ' + ui.today);
+      hoverText.textContent = fmt.format(new Date(iso + 'T12:00:00Z')) + (n > 0 ? ' · ' + fill(ui.days, { n }) : n < 0 ? ' · ' + agoText(-n) : ' · ' + ui.today);
       tl.classList.add('is-scrub');
     });
     tl.addEventListener('pointerleave', () => tl.classList.remove('is-scrub'));
@@ -733,6 +760,26 @@
   const wk = $('.sec-weekly');
   let openRecord = () => false, openProgramme = () => false;
   if (wk) {
+    // A call or funding window whose firm deadline has passed is closed, whatever it was on the day of checking.
+    const wIso = r => $('.wk-dl[data-deadline]', r)?.dataset.deadline || '';
+    const wAll = $$('.wk-row', wk);
+    wAll.forEach(r => {
+      if (!['open', 'fund'].includes(r.dataset.status) || $('.wk-guess', r) || !isPast(wIso(r))) return;
+      r.dataset.status = 'closed';
+      const b = $('.wk-badge', r); b.className = 'wk-badge wk-closed'; b.textContent = cfg.wk.status.closed;
+    });
+    const sc = {};
+    wAll.forEach(r => { sc[r.dataset.status] = (sc[r.dataset.status] || 0) + 1; });
+    $$('.wk-seg', wk).forEach(s => { s.style.flex = sc[s.dataset.status] || 0; s.hidden = !sc[s.dataset.status]; });
+    $$('.wk-stat', wk).forEach(b => { $('b', b).textContent = sc[b.dataset.status] || 0; });
+    $$('.chip[data-wf="status"]', wk).forEach(c => { if (c.dataset.v) c.lastElementChild.textContent = sc[c.dataset.v] || 0; });
+    const wChart = $('.chart a[href="#weekly"] .c-t>span');
+    if (wChart) wChart.textContent = fill(cfg.wk.chart, { n: sc.open || 0 });
+    // Upcoming first, then no date, then closed or past (latest first).
+    const wGrp = r => r.dataset.status === 'closed' || isPast(wIso(r)) ? 2 : wIso(r) ? 0 : 1;
+    const wList = $('.wk-rows', wk);
+    wAll.sort((a, b) => wGrp(a) - wGrp(b) || (wGrp(a) === 2 ? wIso(b).localeCompare(wIso(a)) : wIso(a).localeCompare(wIso(b))) || a.dataset.id.localeCompare(b.dataset.id)).forEach(r => wList.append(r));
+    pastLast($('.wk-urgent', wk));
     // Countdowns.
     $$('.wk-dl[data-deadline]', wk).forEach(el => {
       const n = daysTo(el.dataset.deadline);
@@ -805,6 +852,27 @@
   /* ---------- Programmes worldwide ---------- */
   const xg = $('.sec-prog');
   if (xg) {
+    // An open entry whose date has passed: this round is closed; if a later round is listed, count down to it.
+    const xAll = $$('.x-row', xg);
+    xAll.forEach(r => {
+      const dl = $('.wk-dl[data-deadline]', r);
+      if (!dl || !isPast(dl.dataset.deadline)) return;
+      const later = (r.dataset.next || '').split(' ').filter(Boolean);
+      const next = later.find(x => !isPast(x)) || later.at(-1);
+      if (next) { dl.dataset.deadline = next; const t = $('time', dl); t.dateTime = next; t.textContent = shortDate(next); }
+      if (r.dataset.state !== 'open') return;
+      r.dataset.state = 'closed';
+      const b = $('.wk-badge', r); b.className = 'wk-badge x-closed'; b.textContent = cfg.x.state.closed;
+    });
+    const xc = {};
+    xAll.forEach(r => { xc[r.dataset.state] = (xc[r.dataset.state] || 0) + 1; });
+    $$('.chip[data-xf="state"]', xg).forEach(c => { if (c.dataset.v) { c.lastElementChild.textContent = xc[c.dataset.v] || 0; c.hidden = !xc[c.dataset.v]; } });
+    const xIso = r => $('.wk-dl[data-deadline]', r)?.dataset.deadline || '';
+    const xGrp = r => r.dataset.state === 'closed' || r.dataset.state === 'watch' ? 2 : xIso(r) && !isPast(xIso(r)) ? 0 : 1;
+    const regionOrder = $$('.chip[data-xf="region"]', xg).map(c => c.dataset.v);
+    const xList = $('.wk-rows', xg);
+    xAll.sort((a, b) => xGrp(a) - xGrp(b) || (xIso(a) || '9').localeCompare(xIso(b) || '9') || regionOrder.indexOf(a.dataset.region) - regionOrder.indexOf(b.dataset.region) || a.dataset.id.localeCompare(b.dataset.id, 'en', { numeric: true })).forEach(r => xList.append(r));
+    pastLast($('.x-dates', xg));
     $$('.wk-dl[data-deadline]', xg).forEach(el => {
       const n = daysTo(el.dataset.deadline);
       el.classList.toggle('is-past', n < 0);

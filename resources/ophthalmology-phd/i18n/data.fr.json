@@ -2368,6 +2368,7 @@
   "legendDeadline": "Date limite",
   "legendIntake": "Période de rentrée",
   "legendToday": "Aujourd’hui",
+  "autoNote": "Les jours restants, l’état « clos » et l’ordre sont calculés d’après la date à laquelle vous ouvrez la page. Ce qui a été annoncé, déplacé ou fermé plus tôt après la date de recherche n’y figure pas ; le site officiel fait foi.",
   "notes": [
    {
     "text": "Les mois de rentrée UoADS sont ceux de la colonne « candidats internationaux, diplôme obtenu à l’étranger » du site officiel ; si votre statut relève d’une autre catégorie, lisez la colonne correspondante.",

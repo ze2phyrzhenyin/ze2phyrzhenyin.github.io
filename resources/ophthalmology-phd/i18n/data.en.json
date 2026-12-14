@@ -2368,6 +2368,7 @@
   "legendDeadline": "Deadline",
   "legendIntake": "Intake window",
   "legendToday": "Today",
+  "autoNote": "Day counts, closed status and order are worked out from the date you open the page. Anything announced, moved or closed early after the research date is not on this page; the official site has the last word.",
   "notes": [
    {
     "text": "UoADS start months are taken from the website column for ‘international candidates with qualifying degrees from overseas’; if your status falls into another category, check the matching column.",

@@ -11,6 +11,8 @@ const ROUTE = '/guides/ophthalmology-phd/';
 const ORIGIN = 'https://zhaoyang.fr';
 const LANGS = ['zh', 'en', 'fr'];
 const HTML_LANG = { zh: 'zh-CN', en: 'en', fr: 'fr' };
+// The day the research was done. Statuses in the HTML are as of this day; app.js moves them to the visitor's date.
+const RESEARCH_DAY = '2026-12-14';
 const DATE_LOCALE = { zh: 'zh-CN', en: 'en-GB', fr: 'fr-FR' };
 const HREFLANG = { zh: 'zh-Hans', en: 'en', fr: 'fr' };
 const LANG_LABEL = { zh: '中文', en: 'English', fr: 'Français' };
@@ -131,6 +133,7 @@ ${H2('timeline', tl.title)}
 <div class="tl-hover" aria-hidden="true"><span></span></div>
 <p class="tl-legend" aria-hidden="true"><span class="lg-dot"></span>${esc(tl.legendDeadline)}<span class="lg-bar"></span>${esc(tl.legendIntake)}<span class="lg-today"></span>${esc(tl.legendToday)}</p>
 </div>
+<p class="muted tl-auto">${esc(tl.autoNote)}</p>
 <div class="cols">
 <div class="col-notes"><ul class="notes">${tl.notes.map(n => `<li>${esc(n.text)} ${srcChips(n.src)}</li>`).join('')}</ul></div>
 <div class="col-decide"><h3>${esc(tl.decide.title)}</h3>
@@ -218,7 +221,7 @@ ${head}
   const filtersHTML = `<div class="filters" role="group" aria-label="${attr(u.routesTitle)}">
 <div class="f-group"><span class="f-label">${esc(u.filterCountry)}</span><div class="f-chips">${chip('country', '', u.filterAll, d.routes.length)}${Object.entries(d.countries).map(([k, v]) => chip('country', k, v, cCount[k])).join('')}</div></div>
 <p class="f-more">${fill(esc(u.routesMore), { n: d.routes.length, p: `<a href="#programmes-all">${esc(fill(u.routesMoreProg, { n: loadProgrammes(lang).regions.reduce((t, rg) => t + rg.records.length, 0) }))}</a>`, w: `<a href="#weekly-all">${esc(fill(u.routesMoreWk, { n: loadWeek(WEEKS[WEEKS.length - 1], lang).rows.length }))}</a>` })}</p>
-<div class="f-group"><span class="f-label">${esc(u.filterTier)}</span><div class="f-chips">${chip('tier', '', u.filterAll)}${['A', 'B', 'C'].map(k => `<button type="button" class="chip chip-tier" data-f="tier" data-v="${k}" aria-pressed="false">${tierBadge(k)}${esc(d.tiers.find(t => t.k === k).name)}<span>${tCount[k] || 0}</span></button>`).join('')}</div></div>
+<div class="f-group"><span class="f-label">${esc(u.filterTier)}</span><div class="f-chips">${chip('tier', '', u.filterAll)}${['A', 'B', 'C', 'D'].map(k => `<button type="button" class="chip chip-tier" data-f="tier" data-v="${k}" aria-pressed="false"${tCount[k] ? '' : ' hidden'}>${tierBadge(k)}${esc(d.tiers.find(t => t.k === k).name)}<span>${tCount[k] || 0}</span></button>`).join('')}</div></div>
 <div class="f-group f-interest"><span class="f-label">${esc(u.filterInterest)}</span><div class="f-chips f-stack">${chip('interest', '', u.filterAll)}${d.interests.map(i => `<button type="button" class="chip chip-interest" data-f="interest" data-v="${i.id}" aria-pressed="false" data-gap="${attr(i.gap)}">${esc(i.label)}<span>${i.routes.length}</span></button>`).join('')}</div><p class="f-gap" aria-live="polite"></p></div>
 <p class="f-status"><span class="f-shown" aria-live="polite">${esc(fill(u.shown, { n: d.routes.length, t: d.routes.length }))}</span><button type="button" class="f-clear" hidden>${esc(u.clear)}</button></p>
 </div>`;
@@ -377,7 +380,7 @@ ${H2('sources', d.sourcesTitle)}
   const countsHTML = `<div class="wk-counts">
 <div class="wk-bar" aria-hidden="true">${STATUS.map(k => `<span class="wk-seg wk-${k}" data-status="${k}" style="flex:${sCount[k] || 0}"></span>`).join('')}</div>
 <div class="wk-stats">${STATUS.map(k => `<button type="button" class="wk-stat" data-status="${k}"><span class="wk-key wk-${k}"></span><b>${sCount[k] || 0}</b><span>${esc(wt.statusLong[k])}</span></button>`).join('')}</div>
-<p class="muted">${esc(wt.countNote)}</p></div>`;
+<p class="muted">${esc(wt.countNote)}</p><p class="muted">${esc(d.timeline.autoNote)}</p></div>`;
 
   const ug = wt.urgent;
   const urgentHTML = `<div class="sub"><h3>${esc(ug.title)}</h3><p>${esc(ug.text)}</p><ol class="wk-urgent">${ug.rows.map(r => `<li data-deadline="${r.iso}">
@@ -442,7 +445,9 @@ ${archiveHTML}
   const gField = (k, v) => v ? `<dt>${esc(gu.fields[k])}</dt><dd>${esc(v)}</dd>` : '';
   const gGrp = r => r.state === 'closed' || r.state === 'watch' ? 2 : r.iso && r.iso >= wkDate ? 0 : 1;
   const gSorted = [...recs].sort((a, b) => gGrp(a) - gGrp(b) || (a.iso || '9').localeCompare(b.iso || '9') || G.regions.findIndex(x => x.id === a.region) - G.regions.findIndex(x => x.id === b.region) || a.id.localeCompare(b.id, 'en', { numeric: true }));
-  const gRecord = r => `<li class="wk-row x-row" id="x-${r.id}" data-id="${r.id}" data-state="${r.state}" data-region="${r.region}">
+  // Later rounds of the same entry: after its own date passes the page counts down to the next one.
+  const laterDates = r => r.iso ? [...new Set(G.dates.rows.filter(x => x.ref === r.id && x.iso > r.iso).map(x => x.iso))].sort() : [];
+  const gRecord = r => `<li class="wk-row x-row" id="x-${r.id}" data-id="${r.id}" data-state="${r.state}" data-region="${r.region}"${laterDates(r).length ? ` data-next="${laterDates(r).join(' ')}"` : ''}>
 <details class="wk-d"><summary>${gBadge(r.state)}<span class="wk-main"><b>${esc(r.inst)}</b><span class="wk-sub">${esc(r.entry)} · ${esc(r.country)}</span></span>${r.iso ? dl(r.iso) : `<span class="wk-dl is-none">${esc(gu.noDate)}</span>`}<span class="wk-id">${r.id}</span></summary>
 <div class="wk-body"><p class="x-state">${esc(r.stateText)}</p><dl class="wk-fields">${gField('topic', r.topic)}${gField('deadline', r.deadline)}${gField('elig', r.elig)}${gField('funding', r.funding)}${gField('how', r.how)}${gField('next', r.next)}${gField('open', r.open)}${r.see.length ? `<dt>${esc(gu.fields.see)}</dt><dd>${seeLinks(r.see)}</dd>` : ''}</dl>
 <p class="r-foot">${r.urls.map((u, i) => ext(i ? host(u) : gu.source, u)).join('')}</p></div></details></li>`;
@@ -506,8 +511,9 @@ ${H2('programmes', gu.title)}
     interests: Object.fromEntries(d.interests.map(i => [i.id, i.routes])),
     rows: Object.fromEntries(tl.rows.map(r => [r.id, r.label])),
     names: Object.fromEntries(d.routes.map(r => [r.id, r.name])),
-    wk: { shown: wt.all.shown },
-    x: { shown: gu.shown },
+    tierD: d.tiers.find(t => t.k === 'D').name,
+    wk: { shown: wt.all.shown, status: wt.status, chart: ch.weekly },
+    x: { shown: gu.shown, state: gu.state },
     land: LAND
   };
   const canonical = `${ORIGIN}${ROUTE}${lang}/`;
@@ -548,7 +554,7 @@ ${css}</style>
 <header class="hero">
 <div class="hero-text">
 <h1>${esc(d.title)}</h1>
-<ul class="hero-meta">${d.meta.map(x => `<li>${esc(x)}</li>`).join('')}<li>${esc(u.version)} ${esc(version.v)} · <time datetime="${stampISO(stamp)}">${esc(stampText(stamp, lang))}</time></li></ul>
+<ul class="hero-meta">${d.meta.map((x, i) => `<li>${esc(x)}${i === 0 ? `<span data-since="${RESEARCH_DAY}"></span>` : ''}</li>`).join('')}<li>${esc(u.version)} ${esc(version.v)} · <time datetime="${stampISO(stamp)}">${esc(stampText(stamp, lang))}</time></li></ul>
 <p class="hero-note">${esc(d.unknowns)}</p>
 <ul class="hero-countries">${Object.entries(d.countries).map(([k, v]) => `<li><a href="#routes" data-country="${k}"><b>${cCount[k]}</b>${esc(v)}</a></li>`).join('')}</ul>
 </div>
@@ -565,7 +571,7 @@ ${offerHTML}
 ${planHTML}
 ${sourcesHTML}
 </main>
-<footer class="foot"><p><a href="/guides/${lang}/">${esc(u.home)}</a></p><p>zhaoyang.fr · ${esc(u.updated)} 2026-12-14 · ${esc(u.version)} ${esc(version.v)}</p></footer>
+<footer class="foot"><p><a href="/guides/${lang}/">${esc(u.home)}</a></p><p>zhaoyang.fr · ${esc(u.updated)} ${RESEARCH_DAY} · ${esc(u.version)} ${esc(version.v)}</p></footer>
 <div class="pop" role="dialog" aria-modal="false" hidden><div class="pop-body"></div></div>
 <div class="toast" role="status" aria-live="polite"></div>
 <script id="cfg" type="application/json">${JSON.stringify(config).replace(/</g, '\\u003c')}</script>

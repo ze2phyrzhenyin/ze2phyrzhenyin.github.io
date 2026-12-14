@@ -35,6 +35,12 @@ in the CSC chapter and in source titles. check.mjs fails on the old wording.
   interest. Filters are kept in the URL (`?country=uk&interest=neuro`), cards can be linked as `#r-CX03`.
 - Every claim has a source chip; clicking it opens the source entry in place.
 - Motion runs only on load of the globe and on user action, and `prefers-reduced-motion` turns it off.
+- Dates follow the visitor's clock (owner 2026-12-14: 天数必须自动变化). The HTML carries the state on the research day
+  (`RESEARCH_DAY` in build.mjs); app.js then recomputes day counts, turns a passed firm deadline into closed
+  (open projects: tier A → D; 在招 open/fund → 已截止; 全球项目 open → 这一轮已截止, counting down to a later round from
+  the dates list when there is one), recounts chips, bars and the contents line, re-sorts the lists and shows how many days
+  ago the research was done. Undated or 「最早」 dates keep their status. Write data text with absolute dates, never
+  今天/明天/this week. check.mjs runs the page at 2027-01-20 to test this.
 
 ## Updating
 

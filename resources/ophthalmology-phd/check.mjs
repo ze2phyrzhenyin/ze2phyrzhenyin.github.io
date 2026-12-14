@@ -227,6 +227,33 @@ for (const lang of langs) {
     await page.screenshot({ path: `${out}/${lang}-${vp.name}.png` });
     await ctx.close();
   }
+  // Dates follow the visitor's clock: on a later day, passed deadlines close by themselves.
+  await step(lang, 'statuses follow the date', async () => {
+    const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    const page = await ctx.newPage();
+    const errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    await page.clock.setFixedTime(new Date('2027-01-20T10:00:00'));
+    await page.goto(url, { waitUntil: 'load' });
+    await page.waitForTimeout(300);
+    const r = await page.evaluate(() => ({
+      r2g01: document.getElementById('r-R2G01').dataset.tier,
+      tierD: document.querySelector('.chip-tier[data-v="D"]').hidden,
+      open: document.querySelector('.wk-stat[data-status="open"] b').textContent,
+      wea01: document.getElementById('w-WEA01').dataset.status,
+      au03: [document.getElementById('x-AU03').dataset.state, document.querySelector('#x-AU03 .wk-dl').dataset.deadline],
+      firstUrgentPast: document.querySelector('.sec-weekly .wk-urgent>li').classList.contains('is-past'),
+      since: document.querySelector('[data-since]').textContent
+    }));
+    assert.deepEqual(errors, []);
+    assert.equal(r.r2g01, 'D');
+    assert.equal(r.tierD, false);
+    assert.equal(r.open, '5');
+    assert.equal(r.wea01, 'closed');
+    assert.deepEqual(r.au03, ['closed', '2027-09-10']);
+    assert.ok(r.since.includes('37'));
+    await ctx.close();
+  });
 }
 await browser.close();
 if (fails.length) { console.log(`\n${fails.length} failed`); process.exit(1); }
