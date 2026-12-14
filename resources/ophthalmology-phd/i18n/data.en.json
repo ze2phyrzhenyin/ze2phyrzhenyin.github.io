@@ -187,6 +187,44 @@
    "NZD23"
   ]
  },
+ "cxCompare": {
+  "title": "Choosing between the four cross-disciplinary routes",
+  "text": "The four routes differ in what a PhD student does each day, not only in the university. Schierding / Danesh-Meyer lean towards clinical phenotypes and large-cohort computation; Vanholsbeeck towards optical imaging and method development; Ogbuehi / Mitchell offer direct corneal measurement experiments and clinical quantification; Slatter / March still need narrowing between cell mechanisms and clinical retinal research. Being an ophthalmology master’s student does not rank them by difficulty.",
+  "cols": [
+   "Route",
+   "Public evidence so far",
+   "Status this round",
+   "Confirm first"
+  ],
+  "rows": [
+   {
+    "route": "CX01",
+    "evidence": "An official PhD or sub-doctoral supervision project; related original research from 2026; a UK Biobank project record",
+    "status": "B: clear direction, places and funding unconfirmed",
+    "first": "Whether this listing takes doctoral students now and which contact channel to use; whether clinical phenotypes can be the main line"
+   },
+   {
+    "route": "CX02",
+    "evidence": "2027 CSC supervisor list; current supervision opportunity flag; 2026 PS-OCT paper",
+    "status": "B: clear application window, personal fit and funding approval pending",
+    "first": "Whether a medical master’s graduate would be accepted with an eye-disease topic; which department enrols you and who acts as clinical co-supervisor"
+   },
+   {
+    "route": "CX03",
+    "evidence": "Both listed on the official Medicine postgraduate page; joint original experiments from 2025",
+    "status": "B: research path and contacts clear",
+    "first": "Which specific project can start now; whether equipment, samples and day-to-day supervision are in place"
+   },
+   {
+    "route": "CX04",
+    "evidence": "Current research team; old 2025 project; joint conference abstract and a clinical paper by March",
+    "status": "Team C, old advert D",
+    "first": "Whether a new project exists; which department enrols, who is the resident main supervisor, where the money comes from"
+   }
+  ],
+  "foot": "Status is not a chance of admission, and B is not a fully funded post you can apply to directly. With clinical database or OCT analysis experience, look first at the clinical branches of the first and third routes. If you are willing to add mathematics, signal processing and programming and to do a lot of methods work, compare the second seriously. If you can already run cell or tissue experiments on your own, the mechanism branch of the fourth is worth discussing.",
+  "src": []
+ },
  "routes": [
   {
    "id": "NZ2-01",
@@ -2232,7 +2270,7 @@
      ]
     ],
     "intakeLabel": "Start June–November 2027",
-    "note": "Worth considering if you expect to graduate in mid-2027 and your materials are ready; you still need supervisor and faculty support."
+    "note": "Worth considering if you expect to graduate in mid-2027 and your materials are ready; you still need supervisor and faculty support. Scholarship results expected by 1 April."
    },
    {
     "id": "csc",
@@ -2301,7 +2339,7 @@
      ]
     ],
     "intakeLabel": "Start September–November 2027 or February 2028",
-    "note": "If English, your thesis or supervisor matching need more time, this is a real later window."
+    "note": "If English, your thesis or supervisor matching need more time, this is a real later window. Scholarship results expected by 1 July."
    },
    {
     "id": "uoads-aug",
@@ -2326,7 +2364,7 @@
      ]
     ],
     "intakeLabel": "Start February–May 2028",
-    "note": "Suits a planned start in early 2028."
+    "note": "Suits a planned start in early 2028. Scholarship results expected by 1 October."
    }
   ],
   "legendDeadline": "Deadline",
@@ -2371,6 +2409,13 @@
     "src": [
      "R2ROOT03",
      "R2ROOT04"
+    ]
+   },
+   {
+    "text": "Otago assesses doctoral scholarships quarterly, and the department’s process has to keep pace. Ask the department about the exact round, what a complete application needs and when nominations happen; quarterly assessment does not mean funding is paused.",
+    "src": [
+     "R2ROOT05",
+     "R2ROOT08"
     ]
    }
   ],
@@ -2707,6 +2752,195 @@
     ]
    ],
    "foot": "Get the permissions you need before sharing materials. There is no need to send a potential supervisor raw patient data, full medical records or unauthorised images."
+  },
+  "tasks": {
+   "title": "Preparation tasks",
+   "text": "Pick the ones for the routes you will actually take. Apart from dates the universities state, nothing here assumes a graduation date. References and supervisor documents go through each university’s system; finishing these tasks does not mean a supervisor has agreed or that you meet admission conditions.",
+   "items": [
+    {
+     "id": "M01",
+     "name": "Your background and goals",
+     "text": "Write down master’s type, research area, expected graduation month, the month you want to start and your career goal; leave blank what you do not know yet.",
+     "src": []
+    },
+    {
+     "id": "M02",
+     "name": "Evidence of research training",
+     "text": "Collect the training programme, research credits or time, thesis requirements, research methods and your own contribution; “ophthalmology master’s” alone does not prove eligibility.",
+     "src": [
+      "R2ROOT01",
+      "R2ROOT05"
+     ]
+    },
+    {
+     "id": "M03",
+     "name": "Grades and grading scale",
+     "text": "Bachelor’s and master’s transcripts, the official grading scale, proof of enrolment or graduation and any translations; follow each university’s requirements.",
+     "src": [
+      "R2ROOT01",
+      "R2ROOT02"
+     ]
+    },
+    {
+     "id": "M04",
+     "name": "Research training summary",
+     "text": "One page on the question, design, sample or data, analysis methods, your contribution and results; leave out data you are not allowed to share.",
+     "src": [
+      "R2ROOT02",
+      "R2ROOT05"
+     ]
+    },
+    {
+     "id": "M05",
+     "name": "Academic CV and outputs",
+     "text": "Real experience, skills and publication status only; separate published, accepted, submitted and in progress, and do not present co-authorship as independent work.",
+     "src": []
+    },
+    {
+     "id": "M06",
+     "name": "English and validity dates",
+     "text": "Check test type, overall and section scores, validity and submission timing for each university; a CSC university endorsement cannot carry an unmet English condition.",
+     "src": [
+      "R2ROOT07",
+      "R2ROOT17"
+     ]
+    },
+    {
+     "id": "M07",
+     "name": "Reading and a research question",
+     "text": "For each direction you will contact, pick one recent study and write your understanding of the method, the part you could do and one concrete question.",
+     "src": [
+      "NZD01",
+      "NZD02"
+     ]
+    },
+    {
+     "id": "M08",
+     "name": "Contacts and titles",
+     "text": "Check current official e-mails, titles and contact rules; Auckland Ophthalmology does not answer general enquiries about positions, so go through the channel of a specific advert.",
+     "src": [
+      "R2ROOT09",
+      "R2ROOT10"
+     ]
+    },
+    {
+     "id": "M09",
+     "name": "Your own review of every message",
+     "text": "Edit and decide on sending yourself, and only where the channel allows it; Bradford’s EOI strongly discourages AI writing and TSCN does not answer AI-generated e-mails.",
+     "src": [
+      "R2GS13",
+      "R2GS17"
+     ]
+    },
+    {
+     "id": "M10",
+     "name": "Referees",
+     "text": "Ask your referees first. Auckland usually wants two academic references from applicants who have not studied there in the last five years, one from your thesis supervisor; UAB wants three.",
+     "src": [
+      "R2ROOT03",
+      "R2GS21"
+     ]
+    },
+    {
+     "id": "M11",
+     "name": "FMHS supervisor",
+     "text": "An FMHS doctoral application needs a confirmed supervisor first; ABI, Physics and others follow their own enrolling unit’s process, not the FMHS steps.",
+     "src": [
+      "R2ROOT03",
+      "R2ROOT04",
+      "NZD02"
+     ]
+    },
+    {
+     "id": "M12",
+     "name": "Research intention and supervisor input",
+     "text": "Write a one-page research intention and discuss it with the supervisor; for FMHS, adapt it to their template and the actual application path, and do not treat the first draft as final.",
+     "src": [
+      "R2ROOT02",
+      "R2ROOT04"
+     ]
+    },
+    {
+     "id": "M13",
+     "name": "UoADS documents",
+     "text": "If you compete for UoADS, plan the supervisor-endorsed research intention and the Supervisor Environment Letter around the scholarship deadline, and choose to be considered for the scholarship in the doctoral application.",
+     "src": [
+      "R2ROOT04",
+      "R2ROOT06"
+     ]
+    },
+    {
+     "id": "M14",
+     "name": "Auckland submission month",
+     "text": "The intended start date must fall within nine months of formal submission; you can ask about 2028 now and count back from the target month for the formal submission.",
+     "src": [
+      "R2ROOT02"
+     ]
+    },
+    {
+     "id": "M15",
+     "name": "CSC eligibility and dates in China",
+     "text": "Confirm nationality, CSC category, English, and HUST and national application dates yourself; 1 February 2027 is Auckland’s date for this joint programme and does not replace the national deadline.",
+     "src": [
+      "R2ROOT07",
+      "CXS10",
+      "CXS11"
+     ]
+    },
+    {
+     "id": "M16",
+     "name": "One Edinburgh application",
+     "text": "Choose up to three projects and submit one EUCLID application; the required Recruitment Form replaces a separate research proposal, add other documents as the programme asks.",
+     "src": [
+      "R2ROOT11",
+      "R2ROOT12",
+      "R2ROOT14"
+     ]
+    },
+    {
+     "id": "M17",
+     "name": "Bradford EOI",
+     "text": "Choose up to two projects; write the EOI yourself and confirm whether any award covers the international fee difference. Deadline 6 January 2027, 17:00 UK time.",
+     "src": [
+      "R2GS13",
+      "R2GS14",
+      "R2GS15",
+      "R2GS16"
+     ]
+    },
+    {
+     "id": "M18",
+     "name": "Macquarie EOI",
+     "text": "Contact through the project channel and get support first, then make the formal HDR application; check research eligibility, your nanomaterials background and the fee range the scholarship covers.",
+     "src": [
+      "R2GS01",
+      "R2GS02",
+      "R2GS03"
+     ]
+    },
+    {
+     "id": "M19",
+     "name": "UAB portal and credential evaluation",
+     "text": "Pay only after confirming the Fall 2027 programme and that year’s deadline; foreign transcripts need a course-by-course evaluation, compare UAB’s internal evaluation with a NACES member and their fees.",
+     "src": [
+      "R2GS21",
+      "R2GS22",
+      "R2GS23",
+      "R2GS24",
+      "R2GS29"
+     ]
+    },
+    {
+     "id": "M20",
+     "name": "Check a funding offer line by line",
+     "text": "Tuition, stipend, insurance, research costs, maximum funded years, the fourth year, teaching or work duties and admission conditions; a supervisor’s research funds are not a scholarship for you.",
+     "src": [
+      "R2ROOT13",
+      "R2GS01",
+      "NZD22"
+     ]
+    }
+   ]
   }
  },
  "contact": {

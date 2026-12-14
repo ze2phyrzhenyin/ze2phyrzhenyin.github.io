@@ -39,3 +39,11 @@ Change `data.zh.mjs`, export `data.zh.json`, update the same keys in both transl
 `check-i18n` commands, build, run `check.mjs`, and lint each page:
 `node ~/.claude/skills/no-ai-flavor/scripts/lint-copy.mjs public/guides/ophthalmology-phd/zh/index.html`.
 The em dashes left in the lint output are inside the titles of real documents and stay.
+
+## Coverage of the source package (checked 2026-12-14)
+
+All seven files were compared with the page. The PDF is the docx report with page headers; the workbook's
+tracker and evidence sheets are the two CSVs. The workbook's 材料任务 (M01–M20) is the task list under
+Materials, its 关键日期 (D01–D11) is the timeline plus its notes (UoADS result dates, Otago quarterly rounds).
+Left out on purpose: navigation lines of the report, the paragraph addressed to the person helping the
+applicant (the page speaks to the applicant), and first-round items that this package only names (UEF etc.).

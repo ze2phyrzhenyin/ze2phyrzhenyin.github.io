@@ -179,9 +179,11 @@ ${head}
   ];
   const nz = d.nzCommon;
   const nzShared = `<details class="shared"><summary>${esc(u.nzShared)}</summary><div class="shared-body">${p(nz.funding)}${p(nz.route, nz.src)}${p(nz.pick)}${p(nz.clinical)}<h4>${esc(u.commonAsk)}</h4><p>${esc(nz.ask)}</p></div></details>`;
+  const cx = d.cxCompare;
+  const cxShared = `<details class="shared"><summary>${esc(cx.title)}</summary><div class="shared-body"><p>${esc(cx.text)} ${srcChips(cx.src)}</p><div class="tbl-wrap"><table class="tbl tbl-cx"><thead><tr>${cx.cols.map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${cx.rows.map(r => `<tr><th scope="row"><a href="#r-${r.route}">${esc(routeById[r.route].name)}</a></th><td>${esc(r.evidence)}</td><td>${esc(r.status)}</td><td>${esc(r.first)}</td></tr>`).join('')}</tbody></table></div><p class="muted">${esc(cx.foot)}</p></div></details>`;
   const ed = d.edinburgh;
   const edShared = `<details class="shared"><summary>${esc(ed.title)}</summary><div class="shared-body"><ul>${ed.items.map(i => `<li>${esc(i.text)} ${srcChips(i.src)}</li>`).join('')}</ul><p class="links">${ed.links.map(l => `<a href="${attr(l.url)}" rel="noopener" target="_blank">${esc(l.label)}</a>`).join('')}</p></div></details>`;
-  const listHTML = groups.map(g => `<section class="r-group" data-group="${g.key}"><h3 class="g-title"><span>${esc(g.title)}</span><span class="g-count" data-total="${g.ids.length}">${g.ids.length}</span></h3>${g.key === 'nz' ? nzShared : g.key === 'uk' ? edShared : ''}${g.ids.map(id => routeCard(routeById[id])).join('\n')}</section>`).join('\n');
+  const listHTML = groups.map(g => `<section class="r-group" data-group="${g.key}"><h3 class="g-title"><span>${esc(g.title)}</span><span class="g-count" data-total="${g.ids.length}">${g.ids.length}</span></h3>${g.key === 'nz' ? nzShared + cxShared : g.key === 'uk' ? edShared : ''}${g.ids.map(id => routeCard(routeById[id])).join('\n')}</section>`).join('\n');
   if (groups.flatMap(g => g.ids).length !== d.routes.length) throw new Error('group ids do not cover all routes');
 
   const chip = (group, value, label, count) => `<button type="button" class="chip" data-f="${group}" data-v="${value}" aria-pressed="${value === '' ? 'true' : 'false'}">${esc(label)}${count != null ? `<span>${count}</span>` : ''}</button>`;
@@ -226,6 +228,7 @@ ${listHTML}
 <dl class="examples">${m.cv.examples.map(([a, b]) => `<dt>${esc(a)}</dt><dd lang="en">${mark(b)}</dd>`).join('')}</dl><p class="muted">${esc(m.cv.examplesFoot)}</p></div>
 <div class="sub" id="interest"><h3>${esc(m.interest.title)}</h3>${p(m.interest.text, m.interest.src)}<p class="working">${mark(m.interest.working)}</p>${interestBar}<p class="muted">${esc(m.interest.foot)}</p></div>
 <div class="sub"><h3>${esc(m.proof.title)}</h3><p>${esc(m.proof.text)}</p>${table(m.proof.cols, m.proof.rows)}<p class="muted">${esc(m.proof.foot)}</p></div>
+<div class="sub"><h3>${esc(m.tasks.title)}</h3><p>${esc(m.tasks.text)}</p><ol class="tasks">${m.tasks.items.map(t => `<li><span class="t-id">${t.id}</span><div><b>${esc(t.name)}</b><p>${esc(t.text)} ${srcChips(t.src)}</p></div></li>`).join('')}</ol></div>
 </section>`;
 
   /* ---------- Contact ---------- */

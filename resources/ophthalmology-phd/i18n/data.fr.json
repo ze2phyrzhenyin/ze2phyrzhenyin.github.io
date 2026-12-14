@@ -187,6 +187,44 @@
    "NZD23"
   ]
  },
+ "cxCompare": {
+  "title": "Choisir entre les quatre pistes transversales",
+  "text": "Les quatre pistes diffèrent par le travail quotidien du doctorat, pas seulement par l’université. Schierding / Danesh-Meyer penchent vers les phénotypes cliniques et le calcul sur grandes cohortes ; Vanholsbeeck vers l’imagerie optique et le développement de méthodes ; Ogbuehi / Mitchell proposent des expériences directes de mesure cornéenne et de quantification clinique ; Slatter / March doivent encore choisir entre mécanismes cellulaires et recherche clinique sur la rétine. Un master d’ophtalmologie ne suffit pas à les classer par difficulté.",
+  "cols": [
+   "Piste",
+   "Éléments publics",
+   "Statut à ce tour",
+   "À confirmer d’abord"
+  ],
+  "rows": [
+   {
+    "route": "CX01",
+    "evidence": "Un projet officiel de direction de doctorat ou de niveau infra-doctoral ; des travaux originaux de 2026 ; une fiche de projet UK Biobank",
+    "status": "B : orientation claire, places et financement non confirmés",
+    "first": "Si cette annonce accepte des doctorants aujourd’hui et par quel canal écrire ; si les phénotypes cliniques peuvent être l’axe principal"
+   },
+   {
+    "route": "CX02",
+    "evidence": "Liste des directeurs CSC 2027 ; mention d’une possibilité d’encadrement actuelle ; article PS-OCT de 2026",
+    "status": "B : fenêtre de candidature claire, adéquation personnelle et accord de financement en attente",
+    "first": "S’il accepte un master de médecine avec un sujet sur les maladies oculaires ; quel département vous inscrit et qui co-encadre côté clinique"
+   },
+   {
+    "route": "CX03",
+    "evidence": "Tous deux cités sur la page officielle des études doctorales de Medicine ; expériences originales communes de 2025",
+    "status": "B : parcours de recherche et contacts clairs",
+    "first": "Quel projet précis peut démarrer maintenant ; si l’équipement, les échantillons et l’encadrement quotidien sont réunis"
+   },
+   {
+    "route": "CX04",
+    "evidence": "Équipe de recherche actuelle ; ancien projet de 2025 ; résumé de congrès commun et article clinique de March",
+    "status": "Équipe C, ancienne annonce D",
+    "first": "S’il existe un nouveau projet ; quel département inscrit, qui est le directeur principal sur place, d’où vient l’argent"
+   }
+  ],
+  "foot": "Le statut n’est pas une probabilité d’admission, et B n’est pas un poste financé auquel on postule directement. Avec une expérience de base de données clinique ou d’analyse OCT, regardez d’abord les volets cliniques des première et troisième pistes. Si vous acceptez de renforcer mathématiques, traitement du signal et programmation et de faire beaucoup de méthodologie, comparez sérieusement la deuxième. Si vous savez déjà mener seul des expériences sur cellules ou tissus, le volet mécanistique de la quatrième mérite d’être discuté.",
+  "src": []
+ },
  "routes": [
   {
    "id": "NZ2-01",
@@ -2232,7 +2270,7 @@
      ]
     ],
     "intakeLabel": "Rentrée de juin à novembre 2027",
-    "note": "À envisager si vous comptez obtenir votre diplôme mi-2027 et que votre dossier est prêt ; le soutien du directeur et de la faculté reste nécessaire."
+    "note": "À envisager si vous comptez obtenir votre diplôme mi-2027 et que votre dossier est prêt ; le soutien du directeur et de la faculté reste nécessaire. Résultats de la bourse attendus avant le 1er avril."
    },
    {
     "id": "csc",
@@ -2301,7 +2339,7 @@
      ]
     ],
     "intakeLabel": "Rentrée de septembre à novembre 2027 ou en février 2028",
-    "note": "Si l’anglais, le mémoire ou le choix du directeur demandent encore du temps, c’est une vraie fenêtre ultérieure."
+    "note": "Si l’anglais, le mémoire ou le choix du directeur demandent encore du temps, c’est une vraie fenêtre ultérieure. Résultats de la bourse attendus avant le 1er juillet."
    },
    {
     "id": "uoads-aug",
@@ -2326,7 +2364,7 @@
      ]
     ],
     "intakeLabel": "Rentrée de février à mai 2028",
-    "note": "Convient pour préparer sans précipitation une rentrée début 2028."
+    "note": "Convient pour préparer sans précipitation une rentrée début 2028. Résultats de la bourse attendus avant le 1er octobre."
    }
   ],
   "legendDeadline": "Date limite",
@@ -2371,6 +2409,13 @@
     "src": [
      "R2ROOT03",
      "R2ROOT04"
+    ]
+   },
+   {
+    "text": "Otago examine les bourses doctorales chaque trimestre, et la procédure du département doit suivre. Demandez au département la session exacte, le contenu d’un dossier complet et le calendrier des propositions ; un examen trimestriel ne veut pas dire que les financements sont suspendus.",
+    "src": [
+     "R2ROOT05",
+     "R2ROOT08"
     ]
    }
   ],
@@ -2707,6 +2752,195 @@
     ]
    ],
    "foot": "Obtenez les autorisations nécessaires avant de partager des documents. Il n’y a pas lieu d’envoyer à un directeur potentiel des données brutes de patients, des dossiers médicaux complets ou des images non autorisées."
+  },
+  "tasks": {
+   "title": "Tâches de préparation",
+   "text": "Choisissez celles qui correspondent aux pistes que vous suivrez vraiment. En dehors des dates fixées par les universités, rien ici ne suppose une date de diplôme. Les recommandations et documents des directeurs passent par le système de chaque université ; terminer ces tâches ne signifie ni accord d’un directeur ni conditions d’admission remplies.",
+   "items": [
+    {
+     "id": "M01",
+     "name": "Votre parcours et vos objectifs",
+     "text": "Type de master, domaine de recherche, mois de diplôme prévu, mois de rentrée souhaité et objectif professionnel ; laissez vide ce que vous ne savez pas encore.",
+     "src": []
+    },
+    {
+     "id": "M02",
+     "name": "Preuves de formation à la recherche",
+     "text": "Rassemblez maquette de formation, crédits ou temps de recherche, exigences du mémoire, méthodes et contribution personnelle ; « master d’ophtalmologie » ne prouve pas à lui seul l’éligibilité.",
+     "src": [
+      "R2ROOT01",
+      "R2ROOT05"
+     ]
+    },
+    {
+     "id": "M03",
+     "name": "Notes et barème",
+     "text": "Relevés de licence et de master, barème officiel, attestation d’inscription ou de diplôme et traductions nécessaires ; suivez les exigences de chaque université.",
+     "src": [
+      "R2ROOT01",
+      "R2ROOT02"
+     ]
+    },
+    {
+     "id": "M04",
+     "name": "Résumé de formation à la recherche",
+     "text": "Une page : question, plan d’étude, échantillon ou données, méthodes d’analyse, votre contribution et résultats ; sans données que vous n’avez pas le droit de partager.",
+     "src": [
+      "R2ROOT02",
+      "R2ROOT05"
+     ]
+    },
+    {
+     "id": "M05",
+     "name": "CV académique et productions",
+     "text": "Seulement l’expérience, les compétences et l’état réel des articles ; distinguez publié, accepté, soumis et en cours, et ne présentez pas une cosignature comme un travail indépendant.",
+     "src": []
+    },
+    {
+     "id": "M06",
+     "name": "Anglais et validité",
+     "text": "Vérifiez pour chaque université le type de test, les scores global et par épreuve, la validité et le moment de l’envoi ; l’aval CSC de l’université ne peut pas garder une condition d’anglais non remplie.",
+     "src": [
+      "R2ROOT07",
+      "R2ROOT17"
+     ]
+    },
+    {
+     "id": "M07",
+     "name": "Lecture et question de recherche",
+     "text": "Pour chaque orientation contactée, choisissez une étude récente et écrivez votre compréhension de la méthode, la part que vous pourriez prendre et une question précise.",
+     "src": [
+      "NZD01",
+      "NZD02"
+     ]
+    },
+    {
+     "id": "M08",
+     "name": "Contacts et titres",
+     "text": "Vérifiez adresses officielles actuelles, titres et règles de contact ; Ophthalmology à Auckland ne répond pas aux demandes générales de postes, passez par le canal d’une annonce précise.",
+     "src": [
+      "R2ROOT09",
+      "R2ROOT10"
+     ]
+    },
+    {
+     "id": "M09",
+     "name": "Relire vous-même chaque message",
+     "text": "Vous modifiez et décidez de l’envoi vous-même, et seulement si le canal le permet ; l’EOI de Bradford déconseille fortement l’écriture par IA et TSCN ne répond pas aux courriels générés par IA.",
+     "src": [
+      "R2GS13",
+      "R2GS17"
+     ]
+    },
+    {
+     "id": "M10",
+     "name": "Recommandations",
+     "text": "Demandez d’abord l’accord des personnes. Auckland demande en général deux recommandations académiques aux candidats qui n’y ont pas étudié depuis cinq ans, dont celle du directeur de mémoire ; UAB en demande trois.",
+     "src": [
+      "R2ROOT03",
+      "R2GS21"
+     ]
+    },
+    {
+     "id": "M11",
+     "name": "Directeur à la FMHS",
+     "text": "Une candidature doctorale à la FMHS exige d’abord un directeur confirmé ; ABI, Physics et les autres suivent la procédure de leur propre unité d’inscription, pas celle de la FMHS.",
+     "src": [
+      "R2ROOT03",
+      "R2ROOT04",
+      "NZD02"
+     ]
+    },
+    {
+     "id": "M12",
+     "name": "Projet de recherche et avis du directeur",
+     "text": "Rédigez une page de projet et discutez-la avec le directeur ; pour la FMHS, adaptez-la à son modèle et au parcours réel, sans prendre le premier jet pour la version finale.",
+     "src": [
+      "R2ROOT02",
+      "R2ROOT04"
+     ]
+    },
+    {
+     "id": "M13",
+     "name": "Dossier UoADS",
+     "text": "Si vous visez une bourse UoADS, prévoyez le projet validé par le directeur et la Supervisor Environment Letter avant la date de la bourse, et cochez la prise en compte pour la bourse dans la candidature doctorale.",
+     "src": [
+      "R2ROOT04",
+      "R2ROOT06"
+     ]
+    },
+    {
+     "id": "M14",
+     "name": "Mois de dépôt à Auckland",
+     "text": "La date d’entrée prévue doit tomber dans les neuf mois qui suivent le dépôt officiel ; pour 2028 vous pouvez déjà vous renseigner et compter à rebours depuis le mois visé.",
+     "src": [
+      "R2ROOT02"
+     ]
+    },
+    {
+     "id": "M15",
+     "name": "Éligibilité CSC et dates en Chine",
+     "text": "Vérifiez vous-même nationalité, catégorie CSC, anglais et dates internes à HUST et nationales ; le 1er février 2027 est la date d’Auckland pour ce programme conjoint et ne remplace pas la date nationale.",
+     "src": [
+      "R2ROOT07",
+      "CXS10",
+      "CXS11"
+     ]
+    },
+    {
+     "id": "M16",
+     "name": "Une seule candidature à Édimbourg",
+     "text": "Choisissez au plus trois projets et déposez une seule candidature EUCLID ; le Recruitment Form obligatoire remplace un projet de recherche séparé, ajoutez les autres pièces demandées.",
+     "src": [
+      "R2ROOT11",
+      "R2ROOT12",
+      "R2ROOT14"
+     ]
+    },
+    {
+     "id": "M17",
+     "name": "Bradford EOI",
+     "text": "Au plus deux projets ; rédigez l’EOI vous-même et vérifiez si une aide couvre l’écart de frais internationaux. Date limite le 6 janvier 2027 à 17 h, heure britannique.",
+     "src": [
+      "R2GS13",
+      "R2GS14",
+      "R2GS15",
+      "R2GS16"
+     ]
+    },
+    {
+     "id": "M18",
+     "name": "Macquarie EOI",
+     "text": "Prenez contact par le canal du projet et obtenez un soutien, puis faites la candidature HDR officielle ; vérifiez l’éligibilité, votre base en nanomatériaux et les frais couverts par la bourse.",
+     "src": [
+      "R2GS01",
+      "R2GS02",
+      "R2GS03"
+     ]
+    },
+    {
+     "id": "M19",
+     "name": "Portail UAB et évaluation des diplômes",
+     "text": "Ne payez qu’après avoir confirmé le programme Fall 2027 et la date de l’année ; les relevés étrangers exigent une évaluation cours par cours, comparez l’évaluation interne d’UAB et un membre NACES, avec leurs frais.",
+     "src": [
+      "R2GS21",
+      "R2GS22",
+      "R2GS23",
+      "R2GS24",
+      "R2GS29"
+     ]
+    },
+    {
+     "id": "M20",
+     "name": "Vérifier une offre de financement ligne par ligne",
+     "text": "Frais de scolarité, allocation, assurance, frais de recherche, durée maximale, quatrième année, obligations d’enseignement ou de travail et conditions d’admission ; les crédits de recherche d’un directeur ne sont pas une bourse pour vous.",
+     "src": [
+      "R2ROOT13",
+      "R2GS01",
+      "NZD22"
+     ]
+    }
+   ]
   }
  },
  "contact": {
