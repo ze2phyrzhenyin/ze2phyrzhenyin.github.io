@@ -20,8 +20,8 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..');
 const out = path.join(root, 'public/guides/creative-hosting');
 const assets = path.join(out, 'assets');
-const VERSION = 'v2';
-const UPDATED = process.env.CH_UPDATED || new Date().toISOString().slice(0, 16) + 'Z';
+const UPDATED = process.env.CH_UPDATED ? new Date(process.env.CH_UPDATED) : new Date();
+const parisTime = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Europe/Paris', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).format(UPDATED);
 const LIMIT = 180, TARGET = 150; // exam ceiling and the length the scripts are written for
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -123,27 +123,37 @@ function qa(tbl, cls = '') {
 }
 const knockBtn = (label = '听这两声') => `<button type="button" class="knock-btn" data-knock aria-label="${label}" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6h2.5L9 3v10L5.5 10H3z" fill="currentColor"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.6 3.8a6 6 0 0 1 0 8.4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></button>`;
 
-// ---------- monitor (opening) ----------
-const O = T.open;
-const monitor = `<header class="open" id="open">
-<div class="monitor" data-monitor>
-<div class="mon-safe" aria-hidden="true"></div>
-<div class="mon-top"><span class="mon-tally"><i></i>${esc(O.label)}</span><span class="mon-tc" data-mon-tc>0:00</span></div>
-<div class="mon-center">
-<p class="knock-big" aria-hidden="true"><span>嗒</span>、<span>嗒</span>。</p>
-<p class="mon-q">${esc(O.q)}</p>
-<div class="mon-play" data-mon-play hidden><button type="button" class="play" data-knock data-knock-big aria-label="播放两声叩击">${'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>'}听一遍</button></div>
-<div class="guess" data-guess role="group" aria-label="你的猜测" hidden>${O.guesses.map(([k, t]) => `<button type="button" data-guess-key="${k}" aria-pressed="false">${esc(t)}</button>`).join('')}</div>
-<p class="guess-reply" data-guess-reply aria-live="polite"><span>答案在页尾。</span> <a href="#reveal">直接看答案</a></p>
-</div>
-<div class="lower-third">${H(1, T.meta.title)}<p>资料截至 2026 年 12 月 15 日 · 版本 ${VERSION}</p></div>
-</div>
-<div class="open-side">
-<p class="lead">${rich(T.lead)}</p>
-<p class="open-order">${esc(O.order)}</p>
-<p class="open-meta">更新于 <time datetime="${UPDATED}">${UPDATED.slice(0, 10)} ${UPDATED.slice(11, 16)} UTC</time></p>
+// ---------- wall (first screen): the eight scripts on air, the other channels on preview monitors ----------
+const FN = { hook: '开场', frame: '栏目与背景', fact: '报道事实', ask: '请观众选择', turn: '转折', close: '收尾呼应' };
+const FNS = Object.keys(FN);
+const spoken = s => s.replace(/\{-([\s\S]*?)-\}/g, '$1').replace(/\{\+[\s\S]*?\+\}/g, '').replace(/\[[^\]]*\]/g, '').replace(/#/g, '《栏目名》').replace(/\s+/g, ' ').replace(/ (?=[^\x00-\x7F])|(?<=[^\x00-\x7F]) /g, '').trim();
+function hookOf(p) {
+  const text = spoken(p.lines.map(l => l.full).join(''));
+  const parts = text.match(/[^。？！]+[。？！]?/g) || [text];
+  let out = '';
+  for (const x of parts) { out += x; if (out.length >= 10) break; }
+  return out.length > 30 ? out.slice(0, 29) + '…' : out;
+}
+const miniBar = p => `<span class="rd-bar" aria-hidden="true">${p.lines.map((l, i) => { const g = p.full.segs[i]; return g.dur ? `<i class="fn-${l.fn}" style="left:${pct(g.start)};width:${pct(g.dur)}"></i>` : ''; }).join('')}<em style="left:${pct(TARGET)}"></em></span>`;
+const playIcon = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>';
+const CHANS = [[1, '串联单'], [2, '考场'], [3, '方法'], [4, '抽题'], [5, '资料']];
+const monBar = (n, name, k) => `<p class="mon-bar"><span class="tally" aria-hidden="true"></span><b>${n}</b><span>${name}</span><span class="mon-k" aria-hidden="true">${k}</span></p>`;
+const wall = () => `<header class="wall" id="wall" data-ch="0">
+<div class="wall-head">${H(1, T.meta.title)}
+<dl class="wall-facts"><div><dt>题目</dt><dd>${esc(topic)}</dd></div><div><dt>长度</dt><dd>每套约 2′30″，考试上限 3′00″</dd></div></dl></div>
+<div class="mv">
+<section class="mon pgm" aria-labelledby="mon-1">
+${monBar(1, '<span id="mon-1">串联单</span>', 'PGM')}
+<ol class="rundown">${parsed.map(p => `<li class="rd" data-row="${p.id}"><a class="rd-main" href="#script-${p.id}" data-script="${p.id}"><b class="rd-id">${p.id}</b><span class="rd-title">${esc(p.title)}</span><span class="rd-hook">${esc(hookOf(p))}</span>${miniBar(p)}</a><span class="rd-dur">${prime(p.full.mid)}</span><button type="button" class="rd-go" data-prompt="${p.id}" aria-label="用提词器练 ${p.id} 稿" hidden>${playIcon}<span>练</span></button></li>`).join('')}</ol>
+<ul class="rd-key" aria-label="段落功能">${FNS.map(f => `<li><i class="fn-${f}"></i>${FN[f]}</li>`).join('')}<li><i class="tgt"></i>2′30″</li></ul>
+</section>
+<a class="mon pvw" href="#ch-2" data-go="2">${monBar(2, '考场', 'PVW')}<div class="mon-body"><p class="mv-big">3′00″</p><p>浙江传媒学院创意主持的上限，另有 ${examRules.length - 1} 条院校规则和四种讲法。</p><ul class="mv-rules" aria-hidden="true">${examRules.map(r => `<li><span>${esc(r.school.replace('学院', '').replace('大学', ''))} · ${esc(r.task)}</span><i style="width:${pct(r.sec)}"></i></li>`).join('')}</ul></div></a>
+<a class="mon pvw" href="#ch-3" data-go="3">${monBar(3, '方法', 'PVW')}<div class="mon-body"><ul class="mv-list"><li>基本功</li>${T.methods.map(m => `<li>${esc(m.title)}</li>`).join('')}</ul></div></a>
+<a class="mon pvw" href="#ch-4" data-go="4">${monBar(4, '抽题', 'PVW')}<div class="mon-body"><p class="mv-decks"><span>方法牌<b>${cards.filter(c => c.id[0] !== 'M').length}</b></span><span class="t">选题牌<b>${cards.filter(c => c.id[0] === 'M').length}</b></span></p><p>各抽一张，准备加表演，计时 60、90 或 150 秒。</p></div></a>
+<a class="mon pvw" href="#ch-5" data-go="5">${monBar(5, '资料', 'PVW')}<div class="mon-body"><p class="mv-big">S01–S17</p><p>事实追查、能说与不能说、研究提示词、Word 下载和全部来源。</p><ul class="mv-list mv-files" aria-hidden="true"><li>八套示范稿 Word</li><li>研究提示词和八张任务单</li><li>案例库 JSON</li></ul></div></a>
 </div>
 </header>`;
+const chan = (n, body) => `<div class="chan" id="ch-${n}" data-ch="${n}" aria-label="${n} ${CHANS[n - 1][1]}"><p class="slate" aria-hidden="true"><span class="tally"></span><b>${n}</b>${CHANS[n - 1][1]}</p>${body}</div>`;
 
 // ---------- format and length ----------
 const rulerTicks = [0, 60, 120, 180];
@@ -151,7 +161,6 @@ const lengthRows = [
   ...examRules.map(r => ({ label: `${r.school.replace('学院', '').replace('大学', '')} · ${r.task}`, sec: r.sec, note: r.time, kind: 'rule' })),
 ];
 const defineSec = section('define', '形式与时长', `
-<p>${rich(T.define.rulesIntro)}</p>
 <figure class="lengths" aria-labelledby="len-cap">
 <figcaption id="len-cap" class="sr">各校题目的时长上限，和八套示范稿的估读范围</figcaption>
 <div class="len-axis" aria-hidden="true">${rulerTicks.map(t => `<span style="left:${pct(t)}">${t / 60} 分钟</span>`).join('')}</div>
@@ -164,6 +173,8 @@ ${lengthRows.map(r => `<li><span class="len-label">${esc(r.label)}</span><span c
 ${examRules.map(r => `<tr><td data-label="学校与轮次"><b>${esc(r.school)}</b> ${esc(r.year)}<br><span class="dim">${esc(r.round)}</span></td><td data-label="题目">${esc(r.task)}</td><td data-label="要求">${esc(r.wording)} ${refLink(r.ref)}</td><td data-label="时长">${esc(r.time)}</td></tr>`).join('')}
 </tbody></table></div>
 <p class="note">${rich(T.define.rulesNote)}</p>
+<p>${rich(T.define.rulesIntro)}</p>
+<p>${rich(T.lead)}</p>
 ${paras(T.define.setup)}`);
 
 // ---------- one fact, four jobs ----------
@@ -197,8 +208,7 @@ const researchSec = section('research', '选题追查', `
 <p class="note">${rich(R.stop)}</p>
 ${H(3, '能说与不能说', ' class="h3s"')}
 <p>${rich(R.facts.intro)}</p>
-<div class="desk-tools" data-desk-tools hidden><button type="button" class="tgl" data-check-all>全部核对</button></div>
-<ol class="desk" data-desk>${R.facts.rows.map(r => `<li class="fc"><p class="fc-topic">${rich(r[0])}</p><p class="fc-bad"><span class="k">${esc(R.facts.head[2])}</span><span class="fc-txt">${rich(r[2])}</span></p><p class="fc-good"><span class="k">${esc(R.facts.head[1])}</span>${rich(r[1])}</p><button type="button" class="tgl fc-btn" data-check hidden aria-expanded="false">核对</button></li>`).join('')}</ol>
+<ol class="desk" data-desk>${R.facts.rows.map(r => `<li class="fc"><p class="fc-topic">${rich(r[0])}</p><p class="fc-bad"><span class="k">${esc(R.facts.head[2])}</span><span class="fc-txt">${rich(r[2])}</span></p><p class="fc-good"><span class="k">${esc(R.facts.head[1])}</span>${rich(r[1])}</p></li>`).join('')}</ol>
 <p>${rich(R.facts.attribution)}</p>
 <p class="note">${rich(R.facts.tense)}</p>
 ${H(3, R.rewrite.title, ' class="h3s"')}
@@ -206,8 +216,6 @@ ${H(3, R.rewrite.title, ' class="h3s"')}
 <p>${rich(R.rewrite.ending)}</p>`);
 
 // ---------- scripts: timeline ----------
-const FN = { hook: '观众先猜', frame: '栏目与背景', fact: '报道事实', ask: '请观众选择', turn: '转折', close: '收尾' };
-const FNS = Object.keys(FN);
 const timeline = `<figure class="tl" data-tl aria-labelledby="tl-cap">
 <figcaption id="tl-cap" class="sr">八套稿的段落结构，按中速估读排在三分钟的时间轴上</figcaption>
 <ul class="tl-legend" aria-hidden="true">${FNS.map(f => `<li><i class="fn-${f}"></i>${FN[f]}</li>`).join('')}<li><i class="rng"></i>估读范围</li></ul>
@@ -228,10 +236,12 @@ const reader = `<div class="reader" id="reader">
 <div class="picker" role="tablist" aria-label="八套稿">${parsed.map((p, i) => `<a role="tab" href="#script-${p.id}" data-pick="${p.id}" aria-selected="${i === 0}"><b>${p.id}</b><span>${esc(p.title)}</span><i>${prime(p.full.mid)}</i></a>`).join('')}</div>
 ${parsed.map((p, i) => `<article class="script" id="script-${p.id}" data-script-id="${p.id}"${i ? ' data-off' : ''} aria-labelledby="st-${p.id}">
 <div class="script-main">
-<div class="script-head"><span class="script-letter" aria-hidden="true">${p.id}</span><div>${H(3, p.title, ` class="h3s script-title" id="st-${p.id}"`)}<p class="script-sub"><span>${esc(p.form)}</span><span data-chars>约 ${p.full.chars} 字</span><span data-est>中速 ${prime(p.full.mid)}，估读 ${prime(p.full.lo)}–${prime(p.full.hi)}</span></p></div></div>
+<div class="script-head"><span class="script-letter" aria-hidden="true">${p.id}</span><div>${H(3, p.title, ` class="h3s script-title" id="st-${p.id}"`)}<p class="script-sub" aria-live="polite"><span>${esc(p.form)}</span><span data-chars>约 ${p.full.chars} 字</span><span data-est>中速 ${prime(p.full.mid)}，估读 ${prime(p.full.lo)}–${prime(p.full.hi)}</span></p></div></div>
 <div class="script-tools" data-tools hidden>
 <div class="seg-ctl" role="group" aria-label="版本"><button type="button" data-ver="full" aria-pressed="true">完整</button>${p.short ? `<button type="button" data-ver="short" aria-pressed="false">压缩</button>` : ''}${p.extra ? `<button type="button" data-ver="extra" aria-pressed="false">${esc(p.extra.label)}</button>` : ''}</div>
 <button type="button" class="tgl" data-cues aria-pressed="true">动作提示</button>
+<button type="button" class="tgl" data-copy-script>复制</button>
+<a class="tgl" href="../files/creative-hosting-scripts.docx" download="创意主持-八套示范稿.docx">Word</a>
 <span class="tools-gap"></span>
 <button type="button" class="tgl" data-rehearse="split">逐段计时</button>
 <button type="button" class="go" data-rehearse="prompter">提词器</button>
@@ -246,6 +256,7 @@ ${p.extra ? `<ol class="lines" data-ver="extra" hidden>${scriptLines(p.extra.lin
 <div><dt>压缩</dt><dd>${esc(p.compress)}</dd></div>
 <div><dt>忘词接法</dt><dd>${esc(p.rescue)}</dd></div>
 <div><dt>边界</dt><dd>${esc(p.note)}</dd></div>
+${p.id === 'C' ? `<div><dt>那两声</dt><dd>${rich(T.knockNote)}</dd></div>` : ''}
 <div><dt>证据</dt><dd class="refs">${p.evidence.map(refLink).join(' ')}</dd></div>
 <div><dt>借鉴</dt><dd class="refs">${p.borrow.map(refLink).join(' ')}</dd></div>
 </dl>
@@ -258,10 +269,11 @@ const recCards = `<ol class="rec">${recommended.map(([id, why, risk], i) => `<li
 const pickTable = `<div class="tbl pick"><table><thead><tr>${T.scriptsText.pickHead.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${parsed.map(p => `<tr><td data-label="稿">${scriptLink(p.id)}</td><td data-label="适合谁">${esc(p.fits)}</td><td data-label="观众亲自做的事">${esc(p.does)}</td><td data-label="最后怎样兑现">${esc(p.payoff)}</td></tr>`).join('')}</tbody></table></div>`;
 
 const scriptsSec = section('scripts', '八套示范稿', `
+${reader}
+${H(3, '结构', ' class="h3s" id="structure"')}
 <p>${rich(T.scriptsText.intro)}</p>
-${H(3, '时间轴', ' class="h3s"')}${timeline}
+${timeline}
 <p class="note">${rich(T.scriptsText.timing)}</p>
-${H(3, '读稿', ' class="h3s" id="read"')}${reader}
 ${H(3, '先录哪三套', ' class="h3s"')}${recCards}
 ${H(3, '按强项选', ' class="h3s"')}${pickTable}
 <p class="note">${rich(T.scriptsText.pickNote)}</p>`, 'wide');
@@ -357,23 +369,6 @@ ${H(3, '交稿前自查', ' class="h3s"')}
 ${H(3, '下载', ' class="h3s"')}
 <ul class="files">${files.map(([f, name, label]) => `<li><a href="../files/${f}" download="${esc(name)}">${esc(label)}</a> <span class="dim" data-size="${f}"></span></li>`).join('')}</ul>`);
 
-// ---------- reveal (the payoff of the opening) ----------
-const RV = T.reveal;
-const revealSec = `<section class="reveal" id="reveal" aria-labelledby="h-reveal">
-<div class="reveal-in">
-${H(2, '开头那两声', ' id="h-reveal"')}
-<p class="reveal-guess" data-reveal-guess hidden></p>
-<div class="reveal-tools" data-reveal-tools hidden><button type="button" class="play" data-knock data-knock-big aria-label="再听一遍两声叩击"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>再听一遍</button><button type="button" class="go" data-unveil>揭晓</button></div>
-<div class="reveal-answer" data-answer>
-<div class="taps" aria-hidden="true"><span class="cup"></span><span class="fingers"><i></i><i></i></span><span class="table"></span></div>
-<p class="reveal-a">${esc(RV.answer)}</p>
-<p>${rich(RV.body)}</p>
-<p class="reveal-last" lang="yue">${esc(RV.last)}</p>
-<p class="reveal-back"><a href="#script-C" data-script="C">读 C 稿全文</a></p>
-</div>
-</div>
-</section>`;
-
 // ---------- sources ----------
 const srcItem = s => `<li id="src-${s.id}"><span class="sid">${s.id}</span><div><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a>${s.date ? ` <span class="dim">${esc(s.date)}</span>` : ''}<p>${esc(s.note)}</p>${usedIn(s.id).length ? `<p class="used">用在 ${usedIn(s.id).map(scriptLink).join(' ')}</p>` : ''}</div></li>`;
 const sourcesSec = section('sources', '来源', `
@@ -394,15 +389,13 @@ const data = {
   }])),
   shotPlanC: shotRows.map(x => [x.s, x.e, x.r[1]]),
   fn: FN,
-  replies: T.open.replies, guessed: T.reveal.guessed, guessNames: Object.fromEntries(T.open.guesses),
 };
 
 // ---------- assets ----------
 await mkdir(assets, { recursive: true });
 await mkdir(path.join(out, 'zh'), { recursive: true });
 await mkdir(path.join(out, 'files'), { recursive: true });
-for (const ch of '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz·、，。：；？“”《》（）—–-′″ 嗒唔该下一杯我来是手指叩在茶桌上') serifText.add(ch);
-for (const t of [T.reveal.answer, T.reveal.last, T.open.q]) for (const ch of t) serifText.add(ch);
+for (const ch of '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz·、，。：；？“”《》（）—–-′″ ') serifText.add(ch);
 const fontFile = path.join(assets, 'serif.woff2'), fontChars = path.join(here, 'serif-chars.txt');
 const wanted = [...serifText].filter(c => c.trim()).sort().join('');
 let have = ''; try { have = await readFile(fontChars, 'utf8'); } catch {}
@@ -432,7 +425,7 @@ for (const [id, v] of Object.entries(shortVersions)) {
 }
 md.push('## 来源', '');
 for (const s of [...topicSources]) md.push(`- ${s.id}　${s.name}${s.date ? `（${s.date}）` : ''}　<${s.url}>`);
-md.push('', '案例卡见 https://zhaoyang.fr/guides/creative-hosting/zh/#library', '');
+md.push('', '案例卡见 https://zhaoyang.fr/guides/creative-hosting/zh/#ch-4', '');
 const mdFile = path.join(os.tmpdir(), 'creative-hosting-scripts.md');
 await writeFile(mdFile, md.join('\n'));
 execFileSync('pandoc', [mdFile, '-o', path.join(out, 'files/creative-hosting-scripts.docx')]);
@@ -442,7 +435,6 @@ await writeFile(path.join(out, 'files/creative-hosting-cards.json'), JSON.string
 const sizes = {};
 for (const [f] of files) { const b = (await stat(path.join(out, 'files', f))).size; sizes[f] = b > 1024 ? `${Math.round(b / 1024)} KB` : `${b} B`; }
 
-const nav = [['define', '时长'], ['tasks', '四种讲法'], ['basics', '基本功'], ['methods', '方法'], ['research', '追查'], ['scripts', '八套稿'], ['rehearse', '排练'], ['library', '案例库'], ['workflow', '流程'], ['reveal', '揭晓'], ['sources', '来源']];
 let html = `<!doctype html>
 <html lang="zh-CN" data-guide="creative-hosting">
 <head>
@@ -471,26 +463,20 @@ let html = `<!doctype html>
 <header class="bar guide-navigation">
 <div class="bar-in">
 <a class="bar-home" href="/guides/zh/" data-guide-home>攻略总页</a>
-<nav class="bar-nav" aria-label="章节">${nav.map(([id, t]) => `<a href="#${id}" data-nav="${id}">${t}</a>`).join('')}</nav>
+<nav class="bar-nav" aria-label="频道"><a href="#wall" data-go="0">总览</a>${CHANS.map(([n, t]) => `<a href="#ch-${n}" data-go="${n}"><b>${n}</b>${t}</a>`).join('')}</nav>
 <button type="button" class="theme-btn" data-theme-toggle aria-label="切换到深色模式" title="切换到深色模式"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a6.5 6.5 0 1 0 0 13z" fill="currentColor"/><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
 </div>
 <span class="bar-progress" aria-hidden="true"><i data-progress></i></span>
 </header>
 <main id="main">
-${monitor}
-${defineSec}
-${tasksSec}
-${basicsSec}
-${methodsSec}
-${researchSec}
-${scriptsSec}
-${rehearseSec}
-${librarySec}
-${workflowSec}
-${revealSec}
-${sourcesSec}
+${wall()}
+${chan(1, scriptsSec + rehearseSec)}
+${chan(2, defineSec + tasksSec)}
+${chan(3, basicsSec + methodsSec)}
+${chan(4, librarySec)}
+${chan(5, researchSec + workflowSec + sourcesSec)}
 </main>
-<footer class="foot"><p>资料截至 2026 年 12 月 15 日 · 版本 ${VERSION} · 示范稿与“试一遍”为原创练习，事实以所列来源为准。</p><p><a href="/guides/zh/">攻略总页</a></p></footer>
+<footer class="foot"><p>资料截至 2026 年 12 月 15 日，页面更新于 ${parisTime}（巴黎时间）。示范稿与“试一遍”为原创练习，事实以所列来源为准。</p><p><a href="/guides/zh/">攻略总页</a></p></footer>
 <dialog class="drawer" data-drawer aria-labelledby="drawer-title"><div class="drawer-in"><div class="drawer-bar"><span data-drawer-kind></span><button type="button" class="tgl" data-close>关闭</button></div><div class="drawer-body" data-drawer-body></div></div></dialog>
 <div class="stage" data-stage hidden role="dialog" aria-modal="true" aria-label="排练"></div>
 <script type="application/json" id="ch-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>

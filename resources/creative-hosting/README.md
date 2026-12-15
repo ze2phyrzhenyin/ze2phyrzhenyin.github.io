@@ -2,17 +2,20 @@
 
 Chinese only. The root path redirects to `/guides/creative-hosting/zh/` (same pattern as eye-trials).
 
-## Concept (v2, 2026-12-15)
+## Concept (v3, 2026-12-15)
 
-The page runs like script C. It opens on a camera monitor with two knocks to guess (Web Audio, on demand),
-gives methods, facts and scripts in between, and pays the guess off in the dark 「开头那两声」 block at the end
-(the guess is kept in sessionStorage). Sections: exam lengths as bars against the 2:30 target, four jobs as
-TV channels (dial or swipe), method tables as situation pickers, the fact trail as a chain and the
-「能说与不能说」 table as a desk of claims to check, an edit timeline of the eight scripts on a 3:00 axis with a
-scrub that says what every script is doing at that second, the reader with a prompter (scrolls at
-190/212.5/235 字/分, scrub, pause) and a split timer, the C shot plan as cards with a position bar, and the
-library as a card table (two decks, draw, redraw, countdown). Scripts are written to about 2:30 at the middle
-rate; the build stops if any script runs past 3:00 at the slow rate.
+A broadcast control room. The first screen is a multiview wall: the programme monitor (PGM) carries the
+rundown of the eight scripts (title, first line in the script's own words, 2:30-ish time, a bar showing
+where each technique lands, a play button that opens the teleprompter); four preview monitors show
+channels 2 to 5 with real content (exam limit and bars, method list, two decks, fact range and files).
+Tapping a monitor puts that channel on air: the new view grows out of the tapped monitor (View Transitions,
+instant under reduced motion or without support); the bar and the keys 0 to 5 switch channels with a slide.
+Channels: 1 串联单 (reader with versions, copy, Word, prompter, split timer; structure timeline with scrub and
+finger drag; rehearsal), 2 考场 (length bars, rules, definition, four ways to tell one fact), 3 方法 (basics,
+four methods), 4 抽题 (card table with swipe to redraw, countdown, 48 cards), 5 资料 (fact trail, can and
+cannot say side by side, rewrite, workflow, prompt, downloads, sources). Without JavaScript every view is
+shown in order. Nothing is hidden behind a guess: the knock is an optional sound inside script C and its
+explanation is a note on C.
 
 ## Files
 
