@@ -155,7 +155,7 @@ main{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
 .tv-ch{flex:0 0 100%;scroll-snap-align:start;padding:clamp(22px,3vw,36px) clamp(20px,3vw,40px) 26px;min-height:210px;display:flex;flex-direction:column}
 .tv-name{font-size:13px;color:var(--ink3);margin:0 0 14px;display:flex;gap:8px;align-items:center}
 .tv-name span{font:12px/1 var(--mono);border:1px solid var(--line2);border-radius:3px;padding:3px 5px}
-.tv-ch blockquote{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(20px,2.2vw,27px);line-height:1.55;flex:1}
+.tv-ch blockquote{margin:0;font-family:var(--text-serif);font-weight:600;font-size:clamp(20px,2.2vw,27px);line-height:1.55;flex:1}
 .tv-aud{margin:16px 0 0;font-size:14px;color:var(--ink2);display:flex;gap:10px}
 .tv-aud span{color:var(--ink3)}
 html:not(.js) .tv-strip{display:block}

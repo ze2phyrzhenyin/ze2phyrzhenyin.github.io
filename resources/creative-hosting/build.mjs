@@ -403,7 +403,6 @@ await mkdir(path.join(out, 'zh'), { recursive: true });
 await mkdir(path.join(out, 'files'), { recursive: true });
 for (const ch of '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz·、，。：；？“”《》（）—–-′″ 嗒唔该下一杯我来是手指叩在茶桌上') serifText.add(ch);
 for (const t of [T.reveal.answer, T.reveal.last, T.open.q]) for (const ch of t) serifText.add(ch);
-for (const f of T.fourTasks.tasks) for (const ch of f[1]) serifText.add(ch);
 const fontFile = path.join(assets, 'serif.woff2'), fontChars = path.join(here, 'serif-chars.txt');
 const wanted = [...serifText].filter(c => c.trim()).sort().join('');
 let have = ''; try { have = await readFile(fontChars, 'utf8'); } catch {}
@@ -464,7 +463,6 @@ let html = `<!doctype html>
 <link rel="apple-touch-icon" href="/guides/apple-touch-icon.png">
 <meta name="theme-color" content="#f3f1ec">
 <script>(()=>{const k='guide-color-theme',m=matchMedia('(prefers-color-scheme: dark)');let p;try{p=localStorage.getItem(k)}catch{}const ok=v=>v==='light'||v==='dark';function a(){const t=ok(p)?p:m.matches?'dark':'light';document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t;document.dispatchEvent(new Event('guide-theme-change'))}window.GuideTheme={toggle(){p=document.documentElement.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(k,p)}catch{}a()}};m.addEventListener('change',()=>{if(!ok(p))a()});addEventListener('storage',e=>{if(e.key===k||e.key===null){p=e.newValue;a()}});a();document.documentElement.classList.add('js')})()</script>
-<link rel="preload" href="../assets/serif.woff2?v=${fontV}" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:"CH Serif";src:url(../assets/serif.woff2?v=${fontV}) format("woff2");font-weight:600;font-display:swap}</style>
 <link rel="stylesheet" href="../assets/app.css?v=${cssV}">
 </head>
