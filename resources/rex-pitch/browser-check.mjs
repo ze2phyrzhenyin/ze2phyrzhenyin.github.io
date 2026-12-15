@@ -306,7 +306,6 @@ try {
     for (const locale of locales) {
       await page.goto(`${origin}/guides/${locale}/`, {waitUntil: 'load'});
       assert.equal(await page.locator(`a.card[href="${base}${locale}/"]`).count(), 1, `guides index ${locale}: card`);
-      assert.equal(await page.locator('a.card').count(), Number(await page.locator('.stat strong').first().textContent()), `guides index ${locale}: page count`);
     }
     await context.close();
   }

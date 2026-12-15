@@ -76,7 +76,8 @@ p a[download]{overflow-wrap:anywhere}
 .deck-top{margin-bottom:14px}
 .deck-languages{display:inline-flex;max-width:100%;border:1px solid var(--head-line)}
 html:not(.js) .deck-languages{display:none}
-.deck-languages button{appearance:none;min-height:40px;padding:0 16px;border:0;border-radius:0;background:none;color:var(--head-muted);font:500 15px/1 var(--sans);cursor:pointer}
+.deck-languages button{appearance:none;min-height:40px;padding:0 16px;border:0;border-radius:0;background:none;color:var(--head-muted);font:500 15px/1 var(--sans);cursor:pointer;white-space:nowrap}
+@media (max-width:420px){.deck-languages button{padding:0 11px}}
 .deck-languages button+button{border-left:1px solid var(--head-line)}
 .deck-languages button:hover{color:var(--head-fg)}
 .deck-languages button[aria-pressed=true]{background:var(--head-fg);color:var(--navy);font-weight:700}

@@ -8,7 +8,7 @@ import {deck as aiMethods} from './ai-methods.mjs';
 export const decks = [pitch, aiMethods];
 
 // Slide languages, written in their own language: they name the deck's language, not the page's.
-export const deckLanguageNames = {zh: '中文', en: 'English', es: 'Español'};
+export const deckLanguageNames = {zh: '中文', en: 'English', es: 'Español', fr: 'Français'};
 // Query parameter that keeps the slide language in the address (?deck=es).
 export const deckParam = 'deck';
 
