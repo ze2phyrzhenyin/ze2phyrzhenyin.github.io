@@ -61,12 +61,12 @@ if (personalOnly) {
       if (localized !== source) await writeFile(file, localized);
     }
   }
-  // 走台 / Zoutai is served in Beijing too, at zhauyoung.com/zoutai/.
+  // 走台 / Proscenium is served in Beijing too, at zhauyoung.com/zoutai/.
   for (const prefix of ['', 'zh/', 'fr/']) {
     for (const page of ['projects/index.html', 'projects/zoutai/index.html']) {
       const file = new URL(`../dist/${prefix}${page}`, import.meta.url);
       const source = await readFile(file, 'utf8');
-      const localized = source.replaceAll('href="https://zoutai.zhaoyang.fr/', 'href="/zoutai/');
+      const localized = source.replaceAll('href="https://proscenium.zhaoyang.fr/', 'href="/zoutai/');
       if (localized !== source) await writeFile(file, localized);
     }
   }
