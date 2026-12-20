@@ -41,10 +41,11 @@ themeLabel();
 const redrawers = [];
 
 // ---------- table of contents, current chapter, progress ----------
-const toc = $('#toc'), tocBtn = $('.top-toc'), chs = $$('.ch'), tocLinks = new Map($$('a', toc).map(a => [a.hash.slice(1), a]));
+const toc = $('#toc'), tocBtn = $('.top-toc'), chs = $$('.ch'), tocLinks = new Map($$('a[href^="#"]', toc).map(a => [a.hash.slice(1), a]));
 tocBtn.onclick = e => { e.stopPropagation(); const o = !toc.classList.contains('open'); toc.classList.toggle('open', o); tocBtn.setAttribute('aria-expanded', String(o)); };
 document.addEventListener('click', e => { if (toc.classList.contains('open') && !toc.contains(e.target)) { toc.classList.remove('open'); tocBtn.setAttribute('aria-expanded', 'false'); } });
 toc.addEventListener('click', e => { if (e.target.closest('a')) { toc.classList.remove('open'); tocBtn.setAttribute('aria-expanded', 'false'); } });
+$('[data-current]').textContent = toc.getAttribute('aria-label');
 let current = null;
 const listeners = [];
 function onScroll() {
@@ -56,7 +57,7 @@ function onScroll() {
     let passed = true;
     for (const [id, a] of tocLinks) { if (cur && id === cur.id) { a.setAttribute('aria-current', 'true'); passed = false; a.classList.remove('done'); } else { a.removeAttribute('aria-current'); a.classList.toggle('done', !!cur && passed); } }
     const a = cur && tocLinks.get(cur.id);
-    $('[data-current]').textContent = a ? a.textContent.replace(/^(\d+)/, '$1 ') : '';
+    $('[data-current]').textContent = a ? a.textContent.replace(/^(\d\d)/, '$1 ') : toc.getAttribute('aria-label');
     if (a && innerWidth >= 1200) { const t = a.offsetTop - toc.clientHeight / 2; if (Math.abs(toc.scrollTop - t) > toc.clientHeight / 3) toc.scrollTo({ top: t, behavior: 'smooth' }); }
     listeners.forEach(f => f(cur));
   }

@@ -1,0 +1,6 @@
+请按 00 型材加工图报 7 根成品铝型材，含切割、钻孔、沉孔、攻丝和去毛刺。黑色 2040，1020 选相容的槽 6 型材。请先发截面图及端孔尺寸，确认 1020、2040 均能装指定 T 螺母。标明加工精度、交期、运费和税费。小五金 M21–M24 若买到同尺寸成品不必重复加工，角码及胶脚的 DXF 仅供核对。
+另询滑轨带长滑块整套。MGN9H 240 两根每根 12 孔，节距 20，端距 10/10。150 一根 7 孔，节距 20，端距 15/15。每根配一只 H 加长滑块，4×M3，孔距 15×16 mm，预装并防脱。请确认滑块尺寸及轨道沉孔与 M3 半圆头匹配。
+===
+Merci de chiffrer 7 profilés finis suivant le plan 00 en mm, avec coupe, perçage, lamage, taraudage et ébavurage. Série 20, rainure 6 mm. Merci de confirmer la section et la compatibilité des écrous en T avant fabrication. Indiquer tolérances, délai, prix TTC et port vers Toulouse.
+Quantités 2 × 20×40 noir L345 avec 4 lamages chacun, 2 × 20×40 noir L190 taraudés M6 aux deux extrémités, 1 × 10×20 L185, 2 × 10×20 L230 avec 2 perçages traversants chacun.
+Pour les rails MGN9, fournir un patin long MGN9H monté par rail, fixation 4×M3 entraxes 15×16. Deux rails L240 avec 12 trous au pas de 20, entraxe du premier et dernier trou au bord de 10. Un rail L150 avec 7 trous au pas de 20, marges de 15. Merci de confirmer les cotes, le lamage et le maintien du patin pendant le transport.

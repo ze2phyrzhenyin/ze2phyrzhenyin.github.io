@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { SERIES } from './reports/strings.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '../..');
@@ -125,6 +126,9 @@ function block(b, ch, T, data, lang) {
   throw new Error('block ' + JSON.stringify(b).slice(0, 80));
 }
 
+// the two later reports live beside this page, see build-reports.mjs
+const series = (lang, cls) => `<nav class="series ${cls}" aria-label="${SERIES[lang].label}">${['phone', 'gantry', 'airpods'].map(k => `<a href="${ROUTE}/${lang}/${k === 'phone' ? '' : k + '/'}"${k === 'phone' ? ' aria-current="page"' : ''}>${SERIES[lang][k]}</a>`).join('')}</nav>`;
+
 function chapter(ch, i, T, data, lang) {
   const n = String(i + 1).padStart(2, '0');
   const body = ch.blocks.map(b => block(b, ch, T, data, lang)).join('\n');
@@ -200,13 +204,13 @@ function page(lang) {
 <a class="skip" href="#main">${T.ui.skip}</a>
 <header class="top">
 <nav class="guide-navigation" aria-label="${attr(T.meta.title)}"><a class="top-back" data-guide-home href="/guides/${lang}/">${T.ui.back}</a></nav>
-<a class="top-title" href="#top"><span class="top-mark" aria-hidden="true"></span>${esc(T.meta.title)}</a>
+${series(lang, 'in-top')}
 <button type="button" class="top-toc" aria-controls="toc" aria-expanded="false"><span>${T.ui.toc}</span><b data-current></b></button>
 <nav class="top-langs" aria-label="${attr(T.ui.lang)}">${langLinks}</nav>
 <button type="button" class="top-theme" data-label-dark="${attr(T.ui.themeDark)}" data-label-light="${attr(T.ui.themeLight)}" data-text-dark="${attr(T.ui.textDark)}" data-text-light="${attr(T.ui.textLight)}"></button>
 <div class="top-progress" aria-hidden="true"><i></i></div>
 </header>
-<nav class="toc" id="toc" aria-label="${attr(T.ui.toc)}"><ol>${toc}</ol></nav>
+<nav class="toc" id="toc" aria-label="${attr(T.ui.toc)}">${series(lang, 'in-toc')}<ol>${toc}</ol></nav>
 <main id="main">
 <section class="hero" id="top">
 <div class="hero-slot" data-slot="hero"><svg class="hero-fallback" viewBox="0 0 800 520" aria-hidden="true"></svg><p class="hero-how">${html(T.ui.howto3d)}</p></div>

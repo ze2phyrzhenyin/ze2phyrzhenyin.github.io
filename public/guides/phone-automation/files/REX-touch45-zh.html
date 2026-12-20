@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>REX · 45 点短触记录</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+html,body{margin:0;overflow:hidden;overscroll-behavior:none;height:100%;touch-action:none;font:14px system-ui,sans-serif;color:#142d37;background:#edf3f4}
+body{height:100dvh;padding:max(12px,env(safe-area-inset-top)) max(26px,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(26px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:8px}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:6px}
+b{font-size:17px}small{font-size:12px;color:#34535c}
+button{color:#143743;background:white;border:1px solid #b5c6cb;border-radius:7px;padding:8px 6px;min-width:0;font:600 14px system-ui;flex:1}
+#start{color:white;background:#006c61;border-color:#006c61;flex:1.55}
+main{flex:1;min-height:0;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(9,1fr);position:relative;touch-action:none;background:#fff;outline:1px solid #aebfc6}
+i{border:.5px solid #d5e0e5;display:grid;place-items:center;position:relative;font:11px monospace;color:#406371}
+i:after{content:'';border-radius:50%;border:1px solid #047b76;width:var(--d);height:var(--d)}
+i span{position:absolute;top:2px;left:2px}
+i em{position:absolute;font:bold 12px monospace}
+.ok{background:#087667;color:white}.rep{background:#ffe5a7;color:#592c09}
+.ok:after,.rep:after{border-color:currentColor}
+aside{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:#edf5f5e8;font-weight:600;line-height:1.7;z-index:2}
+[hidden]{display:none}
+#tip{font-size:12px;min-height:18px;text-align:center}
+@media(max-height:560px){body{gap:3px}button{padding:4px}small{font-size:11px}i span{font-size:9px}}
+</style></head>
+<body><header><b>REX · 短触</b><strong id="score">0 / 45</strong><small id="stats">重复 0 · 无效 0</small></header>
+<main id="grid"><aside id="mask">请竖屏并固定浏览器工具栏<br>点「校准开始」后对准圆心<br>仅记录网页短点按，不自动判定</aside></main>
+<div id="tip">白色未命中　绿色首次　黄色重复</div>
+<footer><button id="start">校准开始</button><button id="copy">复制</button><button id="save">导出</button></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),grid=$('grid'),mask=$('mask'),tip=$('tip');
+const cells=Array.from({length:45},(_,i)=>{const a=document.createElement('i');a.innerHTML='<span>'+String(i+1).padStart(2,'0')+'</span><em></em>';grid.appendChild(a);return a});
+let run=false,record=null,base='',contacts=new Map();
+function read(){const r=grid.getBoundingClientRect(),v=window.visualViewport;
+return [r.left,r.top,r.width,r.height,innerWidth,innerHeight,...(v?[v.width,v.height,v.scale,v.offsetLeft,v.offsetTop]:[])].map(v=>Math.round(v*100)/100)}
+function check(force=false){
+const a=read();grid.style.setProperty('--d',Math.min(a[2]/5,a[3]/9)*.6+'px');
+if(run&&(force||a.join()!=base)){
+run=false;contacts.clear();record.invalidated=true;mask.hidden=false;mask.innerHTML='页面离开或尺寸变化，已停测<br>本轮作废，请导出后重新校准';$('start').textContent='重新校准';tip.textContent='检查固定位置及工具栏，勿切换页面'}
+}
+function summary(){let n=record.cells.filter(c=>c.taps).length;
+$('score').textContent=n+' / 45';$('stats').textContent='重复 '+(record.taps-n)+' · 无效 '+(record.events.length-record.taps)}
+$('start').onclick=()=>{
+if(!window.PointerEvent){tip.textContent='需要支持 Pointer Events 的浏览器';return}
+const a=read(),w=a[2]/5,h=a[3]/9;
+if(a[4]>=a[5]||Math.min(w,h)<24||(a.length>6&&a[8]!=1)){tip.textContent='请使用竖屏、默认缩放并增大视口';return}
+if(record&&record.events.length&&!confirm('清除当前记录并重新校准？请先导出需要保留的记录。'))return;
+contacts.clear();base=a.join();record={test:'REX45-v1',unit:'CSS px',viewport:a.slice(4,6),grid:a.slice(0,4),radius:.3*Math.min(w,h),max_ms:450,max_move:8,invalidated:false,taps:0,events:[],cells:cells.map((el,i)=>{el.className='';el.lastChild.textContent='';return {id:i+1,x:a[0]+w*(i%5+.5),y:a[1]+h*(Math.floor(i/5)+.5),taps:0,first_event:null}})};
+run=true;mask.hidden=true;$('start').textContent='重新校准';tip.textContent='请按圆心 · 仅作记录，需人工复核';summary()};
+function down(e){
+check();if(!run)return;e.preventDefault();grid.setPointerCapture(e.pointerId);
+const [x,y,w,h]=record.grid,idx=Math.floor((e.clientX-x)*5/w)+5*Math.floor((e.clientY-y)*9/h);
+if(!record.cells[idx])return;
+contacts.forEach(c=>c.multi=true);contacts.set(e.pointerId,{idx,x:e.clientX,y:e.clientY,t:e.timeStamp,max:0,multi:contacts.size>0})}
+function move(e){
+const c=contacts.get(e.pointerId);if(!c)return;
+c.max=Math.max(c.max,Math.hypot(e.clientX-c.x,e.clientY-c.y))}
+function end(e){
+check();const c=contacts.get(e.pointerId);if(!c||!run)return;
+move(e);contacts.delete(e.pointerId);let p=record.cells[c.idx],t=Math.round(e.timeStamp-c.t);
+let kind=e.type!='pointerup'?'取消':c.multi?'多触':c.max>8?'滑动':t>450?'长按':Math.max(Math.hypot(c.x-p.x,c.y-p.y),Math.hypot(e.clientX-p.x,e.clientY-p.y))>record.radius?'偏心':p.taps?'重复':'首次';
+record.events.push({id:p.id,kind,x:c.x,y:c.y,up_x:e.clientX,up_y:e.clientY,ms:t,max_move:+c.max.toFixed(2)});
+if(kind=='首次'||kind=='重复'){if(!p.taps)p.first_event=record.events.length;p.taps++;record.taps++;const el=cells[c.idx];el.lastChild.textContent=p.taps;el.className=p.taps>1?'rep':'ok'}
+summary();tip.textContent=p.id+' 号 · '+kind+' · '+t+' ms　需人工复核'}
+grid.onpointerdown=down;grid.onpointermove=move;grid.onpointerup=grid.onpointercancel=grid.onlostpointercapture=end;
+for(const name of ['touchmove','gesturestart','contextmenu'])document.addEventListener(name,e=>e.preventDefault(),{passive:false});
+window.addEventListener('resize',()=>check());window.addEventListener('orientationchange',()=>check(true));
+if(window.visualViewport)for(const k of ['resize','scroll'])visualViewport.addEventListener(k,()=>check());
+if(window.ResizeObserver)new ResizeObserver(()=>check()).observe(grid);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&run)check(true)});
+window.addEventListener('pagehide',()=>check(true));
+window.addEventListener('beforeunload',e=>{if(run&&record.events.length){e.preventDefault();e.returnValue=''}});
+check();
+function report(){check();if(contacts.size){tip.textContent='请先抬起触笔';return ''}if(!record){tip.textContent='请先校准';return ''}return JSON.stringify(record,null,1)}
+$('copy').onclick=async()=>{const s=report();if(!s)return;try{await navigator.clipboard.writeText(s);tip.textContent='已复制 JSON'}catch{tip.textContent='浏览器限制复制，请用导出按钮'}};
+$('save').onclick=()=>{const s=report();if(!s)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'application/json'}));a.download='REX45-'+Date.now()+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);tip.textContent='请核实 JSON 文件已保存'};
+</script></body></html>

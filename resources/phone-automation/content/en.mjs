@@ -30,7 +30,7 @@ export default {
     moreFields: 'Equipment, application and evidence',
     primary: 'Primary source', secondary: 'Supporting source', other: 'Other sources',
     csv: 'Export this list as CSV',
-    version: 'Version 1',
+    version: 'Version 2',
     uploaded: 'Uploaded',
     basedate: 'Research cut-off 15 December 2026',
     countries: 'France · Spain · Germany · Belgium · Italy',

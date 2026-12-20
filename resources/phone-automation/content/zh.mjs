@@ -30,7 +30,7 @@ export default {
     moreFields: '设备、申请与证据',
     primary: '主要出处', secondary: '补充出处', other: '其他出处',
     csv: '导出当前列表 CSV',
-    version: '第 1 版',
+    version: '第 2 版',
     uploaded: '上传于',
     basedate: '研究基准日 2026 年 12 月 15 日',
     countries: '法国 · 西班牙 · 德国 · 比利时 · 意大利',

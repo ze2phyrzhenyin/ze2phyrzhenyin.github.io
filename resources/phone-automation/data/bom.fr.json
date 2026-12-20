@@ -1,0 +1,595 @@
+{
+ "M01": {
+  "group": "Profilés aluminium",
+  "name": "Grand côté du cadre 2040",
+  "spec": "Longueur 345 mm, deux trous lamés M6 à chaque extrémité de la face large de 40 mm, à 10 mm de la face d’extrémité, pour vis M6 à tête cylindrique à six pans creux",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "DOLD 20×40L type B • rainure 6, noir, 345 mm",
+  "note": "Grand côté du cadre. Option Chine : profilé aluminium TDT, choisir la dimension ligne par ligne dans ce groupe. Brut à 12 €/m + 0,50 € par tronçon, soit environ 4,64 €. Pour la pièce finie, joindre le plan d’usinage : sur la face large de 40, 4 trous débouchants Ø6,6, lamages à fond plat Ø11, profondeur 6,8, distance au bord 10."
+ },
+ "M02": {
+  "group": "Profilés aluminium",
+  "name": "Petit côté du cadre 2040",
+  "spec": "Longueur 190 mm, taraudage M6 aux deux extrémités, 2040 rainure 6, 2 trous par face d’extrémité, profondeur 12",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "DOLD 20×40L type B • rainure 6, noir, 190 mm",
+  "note": "Petit côté du cadre. Option Chine : profilé aluminium TDT, choisir la dimension ligne par ligne dans ce groupe. Brut environ 2,78 €. Faire d’abord confirmer par écrit que les avant-trous Ø5 acceptent un taraudage M6×1-6H, profondeur 12, 2 trous par extrémité. Si les avant-trous de cette section légère sont en Ø5,5, demander un devis pour un profilé conforme au plan."
+ },
+ "M03": {
+  "group": "Profilés aluminium",
+  "name": "Traverse du portique 1020",
+  "spec": "Longueur 185 mm, 1020 rainure 6, faces d’extrémité ébavurées",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "Systéal PROF-PL-2010 profilé aluminium rainure 6, 185 mm",
+  "note": "Traverse du portique. Option Chine : profilé aluminium TDT, choisir la dimension ligne par ligne dans ce groupe. Coupe et ébavurage des extrémités uniquement. La tolérance de coupe courante du vendeur est de ±1 mm : faire confirmer la précision GB/T 1804-m du plan d’origine et vérifier la forme de rainure 1020 avec les écrous en T."
+ },
+ "M04": {
+  "group": "Profilés aluminium",
+  "name": "Traverse du plateau 1020",
+  "spec": "Longueur 230 mm, trous de passage M5 à 10 mm de chaque extrémité, 1020 rainure 6, trous Ø5,5",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Systéal PROF-PL-2010 profilé aluminium rainure 6, 230 mm",
+  "note": "Traverse du plateau à téléphone. Option Chine : profilé aluminium TDT, choisir la dimension ligne par ligne dans ce groupe. Vérifier la section et les tolérances sur le plan d’origine. À 10 mm de chaque extrémité, sur l’axe de la face large de 20, percer un trou débouchant Ø5,5 perpendiculaire à la face rainurée, soit 2 trous par pièce. Usinage à chiffrer à part."
+ },
+ "M05": {
+  "group": "Pièces imprimées",
+  "name": "Pièces PA12 sur mesure",
+  "spec": "Frittage sélectif par laser (SLS) ou Multi Jet Fusion (MJF), nylon PA12 (ou matériau équivalent), noir",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Weerg • MJF PA12, 9 modèles, 11 pièces au total",
+  "note": "Supports de galets (deux à l’avant, deux à l’arrière), pièce de liaison XY (gauche), pièce de liaison XY (droite), bride de courroie, support d’électroaimant, plateau à téléphone, support de carte de commande, support de gaine. Option Chine : WeNext. Budget provisoire pour l’ensemble, aucun fichier envoyé pour devis. Commander selon x1 / x2 dans les noms de fichiers. Noir, dépoudré, contrôler d’abord trous et rainures."
+ },
+ "M06": {
+  "group": "Rails linéaires",
+  "name": "Rail longitudinal MGN9",
+  "spec": "Longueur du rail 240 mm, 12 trous par rail, pas 20, 10 à chaque extrémité",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "HIWIN MGNR 09 R H M 240 mm • Tuli",
+  "note": "Rail de l’axe Y. Option Chine : HIWIN (Taïwan), choisir la dimension ligne par ligne dans ce groupe. Rail seul, sans patin. Prix web 273,85 €/m, ramené à 240 mm ; taxes françaises et coupe à confirmer au paiement. Selon le STEP, demander 12 trous, pas 20, premier et dernier trous à 10 mm des extrémités."
+ },
+ "M07": {
+  "group": "Rails linéaires",
+  "name": "Rail transversal MGN9",
+  "spec": "Longueur du rail 150 mm, 7 trous, pas 20, 15 à chaque extrémité",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "HIWIN MGNR 09 R H M 150 mm • Tuli",
+  "note": "Rail de l’axe X. Option Chine : HIWIN (Taïwan), choisir la dimension ligne par ligne dans ce groupe. Rail seul, sans patin. Prix web 273,85 €/m, ramené à 150 mm ; taxes françaises et coupe à vérifier à part. Selon le STEP, choisir 7 trous, pas 20, premier et dernier trous à 15 mm des extrémités, et écarter la version à 8 trous."
+ },
+ "M08": {
+  "group": "Rails linéaires",
+  "name": "Patin long MGN9H",
+  "spec": "Patin long type H, 4×M3, entraxe de fixation 15 × 16 mm",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "HIWIN MGN09H-Z0-HM patin long • Tuli France",
+  "note": "Un par rail. Option Chine : HIWIN (Taïwan), choisir la dimension ligne par ligne dans ce groupe. Compatible MGNR 09 R H M. 1 par rail, 4×M3, entraxe 15×16 mm. Il est conseillé de le commander avec le rail et de demander le prémontage. Si le rail a été acheté complet avec patin, ne pas l’acheter deux fois."
+ },
+ "M09": {
+  "group": "Transmission",
+  "name": "Poulie motrice",
+  "spec": "GT2, 20 dents, alésage 5 mm, largeur de courroie 6 mm, pas GT2 2 mm, flasque Ø18, épaisseur totale 16",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Grossiste3D 4123 • poulie motrice GT2 20T Ø5 / 6 mm",
+  "note": "Poulie entraînée par le moteur. Option Chine : Liangkeshu, 20 dents, alésage 5 (largeur de courroie 6). 20 dents, axe 5 mm, courroie 6 mm. Vérifier les 2 vis de pression et, d’après le modèle d’assemblage d’origine, la hauteur totale 16 et le flasque Ø18 mm."
+ },
+ "M10": {
+  "group": "Transmission",
+  "name": "Galet lisse",
+  "spec": "GT2, équivalent 20 dents, lisse, alésage 5 mm, largeur de courroie 6 mm, flasque Ø18, épaisseur totale 8,5",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Majkl3D 1-aim_0002-3 • galet lisse GT2 20T Ø5 / 6 mm",
+  "note": "Renvoi des courroies CoreXY. Option Chine : Liangkeshu, 20 dents, alésage 5, largeur de courroie 6 mm (sans dents). Il en faut 10. Le vendeur tchèque expédie en France et sa page affichait plus de 30 pièces restantes lors de la consultation. Vérifier l’épaisseur totale 8,5 et le flasque Ø18 mm. L’alésage Ø5 se monte sur un épaulement Ø5."
+ },
+ "M11": {
+  "group": "Transmission",
+  "name": "Galet denté",
+  "spec": "GT2, 20 dents, denté, alésage 5 mm, largeur de courroie 6 mm, flasque Ø18, épaisseur totale 8,5",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Grossiste3D 4573 • galet denté GT2 20T Ø5 / 6 mm",
+  "note": "Renvoi des courroies CoreXY. Option Chine : Liangkeshu, 20 dents, alésage 5, largeur de courroie 6 mm (avec dents). 20 dents avec roulements, axe 5 mm, courroie 6 mm. Vérifier l’épaisseur totale 8,5 et le flasque Ø18 mm, même largeur que les galets lisses."
+ },
+ "M12": {
+  "group": "Transmission",
+  "name": "Courroie crantée ouverte",
+  "spec": "GT2, largeur de courroie 6 mm, 5 m par rouleau",
+  "unit": "rouleau",
+  "cat": "Requis",
+  "frItem": "Aboutfilament • courroie ouverte GT2 6 mm, 5 m d’un seul tenant",
+  "note": "Courroie CoreXY. Option Chine : Liangkeshu GT2-6MM (caoutchouc), 5 m par rouleau. La quantité 1 du tableau correspond à 5 m au total. Le vendeur facture au mètre, 1,99 €/m : saisir 5 en quantité, exiger une longueur continue et ne couper qu’après l’assemblage."
+ },
+ "M13": {
+  "group": "Commande et vision",
+  "name": "Carte de commande de mouvement",
+  "spec": "MKS DLC32 V2.1 (avec câble de données USB)",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "Makerbase MKS DLC32 V2.1 / LM 72132804",
+  "note": "Contrôleur principal. Option Chine : Makerbase MKS DLC32. Vendeur tiers sur Leroy Merlin. Demander une photo de la carte réelle montrant la sérigraphie V2.1 et les trous de fixation. La présence du câble de données USB reste à confirmer."
+ },
+ "M14": {
+  "group": "Commande et vision",
+  "name": "Driver pas à pas",
+  "spec": "TMC2209, STEP/DIR, avec dissipateur",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "TMC2209 V2.0 + dissipateur / Robot Maker 382",
+  "note": "Pilote les moteurs pas à pas. Option Chine : driver moteur Makerbase MKS TMC2209 (avec dissipateur). Un par paquet, broches soudées, dissipateur à coller. Stock limité. Vérifier le mode STEP/DIR autonome, le sens des broches et la limite de courant."
+ },
+ "M15": {
+  "group": "Commande et vision",
+  "name": "Adaptateur secteur CC",
+  "spec": "Adaptateur 12 V 2 A, fiche cylindrique 5,5×2,1 mm, prise secteur européenne pour la France",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "GoTronic PCE24-12 / 14643",
+  "note": "Alimente toute la machine. Option Chine : SAMZHE 12V2A, diamètre extérieur 5,5*2,1 mm, 1,5 m. 12 V CC, 2 A, 5,5×2,1 mm. Vérifier la polarité du contact central avant mise sous tension. Mesurer la pointe avec les deux axes et l’électroaimant actifs ensemble, ainsi que l’échauffement. Ne pas considérer les 2 A comme un dimensionnement prouvé."
+ },
+ "M16": {
+  "group": "Commande et vision",
+  "name": "Caméra USB en vue de dessus",
+  "spec": "Webcam USB haute définition 4K, autofocus, fixation 1/4-20, mise au point rapprochée ≤15 cm, E3142 de préférence",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "EMEET Piko+ 4K noir / E3142",
+  "note": "Filme l’écran du téléphone par le dessus. Option Chine : Ugreen 4K, 8 MP ultra HD, autofocus. Mise au point rapprochée non confirmée, demander d’abord. Mise au point dès 10 cm, diagonale 73°, 4K30, boîtier d’environ 40 g sans le support, vérifier la fixation 1/4 pouce. Avec l’objectif à 154 mm, le champ théorique à 1× est d’environ 199×112 mm. Aligner le grand côté sur le téléphone et mesurer aux quatre coins. Avec la C960 Ultra à la place, mise au point dès 20 cm, la remonter à environ 22 cm."
+ },
+ "M17": {
+  "group": "Actionneurs et câblage",
+  "name": "Câble de moteur pas à pas",
+  "spec": "XH2.54, 4 broches, 200 mm, 300 mm possible, 6P PH2.0 vers 4P",
+  "unit": "pièces",
+  "cat": "Option",
+  "frItem": "MakerMind RBS15933 20 cm",
+  "note": "Moteur pas à pas → carte de commande. Option Chine : Tianle 0,3 m PH2.0-6P XH-4P. Facultatif. 4P XH2.54 vers 6P PH2.0 : vérifier l’ordre des fils et les paires de bobines sur la prise réelle du moteur. Achat inutile si le câble fourni convient."
+ },
+ "M18": {
+  "group": "Actionneurs et câblage",
+  "name": "Fil souple pour électroaimant",
+  "spec": "Fil souple multibrin 0,3 mm², cuivre pur, 2 m",
+  "unit": "lot",
+  "cat": "Requis",
+  "frItem": "YUNIQUE 9K-VZOM-YP9V 22AWG",
+  "note": "Fils de l’électroaimant et fil de référence du stylet, de couleurs distinctes. Option Chine : Hangzhou Pengfei 5 m, 0,3 mm², rouge, norme nationale chinoise, longueur garantie. Un paquet contient 2,5 m de rouge et 2,5 m de noir, soit 5 m. Cuivre étamé multibrin sous silicone, environ 0,33 mm², en remplacement du 0,3 mm². Repérer le fil de référence à part."
+ },
+ "M19": {
+  "group": "Actionneurs et câblage",
+  "name": "Moteur pas à pas",
+  "spec": "Moteur pas à pas 42, hauteur 38 ou 40 mm, NEMA17, 17HS4401 de préférence, 1,8°, axe Ø5",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "17HS4401 / HackSpark STEWSHS4401",
+  "note": "Moteur d’entraînement. Option Chine : Liangkeshu, noir, haute qualité (avec câble XH). NEMA 17, longueur 40 mm, 1,8°, 0,45 N·m, 1,7 A/phase. Avant commande, confirmer l’axe Ø5, la prise PH2.0-6P et le câble. Taxes indiquées au paiement."
+ },
+ "M20": {
+  "group": "Actionneurs et câblage",
+  "name": "Électroaimant",
+  "spec": "12 V, 0,8 A, course 10 mm, force pousser-tirer 0,2–6 N, fixation 2×M3, entraxe 15 mm, ELECALL EML-0530B, vérifier que le bout de tige est en M3",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "ELECALL EML-0530B 12 V",
+  "note": "Actionne la pointe du stylet pour toucher l’écran. Option Chine : ELECALL EML-0530B : 12V, 6N, course 10 mm. Importé. Le prix est une référence convertie en euros à partir d’un historique de prix, stock du site français non vérifié. 12 V/0,8 A, 10 mm maximum. Vérifier les 2×M3 à entraxe 15 mm et le filetage extérieur M3 en bout de tige. Facteur de marche 10 %, ≤30 s par actionnement. 6 N est la force de maintien."
+ },
+ "M21": {
+  "group": "Accessoires mécaniques",
+  "name": "Plaque de jonction droite",
+  "spec": "40 × 18 × 4 mm (longueur × largeur × épaisseur), entraxe 20 mm, trous M5",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Pantelides ASPL-AL-20404-2set8 • plaque droite à deux trous",
+  "note": "Liaison du cadre et des galets. Option Chine : quincaillerie Bangzhai, noir, type 2020, 2 trous, plaque de jonction verticale. Aluminium brut 6061-T5, 40×18×4, entraxe 20, pour M5. 1 paquet de 8 : 6 utilisées, 2 de réserve. Prix issu du référencement du vendeur, expédition depuis Chypre, à revérifier avant commande."
+ },
+ "M22": {
+  "group": "Accessoires mécaniques",
+  "name": "Plaque moteur plane",
+  "spec": "60 × 42 × 3 mm (longueur × largeur × épaisseur), plaque plane, pas en L, usinée selon le fichier joint",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "John Steel • plaque moteur NEMA17 plane découpée sur plan 60×42×3 mm",
+  "note": "Support moteur. Option Chine : support Liangkeshu pour moteur pas à pas 42, noir. À fabriquer d’après le MotorBracket du STEP d’assemblage d’origine. Un DXF de la pièce seule est à envoyer. Épaisseur 3, trou central Ø25, 4 trous Ø3,3 à entraxe 31×31, 2 trous Ø5,5 à entraxe 25 mm. Ne pas utiliser telle quelle une plaque de 2,5."
+ },
+ "M23": {
+  "group": "Accessoires mécaniques",
+  "name": "Équerre de caméra",
+  "spec": "Équerre à deux trous, longueur 26 mm, aile 30 mm, 2 trous Ø6,5, épaisseur 4",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "John Steel • équerre de caméra 3030 sur mesure 30×30×26 mm",
+  "note": "Base de la caméra. Option Chine : quincaillerie Shuangzi 3030, angle droit, 2 trous, une rainure, largeur 26 mm, noir. Demander un devis de pliage ou d’usinage d’après le CornerBracket du STEP d’assemblage : épaisseur 4, largeur 26, un trou rond Ø6,5 par aile, centre du trou à 15 mm de l’angle extérieur. Vérifier d’abord la faisabilité du pliage. Le modèle courant à trous oblongs Ø7 est différent."
+ },
+ "M24": {
+  "group": "Accessoires mécaniques",
+  "name": "Pied en caoutchouc",
+  "spec": "Cylindrique, diamètre 20 mm, hauteur 22 mm, trou débouchant Ø5,3, lamage Ø14, profondeur 16",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Majicap • pied en caoutchouc usiné sur plan Ø20×22 mm",
+  "note": "Pieds du cadre. Option Chine : quincaillerie Tianzhuo, grand diamètre 20*petit diamètre 20*hauteur 22 (10 pièces), vis fournies. Selon le Bumper du STEP d’assemblage : trou débouchant central Ø5,3, lamage à fond plat Ø14, profondeur 16, côté sol, épaisseur restante 6 mm, avec M5×16. Écarter les modèles à goujon M6 et confirmer le minimum de facturation en petite série."
+ },
+ "M25": {
+  "group": "Accessoires mécaniques",
+  "name": "Pointe de stylet capacitif",
+  "spec": "Filetage intérieur M3, embout en tissu conducteur Ø7 mm, diamètre extérieur Ø8,5 mm, hauteur 12,5 mm, Pasenjie 7,0 de préférence",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "Pasenjie filetage intérieur M3, embout tissu 7,0 / lot de 5",
+  "note": "Touche l’écran du téléphone. Option Chine : Pasenjie filetage intérieur M3, embout tissu 7,0 (lot de 5). Aucune source française trouvée avec le même filetage : achat en Chine par un intermédiaire, en commande groupée, port et taxes en sus. Vérifier diamètre extérieur 8,5 mm, hauteur 12,5 mm et filetage intérieur M3, puis retester sans le tenir à la main. Ne pas remplacer directement par du M4 ou du M5."
+ },
+ "M26": {
+  "group": "Accessoires mécaniques",
+  "name": "Tube de soutien",
+  "spec": "Diamètre intérieur 2 mm, diamètre extérieur 4 mm, longueur 1 m, PTFE ou FEP",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "TUPTFE2040-1M / 2×4 mm",
+  "note": "Rigidifie les fils de l’électroaimant pour que le faisceau garde sa forme. Option Chine : Chunshi, noir, diamètre intérieur 2 mm*diamètre extérieur 4 mm (prix pour 1 m). 1 m par paquet, diamètre intérieur 2 mm, extérieur 4 mm, sert d’armature au câblage."
+ },
+ "M27": {
+  "group": "Accessoires mécaniques",
+  "name": "Gaine spiralée",
+  "spec": "Ø4 mm, environ 0,5 m",
+  "unit": "lot",
+  "cat": "Requis",
+  "frItem": "RS PRO 811-7639 / Ø4 mm",
+  "note": "Réunit les fils et le tube PTFE en un seul faisceau. Option Chine : Bairuite Φ4 mm, 20 m, noir. Gaine spiralée PE noire, rouleau de 5 m, en couper environ 0,5 m. Pour faisceaux de 6–25 mm de diamètre extérieur. Vérifier la tension sur le faisceau réel."
+ },
+ "M28": {
+  "group": "Accessoires mécaniques",
+  "name": "Col de cygne de caméra",
+  "spec": "Orientable à 360°, 1/4-20 mâle/femelle, longueur 300 mm, diamètre extérieur 10 mm",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "Lucky Digital 30 cm M to F",
+  "note": "Bras de la caméra. Option Chine : flexible Feiying 30CM, filetages 1/4 mâle et femelle. Importé, demander un devis. Le guide d’achat en anglais indique 4 US$ comme référence pour la pièce complète. Choisir 1/4-20, un bout mâle et un bout femelle, Ø10×300 mm. Vente et expédition vers la France à vérifier."
+ },
+ "M29": {
+  "group": "Vis",
+  "name": "Vis à tête bombée",
+  "spec": "M3×6 (diamètre × longueur du filetage), n’utiliser que cette longueur pour fixer la bobine",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS ISO 7380 BHC M3×6 classe 10.9 zinguée",
+  "note": "Moteurs, support d’électroaimant. Option Chine : vis Bairuite à tête bombée à six pans creux, à commander par dimension et quantité, choisir la dimension ligne par ligne dans ce groupe. Sur la page de la série, choisir M3×6, tête bombée à six pans creux, sans collerette."
+ },
+ "M30": {
+  "group": "Vis",
+  "name": "Vis à tête bombée",
+  "spec": "M3×8, rails 24+7, bride 4, support de stylet 4",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS ISO 7380 BHC M3×8 classe 10.9 zinguée",
+  "note": "Rails, bride de courroie, support d’électroaimant. Option Chine : vis Bairuite à tête bombée à six pans creux, à commander par dimension et quantité, choisir la dimension ligne par ligne dans ce groupe. Sur la page de la série, choisir M3×8, tête bombée à six pans creux, sans collerette."
+ },
+ "M31": {
+  "group": "Vis",
+  "name": "Vis à tête bombée",
+  "spec": "M3×10",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS ISO 7380 BHC M3×10 classe 10.9 zinguée",
+  "note": "Fixation de la carte de commande. Option Chine : vis Bairuite à tête bombée à six pans creux, à commander par dimension et quantité, choisir la dimension ligne par ligne dans ce groupe. Sur la page de la série, choisir M3×10, tête bombée à six pans creux, sans collerette."
+ },
+ "M32": {
+  "group": "Vis",
+  "name": "Vis à tête bombée",
+  "spec": "M5×10",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS ISO 7380 BHC M5×10 classe 10.9 zinguée",
+  "note": "Cadre, galets, base de la caméra. Option Chine : vis Bairuite à tête bombée à six pans creux, à commander par dimension et quantité, choisir la dimension ligne par ligne dans ce groupe. Sur la page de la série, choisir M5×10, tête bombée à six pans creux, sans collerette."
+ },
+ "M33": {
+  "group": "Vis",
+  "name": "Vis à tête bombée",
+  "spec": "M5×12",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS ISO 7380 BHC M5×12 classe 10.9 zinguée",
+  "note": "Plaques de jonction droites des supports de galets. Option Chine : vis Bairuite à tête bombée à six pans creux, à commander par dimension et quantité, choisir la dimension ligne par ligne dans ce groupe. Sur la page de la série, choisir M5×12, tête bombée à six pans creux, sans collerette."
+ },
+ "M34": {
+  "group": "Vis",
+  "name": "Vis à tête bombée",
+  "spec": "M5×16",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS ISO 7380 BHC M5×16 classe 10.9 zinguée",
+  "note": "Cadre, plateau à téléphone, support du moteur A. Option Chine : vis Bairuite à tête bombée à six pans creux, à commander par dimension et quantité, choisir la dimension ligne par ligne dans ce groupe. Sur la page de la série, choisir M5×16, tête bombée à six pans creux, sans collerette."
+ },
+ "M35": {
+  "group": "Vis",
+  "name": "Vis à tête bombée",
+  "spec": "M5×20",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS ISO 7380 BHC M5×20 classe 10.9 zinguée",
+  "note": "Support du moteur B. Option Chine : vis Bairuite à tête bombée à six pans creux, à commander par dimension et quantité, choisir la dimension ligne par ligne dans ce groupe. Sur la page de la série, choisir M5×20, tête bombée à six pans creux, sans collerette."
+ },
+ "M36": {
+  "group": "Vis",
+  "name": "Vis à tête fraisée",
+  "spec": "M3×8, la longueur est la longueur totale (tête comprise), pas celle du filetage",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS DIN 7991 / ISO 10642 FHC M3×8 A2",
+  "note": "Plateau à téléphone. Option Chine : vis Bairuite à tête fraisée à six pans creux, à commander par dimension et quantité, choisir la dimension ligne par ligne dans ce groupe. Choisir M3×8, tête fraisée à six pans creux, longueur totale tête comprise."
+ },
+ "M37": {
+  "group": "Vis",
+  "name": "Vis à tête fraisée",
+  "spec": "M3×10",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS DIN 7991 / ISO 10642 FHC M3×10 A2",
+  "note": "Pièces de liaison XY, support d’électroaimant. Option Chine : vis Bairuite à tête fraisée à six pans creux, à commander par dimension et quantité, choisir la dimension ligne par ligne dans ce groupe. Choisir M3×10, tête fraisée à six pans creux, longueur totale tête comprise."
+ },
+ "M38": {
+  "group": "Vis",
+  "name": "Vis à tête fraisée",
+  "spec": "M5×12",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS DIN 7991 / ISO 10642 FHC M5×12 A2",
+  "note": "Portique, support de carte de commande, support de gaine. Option Chine : vis Bairuite à tête fraisée à six pans creux, à commander par dimension et quantité, choisir la dimension ligne par ligne dans ce groupe. Choisir M5×12, tête fraisée à six pans creux, longueur totale tête comprise."
+ },
+ "M39": {
+  "group": "Vis",
+  "name": "Vis à tête cylindrique",
+  "spec": "M6×20",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "IDEAVIS DIN 912 CHC M6×20 classe 10.9 zinguée",
+  "note": "Assemblage du cadre. Option Chine : Bairuite M6*20, 50 pièces, entièrement filetée. Tête cylindrique à six pans creux. Si les profilés sont livrés avec des vis de liaison, déduire la même dimension et la même quantité."
+ },
+ "M40": {
+  "group": "Vis",
+  "name": "Vis à tête cylindrique impériale",
+  "spec": "1/4-20×16, impérial (environ 6,35 mm), non interchangeable avec les vis M6",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "IDEAVIS CHC UNC 1/4-20 × 5/8″ Grade 8",
+  "note": "Bras de la caméra. Option Chine : Bairuite 1/4-20*5/8 (30 pièces). 5/8″ fait en réalité 15,875 mm, annoncé 16 mm par le vendeur. Six pans creux impérial 3/16″, ne pas mélanger avec le M6."
+ },
+ "M41": {
+  "group": "Vis",
+  "name": "Vis épaulée",
+  "spec": "Ø5×10×M4 (diamètre d’épaulement × longueur d’épaulement × diamètre de filetage), épaulement Ø5 rectifié",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Lugand LA7379 40 04 019 Ø5×10×M4",
+  "note": "Galets. Option Chine : Bairuite Ø5*10*M4 (20 pièces). Prix affiché 2,31 € HT pièce, converti avec la TVA française de 20 %. 10 mm est la longueur de l’épaulement."
+ },
+ "M42": {
+  "group": "Vis",
+  "name": "Vis épaulée",
+  "spec": "Ø5×20×M4, épaulement Ø5 rectifié",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Lugand LA7379 40 04 024 Ø5×20×M4",
+  "note": "Galets. Option Chine : Bairuite Ø5*20*M4 (20 pièces). Prix affiché 2,67 € HT pièce, converti avec la TVA française de 20 %. 20 mm est la longueur de l’épaulement."
+ },
+ "M43": {
+  "group": "Écrous et entretoises",
+  "name": "Écrou marteau M3",
+  "spec": "Écrou marteau M3, série 20, standard européen, rainure 6",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Motedis S6BHASNM3 écrou marteau M3, type B rainure 6",
+  "note": "Portique, plateau à téléphone. Option Chine : Bairuite type T nickelé, standard européen type 20, M3, 100 pièces. Prix au palier de 100 pièces. Confirmer que le profilé est de type B, rainure 6. Un prix au détail pour 35 pièces peut être demandé à part."
+ },
+ "M44": {
+  "group": "Écrous et entretoises",
+  "name": "Écrou marteau M5",
+  "spec": "Écrou marteau M5, série 20, standard européen, rainure 6",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Bigfic 52645 écrou marteau M5, série 20 rainure 6",
+  "note": "Cadre, galets, plateau à téléphone, support de carte de commande, support de gaine, base de la caméra. Option Chine : Bairuite type T nickelé, standard européen type 20, M5, 100 pièces. Pour série 20, rainure 6. Confirmer l’ajustement avec la section réelle du profilé et s’assurer que l’écrou pivote bien en place au serrage."
+ },
+ "M45": {
+  "group": "Écrous et entretoises",
+  "name": "Écrou coulissant M5",
+  "spec": "Écrou coulissant M5, série 20, standard européen, rainure 6, à insérer avant fermeture du cadre",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Bigfic 52654 écrou coulissant M5, série 20 rainure 6",
+  "note": "Cadre, portique. Option Chine : Bairuite zingué blanc-bleu, standard européen type 20, M5, 50 pièces. Pour série 20, rainure 6. À insérer par l’extrémité du profilé avant de fermer le cadre."
+ },
+ "M46": {
+  "group": "Écrous et entretoises",
+  "name": "Écrou carré M3",
+  "spec": "M3, carré de 5,5 mm, épaisseur 2,4 mm, essayer d’abord dans le logement",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "MakerMind écrou carré M3 5,5×5,5×2,5 mm (approché)",
+  "note": "Support d’électroaimant, support de carte de commande. Option Chine : Bairuite M3*5,4*2,4 (100 pièces) 304. Les cotes du lien diffèrent, demander un devis selon la spécification. Prix unitaire au palier de 10 pièces. Plus épais de 0,1 mm que les 2,4 mm du plan d’origine : essayer d’abord dans le logement imprimé. S’il n’entre pas, acheter la dimension d’origine."
+ },
+ "M47": {
+  "group": "Écrous et entretoises",
+  "name": "Écrou carré M4",
+  "spec": "M4, carré de 7 mm, épaisseur 3,2 mm, essayer d’abord dans le logement",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Vis-Express écrou carré M4 7×7×3 mm (approché)",
+  "note": "Galets. Option Chine : Bairuite M4*7*3 (100 pièces) 304. Les cotes du lien diffèrent, demander un devis selon la spécification. Choisir le lot de 10. Plus mince de 0,2 mm que les 3,2 mm du plan d’origine : vérifier d’abord le jeu axial, la prise du filetage et que la vis ne vient pas en butée au fond."
+ },
+ "M48": {
+  "group": "Écrous et entretoises",
+  "name": "Écrou carré M5",
+  "spec": "M5, carré de 8 mm, épaisseur 4 mm",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Vis-Express DIN 557 écrou carré M5 A2 8×8×4 mm",
+  "note": "Galets. Option Chine : Bairuite M5*8*4 (50 pièces) 304. Prix à l’unité. Si le lot de 10 coûte autant que deux écrous, choisir le lot de 10."
+ },
+ "M49": {
+  "group": "Écrous et entretoises",
+  "name": "Écrou hexagonal impérial",
+  "spec": "1/4-20, impérial (environ 6,35 mm), ne pas mélanger avec les écrous M6",
+  "unit": "pièce",
+  "cat": "Requis",
+  "frItem": "IDEAVIS HU UNC 1/4-20 A2 écrou hexagonal",
+  "note": "Bras de la caméra. Option Chine : Bairuite filetage 1/4-20 (50 pièces), standard américain. Impérial, ne pas mélanger avec le M6. Mesurer d’abord la cote sur plats. Si elle est de 7/16″, utiliser la clé impériale correspondante."
+ },
+ "M50": {
+  "group": "Écrous et entretoises",
+  "name": "Rondelle de galet",
+  "spec": "Diamètre intérieur 5 mm, diamètre extérieur 8 mm, épaisseur 0,5 mm",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "Traxxas 1985 rondelle 5×8×0,5 mm",
+  "note": "Galets. Option Chine : Bairuite M5*8*0,5, 200 pièces. Rondelle PTFE. Après serrage, vérifier le jeu et la rotation du galet, éviter un écrasement excessif."
+ },
+ "M51": {
+  "group": "Écrous et entretoises",
+  "name": "Entretoise de galet",
+  "spec": "Diamètre intérieur 5 mm, diamètre extérieur 10 mm, hauteur 9 mm",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "MakerMind entretoise aluminium M5 5×10×9 mm",
+  "note": "Galets. Option Chine : Liangkeshu diamètre intérieur 5, extérieur 10, épaisseur 9. Choisir hauteur axiale 9 mm, diamètre extérieur 10 mm, lot de 10."
+ },
+ "M52": {
+  "group": "Écrous et entretoises",
+  "name": "Entretoise du moteur A",
+  "spec": "Diamètre intérieur 6 mm, diamètre extérieur 12 mm, hauteur 8 mm",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "SKF PSM061208 A51 bague 6×12×8 mm",
+  "note": "Entretoise du support du moteur A. Option Chine : OPPU 6,2*12*8 (5 pièces). Les cotes du lien diffèrent, demander un devis selon la spécification. Une bague autolubrifiante de même dimension sert d’entretoise. Confirmer la tenue des faces à la compression et éviter de mettre de l’huile sur la courroie. En dessous de 40,98 € HT, Tuli ajoute 8 € HT de frais de petite commande. Une entretoise aluminium tournée de même dimension peut être préférée."
+ },
+ "M53": {
+  "group": "Écrous et entretoises",
+  "name": "Entretoise du moteur B",
+  "spec": "Diamètre intérieur 6 mm, diamètre extérieur 12 mm, hauteur 12 mm",
+  "unit": "pièces",
+  "cat": "Requis",
+  "frItem": "METAFRAM BP25 11006012012 bague 6×12×12 mm",
+  "note": "Entretoise du support du moteur B. Option Chine : OPPU 6,2*12*12 (5 pièces). Les cotes du lien diffèrent, demander un devis selon la spécification. Une bague autolubrifiante de même dimension sert d’entretoise. Confirmer la tenue des faces à la compression et éviter de mettre de l’huile sur la courroie. Une entretoise aluminium tournée de même dimension peut être préférée."
+ },
+ "M54": {
+  "group": "Outils et consommables",
+  "name": "Clés Allen métriques",
+  "spec": "2, 3 et 5 mm, 1 de chaque",
+  "unit": "pièces",
+  "cat": "Outil",
+  "frItem": "DEXTER 75030963 jeu de 9 clés Allen métriques",
+  "note": "Vis M3, M5 et M6. Option Chine : SATA courtes, bout plat, 2/3/5 mm. Contient les 2, 3 et 5 mm nécessaires, ainsi que le 2,5 mm."
+ },
+ "M55": {
+  "group": "Outils et consommables",
+  "name": "Graisse pour rails",
+  "spec": "Graisse au lithium, grade NLGI 2",
+  "unit": "lot",
+  "cat": "Requis",
+  "frItem": "SKF LGMT 2 graisse au lithium NLGI 2, 35 g",
+  "note": "Lubrification des rails. Option Chine : BKD blanche 268°, 3 pots achetés, 1 offert, 350 g. Confirmer que les rails acceptent cette graisse, puis en appliquer peu. Ne pas en mettre sur les courroies."
+ },
+ "M56": {
+  "group": "Outils et consommables",
+  "name": "Frein-filet",
+  "spec": "Loctite 243 ou équivalent (résistance moyenne, bleu)",
+  "unit": "flacon",
+  "cat": "Requis",
+  "frItem": "LOCTITE 243 frein-filet bleu résistance moyenne 5 mL",
+  "note": "Bloque les vis de pression des poulies. Option Chine : Bairuite 243 (bleu, 50 ml). Pour les vis de pression métalliques des poulies. Éviter les pièces en plastique."
+ },
+ "M57": {
+  "group": "Outils et consommables",
+  "name": "Gaine thermorétractable",
+  "spec": "Ø3 mm",
+  "unit": "tronçons",
+  "cat": "Requis",
+  "frItem": "GoTronic FT3/1 gaine thermorétractable avec colle 3→1 mm, 1,2 m",
+  "note": "Isole les raccords soudés. Option Chine : Niuxiang, couleurs assorties, 164pcs, en sachet, rétreint 3:1. 1 pièce de 1,2 m suffit pour les 2 tronçons nécessaires. Le prix est celui de la pièce entière, et le nombre par paquet est compté sur les 2 tronçons utilisables."
+ },
+ "M58": {
+  "group": "Outils auxiliaires",
+  "name": "Tournevis plat",
+  "spec": "Tournevis plat, largeur de lame 2 mm",
+  "unit": "pièce",
+  "cat": "Option",
+  "frItem": "DEXTER 73923486 tournevis plat SL2×50 mm",
+  "note": "Serre les vis du bornier de broche sur la carte de commande. Option Chine : SATA plat 2,0x50MM. Facultatif, pour les borniers à vis de la carte de commande, largeur de lame 2 mm."
+ },
+ "M59": {
+  "group": "Outils auxiliaires",
+  "name": "Ruban isolant",
+  "spec": "Ruban d’électricien",
+  "unit": "rouleau",
+  "cat": "Option",
+  "frItem": "LEXMAN 88878743 ruban isolant noir 19 mm×20 m",
+  "note": "Maintient et isole les raccords des fils de rallonge de l’électroaimant. Option Chine : 3M, ignifuge et résistant à l’humidité, bleu (1 rouleau), 20 m par rouleau. Facultatif, version noire, peut aussi aider à fixer le faisceau."
+ },
+ "M60": {
+  "group": "Outils auxiliaires",
+  "name": "Pince à dénuder",
+  "spec": "Pince à dénuder",
+  "unit": "pièce",
+  "cat": "Option",
+  "frItem": "GoTronic HT318B pince à dénuder automatique 0,2–3,5 mm²",
+  "note": "Retire l’isolant au bout des fils. Option Chine : pince à dénuder GREENER en inox, 7 pouces. Facultatif, vérifier qu’elle convient à la section des fils."
+ },
+ "M61": {
+  "group": "Outils auxiliaires",
+  "name": "Clé plate",
+  "spec": "Clé plate 11 mm",
+  "unit": "pièce",
+  "cat": "Option",
+  "frItem": "DEXTER 82612326 clé plate 10×11 mm",
+  "note": "Serre l’écrou 1/4-20 du support de caméra. Option Chine : SATA 9*11. Facultatif, 11 mm dans la liste d’origine. Si l’écrou mesure 7/16″ sur plats, prendre une clé impériale, ne pas forcer."
+ },
+ "M62": {
+  "group": "Outils auxiliaires",
+  "name": "Clé Allen impériale",
+  "spec": "Clé Allen impériale 3/16″",
+  "unit": "pièce",
+  "cat": "Option",
+  "frItem": "FACOM 82H.3/16 clé Allen impériale 3/16″",
+  "note": "Serre la vis 1/4-20 du support de caméra. Option Chine : quincaillerie Tiancheng, CRV nickelé, bout sphérique, 3/16, 1 pièce. Facultatif, pour la vis 1/4-20 à six pans creux du bras de caméra."
+ },
+ "R1": {
+  "name": "Insert iPhone 15",
+  "spec": "PETG, 76,05 × 152,15 × 7 mm",
+  "unit": "pièce",
+  "cat": "Option",
+  "note": "À imprimer soi-même ou à faire imprimer. Aucun modèle envoyé pour devis. Vérifier la largeur utile du plateau, le dégagement des boutons et l’appui du dessous. Essayer d’abord avec R2."
+ },
+ "R2": {
+  "name": "Gabarit de même hauteur",
+  "spec": "PETG, 71,6 × 147,6 × 7,8 mm, sans boutons ni saillie du bloc photo",
+  "unit": "pièce",
+  "cat": "Option",
+  "note": "À imprimer soi-même ou à faire imprimer. Aucun modèle envoyé pour devis. Reproduit seulement le contour et la hauteur de la face plane. Ne permet pas de vérifier si la saillie du bloc photo ou les boutons latéraux sont comprimés."
+ },
+ "R3": {
+  "name": "Tapis arrière souple à découper",
+  "spec": "Caoutchouc silicone sans adhésif, non comprimé 70×144×0,5 mm. France : Azur SILT05-ML, 60±5 Shore A",
+  "unit": "feuille",
+  "cat": "Option",
+  "note": "Demander d’abord un petit échantillon. Compté pour la feuille d’origine entière. Chine : plateforme de matériaux de l’université de Tianjin, 500×500 mm, achat peut-être réservé à l’université. France : 1200×1000 mm, petit échantillon possible sur demande. À la commande, confirmer l’absence d’adhésif et que la couleur ne déteint pas. Découper pour dégager le bloc photo, nettoyer, essayer avec le gabarit, puis réétalonner la hauteur de la pointe du stylet."
+ },
+ "R4": {
+  "name": "Jauges d’épaisseur métriques",
+  "spec": "0,02–1,00 mm. Chine : SATA 09405, 23 lames. France : Leroy Merlin 65206337, 17 lames",
+  "unit": "jeu",
+  "cat": "À emprunter",
+  "note": "Facultatif. Le prix Chine est la référence affichée par JD Gongpinhui, à vérifier après connexion. Hors tension, contrôler le jeu statique aux quatre coins du gabarit avec des lames propres et sans huile. Éviter tout contact des lames métalliques avec un vrai téléphone."
+ },
+ "R5": {
+  "name": "Pied à coulisse numérique 200 mm",
+  "spec": "Plage 0–200 mm. Chine : Deli DL91200. France : Leroy Merlin 75035051, résolution du modèle français 0,01 mm",
+  "unit": "pièce",
+  "cat": "À emprunter",
+  "note": "Facultatif. Le prix Chine est la référence affichée par JD Gongpinhui, à vérifier après connexion. Faire le zéro, puis mesurer longueur, largeur et épaisseur du gabarit et la cote libre du montage. Ne pas relever la mesure avec le tapis souple comprimé. La résolution ne représente pas l’exactitude."
+ }
+}

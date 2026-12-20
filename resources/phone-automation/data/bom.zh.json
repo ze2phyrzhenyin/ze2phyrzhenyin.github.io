@@ -1,0 +1,1708 @@
+{
+ "rows": [
+  {
+   "id": "M01",
+   "qty": 2,
+   "cn": 60,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=610862084791&skuId=4475647915072",
+    "https://item.taobao.com/item.htm?id=569658195210&skuId=4518325341481"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 30,
+   "frBasis": "quote",
+   "frUrl": "https://www.dold-mechatronik.de/Profile-en-aluminium-noir-20x40L-B-Type-avec-rainure-6-077kg-m-decoupe-de-50-a-6000mm",
+   "zh": {
+    "group": "铝型材",
+    "name": "框架长边2040",
+    "spec": "长度 345 mm，40 mm 宽面两端各开两个 M6 沉孔，距端面 10 mm，配 M6 内六角圆柱头螺栓",
+    "unit": "根",
+    "cat": "必需",
+    "frItem": "DOLD 20×40L type B • rainure 6 黑色 345 mm",
+    "note": "框架长边。国内选项 TDT 铝型材，本组按行选规格。毛料按 €12/m＋€0.50/段约 €4.64。成品请附加工图，40 宽面开 4×Ø6.6 通孔、平底沉孔 Ø11 深 6.8，端距 10。"
+   }
+  },
+  {
+   "id": "M02",
+   "qty": 2,
+   "cn": null,
+   "cnIn": "M01",
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=610862084791&skuId=4475647915072",
+    "https://item.taobao.com/item.htm?id=569658195210&skuId=4518325341481"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 24,
+   "frBasis": "quote",
+   "frUrl": "https://www.dold-mechatronik.de/Profile-en-aluminium-noir-20x40L-B-Type-avec-rainure-6-077kg-m-decoupe-de-50-a-6000mm",
+   "zh": {
+    "group": "铝型材",
+    "name": "框架短边2040",
+    "spec": "长度 190 mm，两端攻 M6 螺纹，2040 槽6，端面各2孔深12",
+    "unit": "根",
+    "cat": "必需",
+    "frItem": "DOLD 20×40L type B • rainure 6 黑色 190 mm",
+    "note": "框架短边。国内选项 TDT 铝型材，本组按行选规格。毛料约 €2.78。先书面确认 Ø5 底孔可做 M6×1-6H 深 12，两端各 2 孔。若该轻型截面底孔为 Ø5.5，改询符合图纸的型材。"
+   }
+  },
+  {
+   "id": "M03",
+   "qty": 1,
+   "cn": null,
+   "cnIn": "M01",
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=610862084791&skuId=4475647915072",
+    "https://item.taobao.com/item.htm?id=569658195210&skuId=4518325341481"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 8,
+   "frBasis": "quote",
+   "frUrl": "https://www.systeal.com/fr/profiles-aluminium-6-mm/695-profile-aluminium-plat-20x10.html",
+   "zh": {
+    "group": "铝型材",
+    "name": "龙门横梁1020",
+    "spec": "长度 185 mm，1020 槽6，端面去毛刺",
+    "unit": "根",
+    "cat": "必需",
+    "frItem": "Systéal PROF-PL-2010 槽 6 铝型材 185 mm",
+    "note": "龙门架横梁。国内选项 TDT 铝型材，本组按行选规格。只切断、端面去毛刺。商家普通切割公差 ±1 mm，要求按原图 GB/T 1804-m 确认精度并核对 1020 槽形与 T 螺母。"
+   }
+  },
+  {
+   "id": "M04",
+   "qty": 2,
+   "cn": null,
+   "cnIn": "M01",
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=610862084791&skuId=4475647915072",
+    "https://item.taobao.com/item.htm?id=569658195210&skuId=4518325341481"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 24,
+   "frBasis": "quote",
+   "frUrl": "https://www.systeal.com/fr/profiles-aluminium-6-mm/695-profile-aluminium-plat-20x10.html",
+   "zh": {
+    "group": "铝型材",
+    "name": "托盘横梁1020",
+    "spec": "长度 230 mm，在距两端各 10 mm 处开 M5 通孔，1020 槽6，孔Ø5.5",
+    "unit": "根",
+    "cat": "必需",
+    "frItem": "Systéal PROF-PL-2010 槽 6 铝型材 230 mm",
+    "note": "手机托架横梁。国内选项 TDT 铝型材，本组按行选规格。按原图确认截面和公差。距两端各 10 mm，沿 20 宽面中线垂直槽面钻 Ø5.5 通孔，共 2 孔/根。需另报加工价。"
+   }
+  },
+  {
+   "id": "M05",
+   "qty": 11,
+   "cn": 190,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=611650162725",
+    "https://detail.tmall.com/item.htm?id=586246509958"
+   ],
+   "need": 11,
+   "pack": 11,
+   "packs": 1,
+   "fr": 110,
+   "frBasis": "quote",
+   "frUrl": "https://www.weerg.com/fr/impression-3d-en-ligne",
+   "zh": {
+    "group": "打印件",
+    "name": "PA12定制件",
+    "spec": "选择性激光烧结（SLS）或多射流熔融（MJF），PA12 尼龙（或同等材料），黑色",
+    "unit": "件",
+    "cat": "必需",
+    "frItem": "Weerg • MJF PA12，9 款共 11 件",
+    "note": "惰轮支座（前后各两个）、XY 连接件（左）、XY 连接件（右）、同步带夹具、电磁铁支架、手机托架、控制板支架、导管支架。国内选项 未来工场。整套占位预算，未上传询价。按文件名 x1 / x2 下单。黑色，清粉，先检孔槽。"
+   }
+  },
+  {
+   "id": "M06",
+   "qty": 2,
+   "cn": 120,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=668877121156",
+    "https://item.taobao.com/item.htm?id=998753624442"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 131.44,
+   "frBasis": "list",
+   "frUrl": "https://www.tuli-shop.com/hiwin-miniature-linear-guide-rail-mgnr-09-r-h-m?___from_store=eur&___store=eur",
+   "zh": {
+    "group": "直线导轨",
+    "name": "纵向导轨MGN9",
+    "spec": "导轨长度 240 mm，每根12孔，间距20，两端各10",
+    "unit": "根",
+    "cat": "必需",
+    "frItem": "HIWIN MGNR 09 R H M 240 mm • Tuli",
+    "note": "Y 轴导轨。国内选项 HIWIN台湾上银，本组按行选规格。单轨不含滑块。网页 €273.85/m 按 240 mm 折算，法国税费及切割在结账确认。按 STEP 要求 12 孔、节距 20、首末孔各距端 10 mm。"
+   }
+  },
+  {
+   "id": "M07",
+   "qty": 1,
+   "cn": null,
+   "cnIn": "M06",
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=668877121156",
+    "https://item.taobao.com/item.htm?id=998753624442"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 41.08,
+   "frBasis": "list",
+   "frUrl": "https://www.tuli-shop.com/hiwin-miniature-linear-guide-rail-mgnr-09-r-h-m?___from_store=eur&___store=eur",
+   "zh": {
+    "group": "直线导轨",
+    "name": "横向导轨MGN9",
+    "spec": "导轨长度 150 mm，7孔，间距20，两端各15",
+    "unit": "根",
+    "cat": "必需",
+    "frItem": "HIWIN MGNR 09 R H M 150 mm • Tuli",
+    "note": "X 轴导轨。国内选项 HIWIN台湾上银，本组按行选规格。单轨不含滑块。网页 €273.85/m 按 150 mm 折算，法国税费及切割另核。按 STEP 选 7 孔、节距 20、首末孔各距端 15 mm，排除 8 孔版。"
+   }
+  },
+  {
+   "id": "M08",
+   "qty": 3,
+   "cn": null,
+   "cnIn": "M06",
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=668877121156",
+    "https://item.taobao.com/item.htm?id=998753624442"
+   ],
+   "need": 3,
+   "pack": 1,
+   "packs": 3,
+   "fr": 140.43,
+   "frBasis": "list",
+   "frUrl": "https://www.tuli-shop.com/fr/mgn-09-h-z0-h-m-hiwin-chariot-de-guidage-miniature",
+   "zh": {
+    "group": "直线导轨",
+    "name": "MGN9H长滑块",
+    "spec": "H 型加长滑块，4×M3，安装孔距 15 × 16 mm",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "HIWIN MGN09H-Z0-HM 加长滑块 • Tuli France",
+    "note": "每根导轨一个。国内选项 HIWIN台湾上银，本组按行选规格。对应 MGNR 09 R H M。每轨 1 个，4×M3、孔距 15×16 mm，建议与轨一起订并要求预装。若已购整套轨道含滑块，勿重复购买。"
+   }
+  },
+  {
+   "id": "M09",
+   "qty": 2,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=571029008660&skuId=3695816317651",
+    "https://item.taobao.com/item.htm?id=545252492404&skuId=3691748481218"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 3,
+   "frBasis": "list",
+   "frUrl": "https://www.grossiste3d.com/poulies-de-distributions/4123-poulie-d-entrainement-gt2-noire-20-dents-courroie-6-mm-axe-5-mm.html",
+   "zh": {
+    "group": "传动",
+    "name": "主动轮",
+    "spec": "GT2 20齿，孔径 5 mm，带宽 6 mm，GT2 2mm节距，挡边Ø18，总厚16",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Grossiste3D 4123 • GT2 20T 主动轮 Ø5 / 6 mm",
+    "note": "电机驱动轮。国内选项 俩棵树20齿内孔5（带宽6）。20 齿、5 mm 轴、6 mm 带。核对 2 个紧定螺钉及原装配模型总高 16、挡边 Ø18 mm。"
+   }
+  },
+  {
+   "id": "M10",
+   "qty": 10,
+   "cn": 25,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=572126642416&skuId=3714008004304",
+    "https://item.taobao.com/item.htm?id=544358606505&skuId=3422244497830"
+   ],
+   "need": 10,
+   "pack": 1,
+   "packs": 10,
+   "fr": 23,
+   "frBasis": "list",
+   "frUrl": "https://www.majkl3d.eu/p/smooth-idler-pulley-20-teeth-5-mm-bore",
+   "zh": {
+    "group": "传动",
+    "name": "光面惰轮",
+    "spec": "GT2 20齿 光面，孔径 5 mm，带宽 6 mm，挡边Ø18，总厚8.5",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Majkl3D 1-aim_0002-3 • GT2 20T 光面惰轮 Ø5 / 6 mm",
+    "note": "CoreXY 同步带换向。国内选项 俩棵树20齿内孔5带宽6mm（不带齿）。需 10 只，捷克商家可发法国，查询时页面余量超过 30 只。核实总厚 8.5、挡边 Ø18 mm，Ø5 孔配 Ø5 肩轴。"
+   }
+  },
+  {
+   "id": "M11",
+   "qty": 2,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=572126642416&skuId=3714008004303",
+    "https://item.taobao.com/item.htm?id=544358606505&skuId=3422244497837"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 7.8,
+   "frBasis": "list",
+   "frUrl": "https://www.grossiste3d.com/poulies-de-distributions/4573-poulie-libre-dentee-gt2-20-dents-axe-5-mm-courroie-6-mm.html",
+   "zh": {
+    "group": "传动",
+    "name": "齿面惰轮",
+    "spec": "GT2 20齿 带齿，孔径 5 mm，带宽 6 mm，挡边Ø18，总厚8.5",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Grossiste3D 4573 • GT2 20T 带齿惰轮 Ø5 / 6 mm",
+    "note": "CoreXY 同步带换向。国内选项 俩棵树20齿内孔5带宽6mm（带齿）。20 齿带轴承，5 mm 轴、6 mm 带。核实总厚 8.5、挡边 Ø18 mm，与光面惰轮保持同宽。"
+   }
+  },
+  {
+   "id": "M12",
+   "qty": 1,
+   "cn": 15,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=572171792144&skuId=4454393450696",
+    "https://item.taobao.com/item.htm?id=544300031449&skuId=5019700795849"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 9.95,
+   "frBasis": "list",
+   "frUrl": "https://www.aboutfilament.fr/produit/courroie-gt2-6mm-au-metre/",
+   "zh": {
+    "group": "传动",
+    "name": "开口同步带",
+    "spec": "GT2，带宽 6 mm，5 米/卷",
+    "unit": "卷",
+    "cat": "必需",
+    "frItem": "Aboutfilament • GT2 6 mm 开口带，连续 5 m",
+    "note": "CoreXY 同步带。国内选项 俩棵树GT2-6MM（橡胶）【5米/卷】。表内 1 份按 5 m 合计。卖家按米售 €1.99/m，网页数量填 5，要求连续整段，装配后再裁。"
+   }
+  },
+  {
+   "id": "M13",
+   "qty": 1,
+   "cn": 100,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=660133023604&skuId=4759861713260",
+    "https://item.taobao.com/item.htm?id=624116243332&skuId=4759128976305"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 37.68,
+   "frBasis": "list",
+   "frUrl": "https://www.leroymerlin.fr/produits/carte-mere-de-graveur-laser-module-commande-laser-mks-dlc32-v2-1-32-bits-esp32-wifi-grbl-diy-principale-universelle-72132804.html",
+   "zh": {
+    "group": "控制与视觉",
+    "name": "运动控制板",
+    "spec": "MKS DLC32 V2.1（含 USB 数据线）",
+    "unit": "块",
+    "cat": "必需",
+    "frItem": "Makerbase MKS DLC32 V2.1 / LM 72132804",
+    "note": "主控制器。国内选项 创客基地MKS DLC32。Leroy Merlin 第三方卖家。要求实拍 V2.1 丝印及板孔，USB 数据线是否随附待确认。"
+   }
+  },
+  {
+   "id": "M14",
+   "qty": 2,
+   "cn": 35,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=660133023604&skuId=5166488233343",
+    "https://item.taobao.com/item.htm?id=624116243332&skuId=5688178270462"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 13,
+   "frBasis": "list",
+   "frUrl": "https://www.robot-maker.com/shop/drivers-d-actionneurs/382-driver-de-moteur-tmc2209-v20-382.html?post=1",
+   "zh": {
+    "group": "控制与视觉",
+    "name": "步进驱动器",
+    "spec": "TMC2209，STEP/DIR，含散热片",
+    "unit": "块",
+    "cat": "必需",
+    "frItem": "TMC2209 V2.0 + 散热片 / Robot Maker 382",
+    "note": "驱动步进电机。国内选项 创客基地MKS TMC2209电机驱动（带散热片）。每包一个，已焊排针，散热片需粘贴。限量，核实单机 STEP/DIR 模式、针脚方向及限流。"
+   }
+  },
+  {
+   "id": "M15",
+   "qty": 1,
+   "cn": 50,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=861594569451&skuId=6078092673551",
+    "https://detail.tmall.com/item.htm?id=926498939211&skuId=6116098339184"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 11.9,
+   "frBasis": "list",
+   "frUrl": "https://www.gotronic.fr/art-adaptateur-pce24-12-19914.htm",
+   "zh": {
+    "group": "控制与视觉",
+    "name": "直流适配器",
+    "spec": "12 V 2 A 适配器，5.5×2.1 mm 桶形插头，法国用欧规插头",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "GoTronic PCE24-12 / 14643",
+    "note": "整机供电。国内选项 山泽12V2A/外径5.5*2.1mm-1.5米。12 V DC 2 A，5.5×2.1 mm。通电前核对中心极性，实测双轴与电磁铁并发峰值及温升，2 A 不视作已证实够用。"
+   }
+  },
+  {
+   "id": "M16",
+   "qty": 1,
+   "cn": 200,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=737764280362&skuId=6292857203427",
+    "https://detail.tmall.com/item.htm?id=631167230453&skuId=6226416526048"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 69.37,
+   "frBasis": "list",
+   "frUrl": "https://www.powerplanetonline.com/fr/webcam-emeet-piko-4k-noir",
+   "zh": {
+    "group": "控制与视觉",
+    "name": "俯拍USB摄像头",
+    "spec": "4K 高清 USB 电脑摄像头，自动对焦，1/4-20座，近焦≤15cm，优先E3142",
+    "unit": "台",
+    "cat": "必需",
+    "frItem": "EMEET Piko+ 4K 黑色 / E3142",
+    "note": "俯拍手机屏幕。国内选项 绿联4K 800万超高清 自动对焦。近焦未确认，先询问。近焦 10 cm、对角 73°、4K30，机身约 40 g 不含座，核 1/4 英寸座。镜距 154 mm 时 1× 画幅理论约 199×112 mm，长边顺手机，实测四角。若改用 C960 Ultra 近焦 20 cm，须调高至约 22 cm。"
+   }
+  },
+  {
+   "id": "M17",
+   "qty": 2,
+   "cn": 2,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=807040319382&skuId=5928464937081",
+    "https://item.taobao.com/item.htm?id=594099488032&skuId=4330049361960"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 1.58,
+   "frBasis": "list",
+   "frUrl": "https://www.makermind.fr/p/cable-de-moteur-pas-a-pas-4-broches-vers-6-broches-hx2.54-20-cm",
+   "zh": {
+    "group": "驱动与线束",
+    "name": "步进电机线",
+    "spec": "XH2.54，4 针，200 mm，可用300mm，6P PH2.0转4P",
+    "unit": "根",
+    "cat": "选配",
+    "frItem": "MakerMind RBS15933 20 cm",
+    "note": "步进电机 → 控制板。国内选项 天乐0.3米 PH2.0-6P XH-4P。可选。4P XH2.54 转 6P PH2.0，按电机插座实物复核线序和线圈对。原配线适用时免购。"
+   }
+  },
+  {
+   "id": "M18",
+   "qty": 1,
+   "cn": 6,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=679174967756&skuId=5710275586172",
+    "https://detail.tmall.com/item.htm?id=657813674873&skuId=5652917324466"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 6.99,
+   "frBasis": "list",
+   "frUrl": "https://www.drones-spare-parts.com/fr/products/cable-silicone-22-awg",
+   "zh": {
+    "group": "驱动与线束",
+    "name": "电磁铁软线",
+    "spec": "0.3 mm² 多股软线，纯铜芯，2 米",
+    "unit": "份",
+    "cat": "必需",
+    "frItem": "YUNIQUE 9K-VZOM-YP9V 22AWG",
+    "note": "电磁铁引线及触笔参考线，分色。国内选项 杭州鹏菲5m 0.3平方毫米 红色 国标足米。一包含红黑各 2.5 m，共 5 m。约 0.33 mm² 多股镀锡铜硅胶线，替代 0.3 mm²，另标识参考线。"
+   }
+  },
+  {
+   "id": "M19",
+   "qty": 2,
+   "cn": 50,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=586441580168&skuId=4946625633271",
+    "https://item.taobao.com/item.htm?id=674923594606&skuId=4995409077330"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 24.84,
+   "frBasis": "list",
+   "frUrl": "https://hackspark.fr/fr/motorise/2816-17hs4401-two-phase-stepper-motor-nema-17.html",
+   "zh": {
+    "group": "驱动与线束",
+    "name": "步进电机",
+    "spec": "42 步进电机，高度 38 或 40 mm，NEMA17，优选17HS4401，1.8°，Ø5轴",
+    "unit": "台",
+    "cat": "必需",
+    "frItem": "17HS4401 / HackSpark STEWSHS4401",
+    "note": "驱动电机。国内选项 俩棵树黑色高品质(XH配线)。NEMA 17，40 mm 长，1.8°、0.45 N·m、1.7 A/相。下单前确认 Ø5 轴、PH2.0-6P 座及配线，税费看结账。"
+   }
+  },
+  {
+   "id": "M20",
+   "qty": 1,
+   "cn": 15,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=571034504694&skuId=4521602674575",
+    "https://item.taobao.com/item.htm?id=592528485538&skuId=5295181857221"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 8.69,
+   "frBasis": "est",
+   "frUrl": "https://fr.aliexpress.com/item/1005012261930479.html",
+   "zh": {
+    "group": "驱动与线束",
+    "name": "电磁铁",
+    "spec": "12 V，0.8 A，行程 10 mm，推拉力 0.2–6 N，安装孔 2×M3，孔距 15 mm，ELECALL EML-0530B，杆端须核M3",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "ELECALL EML-0530B 12 V",
+    "note": "驱动触控笔尖点击屏幕。国内选项 伊莱科EML-0530B: 12V 6N 行程10mm。进口，价格档案折欧参考，法站库存未核。12 V/0.8 A、最大 10 mm，核对 2×M3 孔距 15 mm 和杆端 M3 外牙。10% 通电率、单次≤30 s，6 N 是保持力。"
+   }
+  },
+  {
+   "id": "M21",
+   "qty": 6,
+   "cn": 8,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=712391133249&skuId=5160114146517",
+    "https://item.taobao.com/item.htm?id=611152722401&skuId=4298783200415"
+   ],
+   "need": 6,
+   "pack": 8,
+   "packs": 1,
+   "fr": 14.6,
+   "frBasis": "list",
+   "frUrl": "https://pantelides.eu/product/aluminum-t-slot-20x20-profile-2-hole-join-flat-connect-40x18x4mm-plate-8-pieces/",
+   "zh": {
+    "group": "机械附件",
+    "name": "一字连接板",
+    "spec": "40 × 18 × 4 mm（长×宽×厚），孔距 20 mm，M5 孔",
+    "unit": "片",
+    "cat": "必需",
+    "frItem": "Pantelides ASPL-AL-20404-2set8 • 两孔一字板",
+    "note": "框架、惰轮连接。国内选项 邦寨五金黑色2020型-2孔 垂直连接板。铝本色 6061-T5，40×18×4，孔距 20，适配 M5。1 包 8 片，用 6 备 2。商家索引价，塞浦路斯发货，下单前复核。"
+   }
+  },
+  {
+   "id": "M22",
+   "qty": 2,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=594071400687&skuId=4282774614351",
+    "https://item.taobao.com/item.htm?id=672120132474&skuId=4840246572119"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 30,
+   "frBasis": "quote",
+   "frUrl": "https://www.john-steel.com/fr/uploader",
+   "zh": {
+    "group": "机械附件",
+    "name": "电机平板",
+    "spec": "60 × 42 × 3 mm（长×宽×厚），平板非L形，按附件加工",
+    "unit": "片",
+    "cat": "必需",
+    "frItem": "John Steel • 按图切割 NEMA17 电机平板 60×42×3 mm",
+    "note": "电机支架。国内选项 俩棵树42步进电机支架 黑色。按原装配 STEP 的 MotorBracket 制造，需上传单件 DXF。板厚 3、中心孔 Ø25、4×Ø3.3 孔距 31×31、2×Ø5.5 孔距 25 mm。勿直接用 2.5 厚板。"
+   }
+  },
+  {
+   "id": "M23",
+   "qty": 1,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=860347001929&skuId=5771583005773",
+    "https://item.taobao.com/item.htm?id=1005971692015&skuId=5997549096414"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 15,
+   "frBasis": "quote",
+   "frUrl": "https://www.john-steel.com/fr/content/48-devis-metal-sur-mesure",
+   "zh": {
+    "group": "机械附件",
+    "name": "相机角码",
+    "spec": "两孔垂直角码，长度 26 mm，折边 30 mm，2×Ø6.5 孔，板厚4",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "John Steel • 定制 3030 摄像头直角支架 30×30×26 mm",
+    "note": "摄像头底座。国内选项 双子五金3030垂直2孔单槽26mm宽黑色。按装配 STEP 的 CornerBracket 询折弯或加工，板厚 4，宽 26，两翼各一个 Ø6.5 圆孔，孔中心距外角 15 mm。先核对折弯可行性，常见 Ø7 长槽款有差异。"
+   }
+  },
+  {
+   "id": "M24",
+   "qty": 4,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=850698518813&skuId=5653203589906",
+    "https://detail.tmall.com/item.htm?id=592188833539&skuId=4078088461124"
+   ],
+   "need": 4,
+   "pack": 1,
+   "packs": 4,
+   "fr": 40,
+   "frBasis": "quote",
+   "frUrl": "https://www.majicap.com/joint-etancheite/pieces-usinees-biseautees/",
+   "zh": {
+    "group": "机械附件",
+    "name": "橡胶脚垫",
+    "spec": "圆柱形，直径 20 mm，高度 22 mm，Ø5.3通孔，Ø14沉孔深16",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Majicap • 按图加工橡胶脚垫 Ø20×22 mm",
+    "note": "框架脚垫。国内选项 天卓五金大径20*小径20*高度22 (10个) 送机牙。按装配 STEP 的 Bumper，中心通孔 Ø5.3，落地侧平底沉孔 Ø14 深 16，余厚 6 mm，配 M5×16。排除 M6 螺柱款，确认小批起订费。"
+   }
+  },
+  {
+   "id": "M25",
+   "qty": 1,
+   "cn": 15,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=652898030762&skuId=5197108428102",
+    "https://item.taobao.com/item.htm?id=540696187134&skuId=3710468466331"
+   ],
+   "need": 1,
+   "pack": 5,
+   "packs": 1,
+   "fr": 3,
+   "frBasis": "est",
+   "frUrl": "https://detail.tmall.com/item.htm?id=652898030762&skuId=5197108428102",
+   "zh": {
+    "group": "机械附件",
+    "name": "电容笔头",
+    "spec": "M3 内牙，导电布头 Ø7 mm，外径 Ø8.5 mm，高度 12.5 mm，优选帕森杰7.0",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "帕森杰 M3 内牙 7.0 布头 / 5 个装",
+    "note": "点击手机屏幕。国内选项 帕森杰M3内牙-7.0布头（5个装）。法方未核到同牙型，国内合单代购，运税另计。核外径 8.5 mm、高 12.5 mm、内牙 M3，脱手复测。禁以 M4 或 M5 直接替代。"
+   }
+  },
+  {
+   "id": "M26",
+   "qty": 1,
+   "cn": 2,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=655172054388&skuId=5856340424371",
+    "https://detail.tmall.com/item.htm?id=569970454162&skuId=4508365327825"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 4.36,
+   "frBasis": "list",
+   "frUrl": "https://www.imprimante3dfrance.com/fr/composants-pieces-detachees/p-tube-ptfe-2-x-4mm",
+   "zh": {
+    "group": "机械附件",
+    "name": "支撑管",
+    "spec": "内径 2 mm，外径 4 mm，长度 1 米，PTFE 或 FEP 均可",
+    "unit": "根",
+    "cat": "必需",
+    "frItem": "TUPTFE2040-1M / 2×4 mm",
+    "note": "增加电磁铁引线刚性，使线束保持形状。国内选项 纯仕黑色内径2mm*外径4mm（1米价）。每包 1 m，内径 2 mm、外径 4 mm，作走线骨架。"
+   }
+  },
+  {
+   "id": "M27",
+   "qty": 1,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=615427949338&skuId=4334995916672",
+    "https://detail.tmall.com/item.htm?id=668814695975&skuId=4986898195854"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 9.44,
+   "frBasis": "list",
+   "frUrl": "https://fr.rs-online.com/web/p/frettes-spiralees/8117639",
+   "zh": {
+    "group": "机械附件",
+    "name": "螺旋绕线带",
+    "spec": "Ø4 mm，约 0.5 米",
+    "unit": "份",
+    "cat": "必需",
+    "frItem": "RS PRO 811-7639 / Ø4 mm",
+    "note": "把引线和特氟龙管缠成一束。国内选项 佰瑞特Φ4mm【20米】黑色。黑色 PE 螺旋缠绕带，一卷 5 m，截约 0.5 m。适配线束外径 6–25 mm，实配拉力。"
+   }
+  },
+  {
+   "id": "M28",
+   "qty": 1,
+   "cn": 8,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=856578400006&skuId=5663181169281",
+    "https://item.taobao.com/item.htm?id=955656202854&skuId=6047477731494"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 5,
+   "frBasis": "est",
+   "frUrl": "https://www.aliexpress.us/item/3256812346811541.html",
+   "zh": {
+    "group": "机械附件",
+    "name": "相机鹅颈管",
+    "spec": "360° 万向可调，1/4-20 公/母，长度 300 mm，外径 10 mm",
+    "unit": "根",
+    "cat": "必需",
+    "frItem": "Lucky Digital 30 cm M to F",
+    "note": "摄像头臂。国内选项 飞影30CM长内外丝1/4软管。进口询价。英文采购指南整件参考 US$4，需选 1/4-20 一公一母、Ø10×300 mm。法区成交及发货待核。"
+   }
+  },
+  {
+   "id": "M29",
+   "qty": 10,
+   "cn": 25,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=16979965616&skuId=5241613567720",
+    "https://detail.tmall.com/item.htm?id=1048175312634&skuId=6073237337873"
+   ],
+   "need": 10,
+   "pack": 1,
+   "packs": 10,
+   "fr": 0.7,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/visserie-boulonnerie/vis-hc/vis-bhc-brut-zingue-inox/iso-7380-cl-10-9-zingue/",
+   "zh": {
+    "group": "螺栓",
+    "name": "半圆头螺栓",
+    "spec": "M3×6（螺纹直径×螺纹长度），锁线圈仅用此长度",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS ISO 7380 BHC M3×6 10.9 级镀锌",
+    "note": "电机、电磁铁支架。国内选项 佰瑞特内六角半圆头螺栓 按规格和数量选购，本组按行选规格。系列页选 M3×6 内六角半圆头、无凸缘。"
+   }
+  },
+  {
+   "id": "M30",
+   "qty": 39,
+   "cn": null,
+   "cnIn": "M29",
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=16979965616&skuId=5241613567720",
+    "https://detail.tmall.com/item.htm?id=1048175312634&skuId=6073237337873"
+   ],
+   "need": 39,
+   "pack": 1,
+   "packs": 39,
+   "fr": 2.73,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/visserie-boulonnerie/vis-hc/vis-bhc-brut-zingue-inox/iso-7380-cl-10-9-zingue/",
+   "zh": {
+    "group": "螺栓",
+    "name": "半圆头螺栓",
+    "spec": "M3×8，轨道24+7，夹具4，笔架4",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS ISO 7380 BHC M3×8 10.9 级镀锌",
+    "note": "导轨、同步带夹具、电磁铁支架。国内选项 佰瑞特内六角半圆头螺栓 按规格和数量选购，本组按行选规格。系列页选 M3×8 内六角半圆头、无凸缘。"
+   }
+  },
+  {
+   "id": "M31",
+   "qty": 4,
+   "cn": null,
+   "cnIn": "M29",
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=16979965616&skuId=5241613567720",
+    "https://detail.tmall.com/item.htm?id=1048175312634&skuId=6073237337873"
+   ],
+   "need": 4,
+   "pack": 1,
+   "packs": 4,
+   "fr": 0.24,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/visserie-boulonnerie/vis-hc/vis-bhc-brut-zingue-inox/iso-7380-cl-10-9-zingue/",
+   "zh": {
+    "group": "螺栓",
+    "name": "半圆头螺栓",
+    "spec": "M3×10",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS ISO 7380 BHC M3×10 10.9 级镀锌",
+    "note": "控制板安装。国内选项 佰瑞特内六角半圆头螺栓 按规格和数量选购，本组按行选规格。系列页选 M3×10 内六角半圆头、无凸缘。"
+   }
+  },
+  {
+   "id": "M32",
+   "qty": 15,
+   "cn": null,
+   "cnIn": "M29",
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=16979965616&skuId=5241613567720",
+    "https://detail.tmall.com/item.htm?id=1048175312634&skuId=6073237337873"
+   ],
+   "need": 15,
+   "pack": 1,
+   "packs": 15,
+   "fr": 1.05,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/visserie-boulonnerie/vis-hc/vis-bhc-brut-zingue-inox/iso-7380-cl-10-9-zingue/",
+   "zh": {
+    "group": "螺栓",
+    "name": "半圆头螺栓",
+    "spec": "M5×10",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS ISO 7380 BHC M5×10 10.9 级镀锌",
+    "note": "框架、惰轮、摄像头底座。国内选项 佰瑞特内六角半圆头螺栓 按规格和数量选购，本组按行选规格。系列页选 M5×10 内六角半圆头、无凸缘。"
+   }
+  },
+  {
+   "id": "M33",
+   "qty": 2,
+   "cn": null,
+   "cnIn": "M29",
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=16979965616&skuId=5241613567720",
+    "https://detail.tmall.com/item.htm?id=1048175312634&skuId=6073237337873"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 0.14,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/visserie-boulonnerie/vis-hc/vis-bhc-brut-zingue-inox/iso-7380-cl-10-9-zingue/",
+   "zh": {
+    "group": "螺栓",
+    "name": "半圆头螺栓",
+    "spec": "M5×12",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS ISO 7380 BHC M5×12 10.9 级镀锌",
+    "note": "惰轮支座的一字连接板。国内选项 佰瑞特内六角半圆头螺栓 按规格和数量选购，本组按行选规格。系列页选 M5×12 内六角半圆头、无凸缘。"
+   }
+  },
+  {
+   "id": "M34",
+   "qty": 10,
+   "cn": null,
+   "cnIn": "M29",
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=16979965616&skuId=5241613567720",
+    "https://detail.tmall.com/item.htm?id=1048175312634&skuId=6073237337873"
+   ],
+   "need": 10,
+   "pack": 1,
+   "packs": 10,
+   "fr": 0.8,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/visserie-boulonnerie/vis-hc/vis-bhc-brut-zingue-inox/iso-7380-cl-10-9-zingue/",
+   "zh": {
+    "group": "螺栓",
+    "name": "半圆头螺栓",
+    "spec": "M5×16",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS ISO 7380 BHC M5×16 10.9 级镀锌",
+    "note": "框架、手机托架、电机 A 支架。国内选项 佰瑞特内六角半圆头螺栓 按规格和数量选购，本组按行选规格。系列页选 M5×16 内六角半圆头、无凸缘。"
+   }
+  },
+  {
+   "id": "M35",
+   "qty": 2,
+   "cn": null,
+   "cnIn": "M29",
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=16979965616&skuId=5241613567720",
+    "https://detail.tmall.com/item.htm?id=1048175312634&skuId=6073237337873"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 0.18,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/visserie-boulonnerie/vis-hc/vis-bhc-brut-zingue-inox/iso-7380-cl-10-9-zingue/",
+   "zh": {
+    "group": "螺栓",
+    "name": "半圆头螺栓",
+    "spec": "M5×20",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS ISO 7380 BHC M5×20 10.9 级镀锌",
+    "note": "电机 B 支架。国内选项 佰瑞特内六角半圆头螺栓 按规格和数量选购，本组按行选规格。系列页选 M5×20 内六角半圆头、无凸缘。"
+   }
+  },
+  {
+   "id": "M36",
+   "qty": 4,
+   "cn": 10,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=17046691882&skuId=5070760537532",
+    "https://detail.tmall.com/item.htm?id=693377485791&skuId=4920755308732"
+   ],
+   "need": 4,
+   "pack": 1,
+   "packs": 4,
+   "fr": 0.16,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/visserie-boulonnerie/vis-hc/din-7991-vis-fhc-brut-zingue-inox/inox-a2-din-7991-vis-fhc-brut-zingue-inox/",
+   "zh": {
+    "group": "螺栓",
+    "name": "沉头螺栓",
+    "spec": "M3×8，长度为总长（含头部），非螺纹长度",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS DIN 7991 / ISO 10642 FHC M3×8 A2",
+    "note": "手机托架。国内选项 佰瑞特内六角沉头螺栓 按规格和数量选购，本组按行选规格。选 M3×8 内六角沉头，总长含头部。"
+   }
+  },
+  {
+   "id": "M37",
+   "qty": 10,
+   "cn": null,
+   "cnIn": "M36",
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=17046691882&skuId=5070760537532",
+    "https://detail.tmall.com/item.htm?id=693377485791&skuId=4920755308732"
+   ],
+   "need": 10,
+   "pack": 1,
+   "packs": 10,
+   "fr": 0.4,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/visserie-boulonnerie/vis-hc/din-7991-vis-fhc-brut-zingue-inox/inox-a2-din-7991-vis-fhc-brut-zingue-inox/",
+   "zh": {
+    "group": "螺栓",
+    "name": "沉头螺栓",
+    "spec": "M3×10",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS DIN 7991 / ISO 10642 FHC M3×10 A2",
+    "note": "XY 连接件、电磁铁支架。国内选项 佰瑞特内六角沉头螺栓 按规格和数量选购，本组按行选规格。选 M3×10 内六角沉头，总长含头部。"
+   }
+  },
+  {
+   "id": "M38",
+   "qty": 6,
+   "cn": null,
+   "cnIn": "M36",
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=17046691882&skuId=5070760537532",
+    "https://detail.tmall.com/item.htm?id=693377485791&skuId=4920755308732"
+   ],
+   "need": 6,
+   "pack": 1,
+   "packs": 6,
+   "fr": 0.42,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/boulonnerie-visserie/vis-hc/din-7991-vis-fhc-brut-zingue-inox/inox-a2-din-7991-vis-fhc-brut-zingue-inox/din-7991-iso-10642-vis-fhc-m-5-x-12-inox-a2/",
+   "zh": {
+    "group": "螺栓",
+    "name": "沉头螺栓",
+    "spec": "M5×12",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS DIN 7991 / ISO 10642 FHC M5×12 A2",
+    "note": "龙门架、控制板支架、导管支架。国内选项 佰瑞特内六角沉头螺栓 按规格和数量选购，本组按行选规格。选 M5×12 内六角沉头，总长含头部。"
+   }
+  },
+  {
+   "id": "M39",
+   "qty": 8,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=22060492907&skuId=5256984043602",
+    "https://detail.tmall.com/item.htm?id=534600992151&skuId=5044451193674"
+   ],
+   "need": 8,
+   "pack": 1,
+   "packs": 8,
+   "fr": 1.28,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/boulonnerie-visserie/vis-hc/din-912-chc-brut-et-zingue/cl-10-9-zingue-din-912-chc-brut-et-zingue/din-912-vis-chc-btr-cl-10-9-m-6-x-20-zingue/",
+   "zh": {
+    "group": "螺栓",
+    "name": "圆柱头螺栓",
+    "spec": "M6×20",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS DIN 912 CHC M6×20 10.9 级镀锌",
+    "note": "框架连接。国内选项 佰瑞特M6*20【50个】全牙。内六角圆柱头。型材如带连接螺栓，扣除相同规格、数量。"
+   }
+  },
+  {
+   "id": "M40",
+   "qty": 1,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=15831362641&skuId=5056818688424",
+    "https://detail.tmall.com/item.htm?id=641602915619&skuId=5179374758354"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 0.6,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/boulonnerie-visserie/vis-us/vis-chc-unc-grade-8-brut/vis-chc-unc-grade-8-1-4-20-unc-x-5-8-16-mm-brut/",
+   "zh": {
+    "group": "螺栓",
+    "name": "英制圆柱头",
+    "spec": "1/4-20×16，英制（约 6.35 mm），不可与 M6 螺栓互换",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS CHC UNC 1/4-20 × 5/8″ Grade 8",
+    "note": "摄像头臂。国内选项 佰瑞特1/4-20*5/8(30个)。5/8″ 实长 15.875 mm，商家标称 16 mm。英制内六角 3/16″，勿混 M6。"
+   }
+  },
+  {
+   "id": "M41",
+   "qty": 4,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=629302870354&skuId=5720274725623",
+    "https://detail.tmall.com/item.htm?id=651089596067&skuId=5701335813692"
+   ],
+   "need": 4,
+   "pack": 1,
+   "packs": 4,
+   "fr": 11.08,
+   "frBasis": "list",
+   "frUrl": "https://eshop-lugand-aciers.com/eshop/produits/categorie/57/Visserie/produit/149/Vis%20CHC%20%C3%A9paul%C3%A9e%20t%C3%AAte%20cylindrique",
+   "zh": {
+    "group": "螺栓",
+    "name": "轴肩螺栓",
+    "spec": "Ø5×10×M4（光杆直径×光杆长度×螺纹直径），肩部Ø5精磨",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Lugand LA7379 40 04 019 Ø5×10×M4",
+    "note": "惰轮。国内选项 佰瑞特Ø5*10*M4(20个)。页面 €2.31 HT/件，按 20% 法国增值税折算。10 mm 是轴肩长。"
+   }
+  },
+  {
+   "id": "M42",
+   "qty": 6,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=629302870354&skuId=5720274725628",
+    "https://detail.tmall.com/item.htm?id=651089596067&skuId=6112813150976"
+   ],
+   "need": 6,
+   "pack": 1,
+   "packs": 6,
+   "fr": 19.2,
+   "frBasis": "list",
+   "frUrl": "https://eshop-lugand-aciers.com/eshop/produits/categorie/57/Visserie/produit/149/Vis%20CHC%20%C3%A9paul%C3%A9e%20t%C3%AAte%20cylindrique",
+   "zh": {
+    "group": "螺栓",
+    "name": "轴肩螺栓",
+    "spec": "Ø5×20×M4，肩部Ø5精磨",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Lugand LA7379 40 04 024 Ø5×20×M4",
+    "note": "惰轮。国内选项 佰瑞特Ø5*20*M4(20个)。页面 €2.67 HT/件，按 20% 法国增值税折算。20 mm 是轴肩长。"
+   }
+  },
+  {
+   "id": "M43",
+   "qty": 35,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=602648155862&skuId=6028240481084",
+    "https://detail.tmall.com/item.htm?id=839660050219&skuId=5771557042783"
+   ],
+   "need": 35,
+   "pack": 100,
+   "packs": 1,
+   "fr": 17.73,
+   "frBasis": "list",
+   "frUrl": "https://www.motedis.fr/fr/Ecrou-a-tete-marteau-B-Type-rainure-6-M3",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "M3船形螺母",
+    "spec": "船形螺母 M3，20系列欧标槽6",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Motedis S6BHASNM3 M3 船形螺母，B 型槽 6",
+    "note": "龙门架、手机托架。国内选项 佰瑞特镀镍T型 欧标20型-M3【100个】。按 100 件档报价，确认型材是 B 型槽 6。35 件可另询散价。"
+   }
+  },
+  {
+   "id": "M44",
+   "qty": 23,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=602648155862&skuId=6028240481086",
+    "https://detail.tmall.com/item.htm?id=839660050219&skuId=5771557042785"
+   ],
+   "need": 23,
+   "pack": 1,
+   "packs": 23,
+   "fr": 3.68,
+   "frBasis": "list",
+   "frUrl": "https://www.bigfic.fr/accessoires-profile-20-rainure-6-mm/3224-ecrou-a-rainure-en-t-pour-profile-20-mm-rainure-6-mm-filetage-m5.html",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "M5船形螺母",
+    "spec": "船形螺母 M5，20系列欧标槽6",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Bigfic 52645 M5 船形螺母，20 系槽 6",
+    "note": "框架、惰轮、手机托架、控制板支架、导管支架、摄像头底座。国内选项 佰瑞特镀镍T型 欧标20型-M5【100个】。适配 20 系槽 6，确认与实物型材截面配合，锁紧时转到位。"
+   }
+  },
+  {
+   "id": "M45",
+   "qty": 10,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=602648155862&skuId=6028240481110",
+    "https://detail.tmall.com/item.htm?id=615760488508&skuId=5750868440086"
+   ],
+   "need": 10,
+   "pack": 1,
+   "packs": 10,
+   "fr": 1.9,
+   "frBasis": "list",
+   "frUrl": "https://www.bigfic.fr/accessoires-profile-20-rainure-6-mm/3204-ecrou-coulissant-pour-profile-20-mm-filetage-m5.html",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "M5滑块螺母",
+    "spec": "滑块螺母 M5，20系列欧标槽6，封框前预埋",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Bigfic 52654 M5 滑块螺母，20 系槽 6",
+    "note": "框架、龙门架。国内选项 佰瑞特蓝白锌 欧标20型-M5【50个】。适配 20 系槽 6，封闭框架前从型材端部预装。"
+   }
+  },
+  {
+   "id": "M46",
+   "qty": 10,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=39362025926&skuId=5494564676452",
+    "https://detail.tmall.com/item.htm?id=542282923317&skuId=3422524066282"
+   ],
+   "need": 10,
+   "pack": 1,
+   "packs": 10,
+   "fr": 2.6,
+   "frBasis": "list",
+   "frUrl": "https://www.makermind.fr/p/ecrou-carre-m3-5-5x2-5-mm",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "M3四方螺母",
+    "spec": "M3，5.5 mm 见方，厚 2.4 mm，先试槽",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "MakerMind M3 四方螺母 5.5×5.5×2.5 mm（近似）",
+    "note": "电磁铁支架、控制板支架。国内选项 佰瑞特M3*5.4*2.4(100个)304。链接尺寸有差异，按规格询价。10 件档单价。比原图 2.4 mm 厚 0.1 mm，先试装打印槽。放不进则改购原规格。"
+   }
+  },
+  {
+   "id": "M47",
+   "qty": 10,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=39362025926&skuId=5494564676453",
+    "https://detail.tmall.com/item.htm?id=542282923317&skuId=5994345312291"
+   ],
+   "need": 10,
+   "pack": 10,
+   "packs": 1,
+   "fr": 10.14,
+   "frBasis": "list",
+   "frUrl": "https://www.vis-express.fr/ecrou-carres/31201-2473750-ecrou-carres-m4-7x7x3-acier-zingue.html",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "M4四方螺母",
+    "spec": "M4，7 mm 见方，厚 3.2 mm，先试槽",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Vis-Express M4 四方螺母 7×7×3 mm（近似）",
+    "note": "惰轮。国内选项 佰瑞特M4*7*3(100个)304。链接尺寸有差异，按规格询价。选择 10 件装。比原图 3.2 mm 薄 0.2 mm，先检查轴向间隙、螺纹啮合和是否顶底。"
+   }
+  },
+  {
+   "id": "M48",
+   "qty": 2,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=39362025926&skuId=5494564676430",
+    "https://detail.tmall.com/item.htm?id=542282923317&skuId=5994345312292"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 4.08,
+   "frBasis": "list",
+   "frUrl": "https://www.vis-express.fr/ecrou-carre-inox-a2-din-557/36875-ecrou-carre-inox-a2-m5-8x8x4.html",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "M5四方螺母",
+    "spec": "M5，8 mm 见方，厚 4 mm",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "Vis-Express DIN 557 M5 四方螺母 A2 8×8×4 mm",
+    "note": "惰轮。国内选项 佰瑞特M5*8*4(50个)304。单件档报价。如 10 件档与两枚总价相同，可选 10 件装。"
+   }
+  },
+  {
+   "id": "M49",
+   "qty": 1,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=20955552239&skuId=5664372939211",
+    "https://detail.tmall.com/item.htm?id=642493938891&skuId=5094407607810"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 1.64,
+   "frBasis": "list",
+   "frUrl": "https://www.ideavis.fr/boulonnerie-visserie/vis-us/ecrou/unc-inox-a2/ecrou-hu-1-4-20-unc-inox-a2/",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "英制六角螺母",
+    "spec": "1/4-20，英制（约 6.35 mm），不可与 M6 螺母混用",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "IDEAVIS HU UNC 1/4-20 A2 六角螺母",
+    "note": "摄像头臂。国内选项 佰瑞特1/4-20牙(50粒)美制。英制，勿与 M6 混用。先测对边，若为 7/16″，应使用相应英制扳手。"
+   }
+  },
+  {
+   "id": "M50",
+   "qty": 12,
+   "cn": 3,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=941703196459&skuId=5839868929269",
+    "https://detail.tmall.com/item.htm?id=867766340538&skuId=5863163199025"
+   ],
+   "need": 12,
+   "pack": 20,
+   "packs": 1,
+   "fr": 3.7,
+   "frBasis": "list",
+   "frUrl": "https://www.rcteam.com/en/products/traxxas-teflon-washers-5x8x0-5mm-1985",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "惰轮垫片",
+    "spec": "内径 5 mm，外径 8 mm，厚度 0.5 mm",
+    "unit": "片",
+    "cat": "必需",
+    "frItem": "Traxxas 1985 垫片 5×8×0.5 mm",
+    "note": "惰轮。国内选项 佰瑞特M5*8*0.5【200粒】。PTFE 垫片，确认紧固后间隙和惰轮转动，防止过度压缩。"
+   }
+  },
+  {
+   "id": "M51",
+   "qty": 4,
+   "cn": 4,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=608843333546&skuId=4447032678855",
+    "https://item.taobao.com/item.htm?id=643586054546&skuId=4710482460571"
+   ],
+   "need": 4,
+   "pack": 10,
+   "packs": 1,
+   "fr": 1.45,
+   "frBasis": "list",
+   "frUrl": "https://www.makermind.fr/p/10x-entretoise-en-aluminium-m5-9mm",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "惰轮轴套",
+    "spec": "内径 5 mm，外径 10 mm，高度 9 mm",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "MakerMind M5 铝隔套 5×10×9 mm",
+    "note": "惰轮。国内选项 俩棵树内径5外径10厚9。选轴向高度 9 mm、外径 10 mm，10 件装。"
+   }
+  },
+  {
+   "id": "M52",
+   "qty": 2,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=719279682169&skuId=5151398852266",
+    "https://detail.tmall.com/item.htm?id=914092442727&skuId=5947803851139"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 2.82,
+   "frBasis": "list",
+   "frUrl": "https://www.tuli-shop.com/fr/douille-skf-psm061208-a51-6x12x8mm",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "电机A隔套",
+    "spec": "内径 6 mm，外径 12 mm，高度 8 mm",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "SKF PSM061208 A51 轴套 6×12×8 mm",
+    "note": "电机 A 支架轴套。国内选项 OPPU6.2*12*8(5个)。链接尺寸有差异，按规格询价。同尺寸含油轴套作隔套，确认端面承压，避免沾油到皮带。Tuli 低于 €40.98 HT 加收 €8 HT 小单费，可优先同尺寸车制铝套。"
+   }
+  },
+  {
+   "id": "M53",
+   "qty": 2,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=719279682169&skuId=5151398852268",
+    "https://detail.tmall.com/item.htm?id=914092442727&skuId=5947803851143"
+   ],
+   "need": 2,
+   "pack": 1,
+   "packs": 2,
+   "fr": 3.36,
+   "frBasis": "list",
+   "frUrl": "https://fr.rubix.com/fr/bague-autolubrifiante-bp25-cylindrique/p-G3023000134",
+   "zh": {
+    "group": "螺母与轴套",
+    "name": "电机B隔套",
+    "spec": "内径 6 mm，外径 12 mm，高度 12 mm",
+    "unit": "个",
+    "cat": "必需",
+    "frItem": "METAFRAM BP25 11006012012 轴套 6×12×12 mm",
+    "note": "电机 B 支架轴套。国内选项 OPPU6.2*12*12(5个)。链接尺寸有差异，按规格询价。同尺寸含油轴套作隔套，确认端面承压，避免沾油到皮带。可优先同尺寸车制铝套。"
+   }
+  },
+  {
+   "id": "M54",
+   "qty": 3,
+   "cn": 10,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=718483830822&skuId=5976740613168",
+    "https://detail.tmall.com/item.htm?id=557514119321&skuId=4614839901621"
+   ],
+   "need": 3,
+   "pack": 9,
+   "packs": 1,
+   "fr": 8.99,
+   "frBasis": "list",
+   "frUrl": "https://www.leroymerlin.fr/produits/jeu-de-9-cles-allen-dexter-75030963.html",
+   "zh": {
+    "group": "工具与耗材",
+    "name": "公制内六角",
+    "spec": "2、3、5 mm，各1把",
+    "unit": "把",
+    "cat": "工具",
+    "frItem": "DEXTER 75030963 公制内六角扳手 9 件套",
+    "note": "M3、M5、M6 螺栓。国内选项 世达短款平头 2/3/5mm。内含必备 2、3、5 mm，也含 2.5 mm。"
+   }
+  },
+  {
+   "id": "M55",
+   "qty": 1,
+   "cn": 10,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=535528431778&skuId=3246189537196",
+    "https://detail.tmall.com/item.htm?id=745296950254&skuId=6085234235052"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 6.9,
+   "frBasis": "list",
+   "frUrl": "https://www.123roulement.com/lubrifiant-adhesif/lubrifiant/graisse/graisse-roulement-lgmt2-35g-skf",
+   "zh": {
+    "group": "工具与耗材",
+    "name": "导轨润滑脂",
+    "spec": "锂基润滑脂，NLGI 2 级",
+    "unit": "份",
+    "cat": "必需",
+    "frItem": "SKF LGMT 2 锂基脂 NLGI 2，35 g",
+    "note": "导轨润滑。国内选项 BKD白色268°【拍3桶送1桶】350g。确认导轨允许该油脂后少量润滑，勿涂同步带。"
+   }
+  },
+  {
+   "id": "M56",
+   "qty": 1,
+   "cn": 6,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=815495429995&skuId=5920702171814",
+    "https://detail.tmall.com/item.htm?id=1053791122137&skuId=6094068880617"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 12.83,
+   "frBasis": "list",
+   "frUrl": "https://www.leroymerlin.fr/produits/frein-filet-moyen-loctite-243-de-5ml-83273099.html",
+   "zh": {
+    "group": "工具与耗材",
+    "name": "螺纹胶",
+    "spec": "乐泰 243 或同等品（中强度，蓝色）",
+    "unit": "瓶",
+    "cat": "必需",
+    "frItem": "LOCTITE 243 蓝色中强度螺纹胶 5 mL",
+    "note": "锁固同步轮紧定螺钉。国内选项 佰瑞特243(蓝50ml)。用于同步轮的金属紧定螺钉，避开塑料件。"
+   }
+  },
+  {
+   "id": "M57",
+   "qty": 2,
+   "cn": 4,
+   "cnIn": null,
+   "cnEst": false,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=653659815504&skuId=4887481207761",
+    "https://item.taobao.com/item.htm?id=652182822333&skuId=4873785482841"
+   ],
+   "need": 2,
+   "pack": 2,
+   "packs": 1,
+   "fr": 3.6,
+   "frBasis": "list",
+   "frUrl": "https://www.gotronic.fr/art-gaine-thermo-ft3-1-5169.htm",
+   "zh": {
+    "group": "工具与耗材",
+    "name": "热缩管",
+    "spec": "Ø3 mm",
+    "unit": "段",
+    "cat": "必需",
+    "frItem": "GoTronic FT3/1 含胶热缩管 3→1 mm，1.2 m",
+    "note": "焊接接头绝缘。国内选项 牛享彩色164pcs【袋装】 3倍收缩。1 根 1.2 m 可裁出所需 2 段。报价为整根价，包装数按可用的 2 段计。"
+   }
+  },
+  {
+   "id": "M58",
+   "qty": 1,
+   "cn": 10,
+   "cnIn": null,
+   "cnEst": true,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=701699369447&skuId=5118027718027"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 3.09,
+   "frBasis": "list",
+   "frUrl": "https://www.leroymerlin.fr/produits/tournevis-de-precision-sl-sl2-dexter-73923486.html",
+   "zh": {
+    "group": "辅助工具",
+    "name": "一字螺丝刀",
+    "spec": "一字螺丝刀刀头宽度 2 mm",
+    "unit": "把",
+    "cat": "选配",
+    "frItem": "DEXTER 73923486 一字螺丝刀 SL2×50 mm",
+    "note": "拧紧控制板主轴接线端子的螺丝。国内选项 世达【一字】2.0x50MM。选配，控制板螺丝端子用，刀头宽 2 mm。"
+   }
+  },
+  {
+   "id": "M59",
+   "qty": 1,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": true,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=7662482335&skuId=6279283375518"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 1.99,
+   "frBasis": "list",
+   "frUrl": "https://www.leroymerlin.fr/produits/ruban-isolant-l-20-m-l-19-mm-noir-lexman-88878743.html",
+   "zh": {
+    "group": "辅助工具",
+    "name": "绝缘胶带",
+    "spec": "电工胶带",
+    "unit": "卷",
+    "cat": "选配",
+    "frItem": "LEXMAN 88878743 黑色绝缘胶带 19 mm×20 m",
+    "note": "固定并绝缘电磁铁延长线的接头。国内选项 3M【阻燃防潮】蓝色（1卷）20米/卷。选配，黑色款，可辅助固定线束。"
+   }
+  },
+  {
+   "id": "M60",
+   "qty": 1,
+   "cn": 25,
+   "cnIn": null,
+   "cnEst": true,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=673585043158&skuId=4862582468795"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 17.4,
+   "frBasis": "list",
+   "frUrl": "https://www.gotronic.fr/art-pince-a-denuder-ht318b-7108.htm",
+   "zh": {
+    "group": "辅助工具",
+    "name": "剥线钳",
+    "spec": "剥线钳",
+    "unit": "把",
+    "cat": "选配",
+    "frItem": "GoTronic HT318B 自动剥线钳 0.2–3.5 mm²",
+    "note": "剥除导线端部的绝缘层。国内选项 绿林7寸不锈钢剥线钳。选配，按导线截面确认适配。"
+   }
+  },
+  {
+   "id": "M61",
+   "qty": 1,
+   "cn": 10,
+   "cnIn": null,
+   "cnEst": true,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=701411036194&skuId=5122067439683"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 2.99,
+   "frBasis": "list",
+   "frUrl": "https://www.leroymerlin.fr/produits/cle-plate-longue-en-chrome-vanadium-dexter-ouverture-10-x-11-mm-82612326.html",
+   "zh": {
+    "group": "辅助工具",
+    "name": "开口扳手",
+    "spec": "开口扳手11 mm",
+    "unit": "把",
+    "cat": "选配",
+    "frItem": "DEXTER 82612326 开口扳手 10×11 mm",
+    "note": "拧紧相机支架的 1/4-20 螺母。国内选项 世达9*11。选配，原清单为 11 mm。若螺母实测对边 7/16″，须换英制，勿硬套。"
+   }
+  },
+  {
+   "id": "M62",
+   "qty": 1,
+   "cn": 5,
+   "cnIn": null,
+   "cnEst": true,
+   "cnUrl": [
+    "https://item.taobao.com/item.htm?id=608051882802&skuId=5713900687821"
+   ],
+   "need": 1,
+   "pack": 1,
+   "packs": 1,
+   "fr": 2.46,
+   "frBasis": "list",
+   "frUrl": "https://www.klium.com/fr/facom-82h3-16-cle-allen-courte-3-16-98653",
+   "zh": {
+    "group": "辅助工具",
+    "name": "英制内六角",
+    "spec": "英制内六角扳手3/16\"",
+    "unit": "把",
+    "cat": "选配",
+    "frItem": "FACOM 82H.3/16 英制内六角扳手 3/16″",
+    "note": "拧紧相机支架的 1/4-20 螺栓。国内选项 天诚五金CRV镀镍球头3/16 【1支】。选配，与相机臂 1/4-20 内六角螺栓配合。"
+   }
+  }
+ ],
+ "kit": [
+  {
+   "id": "R1",
+   "qty": 1,
+   "cn": 25,
+   "fr": 15,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=611650162725"
+   ],
+   "frUrl": "https://www.weerg.com/fr/impression-3d-en-ligne",
+   "cnBasis": "估算",
+   "frBasis": "估算",
+   "zh": {
+    "name": "iPhone 15 内衬",
+    "spec": "PETG，76.05 × 152.15 × 7 mm",
+    "unit": "件",
+    "cat": "选配",
+    "note": "可自打或代打。未上传模型询价。核对托架净宽、按键避让和底部支撑，先用 R2 试装。"
+   }
+  },
+  {
+   "id": "R2",
+   "qty": 1,
+   "cn": 30,
+   "fr": 20,
+   "cnUrl": [
+    "https://detail.tmall.com/item.htm?id=611650162725"
+   ],
+   "frUrl": "https://www.weerg.com/fr/impression-3d-en-ligne",
+   "cnBasis": "估算",
+   "frBasis": "估算",
+   "zh": {
+    "name": "等高假机",
+    "spec": "PETG，71.6 × 147.6 × 7.8 mm，不含按键和镜头凸起",
+    "unit": "件",
+    "cat": "选配",
+    "note": "可自打或代打。未上传模型询价。仅模拟外廓和平面高度，无法验证相机凸起或侧键是否受压。"
+   }
+  },
+  {
+   "id": "R3",
+   "qty": 1,
+   "cn": 24,
+   "fr": 38.44,
+   "cnUrl": [
+    "https://cailiao.tju.edu.cn/tshop/src/Goods/View/goods_id-15707427.html"
+   ],
+   "frUrl": "https://www.azur-caoutchouc.com/feuille-silicone-translucide-60-sh-a-5-ep-05-mm-hauteur-1200-au-ml-c2x37038772",
+   "cnBasis": "实价",
+   "frBasis": "实价",
+   "zh": {
+    "name": "可裁背面软垫",
+    "spec": "无背胶硅橡胶，未压缩 70×144×0.5 mm。法国 Azur SILT05-ML，60±5 Shore A",
+    "unit": "张",
+    "cat": "选配",
+    "note": "先询小样。按原片计。国内天津大学材料平台 500×500 mm，可能限校内采购。法国 1200×1000 mm，可询小样。下单确认无胶不掉色，裁开避让相机凸台，清洁后试放假机，重新标定笔尖高度。"
+   }
+  },
+  {
+   "id": "R4",
+   "qty": 1,
+   "cn": 37.24,
+   "fr": 16.99,
+   "cnUrl": [
+    "https://gstore.jd.com/mall/detail/425887236336?p=dayumro"
+   ],
+   "frUrl": "https://www.leroymerlin.fr/produits/17-lames-jauge-epaisseur-en-acier-inoxydable-0-02-a-1-00-mm-jeu-de-cales-epaisseur-de-marquage-metrique-jeu-de-cales-epaisseur-pliable-65206337.html",
+   "cnBasis": "询价",
+   "frBasis": "实价",
+   "zh": {
+    "name": "公制塞尺",
+    "spec": "0.02–1.00 mm。国内世达 09405，23 片。法国 Leroy Merlin 65206337，17 片",
+    "unit": "套",
+    "cat": "借用优先",
+    "note": "选配。国内取京东工品汇索引参考价，登录后核价。断电，用无油净片在假机四角检查静态间隙，避免金属片接触真机。"
+   }
+  },
+  {
+   "id": "R5",
+   "qty": 1,
+   "cn": 238.7,
+   "fr": 48.99,
+   "cnUrl": [
+    "https://gstore.jd.com/mall/detail/1289093013783580673?p=dayumro"
+   ],
+   "frUrl": "https://www.leroymerlin.fr/produits/pied-a-coulisse-numerique-0-200-mm-en-acier-inoxydable-resolution-0-01-mm-ecran-lcd-75035051.html",
+   "cnBasis": "询价",
+   "frBasis": "实价",
+   "zh": {
+    "name": "200 mm 数显卡尺",
+    "spec": "量程 0–200 mm。国内得力 DL91200，法国 Leroy Merlin 75035051，法款分辨率 0.01 mm",
+    "unit": "把",
+    "cat": "借用优先",
+    "note": "选配。国内取京东工品汇索引参考价，登录后核价。归零后量假机长、宽、厚及夹具净距，避免夹紧软垫后读数。分辨率不代表准确度。"
+   }
+  }
+ ]
+}

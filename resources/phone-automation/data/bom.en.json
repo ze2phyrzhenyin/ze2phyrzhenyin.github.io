@@ -1,0 +1,595 @@
+{
+ "M01": {
+  "group": "Aluminium extrusions",
+  "name": "Long frame side 2040",
+  "spec": "Length 345 mm, two M6 counterbored holes at each end of the 40 mm wide face, 10 mm from the end face, for M6 socket head cap screws",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "DOLD 20×40L type B • rainure 6, black, 345 mm",
+  "note": "Long side of the frame. China option: TDT aluminium extrusion, choose the size row by row in this group. Raw stock at €12/m + €0.50 per cut piece, about €4.64. For the finished part, attach the machining drawing: in the 40 wide face, 4×Ø6.6 through holes, flat-bottomed counterbores Ø11, depth 6.8, end distance 10."
+ },
+ "M02": {
+  "group": "Aluminium extrusions",
+  "name": "Short frame side 2040",
+  "spec": "Length 190 mm, M6 threads tapped at both ends, 2040 slot 6, 2 holes per end face, depth 12",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "DOLD 20×40L type B • rainure 6, black, 190 mm",
+  "note": "Short side of the frame. China option: TDT aluminium extrusion, choose the size row by row in this group. Raw stock about €2.78. First get written confirmation that the Ø5 core holes can be tapped M6×1-6H, depth 12, 2 holes at each end. If the core holes of this light section are Ø5.5, ask for a quote on an extrusion that matches the drawing."
+ },
+ "M03": {
+  "group": "Aluminium extrusions",
+  "name": "Gantry crossbeam 1020",
+  "spec": "Length 185 mm, 1020 slot 6, end faces deburred",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "Systéal PROF-PL-2010 slot 6 aluminium extrusion 185 mm",
+  "note": "Crossbeam of the gantry. China option: TDT aluminium extrusion, choose the size row by row in this group. Cut to length and deburr the end faces only. The shop’s standard cutting tolerance is ±1 mm: ask it to confirm the accuracy to GB/T 1804-m as on the original drawing, and check the 1020 slot shape against the T-nuts."
+ },
+ "M04": {
+  "group": "Aluminium extrusions",
+  "name": "Phone tray crossbeam 1020",
+  "spec": "Length 230 mm, M5 clearance holes 10 mm from each end, 1020 slot 6, holes Ø5.5",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Systéal PROF-PL-2010 slot 6 aluminium extrusion 230 mm",
+  "note": "Crossbeam of the phone tray. China option: TDT aluminium extrusion, choose the size row by row in this group. Check the section and tolerances against the original drawing. At 10 mm from each end, on the centreline of the 20 wide face, drill a Ø5.5 through hole perpendicular to the slot face, 2 holes per piece in total. Machining must be quoted separately."
+ },
+ "M05": {
+  "group": "Printed parts",
+  "name": "Custom PA12 parts",
+  "spec": "Selective laser sintering (SLS) or Multi Jet Fusion (MJF), PA12 nylon (or equivalent material), black",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Weerg • MJF PA12, 9 models, 11 parts in total",
+  "note": "Idler supports (two front, two rear), XY joint (left), XY joint (right), belt clamp, solenoid holder, phone tray, control board holder, conduit holder. China option: WeNext. Placeholder budget for the whole set, no files uploaded for a quote. Order quantities by the x1 / x2 in the file names. Black, powder removed, check holes and slots first."
+ },
+ "M06": {
+  "group": "Linear rails",
+  "name": "Lengthwise rail MGN9",
+  "spec": "Rail length 240 mm, 12 holes per rail, pitch 20, 10 at each end",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "HIWIN MGNR 09 R H M 240 mm • Tuli",
+  "note": "Y axis rail. China option: HIWIN (Taiwan), choose the size row by row in this group. Rail only, no carriage. Web price €273.85/m, converted for 240 mm; French taxes and cutting to be confirmed at checkout. As in the STEP file, ask for 12 holes, pitch 20, first and last holes 10 mm from the ends."
+ },
+ "M07": {
+  "group": "Linear rails",
+  "name": "Crosswise rail MGN9",
+  "spec": "Rail length 150 mm, 7 holes, pitch 20, 15 at each end",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "HIWIN MGNR 09 R H M 150 mm • Tuli",
+  "note": "X axis rail. China option: HIWIN (Taiwan), choose the size row by row in this group. Rail only, no carriage. Web price €273.85/m, converted for 150 mm; French taxes and cutting to be checked separately. As in the STEP file, choose 7 holes, pitch 20, first and last holes 15 mm from the ends, and rule out the 8-hole version."
+ },
+ "M08": {
+  "group": "Linear rails",
+  "name": "MGN9H long carriage",
+  "spec": "Type H long carriage, 4×M3, mounting hole spacing 15 × 16 mm",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "HIWIN MGN09H-Z0-HM long carriage • Tuli France",
+  "note": "One per rail. China option: HIWIN (Taiwan), choose the size row by row in this group. Matches MGNR 09 R H M. 1 per rail, 4×M3, hole spacing 15×16 mm. It is best to order it with the rail and ask for it to be fitted in advance. If you bought a complete rail with carriage, do not buy it twice."
+ },
+ "M09": {
+  "group": "Belt drive",
+  "name": "Drive pulley",
+  "spec": "GT2, 20 teeth, bore 5 mm, belt width 6 mm, GT2 2 mm pitch, flange Ø18, total thickness 16",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Grossiste3D 4123 • GT2 20T drive pulley Ø5 / 6 mm",
+  "note": "Pulley driven by the motor. China option: Liangkeshu, 20 teeth, bore 5 (belt width 6). 20 teeth, 5 mm shaft, 6 mm belt. Check the 2 set screws and, against the original assembly model, the total height 16 and flange Ø18 mm."
+ },
+ "M10": {
+  "group": "Belt drive",
+  "name": "Smooth idler",
+  "spec": "GT2, 20 teeth equivalent, smooth, bore 5 mm, belt width 6 mm, flange Ø18, total thickness 8.5",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Majkl3D 1-aim_0002-3 • GT2 20T smooth idler Ø5 / 6 mm",
+  "note": "Redirects the CoreXY belts. China option: Liangkeshu, 20 teeth, bore 5, belt width 6 mm (without teeth). 10 needed. The Czech shop ships to France and its page showed more than 30 left when checked. Verify total thickness 8.5 and flange Ø18 mm. The Ø5 bore goes on a Ø5 shoulder."
+ },
+ "M11": {
+  "group": "Belt drive",
+  "name": "Toothed idler",
+  "spec": "GT2, 20 teeth, toothed, bore 5 mm, belt width 6 mm, flange Ø18, total thickness 8.5",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Grossiste3D 4573 • GT2 20T toothed idler Ø5 / 6 mm",
+  "note": "Redirects the CoreXY belts. China option: Liangkeshu, 20 teeth, bore 5, belt width 6 mm (with teeth). 20 teeth with bearings, 5 mm shaft, 6 mm belt. Verify total thickness 8.5 and flange Ø18 mm, the same width as the smooth idlers."
+ },
+ "M12": {
+  "group": "Belt drive",
+  "name": "Open-ended timing belt",
+  "spec": "GT2, belt width 6 mm, 5 m per roll",
+  "unit": "roll",
+  "cat": "Required",
+  "frItem": "Aboutfilament • GT2 6 mm open-ended belt, continuous 5 m",
+  "note": "CoreXY belt. China option: Liangkeshu GT2-6MM (rubber), 5 m per roll. The 1 lot in the table stands for 5 m in total. The shop sells by the metre at €1.99/m: enter 5 as the quantity, ask for one continuous length, and cut it only after assembly."
+ },
+ "M13": {
+  "group": "Control and vision",
+  "name": "Motion control board",
+  "spec": "MKS DLC32 V2.1 (with USB data cable)",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "Makerbase MKS DLC32 V2.1 / LM 72132804",
+  "note": "Main controller. China option: Makerbase MKS DLC32. Sold by a third-party seller on Leroy Merlin. Ask for a photo of the actual board showing the V2.1 silkscreen and the mounting holes. Whether the USB data cable is included is still to be confirmed."
+ },
+ "M14": {
+  "group": "Control and vision",
+  "name": "Stepper driver",
+  "spec": "TMC2209, STEP/DIR, with heat sink",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "TMC2209 V2.0 + heat sink / Robot Maker 382",
+  "note": "Drives the stepper motors. China option: Makerbase MKS TMC2209 motor driver (with heat sink). One per pack, pin headers soldered, heat sink to be stuck on. Limited stock. Verify standalone STEP/DIR mode, pin orientation and current limit."
+ },
+ "M15": {
+  "group": "Control and vision",
+  "name": "DC adapter",
+  "spec": "12 V 2 A adapter, 5.5×2.1 mm barrel plug, European mains plug for France",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "GoTronic PCE24-12 / 14643",
+  "note": "Powers the whole machine. China option: SAMZHE 12V2A, outer diameter 5.5*2.1 mm, 1.5 m. 12 V DC, 2 A, 5.5×2.1 mm. Check the centre polarity before powering on. Measure the peak with both axes and the solenoid working together, and the temperature rise. Do not treat 2 A as proven sufficient."
+ },
+ "M16": {
+  "group": "Control and vision",
+  "name": "Overhead USB camera",
+  "spec": "4K high-definition USB computer camera, autofocus, 1/4-20 mount, close focus ≤15 cm, E3142 preferred",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "EMEET Piko+ 4K black / E3142",
+  "note": "Films the phone screen from above. China option: Ugreen 4K, 8 MP ultra HD, autofocus. Its close focus is not confirmed, ask first. Close focus 10 cm, diagonal 73°, 4K30, body about 40 g without the mount, check the 1/4 inch mount. With the lens at 154 mm, the theoretical field at 1× is about 199×112 mm. Align the long side with the phone and measure the four corners. If you use the C960 Ultra instead, with a close focus of 20 cm, raise it to about 22 cm."
+ },
+ "M17": {
+  "group": "Drives and wiring",
+  "name": "Stepper motor cable",
+  "spec": "XH2.54, 4 pins, 200 mm, 300 mm also suitable, 6P PH2.0 to 4P",
+  "unit": "pcs",
+  "cat": "Optional",
+  "frItem": "MakerMind RBS15933 20 cm",
+  "note": "Stepper motor → control board. China option: Tianle 0.3 m PH2.0-6P XH-4P. Optional. 4P XH2.54 to 6P PH2.0: check the wire order and coil pairs against the actual motor socket. No need to buy it if the supplied cable fits."
+ },
+ "M18": {
+  "group": "Drives and wiring",
+  "name": "Flexible wire for solenoid",
+  "spec": "0.3 mm² stranded flexible wire, pure copper, 2 m",
+  "unit": "lot",
+  "cat": "Required",
+  "frItem": "YUNIQUE 9K-VZOM-YP9V 22AWG",
+  "note": "Solenoid leads and stylus reference wire, in different colours. China option: Hangzhou Pengfei 5 m, 0.3 mm², red, Chinese national standard, full length. One pack holds 2.5 m red and 2.5 m black, 5 m in total. Tinned stranded copper with silicone insulation, about 0.33 mm², in place of 0.3 mm². Mark the reference wire separately."
+ },
+ "M19": {
+  "group": "Drives and wiring",
+  "name": "Stepper motor",
+  "spec": "42 stepper motor, height 38 or 40 mm, NEMA17, 17HS4401 preferred, 1.8°, Ø5 shaft",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "17HS4401 / HackSpark STEWSHS4401",
+  "note": "Drive motor. China option: Liangkeshu, black, high quality (with XH cable). NEMA 17, 40 mm long, 1.8°, 0.45 N·m, 1.7 A/phase. Before ordering, confirm the Ø5 shaft, the PH2.0-6P socket and the cable. See checkout for taxes."
+ },
+ "M20": {
+  "group": "Drives and wiring",
+  "name": "Solenoid",
+  "spec": "12 V, 0.8 A, stroke 10 mm, push-pull force 0.2–6 N, mounting holes 2×M3, spacing 15 mm, ELECALL EML-0530B, check that the rod end is M3",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "ELECALL EML-0530B 12 V",
+  "note": "Drives the stylus tip to tap the screen. China option: ELECALL EML-0530B: 12V, 6N, stroke 10 mm. Imported. The price is a reference converted to euros from a price archive, stock on the French site not checked. 12 V/0.8 A, 10 mm maximum. Check 2×M3 at 15 mm spacing and the external M3 thread on the rod end. 10% duty cycle, ≤30 s per actuation. 6 N is the holding force."
+ },
+ "M21": {
+  "group": "Mechanical accessories",
+  "name": "Straight joining plate",
+  "spec": "40 × 18 × 4 mm (length × width × thickness), hole spacing 20 mm, M5 holes",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Pantelides ASPL-AL-20404-2set8 • two-hole straight plate",
+  "note": "Joins the frame and the idlers. China option: Bangzhai hardware, black, type 2020, 2 holes, vertical joining plate. Plain aluminium 6061-T5, 40×18×4, hole spacing 20, for M5. 1 pack of 8: 6 used, 2 spare. Price from the shop’s search listing, shipped from Cyprus, check again before ordering."
+ },
+ "M22": {
+  "group": "Mechanical accessories",
+  "name": "Flat motor plate",
+  "spec": "60 × 42 × 3 mm (length × width × thickness), flat plate, not L-shaped, machined to the attached file",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "John Steel • NEMA17 flat motor plate cut to drawing 60×42×3 mm",
+  "note": "Motor bracket. China option: Liangkeshu 42 stepper motor bracket, black. Make it to the MotorBracket in the original assembly STEP. A DXF of the single part must be uploaded. Plate thickness 3, centre hole Ø25, 4×Ø3.3 holes at 31×31, 2×Ø5.5 holes 25 mm apart. Do not use a 2.5 thick plate as is."
+ },
+ "M23": {
+  "group": "Mechanical accessories",
+  "name": "Camera angle bracket",
+  "spec": "Two-hole right-angle bracket, length 26 mm, flange 30 mm, 2×Ø6.5 holes, plate thickness 4",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "John Steel • custom 3030 right-angle camera bracket 30×30×26 mm",
+  "note": "Camera base. China option: Shuangzi hardware 3030, right-angle, 2 holes, single slot, 26 mm wide, black. Ask for a quote for bending or machining to the CornerBracket in the assembly STEP: plate thickness 4, width 26, one round Ø6.5 hole in each flange, hole centre 15 mm from the outer corner. First check that it can be bent. The common version with Ø7 slots is different."
+ },
+ "M24": {
+  "group": "Mechanical accessories",
+  "name": "Rubber foot",
+  "spec": "Cylindrical, diameter 20 mm, height 22 mm, Ø5.3 through hole, Ø14 counterbore, depth 16",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Majicap • rubber foot machined to drawing Ø20×22 mm",
+  "note": "Feet of the frame. China option: Tianzhuo hardware, large diameter 20*small diameter 20*height 22 (10 pcs), machine screws included. As the Bumper in the assembly STEP: Ø5.3 through hole in the centre, flat-bottomed counterbore Ø14, depth 16, on the floor side, 6 mm of material left, used with M5×16. Rule out versions with an M6 stud, and confirm the minimum charge for a small batch."
+ },
+ "M25": {
+  "group": "Mechanical accessories",
+  "name": "Capacitive stylus tip",
+  "spec": "M3 internal thread, conductive fabric tip Ø7 mm, outer diameter Ø8.5 mm, height 12.5 mm, Pasenjie 7.0 preferred",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "Pasenjie M3 internal thread, 7.0 fabric tip / pack of 5",
+  "note": "Taps the phone screen. China option: Pasenjie M3 internal thread, 7.0 fabric tip (pack of 5). No French source with the same thread was found: buy it in China through an agent in a combined order, shipping and taxes extra. Check outer diameter 8.5 mm, height 12.5 mm and internal thread M3, then test again without holding it. Do not substitute M4 or M5 directly."
+ },
+ "M26": {
+  "group": "Mechanical accessories",
+  "name": "Support tube",
+  "spec": "Inner diameter 2 mm, outer diameter 4 mm, length 1 m, PTFE or FEP",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "TUPTFE2040-1M / 2×4 mm",
+  "note": "Stiffens the solenoid leads so that the wiring keeps its shape. China option: Chunshi, black, inner diameter 2 mm*outer diameter 4 mm (price for 1 m). 1 m per pack, inner diameter 2 mm, outer diameter 4 mm, used as the backbone of the cable run."
+ },
+ "M27": {
+  "group": "Mechanical accessories",
+  "name": "Spiral cable wrap",
+  "spec": "Ø4 mm, about 0.5 m",
+  "unit": "lot",
+  "cat": "Required",
+  "frItem": "RS PRO 811-7639 / Ø4 mm",
+  "note": "Wraps the leads and the PTFE tube into one bundle. China option: Bairuite Φ4 mm, 20 m, black. Black PE spiral wrap, 5 m per roll, cut about 0.5 m. For bundles of 6–25 mm outer diameter. Check the tension on the real bundle."
+ },
+ "M28": {
+  "group": "Mechanical accessories",
+  "name": "Camera gooseneck",
+  "spec": "360° adjustable, 1/4-20 male/female, length 300 mm, outer diameter 10 mm",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "Lucky Digital 30 cm M to F",
+  "note": "Camera arm. China option: Feiying 30CM flexible tube, 1/4 male and female threads. Imported, ask for a quote. The English purchasing guide gives US$4 as a reference for the complete part. Choose 1/4-20, one male and one female end, Ø10×300 mm. Sale and shipping to France still to be checked."
+ },
+ "M29": {
+  "group": "Screws",
+  "name": "Button head screw",
+  "spec": "M3×6 (thread diameter × thread length), use only this length to fix the coil",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS ISO 7380 BHC M3×6 class 10.9, zinc-plated",
+  "note": "Motors, solenoid holder. China option: Bairuite hex socket button head screws, bought by size and quantity, choose the size row by row in this group. On the series page choose M3×6, hex socket button head, without flange."
+ },
+ "M30": {
+  "group": "Screws",
+  "name": "Button head screw",
+  "spec": "M3×8, rails 24+7, belt clamp 4, stylus holder 4",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS ISO 7380 BHC M3×8 class 10.9, zinc-plated",
+  "note": "Rails, belt clamp, solenoid holder. China option: Bairuite hex socket button head screws, bought by size and quantity, choose the size row by row in this group. On the series page choose M3×8, hex socket button head, without flange."
+ },
+ "M31": {
+  "group": "Screws",
+  "name": "Button head screw",
+  "spec": "M3×10",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS ISO 7380 BHC M3×10 class 10.9, zinc-plated",
+  "note": "Mounting the control board. China option: Bairuite hex socket button head screws, bought by size and quantity, choose the size row by row in this group. On the series page choose M3×10, hex socket button head, without flange."
+ },
+ "M32": {
+  "group": "Screws",
+  "name": "Button head screw",
+  "spec": "M5×10",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS ISO 7380 BHC M5×10 class 10.9, zinc-plated",
+  "note": "Frame, idlers, camera base. China option: Bairuite hex socket button head screws, bought by size and quantity, choose the size row by row in this group. On the series page choose M5×10, hex socket button head, without flange."
+ },
+ "M33": {
+  "group": "Screws",
+  "name": "Button head screw",
+  "spec": "M5×12",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS ISO 7380 BHC M5×12 class 10.9, zinc-plated",
+  "note": "Straight joining plates of the idler supports. China option: Bairuite hex socket button head screws, bought by size and quantity, choose the size row by row in this group. On the series page choose M5×12, hex socket button head, without flange."
+ },
+ "M34": {
+  "group": "Screws",
+  "name": "Button head screw",
+  "spec": "M5×16",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS ISO 7380 BHC M5×16 class 10.9, zinc-plated",
+  "note": "Frame, phone tray, motor A bracket. China option: Bairuite hex socket button head screws, bought by size and quantity, choose the size row by row in this group. On the series page choose M5×16, hex socket button head, without flange."
+ },
+ "M35": {
+  "group": "Screws",
+  "name": "Button head screw",
+  "spec": "M5×20",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS ISO 7380 BHC M5×20 class 10.9, zinc-plated",
+  "note": "Motor B bracket. China option: Bairuite hex socket button head screws, bought by size and quantity, choose the size row by row in this group. On the series page choose M5×20, hex socket button head, without flange."
+ },
+ "M36": {
+  "group": "Screws",
+  "name": "Countersunk screw",
+  "spec": "M3×8, the length is the total length (head included), not the thread length",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS DIN 7991 / ISO 10642 FHC M3×8 A2",
+  "note": "Phone tray. China option: Bairuite hex socket countersunk screws, bought by size and quantity, choose the size row by row in this group. Choose M3×8, hex socket countersunk, total length includes the head."
+ },
+ "M37": {
+  "group": "Screws",
+  "name": "Countersunk screw",
+  "spec": "M3×10",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS DIN 7991 / ISO 10642 FHC M3×10 A2",
+  "note": "XY joints, solenoid holder. China option: Bairuite hex socket countersunk screws, bought by size and quantity, choose the size row by row in this group. Choose M3×10, hex socket countersunk, total length includes the head."
+ },
+ "M38": {
+  "group": "Screws",
+  "name": "Countersunk screw",
+  "spec": "M5×12",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS DIN 7991 / ISO 10642 FHC M5×12 A2",
+  "note": "Gantry, control board holder, conduit holder. China option: Bairuite hex socket countersunk screws, bought by size and quantity, choose the size row by row in this group. Choose M5×12, hex socket countersunk, total length includes the head."
+ },
+ "M39": {
+  "group": "Screws",
+  "name": "Socket head cap screw",
+  "spec": "M6×20",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "IDEAVIS DIN 912 CHC M6×20 class 10.9, zinc-plated",
+  "note": "Joins the frame. China option: Bairuite M6*20, 50 pcs, fully threaded. Socket head cap. If the extrusions come with joining screws, deduct the same size and quantity."
+ },
+ "M40": {
+  "group": "Screws",
+  "name": "Imperial socket head cap screw",
+  "spec": "1/4-20×16, imperial (about 6.35 mm), not interchangeable with M6 screws",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "IDEAVIS CHC UNC 1/4-20 × 5/8″ Grade 8",
+  "note": "Camera arm. China option: Bairuite 1/4-20*5/8 (30 pcs). 5/8″ is actually 15.875 mm, listed by the shop as 16 mm. Imperial 3/16″ hex socket, do not mix with M6."
+ },
+ "M41": {
+  "group": "Screws",
+  "name": "Shoulder screw",
+  "spec": "Ø5×10×M4 (shoulder diameter × shoulder length × thread diameter), shoulder ground to Ø5",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Lugand LA7379 40 04 019 Ø5×10×M4",
+  "note": "Idlers. China option: Bairuite Ø5*10*M4 (20 pcs). Page price €2.31 excl. VAT each, converted with 20% French VAT. 10 mm is the shoulder length."
+ },
+ "M42": {
+  "group": "Screws",
+  "name": "Shoulder screw",
+  "spec": "Ø5×20×M4, shoulder ground to Ø5",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Lugand LA7379 40 04 024 Ø5×20×M4",
+  "note": "Idlers. China option: Bairuite Ø5*20*M4 (20 pcs). Page price €2.67 excl. VAT each, converted with 20% French VAT. 20 mm is the shoulder length."
+ },
+ "M43": {
+  "group": "Nuts and spacers",
+  "name": "M3 hammer T-nut",
+  "spec": "M3 hammer T-nut, 20 series, European standard, slot 6",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Motedis S6BHASNM3 M3 hammer T-nut, type B slot 6",
+  "note": "Gantry, phone tray. China option: Bairuite nickel-plated T type, European standard type 20, M3, 100 pcs. Quoted at the 100-piece price. Confirm that the extrusion is type B, slot 6. A loose price for 35 pieces can be requested separately."
+ },
+ "M44": {
+  "group": "Nuts and spacers",
+  "name": "M5 hammer T-nut",
+  "spec": "M5 hammer T-nut, 20 series, European standard, slot 6",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Bigfic 52645 M5 hammer T-nut, 20 series slot 6",
+  "note": "Frame, idlers, phone tray, control board holder, conduit holder, camera base. China option: Bairuite nickel-plated T type, European standard type 20, M5, 100 pcs. For 20 series, slot 6. Confirm the fit with the actual extrusion section, and make sure the nut turns fully into place when tightened."
+ },
+ "M45": {
+  "group": "Nuts and spacers",
+  "name": "M5 sliding T-nut",
+  "spec": "M5 sliding T-nut, 20 series, European standard, slot 6, insert before closing the frame",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Bigfic 52654 M5 sliding T-nut, 20 series slot 6",
+  "note": "Frame, gantry. China option: Bairuite blue-white zinc, European standard type 20, M5, 50 pcs. For 20 series, slot 6. Insert from the end of the extrusion before closing the frame."
+ },
+ "M46": {
+  "group": "Nuts and spacers",
+  "name": "M3 square nut",
+  "spec": "M3, 5.5 mm square, 2.4 mm thick, test in the slot first",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "MakerMind M3 square nut 5.5×5.5×2.5 mm (approximate)",
+  "note": "Solenoid holder, control board holder. China option: Bairuite M3*5.4*2.4 (100 pcs) 304. The linked size differs, ask for a quote to the specification. Unit price at the 10-piece tier. 0.1 mm thicker than the 2.4 mm of the original drawing: test it in the printed slot first. If it does not go in, buy the original size."
+ },
+ "M47": {
+  "group": "Nuts and spacers",
+  "name": "M4 square nut",
+  "spec": "M4, 7 mm square, 3.2 mm thick, test in the slot first",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Vis-Express M4 square nut 7×7×3 mm (approximate)",
+  "note": "Idlers. China option: Bairuite M4*7*3 (100 pcs) 304. The linked size differs, ask for a quote to the specification. Choose the pack of 10. 0.2 mm thinner than the 3.2 mm of the original drawing: first check the axial play, the thread engagement and whether the screw bottoms out."
+ },
+ "M48": {
+  "group": "Nuts and spacers",
+  "name": "M5 square nut",
+  "spec": "M5, 8 mm square, 4 mm thick",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Vis-Express DIN 557 M5 square nut A2 8×8×4 mm",
+  "note": "Idlers. China option: Bairuite M5*8*4 (50 pcs) 304. Quoted at the single-piece price. If the pack of 10 costs the same as two nuts, choose the pack of 10."
+ },
+ "M49": {
+  "group": "Nuts and spacers",
+  "name": "Imperial hex nut",
+  "spec": "1/4-20, imperial (about 6.35 mm), do not mix with M6 nuts",
+  "unit": "pc",
+  "cat": "Required",
+  "frItem": "IDEAVIS HU UNC 1/4-20 A2 hex nut",
+  "note": "Camera arm. China option: Bairuite 1/4-20 thread (50 pcs), US standard. Imperial, do not mix with M6. Measure the width across flats first. If it is 7/16″, use the matching imperial spanner."
+ },
+ "M50": {
+  "group": "Nuts and spacers",
+  "name": "Idler washer",
+  "spec": "Inner diameter 5 mm, outer diameter 8 mm, thickness 0.5 mm",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "Traxxas 1985 washer 5×8×0.5 mm",
+  "note": "Idlers. China option: Bairuite M5*8*0.5, 200 pcs. PTFE washer. After tightening, check the play and that the idler turns, and avoid over-compressing it."
+ },
+ "M51": {
+  "group": "Nuts and spacers",
+  "name": "Idler spacer",
+  "spec": "Inner diameter 5 mm, outer diameter 10 mm, height 9 mm",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "MakerMind M5 aluminium spacer 5×10×9 mm",
+  "note": "Idlers. China option: Liangkeshu inner diameter 5, outer diameter 10, thickness 9. Choose axial height 9 mm, outer diameter 10 mm, pack of 10."
+ },
+ "M52": {
+  "group": "Nuts and spacers",
+  "name": "Motor A spacer",
+  "spec": "Inner diameter 6 mm, outer diameter 12 mm, height 8 mm",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "SKF PSM061208 A51 bush 6×12×8 mm",
+  "note": "Spacer for the motor A bracket. China option: OPPU 6.2*12*8 (5 pcs). The linked size differs, ask for a quote to the specification. An oil-impregnated bush of the same size is used as the spacer. Confirm that its end faces can take the load, and keep oil off the belt. Tuli adds a small-order fee of €8 excl. VAT below €40.98 excl. VAT. A turned aluminium spacer of the same size can be preferred."
+ },
+ "M53": {
+  "group": "Nuts and spacers",
+  "name": "Motor B spacer",
+  "spec": "Inner diameter 6 mm, outer diameter 12 mm, height 12 mm",
+  "unit": "pcs",
+  "cat": "Required",
+  "frItem": "METAFRAM BP25 11006012012 bush 6×12×12 mm",
+  "note": "Spacer for the motor B bracket. China option: OPPU 6.2*12*12 (5 pcs). The linked size differs, ask for a quote to the specification. An oil-impregnated bush of the same size is used as the spacer. Confirm that its end faces can take the load, and keep oil off the belt. A turned aluminium spacer of the same size can be preferred."
+ },
+ "M54": {
+  "group": "Tools and consumables",
+  "name": "Metric hex keys",
+  "spec": "2, 3 and 5 mm, 1 of each",
+  "unit": "pcs",
+  "cat": "Tool",
+  "frItem": "DEXTER 75030963 metric hex key set, 9 pieces",
+  "note": "M3, M5 and M6 screws. China option: SATA short arm, flat end, 2/3/5 mm. Includes the required 2, 3 and 5 mm, and also 2.5 mm."
+ },
+ "M55": {
+  "group": "Tools and consumables",
+  "name": "Rail grease",
+  "spec": "Lithium grease, NLGI grade 2",
+  "unit": "lot",
+  "cat": "Required",
+  "frItem": "SKF LGMT 2 lithium grease NLGI 2, 35 g",
+  "note": "Rail lubrication. China option: BKD white 268°, buy 3 tubs and get 1 free, 350 g. Confirm that the rails accept this grease, then apply a small amount. Do not put any on the belts."
+ },
+ "M56": {
+  "group": "Tools and consumables",
+  "name": "Threadlocker",
+  "spec": "Loctite 243 or equivalent (medium strength, blue)",
+  "unit": "bottle",
+  "cat": "Required",
+  "frItem": "LOCTITE 243 blue medium-strength threadlocker 5 mL",
+  "note": "Locks the set screws of the pulleys. China option: Bairuite 243 (blue, 50 ml). For the metal set screws of the pulleys. Keep it off plastic parts."
+ },
+ "M57": {
+  "group": "Tools and consumables",
+  "name": "Heat-shrink tubing",
+  "spec": "Ø3 mm",
+  "unit": "cut lengths",
+  "cat": "Required",
+  "frItem": "GoTronic FT3/1 adhesive-lined heat-shrink tubing 3→1 mm, 1.2 m",
+  "note": "Insulates soldered joints. China option: Niuxiang, coloured, 164pcs, bagged, 3:1 shrink ratio. 1 piece of 1.2 m gives the 2 cut lengths needed. The price is for the whole piece, and the pack count is based on the 2 usable lengths."
+ },
+ "M58": {
+  "group": "Auxiliary tools",
+  "name": "Slotted screwdriver",
+  "spec": "Slotted screwdriver, blade width 2 mm",
+  "unit": "pc",
+  "cat": "Optional",
+  "frItem": "DEXTER 73923486 slotted screwdriver SL2×50 mm",
+  "note": "Tightens the screws of the spindle terminal block on the control board. China option: SATA slotted 2.0x50MM. Optional, for the screw terminals of the control board, blade width 2 mm."
+ },
+ "M59": {
+  "group": "Auxiliary tools",
+  "name": "Insulating tape",
+  "spec": "Electrical tape",
+  "unit": "roll",
+  "cat": "Optional",
+  "frItem": "LEXMAN 88878743 black insulating tape 19 mm×20 m",
+  "note": "Holds and insulates the joints of the solenoid extension wires. China option: 3M, flame-retardant and moisture-proof, blue (1 roll), 20 m per roll. Optional, black version, can also help hold the wiring."
+ },
+ "M60": {
+  "group": "Auxiliary tools",
+  "name": "Wire stripper",
+  "spec": "Wire stripper",
+  "unit": "pc",
+  "cat": "Optional",
+  "frItem": "GoTronic HT318B automatic wire stripper 0.2–3.5 mm²",
+  "note": "Strips the insulation from wire ends. China option: GREENER 7 inch stainless steel wire stripper. Optional, confirm that it suits the wire cross-section."
+ },
+ "M61": {
+  "group": "Auxiliary tools",
+  "name": "Open-ended spanner",
+  "spec": "Open-ended spanner 11 mm",
+  "unit": "pc",
+  "cat": "Optional",
+  "frItem": "DEXTER 82612326 open-ended spanner 10×11 mm",
+  "note": "Tightens the 1/4-20 nut of the camera bracket. China option: SATA 9*11. Optional, 11 mm in the original list. If the nut measures 7/16″ across flats, use an imperial spanner and do not force this one on."
+ },
+ "M62": {
+  "group": "Auxiliary tools",
+  "name": "Imperial hex key",
+  "spec": "Imperial hex key 3/16″",
+  "unit": "pc",
+  "cat": "Optional",
+  "frItem": "FACOM 82H.3/16 imperial hex key 3/16″",
+  "note": "Tightens the 1/4-20 screw of the camera bracket. China option: Tiancheng hardware, CRV, nickel-plated, ball end, 3/16, 1 pc. Optional, fits the 1/4-20 socket screw of the camera arm."
+ },
+ "R1": {
+  "name": "iPhone 15 liner",
+  "spec": "PETG, 76.05 × 152.15 × 7 mm",
+  "unit": "pc",
+  "cat": "Optional",
+  "note": "Print it yourself or have it printed. No model uploaded for a quote. Check the inside width of the tray, the clearance for the buttons and the support underneath. Try the fit with R2 first."
+ },
+ "R2": {
+  "name": "Equal-height dummy phone",
+  "spec": "PETG, 71.6 × 147.6 × 7.8 mm, without buttons or camera bump",
+  "unit": "pc",
+  "cat": "Optional",
+  "note": "Print it yourself or have it printed. No model uploaded for a quote. It only reproduces the outline and the height of the flat face. It cannot show whether the camera bump or the side buttons are under pressure."
+ },
+ "R3": {
+  "name": "Cuttable soft back pad",
+  "spec": "Silicone rubber without adhesive, uncompressed 70×144×0.5 mm. France: Azur SILT05-ML, 60±5 Shore A",
+  "unit": "sheet",
+  "cat": "Optional",
+  "note": "Ask for a small sample first. Counted as the full original sheet. China: Tianjin University materials platform, 500×500 mm, purchases may be limited to the university. France: 1200×1000 mm, a small sample can be requested. When ordering, confirm that it has no adhesive and does not shed colour. Cut it to clear the camera bump, clean it, try it with the dummy phone, then calibrate the stylus tip height again."
+ },
+ "R4": {
+  "name": "Metric feeler gauges",
+  "spec": "0.02–1.00 mm. China: SATA 09405, 23 blades. France: Leroy Merlin 65206337, 17 blades",
+  "unit": "set",
+  "cat": "Borrow first",
+  "note": "Optional. The China price is the reference shown in the JD Gongpinhui listing, check it after logging in. With the power off, use clean, oil-free blades to check the static clearance at the four corners of the dummy phone. Keep the metal blades away from a real phone."
+ },
+ "R5": {
+  "name": "200 mm digital caliper",
+  "spec": "Range 0–200 mm. China: Deli DL91200. France: Leroy Merlin 75035051, resolution of the French model 0.01 mm",
+  "unit": "pc",
+  "cat": "Borrow first",
+  "note": "Optional. The China price is the reference shown in the JD Gongpinhui listing, check it after logging in. Zero it, then measure the length, width and thickness of the dummy phone and the clear distance of the fixture. Do not take readings with the soft pad squeezed. Resolution does not stand for accuracy."
+ }
+}

@@ -6,15 +6,15 @@ import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeom
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { toCreasedNormals } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
-const ease = k => k < 0.5 ? 4 * k * k * k : 1 - (-2 * k + 2) ** 3 / 2;
-const easeOut = k => 1 - (1 - k) ** 3;
-const lerp = (a, b, k) => a + (b - a) * k;
-const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-const isDark = () => document.documentElement.dataset.theme === 'dark';
+export const ease = k => k < 0.5 ? 4 * k * k * k : 1 - (-2 * k + 2) ** 3 / 2;
+export const easeOut = k => 1 - (1 - k) ** 3;
+export const lerp = (a, b, k) => a + (b - a) * k;
+export const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+export const isDark = () => document.documentElement.dataset.theme === 'dark';
 const coarse = matchMedia('(pointer: coarse)').matches;
 
 // ---------- shared stage: renderer, camera, on-demand loop, tags, picking ----------
-function makeStage({ reduced, fov = 30, near = 5, far = 6000 }) {
+export function makeStage({ reduced, fov = 30, near = 5, far = 6000 }) {
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
   renderer.setPixelRatio(Math.min(2, devicePixelRatio || 1));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -137,7 +137,7 @@ function makeStage({ reduced, fov = 30, near = 5, far = 6000 }) {
 }
 
 // ---------- materials ----------
-function mats() {
+export function mats() {
   const std = (color, metalness, roughness, extra = {}) => new THREE.MeshStandardMaterial({ color, metalness, roughness, ...extra });
   return {
     alu: std(0xcfcdc6, 0.55, 0.36),
@@ -154,14 +154,14 @@ function mats() {
 }
 const accentColor = new THREE.Color(0xff4f1a), blockedColor = new THREE.Color(0xe3a92d);
 
-function roundedShape(w, h, r) {
+export function roundedShape(w, h, r) {
   const s = new THREE.Shape(), x = -w / 2, y = -h / 2;
   s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.absarc(x + w - r, y + r, r, -Math.PI / 2, 0); s.lineTo(x + w, y + h - r);
   s.absarc(x + w - r, y + h - r, r, 0, Math.PI / 2); s.lineTo(x + r, y + h); s.absarc(x + r, y + h - r, r, Math.PI / 2, Math.PI);
   s.lineTo(x, y + r); s.absarc(x + r, y + r, r, Math.PI, Math.PI * 1.5); return s;
 }
-const box = (w, h, d, m, r = 1.2) => { const g = new RoundedBoxGeometry(w, h, d, 2, Math.min(r, w / 2 - 0.01, h / 2 - 0.01, d / 2 - 0.01)); const o = new THREE.Mesh(g, m); o.castShadow = true; o.receiveShadow = true; return o; };
-const cyl = (r, h, m, seg = 28) => { const o = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, seg), m); o.castShadow = true; o.receiveShadow = true; return o; };
+export const box = (w, h, d, m, r = 1.2) => { const g = new RoundedBoxGeometry(w, h, d, 2, Math.min(r, w / 2 - 0.01, h / 2 - 0.01, d / 2 - 0.01)); const o = new THREE.Mesh(g, m); o.castShadow = true; o.receiveShadow = true; return o; };
+export const cyl = (r, h, m, seg = 28) => { const o = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, seg), m); o.castShadow = true; o.receiveShadow = true; return o; };
 // 20 x 20 aluminium profile with a groove look (two boxes)
 function profile(len, axis, m) {
   const g = new THREE.Group();
@@ -171,7 +171,7 @@ function profile(len, axis, m) {
 }
 
 // ground: fading millimetre grid and a shadow catcher
-function ground(scene, size = [1400, 800], center = [0, 0]) {
+export function ground(scene, size = [1400, 800], center = [0, 0]) {
   const g = new THREE.Group();
   const pos = [], col = [];
   const [W, D] = size, [cx, cz] = center, step = 20;
@@ -190,7 +190,7 @@ function ground(scene, size = [1400, 800], center = [0, 0]) {
   scene.add(g);
   return { theme() { const d = isDark(); lm.color.set(d ? 0xecebe6 : 0x141517); sh.material.opacity = d ? 0.42 : 0.16; } };
 }
-function lights(scene, box3) {
+export function lights(scene, box3) {
   scene.add(new THREE.HemisphereLight(0xffffff, 0x9a948a, 1.1));
   const d = new THREE.DirectionalLight(0xffffff, 2.2);
   d.position.set(-260, 700, 420); d.castShadow = true; d.shadow.mapSize.set(2048, 2048);
