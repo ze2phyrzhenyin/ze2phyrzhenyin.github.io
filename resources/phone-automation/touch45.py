@@ -14,7 +14,8 @@ TR = {  # zh: (en, fr), longest first when replacing
  '重新校准': ('Calibrate again', 'Recalibrer'), '校准开始': ('Start calibration', 'Démarrer l’étalonnage'), '重复 ': ('Repeated ', 'Répétées '), ' · 无效 ': (' · Invalid ', ' · Invalides '), '复制': ('Copy', 'Copier'), '导出': ('Export', 'Exporter'),
  '长按': ('long press', 'appui long'), '偏心': ('off centre', 'décentré'), '重复': ('repeated', 'répété'), '多触': ('multi-touch', 'multipoint'), '首次': ('first', 'premier'), '取消': ('cancelled', 'annulé'), '滑动': ('slide', 'glissé')}
 for i, l in enumerate(('zh', 'en', 'fr')):
-    s = src
+    s = src.replace('<head>', '<head><meta name="robots" content="noindex">', 1) if '<head>' in src else re.sub(r'(<meta charset=[^>]+>)', r'\1<meta name="robots" content="noindex">', src, count=1, flags=re.I)
+    assert 'noindex' in s
     if l != 'zh':
         for k in sorted(TR, key=len, reverse=True): assert k in src, k; s = s.replace(k, TR[k][i - 1])
         s = s.replace('lang="zh-CN"', f'lang="{l}"'); assert not re.search('[\u4e00-\u9fff]', s), re.findall('.{9}[\u4e00-\u9fff]+', s)
