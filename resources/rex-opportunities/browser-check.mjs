@@ -83,8 +83,8 @@ try {
     await setField(page, 'search', 'fruit');
     ok(`${lang}: keyword with filters`, (await visible(page)).length === 2);
     await page.locator('#filters button[type=reset]').click();
-    await setField(page, 'search', 'thegra');
-    ok(`${lang}: accent-insensitive search`, (await visible(page)).join() === 'itopp-robotics');
+    await setField(page, 'search', 'castellon');
+    ok(`${lang}: accent-insensitive search`, (await visible(page)).join() === 'time-of-spain');
     await setField(page, 'search', 'zzzz-not-found');
     ok(`${lang}: empty state`, await page.evaluate(() => !document.querySelector('#empty').hidden && document.querySelector('#event-list').hidden));
     await page.locator('#empty-reset').click();
@@ -99,7 +99,7 @@ try {
     await page.locator('[data-window="focus"]').click();
     const checklist = await page.locator('.deadline-list li:not([hidden]) a').evaluateAll(nodes => nodes.map(n => n.hash.slice(1)));
     assert.deepEqual(checklist, data.notices.filter(n => n.focus).map(n => n.event));
-    ok(`${lang}: checklist includes both January reminders`, checklist.length === 12 && checklist.at(-1) === 'ambassadeurs-ia' && new URL(page.url()).searchParams.get('due') === 'focus');
+    ok(`${lang}: checklist runs to 15 January`, checklist.length === 9 && checklist.at(-1) === 'tech-pitch' && new URL(page.url()).searchParams.get('due') === 'focus');
     await page.locator('[data-window="30"]').click();
     ok(`${lang}: 30-day reminders`, await page.locator('.deadline-list li:not([hidden])').count() === dueCount(30) && new URL(page.url()).searchParams.get('due') === '30');
     await page.locator('[data-window="7"]').click();
@@ -162,10 +162,10 @@ try {
   await page.waitForFunction(() => document.getElementById('country')?.value === 'DE');
   ok('legacy URL: redirects to English with query and anchor', new URL(page.url()).hash === '#logimat');
   ok('legacy URL: label values resolve to filter keys', (await visible(page)).length === germanLogistics && new URL(page.url()).searchParams.get('sector') === 'logistics');
-  await page.goto(`${base}?lang=zh&view=new#ambassadeurs-ia`);
+  await page.goto(`${base}?lang=zh&view=new#time-of-spain`);
   await page.waitForURL(url => url.pathname.endsWith('/rex-opportunities/zh/'));
   await page.locator('#filters').waitFor({ state: 'visible' });
-  ok('legacy URL: lang=zh opens Chinese', page.url().endsWith('/zh/?view=new#ambassadeurs-ia') && (await visible(page)).length === additions);
+  ok('legacy URL: lang=zh opens Chinese', page.url().endsWith('/zh/?view=new#time-of-spain') && (await visible(page)).length === additions);
   await page.close();
   await context.close();
 

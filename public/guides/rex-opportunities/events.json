@@ -1,165 +1,11 @@
 {
-  "reportDate": "2026-12-14",
+  "reportDate": "2026-12-21",
   "period": [
-    "2026-12-14",
-    "2027-06-14"
+    "2026-12-21",
+    "2027-06-21"
   ],
   "timezone": "Europe/Paris",
   "events": [
-    {
-      "id": "itopp-robotics",
-      "name": "工业机器人与功率电子交流会",
-      "date": "2026-12-15",
-      "when": "2026/12/15 · 13:30–17:30",
-      "city": "Thégra",
-      "venue": "ITOPP, 1160 route de Miers",
-      "priority": "A",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "country": "法国",
-      "sectors": [
-        "工业与制造",
-        "软件与 AI"
-      ],
-      "update": "往期跟进",
-      "deadline": "",
-      "sources": [
-        [
-          "AD’OCC",
-          "https://www.agence-adocc.com/-evenements-/rdv-de-leco-osez-lautoconsommation-collective-796/"
-        ],
-        [
-          "AD’OCC · Microsoft Forms",
-          "https://forms.cloud.microsoft/pages/responsepage.aspx?id=5hE9daj35UiPieK-rk0yUgrXV1BR_clMp79DfXMlv0RUMDhUSjZCMVpIMTkwMUpJQjlKSDNKRExQMy4u&route=shorturl"
-        ]
-      ],
-      "status": "须报名，名额有限",
-      "value": "AD’OCC、Cauvaldex 和 Mecanic Vallée 组织。议程含 Power’Occ、CEA 演示、Captronic、地区机器人产业交流及 16:00 参观 ITOPP。",
-      "checked": "依据 12 月 14 日第五期周报。",
-      "entry": "活动页提供报名表和拼车入口。费用及剩余名额待确认。",
-      "pilot": "向集成商演示仓储检测与工单记录，讨论检测结果采集、生成报告和回写数据库。机械臂控制、电气和安全认证需要专业伙伴。"
-    },
-    {
-      "id": "melee-breakfast",
-      "name": "La Mêlée · 会员早餐会",
-      "date": "2026-12-15",
-      "when": "2026/12/15",
-      "country": "法国",
-      "city": "蒙彼利埃",
-      "venue": "",
-      "priority": "C",
-      "goals": [
-        "合作"
-      ],
-      "sectors": [
-        "企业与创业"
-      ],
-      "update": "本期新增",
-      "deadline": "",
-      "checked": "依据 12 月 14 日第五期周报。",
-      "sources": [
-        [
-          "La Mêlée · Agenda",
-          "https://lamelee.com/evenements/"
-        ]
-      ],
-      "status": "会员条件待确认",
-      "value": "参加前核对会员资格与席位。"
-    },
-    {
-      "id": "food-ai-vergeze",
-      "name": "食品加工中小企业 AI 交流会",
-      "date": "2026-12-16",
-      "when": "2026/12/16 · 08:45–13:00",
-      "city": "Vergèze",
-      "venue": "Caveau d’Héraclès",
-      "priority": "A",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "country": "法国",
-      "sectors": [
-        "农业与食品",
-        "软件与 AI"
-      ],
-      "update": "往期跟进",
-      "deadline": "",
-      "sources": [
-        [
-          "AD’OCC",
-          "https://www.agence-adocc.com/-evenements-/rdv-de-leco-ia-et-performance-des-pme-agroalimentaires-des-solutions-concretes-pour-vos-metiers/"
-        ],
-        [
-          "AD’OCC · Microsoft Forms",
-          "https://forms.cloud.microsoft/pages/responsepage.aspx?id=5hE9daj35UiPieK-rk0yUgrXV1BR_clMp79DfXMlv0RUREUzVk1HQTlRMFRHUktQRkdNU0VFUTNHNy4u&route=shorturl"
-        ]
-      ],
-      "status": "供应商资格待确认",
-      "value": "AD’OCC 与 AREA Occitanie 安排企业经验分享、EDIH OccitanIA 介绍、11:00 企业讨论希望试验的项目，12:00 参观酒庄。",
-      "checked": "依据 12 月 14 日第五期周报。",
-      "entry": "已有报名表，费用与服务商资格待确认。联系人为 elodie.ledrean@agence-adocc.com 和 anne.chassang@areaoccitanie.com。",
-      "pilot": "两人分别负责技术与行业访谈，演示库存、质检与异常记录。选择一个车间的一项人工记录试点。",
-      "action": "报名表可访问，剩余名额和供应商资格待确认。优先听 11:00 企业提出的 AI 试验需求。"
-    },
-    {
-      "id": "js-seo",
-      "name": "JS&Co · Optimiser son SEO",
-      "date": "2026-12-16",
-      "when": "2026/12/16 · 19:00–22:00",
-      "city": "图卢兹",
-      "venue": "",
-      "priority": "B",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "country": "法国",
-      "sectors": [
-        "零售与电商"
-      ],
-      "update": "往期跟进",
-      "deadline": "",
-      "sources": [
-        [
-          "La Mêlée",
-          "https://lamelee.com/evenement/meetup-jsco-optimiser-son-seo-par-sami-touihri/"
-        ]
-      ],
-      "status": "免费交流",
-      "value": "在 La Cantine 讨论企业网站的搜索优化。蒙彼利埃地区活动结束后按交通决定是否参加。",
-      "checked": "依据 12 月 14 日第五期周报。"
-    },
-    {
-      "id": "cci-first-clients",
-      "name": "Masterclass · Trouver ses premiers clients",
-      "date": "2026-12-17",
-      "when": "2026/12/17",
-      "city": "图卢兹",
-      "venue": "",
-      "priority": "B",
-      "goals": [
-        "获客",
-        "合作"
-      ],
-      "country": "法国",
-      "sectors": [
-        "企业与创业"
-      ],
-      "update": "往期跟进",
-      "deadline": "",
-      "sources": [
-        [
-          "CCI Toulouse",
-          "https://www.toulouse.cci.fr/produit/masterclass-trouver-ses-premiers-clients"
-        ]
-      ],
-      "status": "付费课程",
-      "value": "初创企业制定获客计划的培训。费用 90 € HT，即 108 € TTC。",
-      "checked": "依据 12 月 7 日第四期周报。"
-    },
     {
       "id": "agri-labellisation",
       "name": "Agri Sud-Ouest Innovation · Labellisation",
@@ -176,9 +22,9 @@
       "sectors": [
         "农业与食品"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "2027-01-04",
-      "checked": "依据 12 月 14 日第五期周报。",
+      "checked": "依据 12 月 21 日第六期周报。",
       "sources": [
         [
           "Agri Sud-Ouest Innovation",
@@ -189,7 +35,34 @@
       "value": "集群专家评估农业食品创新项目，提供完善建议与合作和融资线索。认证不保证补助。",
       "type": "call",
       "entry": "2027 年材料提交日与评审日依次为 01/04 → 01/28、01/22 → 02/16、02/22 → 03/18、04/05 → 04/29。请在各截止日前递交。",
-      "fee": "会员免费，非会员资格和会费待确认。"
+      "fee": "正式认证规则要求联合体中至少一名已缴纳会费的会员。普通认证对会员免费，额外辅导可能收费。"
+    },
+    {
+      "id": "js-tech-paf",
+      "name": "JS&Co · Tech PAF de nouvelle année",
+      "date": "2027-01-07",
+      "when": "2027/01/07",
+      "country": "法国",
+      "city": "图卢兹",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "合作"
+      ],
+      "sectors": [
+        "软件与 AI"
+      ],
+      "status": "免费",
+      "value": "图卢兹 JavaScript 社区的新年技术交流晚会，认识本地开发者和技术团队。",
+      "deadline": "",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "La Mêlée",
+          "https://lamelee.com/evenement/tech-paf-de-nouvelle-annee-de-jsco/"
+        ]
+      ],
+      "update": "本期新增"
     },
     {
       "id": "sival",
@@ -199,7 +72,7 @@
       "country": "法国",
       "city": "昂热",
       "venue": "Parc des Expositions",
-      "priority": "A",
+      "priority": "B",
       "goals": [
         "获客",
         "合作"
@@ -209,7 +82,7 @@
       ],
       "status": "免费报名",
       "value": "种植企业、合作社、生产者组织与农业供应商，验证管理软件需求。",
-      "who": "两人共同参加，以农业经营与软件供应商真实角色介绍。",
+      "who": "已决定不参加相关黑客松，本期不安排前往昂热。合伙人如有独立的农业业务需求，可自行判断专业观众资格。",
       "entry": "2027 专业观众注册已开放；表单区分生产者、供应商、合作社和学生，并提供参观与展商预约平台。",
       "fee": "专业观众免费。",
       "eligibility": "免费专业参观不等于免费展位。",
@@ -224,8 +97,8 @@
           "https://www.sival-angers.com/demandez-votre-badge-pour-le-sival/"
         ]
       ],
-      "update": "往期跟进",
-      "checked": "11 月 24 日核对 SIVAL 的免费专业观众证和 1 月 12 至 14 日展期。身份选项沿用 11 月 16 日表单记录。",
+      "update": "优先级更新",
+      "checked": "依据 12 月 21 日第六期周报。",
       "deadline": ""
     },
     {
@@ -245,7 +118,7 @@
         "软件与 AI",
         "企业与创业"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -348,7 +221,7 @@
         "工业与制造",
         "建筑与能源"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -389,7 +262,7 @@
         "软件与 AI",
         "企业与创业"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "2027-01-15",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -488,7 +361,7 @@
       "sectors": [
         "软件与 AI"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -544,7 +417,7 @@
       "sectors": [
         "企业与创业"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -555,6 +428,34 @@
       ],
       "status": "仅限会员",
       "value": "新会员可参与路演。非会员优先选择 1 月 12 日的开放早餐会。"
+    },
+    {
+      "id": "melee-voeux",
+      "name": "La Mêlée · Cérémonie des vœux 2027",
+      "date": "2027-01-27",
+      "when": "2027/01/27",
+      "country": "法国",
+      "city": "图卢兹",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "sectors": [
+        "企业与创业"
+      ],
+      "status": "会员活动，收费",
+      "value": "图卢兹数字企业协会的新年交流晚会。费用和非会员参加条件需确认。",
+      "deadline": "",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "La Mêlée",
+          "https://lamelee.com/evenement/ceremonie-des-voeux-2027-2/"
+        ]
+      ],
+      "update": "本期新增"
     },
     {
       "id": "agri-risk",
@@ -571,7 +472,7 @@
       "sectors": [
         "农业与食品"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -599,13 +500,13 @@
       "sectors": [
         "软件与 AI"
       ],
-      "status": "主会场投稿已截止",
+      "status": "免费，无需注册；演讲和展位申请已结束",
       "value": "开源、系统实现与工程分享，寻找技术伙伴。",
       "who": "本人以可公开的开源工程内容申请。",
       "entry": "主会场征集 2026/11/16 截止；各 devroom 独立期限，以投稿系统为准。",
       "fee": "普通参会免费，无需报名。",
       "eligibility": "技术分享，不适合 REX 公司销售路演。",
-      "action": "此前关注的专题已截稿，保留普通参会信息。",
+      "action": "适合技术交流，不作为获客重点。",
       "sources": [
         [
           "官方日历",
@@ -617,8 +518,51 @@
         ]
       ],
       "update": "往期跟进",
-      "checked": "依据 11 月 30 日第三期周报。",
+      "checked": "依据 12 月 21 日第六期周报。",
       "deadline": "2026-11-16"
+    },
+    {
+      "id": "time-of-spain",
+      "name": "Time of Spain 2027",
+      "date": "2027-02-01",
+      "when": "2027/02/01–12",
+      "country": "西班牙",
+      "city": "卡斯特利翁",
+      "venue": "各制造商展厅",
+      "priority": "A",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "sectors": [
+        "建筑与能源",
+        "零售与电商",
+        "软件与 AI"
+      ],
+      "status": "预约开放，由企业逐家确认",
+      "value": "ASCER（西班牙陶瓷砖制造商协会）主办，日期已于 12 月中旬再次确认。67 家瓷砖企业在自己的展厅接待访客，可提前筛选并逐家预约。瓷砖客户项目里的 PDF 目录识别、产品数据库、瓷砖效果展示和 B2B 订单系统可以带给同行业制造商，其中部分功能仍在开发和验证。",
+      "who": "以法国软件与 AI 供应商身份预约，不以瓷砖采购商身份登记。",
+      "entry": "官网列出 67 家展厅、开放日期和预约入口。预约表可选日期，填写企业信息和希望交流的内容，由制造商邮件确认。未见统一截止日期，接待名额由各企业决定。",
+      "fee": "预约本身未见收费。企业是否接待软件供应商、交流语言和差旅费用逐家确认。",
+      "eligibility": "名单只说明企业参加本届活动，不代表已公布软件采购需求。",
+      "action": "先确认 5–8 家愿意和软件供应商交流的制造商，再决定是否前往。首批候选：Argenta Cerámica（Vila-real，2/1–5）、Aparici、Apavisa、Dune（均在 Sant Joan de Moró，2/1–12）、Baldocer（Vilafamés，2/1–12）、Colorker（L’Alcora，2/1–12）、Cifre Cerámica（Onda，2/1–5）、Ecoceramic（Onda，2/1–12）、Cerámica Mayor（Almassora，2/1–11）。",
+      "contacts": "产品数据和出口销售负责人（目录数字化）、市场与产品展示负责人（交互式 3D 瓷砖展示）、国际销售负责人（多语言经销商门户）、商业总监和运营负责人（B2B 报价与订单）、IT 和供应链负责人（库存与产品数据同步）。",
+      "demo": "一个瓷砖系列：从 PDF 目录到结构化产品库，再到可交互的线上展示，附识别误差和人工复核记录。客户案例匿名处理或取得授权。",
+      "question": "How do you currently distribute and update product catalogues across your international distributors? 即：贵公司如何向各国经销商分发和更新产品目录？",
+      "pilot": "选一个系列，把 PDF 目录转成结构化数据库和线上产品展示，按准确率和客户反馈决定是否扩大。",
+      "deadline": "",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "企业名单与预约",
+          "https://www.timeofspain.com/"
+        ],
+        [
+          "预约表示例 · Argenta Cerámica",
+          "https://www.timeofspain.com/showroom/argenta-ceramica"
+        ]
+      ],
+      "update": "本期新增"
     },
     {
       "id": "ise",
@@ -631,16 +575,16 @@
         "获客",
         "合作"
       ],
-      "status": "供应商报名开放",
+      "status": "22 项公开挑战，供应商报名开放",
       "value": "ACCIÓ 与 EEN 组织的企业技术挑战和三十分钟会谈，可从明确问题判断试点机会。",
       "who": "本人以技术供应商身份筛选并提交解决方案。",
       "entry": "技术供应商报名已开放，截止 2027 年 2 月 2 日。线下会谈为 2 月 2 至 4 日，线上为 2 月 9 至 11 日。",
-      "fee": "B2B 对接免费，可全程线上参加。安排到至少一次线下面谈的企业可获得 ISE 通行证。",
-      "action": "11 月 30 日周报列 19 项挑战，14 项涉及 AI，15 项涉及概念验证或试点。用可运行产品回应具体挑战，优先预约线上会议。",
+      "fee": "B2B 对接免费，可全程线上参加。至少约到一场现场会谈的企业可获得 ISE 大会通行证。",
+      "action": "已公布 22 项挑战，16 项涉及 AI。较接近现有技术的有：3Cat（加泰罗尼亚公共媒体）AI 生成影视微短剧，评 A；Gestmusic 历史 2D 影视内容转 3D 沉浸体验、ZIGURAT 行政流程自动分析、ZIGURAT 教师反馈与评分一致性审核、betevé 城市知识库与媒体内容检索，评 B。用具体产品或原型回应，不用公司通用介绍。",
       "contacts": "公开挑战的业务负责人和技术负责人；以实际发布的需求为准。",
       "question": "这是采购试点、联合研发还是探索交流？由谁验收结果？",
-      "pilot": "选一项可用现有技术实现的问题，约定数据、交付物与验收范围；硬件、现场安装和设备集成单独核算。",
-      "checked": "依据 11 月 30 日第三期周报。",
+      "pilot": "3Cat 提供完整多集剧，要求理解跨集情节与人物关系，从不同剧集抽取片段，组成叙事连贯的 90 秒微短剧，自动把 16:9 转为 9:16，并保留人工编辑和审核。分镜平台已涉及情节与镜头组合，但长视频理解、已有素材自动剪辑、人物跟踪和竖屏重构需要另外开发，不能说现有平台已经满足。先用有合法授权的测试素材做小型自动剪辑原型，记录人工剪辑与 AI 辅助剪辑的耗时差。",
+      "checked": "依据 12 月 21 日第六期周报，正式规则已重新核对。",
       "sources": [
         [
           "报名与参与规则",
@@ -655,15 +599,15 @@
           "https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72120"
         ],
         [
-          "ISE · Challenges",
-          "https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72120"
+          "3Cat · AI 微短剧挑战",
+          "https://www.b2match.com/e/ise-2027-open-innovation-challenge/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjI3ODc1Ng=="
         ]
       ],
       "country": "西班牙",
       "sectors": [
         "软件与 AI"
       ],
-      "update": "往期跟进",
+      "update": "状态更新",
       "eligibility": "企业须有 VAT 税号，具备回应挑战的具体技术方案、产品或研发成果；仅提供咨询或一般受托软件开发不适用。每组织一次注册，会谈最多两人。",
       "deadline": "2027-02-02"
     },
@@ -758,7 +702,7 @@
         "农业与食品",
         "软件与 AI"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -770,6 +714,66 @@
       "status": "创新诊断与技术交流",
       "value": "IMT Mines Alès、Alès Myriapolis、Le Gard Rhodanien 与 AD’OCC 推动企业和科研团队对接。可通过 Diag’Innov 讨论工业视觉、机械臂软件集成、工业数据平台与农业自动化。",
       "entry": "费用、预约方式和席位待确认。"
+    },
+    {
+      "id": "club-aero",
+      "name": "Club Aéro #6 · Excellence opérationnelle",
+      "date": "2027-02-04",
+      "when": "2027/02/04 · 08:30",
+      "country": "法国",
+      "city": "Plaisance-du-Touch",
+      "venue": "Domaine Mas Tolosa",
+      "priority": "A",
+      "goals": [
+        "获客",
+        "合作"
+      ],
+      "sectors": [
+        "工业与制造",
+        "软件与 AI"
+      ],
+      "status": "参加资格须向主办方确认",
+      "value": "工业软件集成商 4CAD Group 组织，主题是航空制造的产能提升、质量控制和运营改进，含工业数字化演示、经验分享、专题讨论和技术工作坊。可了解航空制造企业的软件需求，寻找工业软件集成伙伴，也为工业视觉和机械臂项目积累行业知识。",
+      "eligibility": "主要面向航空工业企业，由软件供应商主办。REX 作为另一家软件服务商能否参加需事先确认，不以航空制造商身份报名。",
+      "action": "先写信询问参加资格。与 Alès 的 Occitanie Innov 同日，能参加时优先留在图卢兹。",
+      "deadline": "",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "4CAD Group · 活动与注册",
+          "https://www.4cadgroup.com/fr/evenements/club-aero-2027-excellence-operationnelle-toulouse"
+        ]
+      ],
+      "update": "本期新增"
+    },
+    {
+      "id": "tech-pitch",
+      "name": "tech&pitch",
+      "date": "2027-02-04",
+      "when": "2027/02/04",
+      "country": "法国",
+      "city": "格勒诺布尔",
+      "venue": "",
+      "priority": "C",
+      "goals": [
+        "融资",
+        "展示"
+      ],
+      "sectors": [
+        "企业与创业"
+      ],
+      "status": "申请开放",
+      "value": "Tech-Fest 的 Deeptech 创业路演。",
+      "eligibility": "面向种子轮或 Pre-seed 阶段的 Deeptech 创业公司。REX 的定制软件业务不一定符合，不为路演牵强申报。",
+      "deadline": "2027-01-15",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "tech&pitch",
+          "https://www.tech-fest.fr/fr/content/tech-pitch"
+        ]
+      ],
+      "update": "本期新增"
     },
     {
       "id": "siprho",
@@ -860,7 +864,7 @@
       "sectors": [
         "零售与电商"
       ],
-      "update": "往期跟进",
+      "update": "票务更新",
       "deadline": "2027-01-03",
       "sources": [
         [
@@ -869,8 +873,8 @@
         ]
       ],
       "status": "服务商早鸟票",
-      "value": "目录和电商案例适合寻找经销商。服务商早鸟票 49 € HT，1 月 3 日或本档售罄即结束。",
-      "checked": "依据 11 月 30 日第三期周报。"
+      "value": "目录和电商案例适合寻找经销商。服务商早鸟票 49 € HT（58.31 € TTC），1 月 3 日或本档售罄即结束。",
+      "checked": "依据 12 月 21 日第六期周报。"
     },
     {
       "id": "anuga-foodtec",
@@ -935,7 +939,7 @@
       "sectors": [
         "软件与 AI"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -959,14 +963,14 @@
         "合作",
         "融资"
       ],
-      "status": "12 月 8 日已提交，待选拔",
+      "status": "申请已截止，候补名单",
       "value": "校方的 Growth Pathway 提供路演、项目展示与国际创业交流。MWC 企业挑战另行申请。",
       "who": "本人以 UT Capitole MIAGE M1 学生和 REX 开发参与者的实际身份咨询资格；是否满足活跃共同创始人定义由学校／主办方确认。",
       "entry": "申请延至 12 月 14 日 23:59 CET，预计 12 月 17 日前确认入选人员。4YFN Awards 已于 10 月 26 日截止，演讲征集原定 11 月 5 日截止。",
       "fee": "入选项目获四日票，差旅支持仅为可能。原报告记录普通自费票 399€ 含税，购买前需复核现价。",
       "eligibility": "活跃共同创始人须具有大学关联，团队须有相应校内孵化／加速经历、可用 MVP、实际验证和流利英语。本人目前不是 REX 股东，参与开发及 UT Capitole 学籍不自动满足 active co-founder；请 Léa／学校确认申报团队与角色。",
-      "action": "跟进英语评估与选拔通知，无须重复提交。",
-      "checked": "依据 12 月 14 日第五期周报。",
+      "action": "等待候补结果，无须重复提交。MWC 企业配对的资格、门票和入选机制另行判断。",
+      "checked": "依据 12 月 21 日第六期周报。",
       "sources": [
         [
           "ENGAGE 规则与申请入口",
@@ -1036,21 +1040,26 @@
         "工业与制造",
         "仓储与物流"
       ],
-      "update": "本期新增",
+      "update": "状态更新",
       "deadline": "2027-02-25",
-      "checked": "依据 12 月 14 日第五期周报。",
+      "checked": "依据 12 月 21 日第六期周报。",
       "sources": [
         [
           "ACCIÓ · b2match",
           "https://www.b2match.com/e/mwc-open-innovation-challenge-2027"
+        ],
+        [
+          "参与流程",
+          "https://www.b2match.com/e/mwc-open-innovation-challenge-2027/components/72131/how-it-works"
         ]
       ],
-      "status": "12 月 16 日开放供应商申请",
-      "value": "ACCIÓ 与 EEN 发布企业技术挑战。审核通过后可申请 30 分钟一对一会谈，由需求企业决定是否接受。与学校的 ENGAGE.EU 选拔相互独立。",
+      "status": "供应商注册中，平台列 34 名参与者",
+      "value": "ACCIÓ 与 EEN 发布企业技术挑战。审核通过后可申请 30 分钟一对一会谈，由需求企业决定是否接受。参与者分类为 AI 28 家、数字孪生 15 家、机器人 12 家、制造与工业 4.0 共 9 家，类别重叠，不等于 34 项已核实的采购需求。",
       "entry": "3 月 1–4 日现场，3 月 8–12 日线上。主页列 2 月 25 日截止，其他说明列 3 月 12 日，按较早日期准备。",
       "fee": "商务配对免费，现场入场条件另核。",
       "eligibility": "企业须有 VAT 号码及匹配挑战的具体技术方案。只做咨询、营销或受托定制开发不符合要求。",
-      "action": "筛选多模态目录结构化、仓储检测工单或交互式产品展示需求。如实说明成熟度，区分客户定制项目与标准产品。未入选学校项目仍可申请线上会谈。"
+      "action": "筛选多模态目录结构化、仓储检测工单或交互式产品展示需求。如实说明成熟度，区分客户定制项目与标准产品。未入选学校项目仍可申请线上会谈。",
+      "contacts": "已公布代表的企业：Deutsche Bahn / DB mindbox（创业项目筛选）、ENEL（欧洲创新中心）、Talgo（企业创新投资）、Fluidra（创新项目）、Sacyr（开放创新）、LG Electronics（开放创新）、Repsol（开放创新分析）、Turkish Airlines（数字创新）。合作方向按行业推测，各企业挑战正文尚未完整获取。"
     },
     {
       "id": "contact-leipzig",
@@ -1103,9 +1112,9 @@
         "工业与制造",
         "农业与食品"
       ],
-      "update": "本期新增",
+      "update": "状态更新",
       "deadline": "2027-03-04",
-      "checked": "依据 12 月 14 日第五期周报。",
+      "checked": "依据 12 月 21 日第六期周报。",
       "sources": [
         [
           "Eureka · Eurostars 12",
@@ -1116,7 +1125,7 @@
           "https://myeurekaproject.org/competition/31/overview"
         ]
       ],
-      "status": "12 月 17 日开放申请",
+      "status": "已开放，3 月 4 日 14:00 截止",
       "value": "跨国研发及商业化可聚焦工业视觉、机械臂软件或农业数据产品。普通网站和常规定制软件不适合本轮。",
       "type": "call",
       "eligibility": "创新型中小企业牵头，至少两家独立机构来自至少两个符合条件的国家，项目须有明确技术创新。",
@@ -1459,7 +1468,7 @@
         "工业与制造",
         "仓储与物流"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -1490,7 +1499,7 @@
       "entry": "演讲征集开放，2027/02/07 23:59:59 CET 截止；观众票开售情况尚未确认。",
       "fee": "演讲申请免费（首轮资料）；观众票和差旅另计。",
       "eligibility": "首轮资料记录使用英语或西班牙语，附件最多 8 页／16 MB；强调实际案例，避免产品推销。规则 PDF 本次抓取未成功，提交前复核附件限制。",
-      "action": "可用电子产品检测案例投稿，交代检测结果怎样连到库存和出入库记录，并附实际使用范围、测量结果及限制。",
+      "action": "可用电子产品检测案例投稿，交代检测结果怎样连到库存和出入库记录，并附实际使用范围、测量结果及限制。同展另有 Industry Startup Forum 路演，2 月 21 日截止。",
       "demo": "候选主题：电子产品仓储中，如何把检测、库存与出入库记录连接成可追踪流程。",
       "pilot": "只陈述有证据的功能与效果；区分普通业务逻辑、自动化和确实使用 AI 的部分。",
       "checked": "第五期确认 2 月 7 日截稿。附件限制沿用往期，投稿前复核。",
@@ -1584,6 +1593,43 @@
       "deadline": "2026-12-15"
     },
     {
+      "id": "af-startup-forum",
+      "name": "Advanced Factories · Industry Startup Forum",
+      "date": "2027-03-31",
+      "when": "2027/03/31–04/02",
+      "country": "西班牙",
+      "city": "巴塞罗那",
+      "venue": "Fira Barcelona Gran Via",
+      "priority": "A",
+      "goals": [
+        "展示",
+        "合作",
+        "融资"
+      ],
+      "sectors": [
+        "工业与制造",
+        "软件与 AI"
+      ],
+      "status": "路演申请开放",
+      "value": "与演讲征集分开的创业路演，面向工业 AI、机器人、计算机视觉、数字化生产和自动化产品，可与工业企业、投资人和合作伙伴交流。",
+      "entry": "通过申请表提交，2027 年 2 月 21 日截止。技术演讲是另一入口，2 月 7 日截止。",
+      "eligibility": "入选资格和费用条款仍需确认。",
+      "action": "根据未来两个月的研发进度，在仓储检测、电子设备自动检测或工业 AI 产品中选一个申报。",
+      "deadline": "2027-02-21",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "路演规则",
+          "https://www.advancedfactories.com/en/activities/industry-startup-forum/"
+        ],
+        [
+          "申请表",
+          "https://t40x2.share.hsforms.com/2TOfHr-ouTDK8vqbOlK4hzw"
+        ]
+      ],
+      "update": "本期新增"
+    },
+    {
       "id": "printemps-numerique",
       "name": "Printemps du Numérique",
       "date": "2027-04-01",
@@ -1613,6 +1659,37 @@
       "checked": "12 月 7 日核对主办方页面。余位以主办方回复为准。"
     },
     {
+      "id": "salon-data-ia",
+      "name": "Salon Data & IA · Lyon 2027",
+      "date": "2027-04-01",
+      "when": "2027/04/01",
+      "country": "法国",
+      "city": "里昂",
+      "venue": "Centre des Congrès de Lyon",
+      "priority": "A",
+      "goals": [
+        "展示"
+      ],
+      "sectors": [
+        "软件与 AI"
+      ],
+      "status": "演讲投稿开放",
+      "value": "免费大会，面向数据工程师、企业决策者和数据使用者，征集真实技术经验而不是产品广告。主办方建议软件开发商和咨询公司邀请客户共同分享。",
+      "entry": "Sessionize 投稿，2027 年 1 月 10 日 23:59 截止。演讲原则上现场进行，录制并公开。",
+      "fee": "参会免费。",
+      "demo": "建议题目：De 8 000 pages PDF à une base de données produits : industrialisation d’un pipeline IA multimodal（从 8,000 页 PDF 到结构化产品数据库）。",
+      "action": "先取得客户授权，如实写出数据质量、识别误差和人工审核成本。",
+      "deadline": "2027-01-10",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "Sessionize · Call for Speakers",
+          "https://sessionize.com/salon-data-lyon-2027/"
+        ]
+      ],
+      "update": "本期新增"
+    },
+    {
       "id": "hannover",
       "name": "HANNOVER MESSE",
       "date": "2027-04-05",
@@ -1629,22 +1706,56 @@
         "工业与制造",
         "软件与 AI"
       ],
-      "status": "票务待确认",
+      "status": "另有国际 B2B 配对",
       "value": "工业 AI、自动化与数字化合作。",
       "who": "本人准备工业案例，两人按会谈名单决定出席。",
       "entry": "官方英德页面开票时间表述不一致，暂不视作已确认开售。",
       "fee": "2027 票价与展示报价待核对。",
       "eligibility": "需要工业案例和明确会谈，不按展会名气安排远行。",
-      "action": "现阶段法国客户开发先考虑里昂 Global Industrie。",
+      "action": "NBank 与 EEN 的 Technology & Business Cooperation Days 另列一项：配对参与者可获免费门票，并可在线上继续会谈。",
       "sources": [
         [
           "官方票务",
           "https://www.hannovermesse.de/en/for-visitors/tickets/index-2"
         ]
       ],
-      "update": "往期跟进",
-      "checked": "来自用户提供的 11 月 16 日周报；状态与价格为该期资料快照。",
+      "update": "状态更新",
+      "checked": "依据 12 月 21 日第六期周报。",
       "deadline": ""
+    },
+    {
+      "id": "hannover-tbcd",
+      "name": "Technology & Business Cooperation Days 2027",
+      "date": "2027-04-05",
+      "when": "2027/04/05–08 现场；04/09–23 线上",
+      "country": "德国",
+      "city": "汉诺威",
+      "venue": "HANNOVER MESSE, Hall 11",
+      "priority": "A",
+      "goals": [
+        "合作",
+        "获客"
+      ],
+      "sectors": [
+        "工业与制造",
+        "软件与 AI"
+      ],
+      "status": "注册开放",
+      "value": "NBank 与 EEN 组织的国际 B2B 配对，覆盖工业自动化、AI、数字化生产、机器人、工业数据、机电工程和研发合作。可建企业资料、浏览参与者并申请 30 分钟一对一会谈。",
+      "entry": "注册截止 2027 年 3 月 7 日。4 月 5–8 日现场会谈，4 月 9–23 日线上会谈，同期参加巴黎 Devoxx 也不会错过。",
+      "fee": "配对参与者获工业展免费门票。配对和展位是否另收费，本期未完全核实。",
+      "eligibility": "平台当时公开计数为 0 名注册参与者，还不能当作可预约的客户名单。建议准备英语。",
+      "action": "展示已在运行的仓储与设备检测管理软件。寻找工业视觉供应商（电子设备视觉质检）、机器人集成商（机械臂与检测软件协同）、工业传感器企业（检测结果自动采集）、仓储设备商（WMS 与设备接口）和中小制造商（工单、质量与生产数据）。",
+      "pilot": "从一个检测工位做起：结果自动采集、异常记录和报告生成。不承诺机械臂控制系统的完整交付。",
+      "deadline": "2027-03-07",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "b2match · 注册",
+          "https://www.b2match.com/e/technology-business-cooperation-days-2027"
+        ]
+      ],
+      "update": "本期新增"
     },
     {
       "id": "flagships",
@@ -1663,7 +1774,7 @@
         "工业与制造",
         "软件与 AI"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "2027-04-06",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -1755,25 +1866,25 @@
       "country": "线上",
       "city": "线上",
       "venue": "Microsoft Teams",
-      "priority": "A",
+      "priority": "B",
       "goals": [
         "展示"
       ],
       "sectors": [
         "软件与 AI"
       ],
-      "update": "本期新增",
+      "update": "状态更新",
       "deadline": "2026-12-20",
-      "checked": "依据 12 月 14 日第五期周报。",
+      "checked": "依据 12 月 21 日第六期周报。",
       "sources": [
         [
           "AI Community Days · CFP",
           "https://aicommunitydays.ai/cfp/aicd-virtual-08"
         ]
       ],
-      "status": "12 月 20 日截稿",
+      "status": "投稿已截止",
       "value": "用多模态目录识别案例讨论数据治理、透明度、错误追踪和人工复核。",
-      "entry": "12 月 20 日 23:59 截止。法语或英语演讲 30 分钟，将录制并公开。客户资料须先匿名化或取得公开授权。",
+      "entry": "12 月 20 日 23:59 投稿截止，已移出近期申请清单。",
       "demo": "建议题目为 Building Reliable AI Workflows for SMEs: Human Validation, Traceability and Data Quality。"
     },
     {
@@ -1882,10 +1993,10 @@
         "合作",
         "展示"
       ],
-      "status": "观众待开放",
+      "status": "观众注册开放",
       "value": "农业、物流与软件的交叉机会，覆盖果蔬生产、批发、运输、包装和技术工程。",
       "who": "建议两人一起，以农业业务与软件供应商身份核对参与方式。",
-      "entry": "免费观众 badge 尚未开放，官网预计年底开放；AD’OCC 区域展团申请截止 2027/01/31。",
+      "entry": "2027 免费观众注册已开放，表单内的完整费用和资格信息未全部获取。AD’OCC 区域展团申请截止 2027/01/31。",
       "fee": "普通观众免费。原资料记录展团 9㎡ 为 3,591€ HT，加每展商必付 380€ HT；共享展位另询。",
       "action": "合伙人优先筛选果蔬批发商、合作社和包装企业，准备批次与出货记录演示。",
       "contacts": "果蔬生产和批发经营者、运输与仓储负责人、包装设备及技术服务商。",
@@ -1907,8 +2018,8 @@
         "农业与食品",
         "仓储与物流"
       ],
-      "update": "往期跟进",
-      "checked": "依据 12 月 14 日第五期周报。",
+      "update": "状态更新",
+      "checked": "依据 12 月 21 日第六期周报。",
       "deadline": "2027-01-31"
     },
     {
@@ -1952,11 +2063,11 @@
         "合作",
         "展示"
       ],
-      "status": "专业观众入口已公布，价格待确认",
+      "status": "专业观众注册开放，早鸟显示 0 €",
       "value": "仓储与物流获客重点，包装、标签、物流、自动化和机器人，可寻找设备商及集成伙伴。",
       "who": "两人以仓储业务参与者和软件供应商身份参观或评估联合展示。",
-      "entry": "专业观众注册页仍有日期占位文字，参展咨询另办。",
-      "fee": "早鸟价有 0 € 与 9 € 两种显示，暂不按免费票安排行程。",
+      "entry": "专业观众注册已开放，参展咨询另办。",
+      "fee": "四日专业观众票在 4 月 2 日前的早鸟价显示 0 €。注册页仍有一处未填写的截止日期占位，以实际注册结果为准。",
       "action": "核对本届结算价格，先约包装设备商与集成商。",
       "contacts": "包装设备商、仓储自动化集成商、物流运营及 IT 负责人。",
       "demo": "标签、检测、入库、拣货与出库记录衔接。",
@@ -1982,7 +2093,7 @@
         "工业与制造"
       ],
       "update": "票务更新",
-      "checked": "依据 12 月 14 日第五期周报。",
+      "checked": "依据 12 月 21 日第六期周报。",
       "deadline": ""
     },
     {
@@ -2035,7 +2146,7 @@
       "sectors": [
         "仓储与物流"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -2101,7 +2212,7 @@
       "sectors": [
         "企业与创业"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -2132,7 +2243,7 @@
         "农业与食品",
         "工业与制造"
       ],
-      "update": "往期跟进",
+      "update": "状态更新",
       "deadline": "",
       "sources": [
         [
@@ -2144,9 +2255,9 @@
           "https://bilbaoexhibitioncentre.com/en/eventos/food-4-future-2027/"
         ]
       ],
-      "status": "演讲征集开放",
-      "value": "可用已实际运行的库存、质检与供应商目录讲解食品行业中小企业数字化。准备案例及可测量指标。演讲资格、费用与截止日待确认。",
-      "checked": "依据 11 月 30 日第三期周报。"
+      "status": "2027 演讲申请表已公布，截止日待核实",
+      "value": "可用已实际运行的库存、质检与供应商目录讲解食品行业中小企业数字化。准备案例及可测量指标。演讲说明页仍保留 2026 年的截止日期，不能沿用。",
+      "checked": "依据 12 月 21 日第六期周报。"
     },
     {
       "id": "advanced-engineering",
@@ -2164,7 +2275,7 @@
         "工业与制造",
         "软件与 AI"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -2232,7 +2343,7 @@
         "仓储与物流",
         "零售与电商"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -2263,7 +2374,7 @@
         "工业与制造",
         "软件与 AI"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -2278,6 +2389,45 @@
       ],
       "status": "3 月关注门票与展商名单",
       "value": "面向精密机械、微技术、钟表和医疗设备企业，寻找视觉质检、设备检测与制造数据追踪伙伴。"
+    },
+    {
+      "id": "vivatech-occitanie",
+      "name": "VivaTech 2027 · Occitanie 区域展团",
+      "date": "2027-06-16",
+      "when": "2027/06/16–19",
+      "country": "法国",
+      "city": "巴黎",
+      "venue": "Paris Expo Porte de Versailles",
+      "priority": "A",
+      "goals": [
+        "展示",
+        "合作",
+        "获客"
+      ],
+      "sectors": [
+        "软件与 AI",
+        "企业与创业"
+      ],
+      "status": "企业申请开放，需审核",
+      "value": "Région Occitanie 与 AD’OCC 组织区域联合展区，提供展前商务准备。比单独购买 VivaTech 门票更值得尝试。",
+      "who": "以 REX 授权的企业代表身份申请。表单没有把持股列为条件。",
+      "entry": "申请表可选参展商或观众、展示一天或多天、原型或已商业化方案、是否已有首批法国客户，以及寻找投资人、客户、伙伴或国际市场。需介绍创新点、成熟度、目标客户和所属创业生态；可选不属于任何列出的机构，孵化器会员不是普遍硬性要求。本期未见截止日期，展位有限，宜提前申请。",
+      "fee": "参展收费，价格尚未公布。",
+      "action": "只选一个主打产品：AI 产品目录数字化（有真实客户项目）或仓储与检测管理（内部运行）。电子设备自动检测和 AI 视频分镜仍需验证，通用网站及软件开发不作为创新亮点。",
+      "contacts": "AD’OCC：Anne Baraillé-Combe（anne.baraille@agence-adocc.com）、Vincent Vigié（vincent.vigie@agence-adocc.com）。",
+      "deadline": "",
+      "checked": "依据 12 月 21 日第六期周报，已查看实际申请表。",
+      "sources": [
+        [
+          "AD’OCC · VivaTech 2027",
+          "https://www.agence-adocc.com/-evenements-/viva-technology-2027/"
+        ],
+        [
+          "申请表",
+          "https://form.jotform.com/263373488083365"
+        ]
+      ],
+      "update": "本期新增"
     },
     {
       "id": "een-de-platform",
@@ -2350,7 +2500,7 @@
       "sectors": [
         "软件与 AI"
       ],
-      "update": "往期跟进",
+      "update": "状态更新",
       "deadline": "2026-12-18",
       "sources": [
         [
@@ -2358,9 +2508,9 @@
           "https://een.ec.europa.eu/partnering-opportunities/german-sme-seeks-industrial-smes-france-and-germany-pilot-users"
         ]
       ],
-      "status": "企业合作征集",
+      "status": "意向已于 12 月 18 日截止",
       "value": "法国和德国工业中小企业可参与试点。技术供应商须有成熟组件，参与主体需满足欧盟或欧洲经济区设立和控制条件。意向截止 12 月 18 日。",
-      "checked": "依据 12 月 7 日第四期周报。",
+      "checked": "依据 12 月 21 日第六期周报。",
       "type": "partnership"
     },
     {
@@ -2421,7 +2571,7 @@
       ],
       "status": "企业合作征集",
       "value": "TRDE20260723020。退休员工的维修经验需要留存，企业愿意试点，成功后有机会推广到另外三家企业。",
-      "checked": "依据 12 月 14 日第五期周报。",
+      "checked": "第六期再次确认公告仍有效，接受可初步测试的 MVP 或原型。",
       "eligibility": "现场免手持录制、德语转写与步骤检索、办公系统集成、可替换的欧洲模型。员工审核后发布，避免持续录制。",
       "pilot": "制作一条经授权的维修样例，演示录制、转写、员工校对和检索，另找可穿戴硬件伙伴。金额与采购承诺待确认。",
       "type": "partnership"
@@ -2470,7 +2620,7 @@
         "农业与食品",
         "仓储与物流"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "2026-12-31",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -2501,7 +2651,7 @@
         "农业与食品",
         "软件与 AI"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -2563,7 +2713,7 @@
       "sectors": [
         "仓储与物流"
       ],
-      "update": "本期新增",
+      "update": "往期跟进",
       "deadline": "",
       "checked": "依据 12 月 14 日第五期周报。",
       "sources": [
@@ -2575,67 +2725,100 @@
       "status": "演讲机会待核实",
       "value": "关注国际物流流程分享，先核实征集状态、举办时间与提交要求。",
       "watch": true
+    },
+    {
+      "id": "een-at-energy",
+      "name": "奥地利能源企业征集设备互操作方案 · TRAT20261214041",
+      "date": "",
+      "when": "公告 2026/12/14 发布，有效至 2027/12/14",
+      "country": "奥地利",
+      "city": "线上",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "合作"
+      ],
+      "sectors": [
+        "建筑与能源",
+        "软件与 AI"
+      ],
+      "type": "partnership",
+      "status": "企业合作征集",
+      "value": "需要让不同品牌的光伏、电池、热泵和电动车充电设备共用统一的数据与控制接口，涉及系统集成、协议转换和安全控制。",
+      "eligibility": "涉及工业通信、电气设备和控制安全。REX 可研究软件接口与数据管理部分，现阶段不独立承诺完整控制系统交付。",
+      "deadline": "",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "EEN",
+          "https://een.ec.europa.eu/partnering-opportunities/austrian-energy-utility-seeks-interoperable-technology-secure-integration"
+        ]
+      ],
+      "update": "本期新增"
+    },
+    {
+      "id": "een-nl-ai-edu",
+      "name": "荷兰 AI 教育创业公司征集视听与教育伙伴 · TRNL20261207049",
+      "date": "",
+      "when": "企业合作征集",
+      "country": "荷兰",
+      "city": "线上",
+      "venue": "",
+      "priority": "B",
+      "goals": [
+        "合作",
+        "融资"
+      ],
+      "sectors": [
+        "软件与 AI"
+      ],
+      "type": "partnership",
+      "status": "EIT 项目 1 月 25 日截止",
+      "value": "计划申报两项 2027 年 1 月 25 日截止的 EIT Culture & Creativity 项目，寻找教育、视听内容和技术伙伴，法国在目标国家之列。可讨论内容制作、教学资料结构化和个性化学习系统。",
+      "eligibility": "对方已有 AI 导师技术，先问清缺的是哪部分能力，避免重复开发其现有产品。",
+      "deadline": "2027-01-25",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "EEN",
+          "https://een.ec.europa.eu/partnering-opportunities/dutch-ai-start-seeks-audio-visual-and-education-partners-two-eit-culture"
+        ]
+      ],
+      "update": "本期新增"
+    },
+    {
+      "id": "engage-vienna",
+      "name": "ENGAGE.EU Entrepreneurial Pathways · 维也纳",
+      "date": "",
+      "when": "待公布",
+      "country": "奥地利",
+      "city": "维也纳",
+      "venue": "",
+      "priority": "C",
+      "goals": [
+        "展示",
+        "合作"
+      ],
+      "sectors": [
+        "企业与创业"
+      ],
+      "status": "暂无开放申请",
+      "value": "官方页面目前显示没有开放中的申请，继续关注维也纳项目的窗口。",
+      "deadline": "",
+      "checked": "依据 12 月 21 日第六期周报。",
+      "sources": [
+        [
+          "ENGAGE.EU",
+          "https://www.engageuniversity.eu/engage-eu-entrepreneurial-pathways/"
+        ]
+      ],
+      "update": "本期新增"
     }
   ],
-  "nextReport": "2026-12-21",
+  "nextReport": "2026-12-28",
   "updatePlan": "每周一约 08:00（法国时间）",
   "scope": "法国及欧洲的企业交流、技术挑战、产业展会、演讲征集与跨国研发合作，含瑞士和意大利的企业需求。",
   "notices": [
-    {
-      "event": "engage",
-      "date": "2026-12-14",
-      "kind": "已提交",
-      "label": "ENGAGE.EU / 4YFN",
-      "note": "12 月 8 日已提交，14 日为延长后的截止日。等待英语评估与选拔结果。",
-      "time": "23:59 CET",
-      "focus": true
-    },
-    {
-      "event": "midi-mat",
-      "date": "2026-12-15",
-      "kind": "优惠截止",
-      "label": "MIDI MAT 参展优惠",
-      "note": "先验证行业方向，不必急于付费。"
-    },
-    {
-      "event": "mwc-challenge",
-      "date": "2026-12-16",
-      "kind": "开放申请",
-      "label": "MWC Open Innovation Challenge",
-      "note": "开始筛选企业挑战，核实 VAT 与技术方案资格。",
-      "focus": true
-    },
-    {
-      "event": "eurostars-12",
-      "date": "2026-12-17",
-      "kind": "开放申请",
-      "label": "Eurostars · Call 12",
-      "note": "核对法国资助条件和跨国伙伴。",
-      "focus": true
-    },
-    {
-      "event": "engage",
-      "date": "2026-12-17",
-      "kind": "预计结果",
-      "label": "ENGAGE.EU / 4YFN",
-      "note": "预计此前收到结果，留意学校邮件，无须重复申请。"
-    },
-    {
-      "event": "een-industrial-cyber",
-      "date": "2026-12-18",
-      "kind": "截止",
-      "label": "EEN · RDRDE20261118013",
-      "note": "工业网络安全试点征集。"
-    },
-    {
-      "event": "ai-community-days",
-      "date": "2026-12-20",
-      "kind": "截止",
-      "label": "AI Community Days Virtual · CFP",
-      "note": "提交法语或英语摘要，确认案例公开范围。",
-      "time": "23:59",
-      "focus": true
-    },
     {
       "event": "een-swiss-farm",
       "date": "2026-12-31",
@@ -2657,14 +2840,15 @@
       "date": "2027-01-03",
       "kind": "优惠截止",
       "label": "E-commerce Berlin Expo",
-      "note": "服务商早鸟票，可能提前售罄。"
+      "note": "服务商早鸟票，可能提前售罄。",
+      "focus": true
     },
     {
       "event": "waicf",
       "date": "2027-01-04",
       "kind": "截止",
       "label": "WAICF · Future AI Leaders",
-      "note": "核对青年专业人士资格及推荐信。",
+      "note": "要求 1 至 4 年 AI 相关工作经验，或相关专业最后一年学生，按真实经历判断。",
       "focus": true
     },
     {
@@ -2676,6 +2860,13 @@
       "focus": true
     },
     {
+      "event": "js-tech-paf",
+      "date": "2027-01-07",
+      "kind": "活动",
+      "label": "JS&Co · Tech PAF",
+      "note": "免费，图卢兹技术人脉。"
+    },
+    {
       "event": "devoxx",
       "date": "2027-01-10",
       "kind": "截止",
@@ -2684,13 +2875,21 @@
       "focus": true
     },
     {
+      "event": "salon-data-ia",
+      "date": "2027-01-10",
+      "kind": "截止",
+      "label": "Salon Data & IA · CFP",
+      "note": "取得客户授权，写明识别误差和人工审核成本。",
+      "time": "23:59",
+      "focus": true
+    },
+    {
       "event": "digital113",
       "date": "2027-01-12",
       "kind": "活动",
       "label": "Digital 113",
       "note": "非会员可免费参加。报名时核对地址。",
-      "time": "08:30–10:30",
-      "focus": true
+      "time": "08:30–10:30"
     },
     {
       "event": "cci-voeux",
@@ -2698,8 +2897,7 @@
       "kind": "活动",
       "label": "CCI Toulouse · Soirée des Vœux",
       "note": "提前核实名额与费用，准备三个可演示的业务案例。",
-      "time": "18:30–23:30",
-      "focus": true
+      "time": "18:30–23:30"
     },
     {
       "event": "ambassadeurs-ia",
@@ -2711,11 +2909,26 @@
       "focus": true
     },
     {
+      "event": "tech-pitch",
+      "date": "2027-01-15",
+      "kind": "截止",
+      "label": "tech&pitch",
+      "note": "只在符合 Deeptech 条件时申请。",
+      "focus": true
+    },
+    {
       "event": "agri-labellisation",
       "date": "2027-01-22",
       "kind": "截止",
       "label": "Agri Sud-Ouest Innovation · 2",
       "note": "请提前交材料，评审日为 2027-02-16。"
+    },
+    {
+      "event": "een-nl-ai-edu",
+      "date": "2027-01-25",
+      "kind": "截止",
+      "label": "EEN · TRNL20261207049",
+      "note": "EIT 项目截止日，合作意向需更早确认。"
     },
     {
       "event": "medfel",
@@ -2725,11 +2938,26 @@
       "note": "与免费专业观众报名分开。"
     },
     {
+      "event": "time-of-spain",
+      "date": "2027-02-01",
+      "kind": "活动",
+      "label": "Time of Spain",
+      "note": "展厅开放至 2 月 12 日，提前约好会面再出行。"
+    },
+    {
       "event": "ise",
       "date": "2027-02-02",
       "kind": "截止",
       "label": "ISE 技术供应商",
       "note": "采用供应商专门截止，非通用页头日期。"
+    },
+    {
+      "event": "club-aero",
+      "date": "2027-02-04",
+      "kind": "活动",
+      "label": "Club Aéro #6",
+      "note": "先确认软件服务商能否参加。",
+      "time": "08:30"
     },
     {
       "event": "advanced-factories",
@@ -2738,6 +2966,13 @@
       "kind": "截止",
       "label": "Advanced Factories 演讲",
       "note": "准备实际流程、使用结果和限制。"
+    },
+    {
+      "event": "af-startup-forum",
+      "date": "2027-02-21",
+      "kind": "截止",
+      "label": "Advanced Factories · Startup Forum",
+      "note": "工业创业路演申请。"
     },
     {
       "event": "anuga-foodtec",
@@ -2775,6 +3010,13 @@
       "label": "Eurostars · Call 12",
       "note": "跨国联合研发申请截止。",
       "time": "14:00"
+    },
+    {
+      "event": "hannover-tbcd",
+      "date": "2027-03-07",
+      "kind": "截止",
+      "label": "Hannover · B2B 配对",
+      "note": "注册截止，配对参与者可获免费门票。"
     },
     {
       "event": "sitl",

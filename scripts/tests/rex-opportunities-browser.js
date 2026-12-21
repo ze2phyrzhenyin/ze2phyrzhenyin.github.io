@@ -9,7 +9,7 @@ async () => {
  for (const grade of ['A','B']) {set('priority',grade);ok('medFEL in '+grade,visible().includes('medfel')===(grade==='A'));}
  $('#filters').reset();set('country','DE');set('sector','logistics');ok('combined filters',visible().length===data.events.filter(e=>e.country==='德国'&&e.sectors.includes('仓储与物流')).length);
  set('search','fruit');ok('keyword combination',visible().length===2);
- $('#filters').reset();set('search','thegra');ok('accent-insensitive search',visible().includes('itopp-robotics'));
+ $('#filters').reset();set('search','castellon');ok('accent-insensitive search',visible().includes('time-of-spain'));
  set('search','zzzz-not-found');ok('empty state',!$('#empty').hidden && $('#event-list').hidden);
  $('#empty-reset').click();ok('reset',visible().length===total);
  $('[data-view="new"]').click();ok('new additions',visible().length===data.events.filter(e=>e.update==='本期新增').length);

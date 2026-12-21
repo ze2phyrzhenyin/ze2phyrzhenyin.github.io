@@ -1,63 +1,64 @@
-# REX weekly report on business events and client opportunities · Issue 5
+# REX weekly report on business events and client opportunities · Issue 6
 
-Data as of 2026-12-14 (Europe/Paris). Period covered: 2026-12-14 to 2027-06-14.
+Data as of 2026-12-21 (Europe/Paris). Period covered: 2026-12-21 to 2027-06-21.
 
 Scope: Business meetings, technology challenges, trade fairs, calls for speakers and joint research across France and Europe, including requests from Switzerland and Italy.
 
-Issue 5 adds 23 entries since 7 December. Priorities are another paying client in France, industrial software partnerships and technical talks. An A rating calls for early action. Travel depends on confirmed meetings.
+Issue 6 adds 12 entries since 14 December. Sales effort goes to four lines: catalogue AI and e-commerce for tile makers (Time of Spain, VivaTech), warehouse and inspection software (LogiMAT, SITL, Global Industrie), AI video (ISE), and industrial automation and device testing (Hannover, Advanced Factories). The tile trade is the best place to repeat a paid project; AI video and the robot arm move forward through prototypes and specific partnerships. An A rating calls for early action. Travel depends on confirmed meetings.
 
-Based on the 14 December report. Check SITL taxes and Hispack early prices at checkout because pages disagree. Older entries retain their source dates. Eligibility, languages, costs and places have not all been rechecked. Travel, lodging and entry conditions remain unverified.
+Based on the 21 December report; registration pages and some actual forms were checked for the main events. The MWC challenge texts, some exhibitor prices and eligibility terms have not all been verified, and the Hispack page still shows placeholder text. Older entries retain their source dates. Travel, lodging and entry conditions remain unverified.
 
-No new public software tender is recommended for immediate action. The Angers hackathon remains excluded. No registrations, purchases or outreach were made for this update. The weekly research schedule is unchanged.
+The report mentions a Romanian glass recycler (automated sorting, contaminant detection, rated C) without a link to the original notice, so it is not listed. No new French public software tender is recommended for immediate action. No registrations, purchases or outreach were made. The weekly research schedule is unchanged.
 
-Under the existing Monday schedule, the next issue is expected on 21 December at about 08:00, Paris time.
+Under the existing Monday schedule, the next issue is expected on 28 December at about 08:00, Paris time.
 
-Each entry gives its source or review date. [Download the report of 7 December (in Chinese)](https://zhaoyang.fr/guides/rex-opportunities/archive/2026-12-07/report.md).
+Each entry gives its source or review date. [Download the report of 14 December (in Chinese)](https://zhaoyang.fr/guides/rex-opportunities/archive/2026-12-14/report.md).
 
 A: act now; B: attend if conditions are met; C: keep watching. Prices are in euros, excl. or incl. VAT as stated by the source. Demos, interviews and pilots are suggestions, not published purchasing needs.
 
 ## Next actions
 
-- Due 15 January at 23:59 · [Prepare an Ambassadeurs IA application](https://zhaoyang.fr/guides/rex-opportunities/en/#ambassadeurs-ia). Get the organisation’s consent. Use a shareable catalogue example to show French SMEs how to spot errors and arrange human review. The role is voluntary.
-- Opens 16 December · [Screen MWC technology challenges](https://zhaoyang.fr/guides/rex-opportunities/en/#mwc-challenge). Match catalogue extraction, inspections or work orders to a specific need. Check VAT and technical criteria. Online meetings are independent of the ENGAGE.EU application submitted on 8 December.
-- 14 January, 18:30–23:30 · [Register for the Toulouse business reception](https://zhaoyang.fr/guides/rex-opportunities/en/#cci-voeux). Check cost and places at MEETT. The partner leads conversations in French, while the technical lead brings three phone demos. Ask about tasks still done in Excel to find a second paying client.
+- 1–12 February · by appointment · [Book visits with Spanish tile makers](https://zhaoyang.fr/guides/rex-opportunities/en/#time-of-spain). 67 companies list their showrooms, opening dates and booking forms. Pick 5–8 willing to meet a software supplier, bring a one-collection catalogue demo and the anonymised tile client case, and travel only once meetings are confirmed.
+- Open · subject to review · [Apply for the Occitanie pavilion at VivaTech](https://zhaoyang.fr/guides/rex-opportunities/en/#vivatech-occitanie). The AD’OCC form accepts exhibitors and visitors. Enter one product only, AI catalogue digitisation or warehouse inspection management, with its maturity, target clients and existing French clients.
+- Supplier deadline 2 February · [Study the 3Cat AI short drama challenge](https://zhaoyang.fr/guides/rex-opportunities/en/#ise). Catalan public media want 90-second vertical short dramas generated from full series. List what the storyboard platform lacks in long-video understanding, editing and vertical reframing before deciding to apply with a prototype.
 
-- 14–15 Dec · Follow up on 4YFN and the robotics meeting. Watch for the English assessment and selection emails by the 17th. Confirm a place in Thégra and bring an inspection record to integrators.
-- 16 Dec · Screen MWC challenges and food industry pilots. Review the provider portal. Confirm access before going to Vergèze for the 11:00 discussion of AI trials.
-- 17 Dec · Check Eurostars requirements. Check French funding and co-financing terms. Establish whether farm data can be shared with the Swiss project.
-- 18–20 Dec · Finish the online AI talk proposal. Trace one catalogue error from its source through human review and correction. Submit by 20 December at 23:59.
-- 21–24 Dec · Prepare the AI ambassador application. Get organisational consent, gather client and warehouse evidence and outline a volunteer session for French SMEs.
-- 25–27 Dec · Draft the Devoxx proposal and prospect list. Explain the architecture for multimodal processing of 8,000 PDF pages. Group 2027 prospects and partners by industry, allowing time for coursework and delivery.
+- 21–22 Dec · Shortlist Time of Spain tile makers. Pick 5–8 of the 67 and prepare the anonymised tile client case with a one-collection catalogue demo.
+- 23–24 Dec · Fill in the VivaTech application. Choose one lead product and gather company details, maturity, target clients and evidence of French clients.
+- 25–27 Dec · Assess the 3Cat AI video challenge. Compare the storyboard platform with the brief on long-video understanding, cross-episode editing, character tracking and vertical reframing, and list the gaps.
+- 28–29 Dec · Write the Devoxx and Salon Data & IA abstracts. Both close on 10 January. Use the real error rates and review costs of the 8,000-page PDF catalogue pipeline, with the client’s permission.
+- 30–31 Dec · AI ambassador file and the Swiss farm project. Ambassadeurs IA closes 15 January at 23:59. Interest in the Swiss farm project is due 31 December; first check whether the data or modelling skills are there.
+- 1–3 Jan · Handle tickets about to expire. The free WAICF Expo Pass and the E-commerce Berlin supplier early-bird both end on 3 January.
 
 ## Applications, events and deadlines
 
-★ Checklist · 1/12 done
+★ Checklist · 0/9 done
 
-- 2026-12-14 23:59 CET · Submitted · ★ ENGAGE.EU / 4YFN. Submitted on 8 December. The extended deadline is 14 December. Follow the English assessment and selection result. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#engage)
-- 2026-12-15 · Offer ends · MIDI MAT exhibitor discount. Test the sector first; there is no need to rush into paying. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#midi-mat)
-- 2026-12-16 · Applications open · ★ MWC Open Innovation Challenge. Begin screening challenges and check VAT and solution requirements. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#mwc-challenge)
-- 2026-12-17 · Applications open · ★ Eurostars · Call 12. Check French funding terms and international partners. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#eurostars-12)
-- 2026-12-17 · Expected decision · ENGAGE.EU / 4YFN. Expect news by this date. Check university email without reapplying. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#engage)
-- 2026-12-18 · Deadline · EEN · RDRDE20261118013. Expressions of interest for the industrial security pilot. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#een-industrial-cyber)
-- 2026-12-20 23:59 · Deadline · ★ AI Community Days Virtual · CFP. Submit in French or English and verify publication rights. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#ai-community-days)
 - 2026-12-31 · Deadline · ★ EEN · RDRCH20261102001. Check data rights or farm economics expertise before expressing interest. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#een-swiss-farm)
 - 2027-01-03 · Offer ends · ★ WAICF · Expo Pass. End of the free Expo Pass offer. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#waicf)
-- 2027-01-03 · Offer ends · E-commerce Berlin Expo. Early supplier rate, subject to availability. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#ecommerce-berlin)
-- 2027-01-04 · Deadline · ★ WAICF · Future AI Leaders. Check professional eligibility and the reference requirement. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#waicf)
+- 2027-01-03 · Offer ends · ★ E-commerce Berlin Expo. Early supplier rate, subject to availability. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#ecommerce-berlin)
+- 2027-01-04 · Deadline · ★ WAICF · Future AI Leaders. Requires 1 to 4 years of AI-related work, or final-year students in a related field; judge from actual experience. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#waicf)
 - 2027-01-04 · Deadline · ★ Agri Sud-Ouest Innovation · 1. Submit beforehand for review on 2027-01-28. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#agri-labellisation)
+- 2027-01-07 · Event · JS&Co · Tech PAF. Free, Toulouse tech contacts. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#js-tech-paf)
 - 2027-01-10 · Deadline · ★ Devoxx France · CFP. Prepare the technical demo abstract and a case cleared for public use. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#devoxx)
-- 2027-01-12 08:30–10:30 · Event · ★ Digital 113. Free for non-members. Confirm the venue at registration. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#digital113)
-- 2027-01-14 18:30–23:30 · Event · ★ CCI Toulouse · Soirée des Vœux. Confirm availability and cost. Bring three working demos. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#cci-voeux)
+- 2027-01-10 23:59 · Deadline · ★ Salon Data & IA · CFP. Get the client’s permission; state extraction errors and human review costs. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#salon-data-ia)
+- 2027-01-12 08:30–10:30 · Event · Digital 113. Free for non-members. Confirm the venue at registration. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#digital113)
+- 2027-01-14 18:30–23:30 · Event · CCI Toulouse · Soirée des Vœux. Confirm availability and cost. Bring three working demos. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#cci-voeux)
 - 2027-01-15 23:59 · Deadline · ★ Ambassadeurs IA 2027–2028. Secure organisational consent and submit a volunteer outreach plan. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#ambassadeurs-ia)
+- 2027-01-15 · Deadline · ★ tech&pitch. Apply only if the deeptech criteria are met. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#tech-pitch)
 - 2027-01-22 · Deadline · Agri Sud-Ouest Innovation · 2. Submit beforehand for review on 2027-02-16. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#agri-labellisation)
+- 2027-01-25 · Deadline · EEN · TRNL20261207049. EIT deadline; partner interest must be confirmed earlier. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#een-nl-ai-edu)
 - 2027-01-31 · Deadline · medFEL regional pavilion. Separate from free trade visitor registration. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#medfel)
+- 2027-02-01 · Event · Time of Spain. Showrooms open until 12 February; book meetings before travelling. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#time-of-spain)
 - 2027-02-02 · Deadline · ISE technology suppliers. Uses the deadline specific to suppliers; the page header shows a different, general date. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#ise)
+- 2027-02-04 08:30 · Event · Club Aéro #6. Check first that a software provider may attend. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#club-aero)
 - 2027-02-07 23:59:59 CET · Deadline · Advanced Factories call for speakers. Prepare the real process, results in use and limits. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#advanced-factories)
+- 2027-02-21 · Deadline · Advanced Factories · Startup Forum. Industrial startup pitch application. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#af-startup-forum)
 - 2027-02-22 · Planning target · Anuga FoodTec · B2B. Use the earlier EEN date. The platform shows 26 February. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#anuga-foodtec)
 - 2027-02-22 · Deadline · Agri Sud-Ouest Innovation · 3. Submit beforehand for review on 2027-03-18. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#agri-labellisation)
 - 2027-02-25 23:59 CET · Deadline · CONTACT Leipzig. Free industrial meetings, bookable in advance. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#contact-leipzig)
 - 2027-02-25 · Planning target · MWC · b2match. Use the earlier platform date. Another page lists 12 March. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#mwc-challenge)
 - 2027-03-04 14:00 · Deadline · Eurostars · Call 12. Joint international R&D applications close. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#eurostars-12)
+- 2027-03-07 · Deadline · Hannover · B2B matchmaking. Registration closes; matchmaking participants get a free ticket. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#hannover-tbcd)
 - 2027-03-08 · Offer ends · SITL. Check the VAT-inclusive total beforehand. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#sitl)
 - 2027-04-05 · Deadline · Agri Sud-Ouest Innovation · 4. Submit beforehand for review on 2027-04-29. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#agri-labellisation)
 - 2027-04-06 12:00 · Deadline · France 2030 · Défi Flagships. Look for a technical role in a consortium. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#flagships)
@@ -66,10 +67,11 @@ A: act now; B: attend if conditions are met; C: keep watching. Prices are in eur
 
 ## Travel choices
 
-- 2–5 Feb · ISE · FRUIT LOGISTICA · Occitanie Innov: The technical lead prioritises online ISE meetings and visits Alès for booked discussions. The partner visits Berlin.
-- 1–4 Mar · 4YFN · MWC · CONTACT: Travel to Barcelona if selected or matched. The partner visits Leipzig only for confirmed meetings. Online matching runs 8–12 March.
+- 1–5 Feb · Time of Spain · ISE · Club Aéro · Occitanie Innov · FRUIT LOGISTICA: With only one long trip in early February, the Spanish tile makers come first, combined with ISE if meetings are booked. Club Aéro and Alès are both on 4 February; Toulouse wins once access is confirmed. The partner decides on Berlin based on the farm trade.
+- 1–4 Mar · MWC · 4YFN · CONTACT: Go to Barcelona only with meetings; online matching runs 8–12 March. The partner visits Leipzig only for confirmed meetings.
 - 15–19 Mar · Global Industrie · LogiMAT · FIGAN: Choose Lyon or Stuttgart according to manufacturing or warehousing meetings. The partner goes to Zaragoza.
 - 23–26 Mar · SITL · Machineering: The technical lead prioritises Paris. The partner joins or goes to Brussels based on client meetings.
+- 31 Mar–9 Apr · Advanced Factories · Salon Data & IA · Hannover · Devoxx: Accepted talks come first. Hannover’s online meetings run until 23 April, so Devoxx in Paris does not cost the industrial matchmaking.
 - 26–27 May · Expo FoodTech · Advanced Engineering: Choose Bilbao for an accepted talk or Ghent for confirmed hardware meetings. The partner covers food industry cooperation.
 - 2–3 Jun · DELIVER Europe · EMAF: Split Amsterdam and the Porto area according to supplier fees, retail logistics meetings and equipment goals.
 
@@ -77,9 +79,19 @@ A: act now; B: attend if conditions are met; C: keep watching. Prices are in eur
 
 A one-page company profile in French, a three-minute project pitch, a five-minute hands-on demo and a one-page record of actual results.
 
+### Tiles & building materials
+
+For: Time of Spain · VivaTech · E-commerce Berlin
+
+Demo: PDF catalogues, specifications, images, collections and colours, distributor price lists, stock and orders.
+
+Question: How do you distribute and update product catalogues across your international distributors?
+
+Pilot: Turn one tile collection’s catalogue into a structured product base and online display; extend according to extraction accuracy and distributor feedback.
+
 ### Agriculture & food
 
-For: Anuga FoodTec · SIVAL · CFIA · FRUIT LOGISTICA · medFEL
+For: Anuga FoodTec · CFIA · FRUIT LOGISTICA · medFEL
 
 Demo: Incoming goods from suppliers or farmers, batches, received weight, stock, sorting or processing, dispatch and documents.
 
@@ -89,7 +101,7 @@ Pilot: One product category, one warehouse, one process. Until the farming modul
 
 ### Warehousing & logistics
 
-For: CCI Toulouse · CONTACT · SITL · LogiMAT · DELIVER Europe
+For: CCI Toulouse · Hannover B2B · CONTACT · SITL · LogiMAT
 
 Demo: Goods in, product identification, inspection results, locations and stock, orders, goods out and dispatch records.
 
@@ -99,7 +111,7 @@ Pilot: One of: order import, generation of shipping documents, linking inspectio
 
 ### Talks and startup applications
 
-For: Ambassadeurs IA · AI Community Days · Devoxx France · Advanced Factories · CRECE
+For: Ambassadeurs IA · Salon Data & IA · Devoxx France · Advanced Factories · CRECE
 
 Demo: The business problem, the previous process, the functions built, the actual scope of use, measured results and limits.
 
@@ -109,92 +121,47 @@ Pilot: Give separate evidence for internal use, user trials and paying customers
 
 ## Events and opportunities
 
-### Power electronics and robotics at ITOPP
-
-15 Dec 2026 · 13:30–17:30 · France · Thégra · ITOPP, 1160 route de Miers · A (act now)
-Goals: clients, partnerships. Status: registration required, limited places. Update: carried forward.
-
-- Why it matters: AD’OCC, Cauvaldex and Mecanic Vallée host Power’Occ, a CEA demonstration, Captronic, a regional robotics discussion and an ITOPP tour at 16:00.
-- Registration and deadlines: The event page links to registration and car sharing. Fee and remaining places unconfirmed.
-- Pilot scope: Show integrators the inspection and work-order software. Discuss collecting measurements, reporting and writing results back to the database. Arm controls, electrical work and certification need specialist partners.
-- Sources and checks: From issue 5 of 14 December.
-
-[AD’OCC](https://www.agence-adocc.com/-evenements-/rdv-de-leco-osez-lautoconsommation-collective-796/) · [AD’OCC · Microsoft Forms](https://forms.cloud.microsoft/pages/responsepage.aspx?id=5hE9daj35UiPieK-rk0yUgrXV1BR_clMp79DfXMlv0RUMDhUSjZCMVpIMTkwMUpJQjlKSDNKRExQMy4u&route=shorturl)
-
-### La Mêlée · Members’ breakfast
-
-15 Dec 2026 · France · Montpellier · C (keep watching)
-Goals: partnerships. Status: check membership terms. Update: new this issue.
-
-- Why it matters: Confirm membership and places before attending.
-- Sources and checks: From issue 5 of 14 December.
-
-[La Mêlée · Agenda](https://lamelee.com/evenements/)
-
-### AI trials for food-processing SMEs
-
-16 Dec 2026 · 08:45–13:00 · France · Vergèze · Caveau d’Héraclès · A (act now)
-Goals: clients, partnerships. Status: supplier eligibility unconfirmed. Update: carried forward.
-
-- Why it matters: AD’OCC and AREA Occitanie host industry cases and EDIH OccitanIA. At 11:00 companies identify trials they want to run. The winery visit starts at 12:00.
-- Registration and deadlines: Registration form available. Ask elodie.ledrean@agence-adocc.com or anne.chassang@areaoccitanie.com about fees and supplier eligibility.
-- Next step: The form is accessible. Confirm supplier access and remaining places. Listen for proposed AI trials at 11:00.
-- Pilot scope: Split technical and industry interviews between the partners. Demonstrate stock, quality checks and exceptions. Pilot one manual record in one workshop.
-- Sources and checks: From issue 5 of 14 December.
-
-[AD’OCC](https://www.agence-adocc.com/-evenements-/rdv-de-leco-ia-et-performance-des-pme-agroalimentaires-des-solutions-concretes-pour-vos-metiers/) · [AD’OCC · Microsoft Forms](https://forms.cloud.microsoft/pages/responsepage.aspx?id=5hE9daj35UiPieK-rk0yUgrXV1BR_clMp79DfXMlv0RUREUzVk1HQTlRMFRHUktQRkdNU0VFUTNHNy4u&route=shorturl)
-
-### JS&Co · Optimiser son SEO
-
-16 Dec 2026 · 19:00–22:00 · France · Toulouse · B (attend if conditions are met)
-Goals: clients, partnerships. Status: free meetup. Update: carried forward.
-
-- Why it matters: An evening at La Cantine on search visibility for company websites. Check travel time after the event near Montpellier.
-- Sources and checks: From issue 5 of 14 December.
-
-[La Mêlée](https://lamelee.com/evenement/meetup-jsco-optimiser-son-seo-par-sami-touihri/)
-
-### Masterclass · Trouver ses premiers clients
-
-17 Dec 2026 · France · Toulouse · B (attend if conditions are met)
-Goals: clients, partnerships. Status: paid course. Update: carried forward.
-
-- Why it matters: Client acquisition training for founders, €90 excl. VAT or €108 incl. VAT.
-- Sources and checks: From the 7 December report (issue 4).
-
-[CCI Toulouse](https://www.toulouse.cci.fr/produit/masterclass-trouver-ses-premiers-clients)
-
 ### Agri Sud-Ouest Innovation · Labellisation
 
 First submission before 4 Jan 2027 · France · Online · B (attend if conditions are met)
-Goals: funding, partnerships. Status: four submission rounds. Update: new this issue.
+Goals: funding, partnerships. Status: four submission rounds. Update: carried forward.
 
 - Why it matters: Cluster experts assess agrifood innovation, give feedback and identify partners and funding options. The label does not guarantee funding.
 - Registration and deadlines: Submit before 4 Jan, 22 Jan, 22 Feb or 5 Apr 2027 for reviews on 28 Jan, 16 Feb, 18 Mar or 29 Apr respectively.
-- Cost: Free for members. Check non-member eligibility and membership fees.
-- Sources and checks: From issue 5 of 14 December.
+- Cost: The certification rules require at least one consortium member with paid-up membership. Standard certification is free for members; extra coaching may be charged.
+- Sources and checks: From issue 6 of 21 December.
 
 [Agri Sud-Ouest Innovation](https://agrisudouest.com/labelliser-son-projet/)
 
+### JS&Co · Tech PAF de nouvelle année
+
+7 Jan 2027 · France · Toulouse · B (attend if conditions are met)
+Goals: partnerships. Status: free. Update: new this issue.
+
+- Why it matters: New Year evening of the Toulouse JavaScript community, a chance to meet local developers and tech teams.
+- Sources and checks: From issue 6 of 21 December.
+
+[La Mêlée](https://lamelee.com/evenement/tech-paf-de-nouvelle-annee-de-jsco/)
+
 ### SIVAL
 
-12–14 Jan 2027 · France · Angers · Parc des Expositions · A (act now)
-Goals: clients, partnerships. Status: free registration. Update: carried forward.
+12–14 Jan 2027 · France · Angers · Parc des Expositions · B (attend if conditions are met)
+Goals: clients, partnerships. Status: free registration. Update: priority updated.
 
 - Why it matters: Growers, cooperatives, producer organisations and agricultural suppliers: the place to test demand for management software.
-- Who goes, in what role: We both attend and introduce ourselves in our actual roles: farm operator and software supplier.
+- Who goes, in what role: The related hackathon has been ruled out, so no trip to Angers is planned this issue. If the partner has a separate farming business need, they can check trade visitor eligibility themselves.
 - Registration and deadlines: Trade visitor registration for 2027 is open. The form distinguishes producers, suppliers, cooperatives and students, and there is a platform for booking visits and meetings with exhibitors.
 - Cost: Free for trade visitors.
 - Eligibility: Free trade entry does not mean a free stand.
 - Next step: Register under the category that applies to us, shortlist target companies and prepare a batch-to-dispatch demo.
-- Sources and checks: SIVAL’s free trade visitor badge and the 12–14 January dates checked on 24 November. The visitor categories are as recorded from the form on 16 November.
+- Sources and checks: From issue 6 of 21 December.
 
 [Official 2027 registration](https://angers.a-p-c-t.net/SIVAL/2027/preenregistrement?lang=fr) · [Organiser’s information](https://www.sival-angers.com/demandez-votre-badge-pour-le-sival/)
 
 ### Digital 113 · Quoi de neuf cluster : spécial plan d’action 2027
 
 12 Jan 2027 · 08:30–10:30 · France · Toulouse · A (act now)
-Goals: clients, partnerships. Status: free for members and guests. Update: new this issue.
+Goals: clients, partnerships. Status: free for members and guests. Update: carried forward.
 
 - Why it matters: At this breakfast on the 2027 programme, explore introductions, industry projects and technical partnerships before joining the cluster.
 - Registration and deadlines: Check the venue when registering. The members’ event on 26 January is separate.
@@ -234,7 +201,7 @@ Goals: clients, partnerships. Status: subject to approval. Update: carried forwa
 ### Soirée des Vœux des Forces Économiques 2027
 
 14 Jan 2027 · 18:30–23:30 · France · Toulouse · MEETT, Aussonne · A (act now)
-Goals: clients, partnerships. Status: registration link available. Update: new this issue.
+Goals: clients, partnerships. Status: registration link available. Update: carried forward.
 
 - Why it matters: CCI Toulouse Haute-Garonne, MEDEF, UIMM Occitanie and FBTP31 bring local owners, decision makers and associations together. Seek production, quality, building materials and quoting leads.
 - Who goes, in what role: Attend together. The partner leads business conversations in French. The technical lead shows warehouse work orders, catalogues and quotes, and AI document review on a phone.
@@ -248,7 +215,7 @@ Goals: clients, partnerships. Status: registration link available. Update: new t
 ### Ambassadeurs IA 2027–2028 · France
 
 Apply by 15 Jan 2027 at 23:59 · France · Online · A (act now)
-Goals: visibility, partnerships. Status: volunteer applications open. Update: new this issue.
+Goals: visibility, partnerships. Status: volunteer applications open. Update: carried forward.
 
 - Why it matters: DGE opened the call on 11 December. Help SMEs identify practical AI uses and find technical and public support. Build local industry ties and practise speaking in French.
 - Who goes, in what role: Apply in the actual role of REX technical and product project lead, with the organisation’s consent.
@@ -285,7 +252,7 @@ Goals: clients, partnerships. Status: subject to approval. Update: carried forwa
 ### La Mêlée · Digital transformation in local government
 
 21 Jan 2027 · France · Online · B (attend if conditions are met)
-Goals: partnerships. Status: online session. Update: new this issue.
+Goals: partnerships. Status: online session. Update: carried forward.
 
 - Why it matters: Explore public sector software needs and cross-department workflows.
 - Sources and checks: From issue 5 of 14 December.
@@ -305,17 +272,27 @@ Goals: clients, partnerships. Status: visitor terms to check. Update: carried fo
 ### Digital Apéro des Vœux à Toulouse
 
 26 Jan 2027 · 12:00–14:00 · France · Toulouse · C (keep watching)
-Goals: visibility, partnerships. Status: members only. Update: new this issue.
+Goals: visibility, partnerships. Status: members only. Update: carried forward.
 
 - Why it matters: New members can pitch. Non-members should choose the open breakfast on 12 January.
 - Sources and checks: From issue 5 of 14 December.
 
 [Digital 113](https://www.digital113.fr/event/digital-apero-des-voeux-a-toulouse-178/register)
 
+### La Mêlée · Cérémonie des vœux 2027
+
+27 Jan 2027 · France · Toulouse · B (attend if conditions are met)
+Goals: clients, partnerships. Status: members’ event, paid. Update: new this issue.
+
+- Why it matters: New Year reception of the Toulouse digital business association. Check the cost and whether non-members can attend.
+- Sources and checks: From issue 6 of 21 December.
+
+[La Mêlée](https://lamelee.com/evenement/ceremonie-des-voeux-2027-2/)
+
 ### AD’OCC · Risk management in agrifood
 
 28 Jan 2027 · France · Online · B (attend if conditions are met)
-Goals: partnerships. Status: webinar. Update: new this issue.
+Goals: partnerships. Status: webinar. Update: carried forward.
 
 - Why it matters: Explore how farms anticipate and record production and supply chain risks.
 - Sources and checks: From issue 5 of 14 December.
@@ -325,35 +302,54 @@ Goals: partnerships. Status: webinar. Update: new this issue.
 ### FOSDEM 2027
 
 30–31 Jan 2027 · Belgium · Brussels · B (attend if conditions are met)
-Goals: visibility, partnerships. Status: main-track call closed. Update: carried forward.
+Goals: visibility, partnerships. Status: free, no registration; talk and stand submissions have closed. Update: carried forward.
 
 - Why it matters: Open source, systems implementation and engineering talks; a place to find technical partners.
 - Who goes, in what role: I submit engineering work that can be published as open source.
 - Registration and deadlines: The main-track call closed on 16 November 2026; each devroom has its own deadline, as shown in the submission system.
 - Cost: Free to attend, no registration needed.
 - Eligibility: Technical talks only; not the place for a REX sales pitch.
-- Next step: The tracked devroom deadline has passed. Keep the visitor option.
-- Sources and checks: From the 30 November report (issue 3).
+- Next step: Useful for technical exchange, not a prospecting priority.
+- Sources and checks: From issue 6 of 21 December.
 
 [Official calendar](https://fosdem.org/2027/calendar/) · [Main-track submissions](https://pretalx.fosdem.org/fosdem-2027/cfp)
+
+### Time of Spain 2027
+
+1–12 Feb 2027 · Spain · Castellón · Manufacturers’ own showrooms · A (act now)
+Goals: clients, partnerships. Status: bookings open, confirmed by each company. Update: new this issue.
+
+- Why it matters: Run by ASCER, the Spanish ceramic tile manufacturers’ association; the dates were confirmed again in mid-December. 67 tile makers host visitors in their own showrooms, so visits can be chosen and booked one by one. The tile client project (PDF catalogue extraction, product database, tile visualiser, B2B ordering) can be shown to other manufacturers in the same trade; part of it is still being built and tested.
+- Who goes, in what role: Book as a French software and AI supplier, not as a tile buyer.
+- Registration and deadlines: The site lists 67 showrooms, opening dates and booking links. The form lets you choose a date, describe your company and what you want to discuss; the manufacturer confirms by email. No common deadline was found; each company decides how many visits it accepts.
+- Cost: No fee was found for booking. Whether a company will meet a software supplier, the language and the travel costs are checked one by one.
+- Eligibility: The list only shows who takes part this year; it does not mean any of them has announced a software purchase.
+- Next step: First confirm 5–8 manufacturers willing to talk to a software supplier, then decide whether to go. First candidates: Argenta Cerámica (Vila-real, 1–5 Feb), Aparici, Apavisa, Dune (all in Sant Joan de Moró, 1–12 Feb), Baldocer (Vilafamés, 1–12 Feb), Colorker (L’Alcora, 1–12 Feb), Cifre Cerámica (Onda, 1–5 Feb), Ecoceramic (Onda, 1–12 Feb), Cerámica Mayor (Almassora, 1–11 Feb).
+- People to meet: Product data and export sales managers (catalogue digitisation), marketing and product presentation managers (interactive 3D tile display), international sales managers (multilingual distributor portal), commercial and operations directors (B2B quotes and orders), IT and supply chain managers (stock and product data sync).
+- What to demo: One tile collection, from PDF catalogue to structured product base to interactive online display, with the extraction errors and the human review log. The client case is anonymised or used with permission.
+- Opening question: How do you currently distribute and update product catalogues across your international distributors?
+- Pilot scope: Take one collection, turn its PDF catalogue into a structured database and an online product display, then decide on a wider rollout from accuracy and client feedback.
+- Sources and checks: From issue 6 of 21 December.
+
+[Exhibitor list and booking](https://www.timeofspain.com/) · [Booking form example · Argenta Cerámica](https://www.timeofspain.com/showroom/argenta-ceramica)
 
 ### ISE Open Innovation Challenge
 
 2–4 Feb 2027 in person; 9–11 Feb online · Spain · Barcelona · A (act now)
-Goals: clients, partnerships. Status: supplier registration open. Update: carried forward.
+Goals: clients, partnerships. Status: 22 public challenges, supplier registration open. Update: status update.
 
 - Why it matters: Technology challenges set by companies and thirty-minute meetings, organised by ACCIÓ and the EEN; each challenge states a specific problem, which makes it possible to judge the chances of a pilot.
 - Who goes, in what role: I select a challenge and submit a proposal as technology supplier.
 - Registration and deadlines: Registration for technology suppliers is open until 2 February 2027. In-person meetings run from 2 to 4 February, online meetings from 9 to 11 February.
-- Cost: B2B matchmaking is free and can be done entirely online. A company with at least one in-person meeting scheduled receives an ISE pass.
+- Cost: B2B meetings are free and can all be held online. Companies with at least one in-person meeting get an ISE congress pass.
 - Eligibility: The company must have a VAT number and a specific technical proposal, product or R&D result that answers a challenge; consultancy alone or general contract software development does not qualify. One registration per organisation, two people at most per meeting.
-- Next step: The 30 November report counted 19 challenges, 14 tagged AI and 15 tagged proof of concept or pilot. Use a working product to address a specific challenge, starting with online meetings.
+- Next step: 22 challenges are published, 16 of them involving AI. Closest to existing work: 3Cat (Catalan public media) wants AI-generated short drama clips, rated A; rated B are Gestmusic (historic 2D footage turned into 3D immersive experiences), ZIGURAT (automatic analysis of administrative workflows), ZIGURAT (AI check of consistency between teacher feedback and grades) and betevé (city knowledge base and media search). Answer with a specific product or prototype, not the general company profile.
 - People to meet: Business and technical leads of the published challenges, according to the needs actually posted.
 - Opening question: Is this a paid pilot, joint R&D or an exploratory conversation? Who signs off the result?
-- Pilot scope: Choose a problem that existing technology can solve and agree the data, deliverables and acceptance scope; cost hardware, on-site installation and equipment integration separately.
-- Sources and checks: From the 30 November report (issue 3).
+- Pilot scope: 3Cat supplies full multi-episode series and wants a system that follows plots and characters across episodes, picks clips from different episodes and assembles a coherent 90-second vertical short drama, converts 16:9 to 9:16 automatically and keeps human editing and review. The storyboard platform already handles plot and shot composition, but long-video understanding, automatic editing of existing footage, character tracking and vertical reframing would need new work; the current platform cannot be presented as meeting the brief. Start with a small automatic editing prototype on properly licensed test footage and record the time taken by manual editing against AI-assisted editing.
+- Sources and checks: From issue 6 of 21 December; the official rules were checked again.
 
-[Registration and participation rules](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72118) · [Rules for technology suppliers](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72118/how-it-works) · [Published technology challenges](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72120) · [ISE · Challenges](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72120)
+[Registration and participation rules](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72118) · [Rules for technology suppliers](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72118/how-it-works) · [Published technology challenges](https://www.b2match.com/e/ise-2027-open-innovation-challenge/components/72120) · [3Cat · AI short drama challenge](https://www.b2match.com/e/ise-2027-open-innovation-challenge/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjI3ODc1Ng==)
 
 ### FRUIT LOGISTICA
 
@@ -390,13 +386,36 @@ Goals: visibility, partnerships. Status: places to be confirmed. Update: carried
 ### Occitanie Innov · Rencontres entreprises
 
 4 Feb 2027 · 08:30–17:00 · France · Alès · IMT Mines Alès · A (act now)
-Goals: partnerships. Status: innovation reviews and meetings. Update: new this issue.
+Goals: partnerships. Status: innovation reviews and meetings. Update: carried forward.
 
 - Why it matters: IMT Mines Alès, Alès Myriapolis, Le Gard Rhodanien and AD’OCC connect companies with researchers. Use Diag’Innov to discuss machine vision, robot arm software, industrial data platforms and farm automation.
 - Registration and deadlines: Confirm fees, booking procedure and places.
 - Sources and checks: From issue 5 of 14 December.
 
 [AD’OCC](https://www.agence-adocc.com/-evenements-/occitanie-innov-sinvite-aux-rencontres-entreprises/)
+
+### Club Aéro #6 · Excellence opérationnelle
+
+4 Feb 2027 · 08:30 · France · Plaisance-du-Touch · Domaine Mas Tolosa · A (act now)
+Goals: clients, partnerships. Status: eligibility to be confirmed with the organiser. Update: new this issue.
+
+- Why it matters: Organised by the industrial software integrator 4CAD Group on production ramp-up, quality control and operational excellence in aerospace manufacturing, with digital demos, experience sharing, panels and technical workshops. A way to learn what aerospace manufacturers need from software, find integration partners and build up industry knowledge for the machine vision and robot arm projects.
+- Eligibility: Aimed mainly at aerospace manufacturers and hosted by a software supplier. Whether REX, another software provider, may attend must be confirmed first; do not register as an aerospace manufacturer.
+- Next step: Write to ask about eligibility first. It falls on the same day as Occitanie Innov in Alès; if attendance is confirmed, stay in the Toulouse area.
+- Sources and checks: From issue 6 of 21 December.
+
+[4CAD Group · Event and registration](https://www.4cadgroup.com/fr/evenements/club-aero-2027-excellence-operationnelle-toulouse)
+
+### tech&pitch
+
+4 Feb 2027 · France · Grenoble · C (keep watching)
+Goals: funding, visibility. Status: applications open. Update: new this issue.
+
+- Why it matters: Deeptech startup pitch at Tech-Fest.
+- Eligibility: For seed or pre-seed deeptech startups. REX’s custom software business does not necessarily qualify; no stretched application just to pitch.
+- Sources and checks: From issue 6 of 21 December.
+
+[tech&pitch](https://www.tech-fest.fr/fr/content/tech-pitch)
 
 ### SIPRHO
 
@@ -431,10 +450,10 @@ Goals: visibility, partnerships. Status: expo Pass and Future AI Leaders. Update
 ### E-commerce Berlin Expo
 
 17–18 Feb 2027 · Germany · Berlin · B (attend if conditions are met)
-Goals: clients, partnerships. Status: early-bird supplier ticket. Update: carried forward.
+Goals: clients, partnerships. Status: early-bird supplier ticket. Update: ticket update.
 
-- Why it matters: Use the catalogue and online sales case to approach distributors. Early-bird supplier tickets cost €49 excl. VAT through 3 January or until sold out.
-- Sources and checks: From the 30 November report (issue 3).
+- Why it matters: Catalogue and e-commerce cases suit a search for distributors. Early-bird supplier ticket €49 excl. VAT (€58.31 incl. VAT) until 3 January or until this tier sells out.
+- Sources and checks: From issue 6 of 21 December.
 
 [E-commerce Berlin Expo](https://ecommerceberlin.com/visit)
 
@@ -453,7 +472,7 @@ Goals: clients, partnerships. Status: business matchmaking open. Update: carried
 ### La Mêlée · Local government data management
 
 25 Feb 2027 · France · Online · B (attend if conditions are met)
-Goals: partnerships. Status: online session. Update: new this issue.
+Goals: partnerships. Status: online session. Update: carried forward.
 
 - Why it matters: Explore data quality, sharing and traceability needs in public services.
 - Sources and checks: From issue 5 of 14 December.
@@ -463,15 +482,15 @@ Goals: partnerships. Status: online session. Update: new this issue.
 ### ENGAGE.EU / 4YFN
 
 1–4 Mar 2027 · Spain · Barcelona · A (act now)
-Goals: visibility, partnerships, funding. Status: submitted 8 December, awaiting selection. Update: status update.
+Goals: visibility, partnerships, funding. Status: applications closed, on the waiting list. Update: status update.
 
 - Why it matters: The university Growth Pathway offers pitching, showcases and international networking. The MWC challenges have a separate application.
 - Who goes, in what role: I ask about eligibility in my actual capacity: first-year MIAGE master’s student at UT Capitole and developer on REX. Whether that meets the definition of an active co-founder is for the university or the organiser to confirm.
 - Registration and deadlines: Applications extended to 14 December at 23:59 CET. Selection expected by 17 December. The 4YFN Awards closed on 26 October. The original speaker deadline was 5 November.
 - Cost: Selected projects receive a four-day ticket; travel support is only a possibility. The original report recorded an ordinary self-funded ticket at €399 incl. VAT; recheck the current price before buying.
 - Eligibility: The active co-founder must be affiliated with the university, and the team needs a matching university incubation or acceleration record, a working MVP, real-world validation and fluent English. I am not currently a REX shareholder; working on the development and being enrolled at UT Capitole do not automatically make me an active co-founder. Ask Léa or the university to confirm the applying team and roles.
-- Next step: Follow the English assessment and selection emails. No need to reapply.
-- Sources and checks: From issue 5 of 14 December.
+- Next step: Await the waiting list result; no need to apply again. Eligibility, tickets and selection for MWC business matching are assessed separately.
+- Sources and checks: From issue 6 of 21 December.
 
 [ENGAGE rules and application](https://www.engageuniversity.eu/engage-eu-startup-growth-pathway-4yfn-barcelona-2027/) · [4YFN website](https://www.4yfn.com/)
 
@@ -492,16 +511,17 @@ Goals: partnerships. Status: open. Update: carried forward.
 ### MWC Open Innovation Challenge 2027
 
 1–4 Mar 2027 · Spain · Barcelona · A (act now)
-Goals: clients, partnerships. Status: provider applications open 16 December. Update: new this issue.
+Goals: clients, partnerships. Status: supplier registration open, 34 participants listed. Update: status update.
 
-- Why it matters: ACCIÓ and EEN publish corporate challenges. Approved providers request 30-minute meetings that companies can accept or decline. This route is independent of ENGAGE.EU selection.
+- Why it matters: ACCIÓ and EEN publish company technology challenges. Once approved, suppliers can request 30-minute one-to-one meetings, which the challenge owner accepts or declines. Participants are tagged AI (28), digital twins (15), robotics (12) and manufacturing and Industry 4.0 (9); the categories overlap and are not 34 verified purchase needs.
 - Registration and deadlines: On site 1–4 March, online 8–12 March. Plan for 25 February as listed on the main page, despite 12 March in other guidance.
 - Cost: Matchmaking is free. Check venue admission separately.
 - Eligibility: A company VAT number and a specific solution to a challenge are required. Consulting, marketing or bespoke development alone does not qualify.
 - Next step: Look for catalogue extraction, warehouse inspections and work orders, or interactive product displays. Describe maturity honestly and distinguish bespoke work from standard products. Online meetings remain possible without university selection.
-- Sources and checks: From issue 5 of 14 December.
+- People to meet: Companies with named representatives: Deutsche Bahn / DB mindbox (startup scouting), ENEL (European innovation hub), Talgo (corporate venturing), Fluidra (innovation projects), Sacyr (open innovation), LG Electronics (open innovation), Repsol (open innovation analysis), Turkish Airlines (digital innovation). Possible topics are inferred from their industries; the full challenge texts have not all been retrieved.
+- Sources and checks: From issue 6 of 21 December.
 
-[ACCIÓ · b2match](https://www.b2match.com/e/mwc-open-innovation-challenge-2027)
+[ACCIÓ · b2match](https://www.b2match.com/e/mwc-open-innovation-challenge-2027) · [How it works](https://www.b2match.com/e/mwc-open-innovation-challenge-2027/components/72131/how-it-works)
 
 ### CONTACT · Business Meetings
 
@@ -516,12 +536,12 @@ Goals: clients, partnerships. Status: free matchmaking. Update: carried forward.
 ### Eurostars · Call 12
 
 Apply by 4 Mar 2027 at 14:00 · Europe · Online · B (attend if conditions are met)
-Goals: funding, partnerships. Status: opens 17 December. Update: new this issue.
+Goals: funding, partnerships. Status: open, closes 4 March at 14:00. Update: status update.
 
 - Why it matters: Consider cross-border R&D and commercialisation in machine vision, robot arm software or agricultural data products. Routine web and bespoke development are poor fits.
 - Cost: This issue reports support of up to 40% of eligible R&D costs for qualifying French SMEs. Contact the regional Bpifrance innovation adviser early to check national terms and capacity to cover the balance.
 - Eligibility: An innovative SME must lead at least two independent organisations from at least two eligible countries, with a clear technological innovation.
-- Sources and checks: From issue 5 of 14 December.
+- Sources and checks: From issue 6 of 21 December.
 
 [Eureka · Eurostars 12](https://www.eurekanetwork.org/programmes-and-calls/eurostars/eurostars-call-12-for-projects-deadline-march-2027/) · [MyEurekaProject](https://myeurekaproject.org/competition/31/overview)
 
@@ -651,7 +671,7 @@ Goals: clients, partnerships. Status: early professional rate available. Update:
 ### Machineering
 
 24–26 Mar 2027 · Belgium · Brussels · Brussels Expo · B (attend if conditions are met)
-Goals: clients, partnerships. Status: visitor terms to confirm. Update: new this issue.
+Goals: clients, partnerships. Status: visitor terms to confirm. Update: carried forward.
 
 - Why it matters: Show warehousing, inspection records and software interfaces to procurement, production, maintenance, quality and supply chain managers. Ask for exhibitor terms.
 - Sources and checks: From issue 5 of 14 December.
@@ -668,7 +688,7 @@ Goals: visibility, clients, partnerships. Status: subject to approval. Update: c
 - Registration and deadlines: The call for speakers is open until 7 February 2027, 23:59:59 CET; whether visitor tickets are on sale is not yet confirmed.
 - Cost: Applying to speak is free (first-survey data); visitor tickets and travel extra.
 - Eligibility: The first survey records English or Spanish as the working languages and attachments of at most 8 pages or 16 MB; real cases are wanted, product pitches are not. The rules PDF could not be retrieved this time, so recheck the attachment limits before submitting.
-- Next step: The electronics inspection case can be submitted: explain how inspection results link to stock and to goods-in and goods-out records, and state the actual scope of use, measured results and limits.
+- Next step: Submit the electronics inspection case: show how inspection results link to stock and goods-in and goods-out records, with the actual scope of use, measured results and limits. The same fair runs a separate Industry Startup Forum pitch, closing 21 February.
 - What to demo: Proposed topic: in an electronics warehouse, how to join inspection, stock and goods-in and goods-out records into one traceable flow.
 - Pilot scope: State only the functions and results we can evidence; distinguish ordinary business logic, automation and the parts that really use AI.
 - Sources and checks: Issue 5 reports a 7 February deadline. Recheck the older attachment limits before submitting.
@@ -700,6 +720,19 @@ Goals: clients, partnerships. Status: free badge. Update: carried forward.
 
 [Free visit](https://midi-mat.com/visiter.html) · [Exhibitor package](https://midi-mat.com/inscription.html)
 
+### Advanced Factories · Industry Startup Forum
+
+31 Mar to 2 Apr 2027 · Spain · Barcelona · Fira Barcelona Gran Via · A (act now)
+Goals: visibility, partnerships, funding. Status: pitch applications open. Update: new this issue.
+
+- Why it matters: A startup pitch separate from the call for speakers, for industrial AI, robotics, computer vision, digital manufacturing and automation products, with access to manufacturers, investors and partners.
+- Registration and deadlines: Apply through the online form by 21 February 2027. Technical talks have a separate call closing 7 February.
+- Eligibility: Selection criteria and fees still need confirming.
+- Next step: Depending on progress over the next two months, enter one product: warehouse inspection, automated electronics testing or an industrial AI product.
+- Sources and checks: From issue 6 of 21 December.
+
+[Pitch rules](https://www.advancedfactories.com/en/activities/industry-startup-forum/) · [Application form](https://t40x2.share.hsforms.com/2TOfHr-ouTDK8vqbOlK4hzw)
+
 ### Printemps du Numérique
 
 1–2 Apr 2027 · France · Toulouse · Palais Consulaire · A (act now)
@@ -710,25 +743,54 @@ Goals: clients, partnerships. Status: free, registration pending. Update: carrie
 
 [CCI Toulouse](https://www.toulouse.cci.fr/produit/printemps_du_numerique)
 
+### Salon Data & IA · Lyon 2027
+
+1 Apr 2027 · France · Lyon · Centre des Congrès de Lyon · A (act now)
+Goals: visibility. Status: call for talks open. Update: new this issue.
+
+- Why it matters: A free conference for data engineers, business decision-makers and data users, looking for real technical experience rather than product pitches. The organisers suggest software firms and consultancies present together with a client.
+- Registration and deadlines: Submit on Sessionize by 10 January 2027 at 23:59. Talks are in principle given on site, recorded and published.
+- Cost: Free to attend.
+- Next step: Get the client’s permission first and state data quality, extraction errors and human review costs plainly.
+- What to demo: Suggested title: De 8 000 pages PDF à une base de données produits : industrialisation d’un pipeline IA multimodal (from 8,000 PDF pages to a structured product database).
+- Sources and checks: From issue 6 of 21 December.
+
+[Sessionize · Call for Speakers](https://sessionize.com/salon-data-lyon-2027/)
+
 ### HANNOVER MESSE
 
 5–8 Apr 2027 · Germany · Hanover · B (attend if conditions are met)
-Goals: clients, partnerships. Status: ticketing to be confirmed. Update: carried forward.
+Goals: clients, partnerships. Status: separate international B2B matchmaking. Update: status update.
 
 - Why it matters: Industrial AI, automation and digital partnerships.
 - Who goes, in what role: I prepare the industrial case studies; we decide who attends from the list of meetings.
 - Registration and deadlines: The official English and German pages disagree on when ticket sales open, so sales are not treated as confirmed for now.
 - Cost: 2027 ticket prices and exhibiting rates to be checked.
 - Eligibility: Needs industrial case studies and firm meetings; the show’s reputation is not a reason to make the trip.
-- Next step: For winning French clients at this stage, consider Global Industrie in Lyon first.
-- Sources and checks: From the 16 November weekly report supplied by the user; status and prices are a snapshot from that issue.
+- Next step: The NBank and EEN Technology & Business Cooperation Days are listed separately: matchmaking participants get a free fair ticket and can continue meetings online.
+- Sources and checks: From issue 6 of 21 December.
 
 [Official ticketing](https://www.hannovermesse.de/en/for-visitors/tickets/index-2)
+
+### Technology & Business Cooperation Days 2027
+
+5–8 Apr 2027 in person; 9–23 Apr online · Germany · Hanover · HANNOVER MESSE, Hall 11 · A (act now)
+Goals: partnerships, clients. Status: registration open. Update: new this issue.
+
+- Why it matters: International B2B matchmaking run by NBank and EEN, covering industrial automation, AI, digital manufacturing, robotics, industrial data, mechatronics and R&D cooperation. Create a company profile, browse participants and request 30-minute one-to-one meetings.
+- Registration and deadlines: Registration closes 7 March 2027. In-person meetings 5–8 April, online meetings 9–23 April, so a trip to Devoxx in Paris does not rule it out.
+- Cost: Matchmaking participants get a free trade fair ticket. Whether matchmaking or stands cost extra has not been fully checked.
+- Eligibility: The public counter showed 0 registered participants at the time, so it is not yet a list of people to meet. Prepare in English.
+- Next step: Show the warehouse and device inspection software already in use. Look for machine vision suppliers (visual inspection of electronics), robot integrators (robot arm working with inspection software), industrial sensor makers (automatic capture of results), warehouse equipment vendors (WMS and equipment interfaces) and small manufacturers (work orders, quality and production data).
+- Pilot scope: Start with one inspection station: automatic capture of results, logging of anomalies and report generation. No promise to deliver a complete robot arm control system.
+- Sources and checks: From issue 6 of 21 December.
+
+[b2match · Registration](https://www.b2match.com/e/technology-business-cooperation-days-2027)
 
 ### France 2030 · Défi Flagships
 
 Apply by 6 Apr 2027 at 12:00 · France · Online · C (keep watching)
-Goals: funding, partnerships. Status: watch for consortium roles. Update: new this issue.
+Goals: funding, partnerships. Status: watch for consortium roles. Update: carried forward.
 
 - Why it matters: R&D on innovative subsystems for robotics, smart equipment and drones. Explore technical partner roles with CEA, industrial integrators and universities.
 - Cost: Phase one offers €50,000 to €100,000 for project preparation. Phase two typically involves multimillion-euro joint R&D.
@@ -764,13 +826,13 @@ Goals: clients, partnerships. Status: visitor tickets not yet open. Update: carr
 
 ### AI Community Days Virtual · Responsible AI & the EU AI Act
 
-13 Apr 2027 · Online · Online · Microsoft Teams · A (act now)
-Goals: visibility. Status: proposals due 20 December. Update: new this issue.
+13 Apr 2027 · Online · Online · Microsoft Teams · B (attend if conditions are met)
+Goals: visibility. Status: submissions closed. Update: status update.
 
 - Why it matters: Use multimodal catalogue extraction to discuss governance, transparency, error tracing and human review.
-- Registration and deadlines: Proposals close on 20 December at 23:59. The 30-minute talk in French or English will be recorded and published. Anonymise client data or secure permission before use.
+- Registration and deadlines: Submissions closed on 20 December at 23:59; removed from the list of near-term applications.
 - What to demo: Suggested title: Building Reliable AI Workflows for SMEs: Human Validation, Traceability and Data Quality.
-- Sources and checks: From issue 5 of 14 December.
+- Sources and checks: From issue 6 of 21 December.
 
 [AI Community Days · CFP](https://aicommunitydays.ai/cfp/aicd-virtual-08)
 
@@ -816,18 +878,18 @@ Goals: clients, partnerships. Status: tickets from Jan 2027. Update: carried for
 ### medFEL
 
 28–29 Apr 2027 · France · Perpignan · A (act now)
-Goals: clients, partnerships, visibility. Status: visitor tickets not yet open. Update: carried forward.
+Goals: clients, partnerships, visibility. Status: visitor registration open. Update: status update.
 
 - Why it matters: Where agriculture, logistics and software overlap: fruit and vegetable production, wholesale, transport, packaging and engineering.
 - Who goes, in what role: Best attended together; check how to take part as a farming business and as a software supplier.
-- Registration and deadlines: The free visitor badge is not available yet; the website expects it by the end of the year. Applications for the AD’OCC regional pavilion close on 31 January 2027.
+- Registration and deadlines: Free visitor registration for 2027 is open; the full fee and eligibility details inside the form were not all retrieved. AD’OCC regional pavilion applications close 31 Jan 2027.
 - Cost: Free for ordinary visitors. The source data records 9 m² in the pavilion at €3,591 excl. VAT, plus a compulsory €380 excl. VAT per exhibitor; shared stands on request.
 - Next step: Shortlist produce wholesalers, cooperatives and packers. Demonstrate lot tracking and dispatch records.
 - People to meet: Fruit and vegetable growers and wholesalers, transport and warehouse managers, packaging equipment makers and technical service providers.
 - What to demo: A linked look-up across batches, orders, goods in and out, and delivery records.
 - Opening question: At a handover between warehouses or to a carrier, which part of the batch information gets lost most easily?
 - Pilot scope: Test the tracking flow in one warehouse on one type of fresh produce; assess cold-chain hardware and interfaces separately.
-- Sources and checks: From issue 5 of 14 December.
+- Sources and checks: From issue 6 of 21 December.
 
 [Visitor badge](https://medfel.com/entree-gratuite/) · [AD’OCC pavilion](https://www.agence-adocc.com/-evenements-/medfel-2027/)
 
@@ -844,18 +906,18 @@ Goals: clients, partnerships. Status: matchmaking open. Update: carried forward.
 ### Hispack
 
 4–7 May 2027 · Spain · Barcelona · A (act now)
-Goals: clients, partnerships, visibility. Status: trade registration available, price unclear. Update: ticket update.
+Goals: clients, partnerships, visibility. Status: trade registration open, early price shows €0. Update: ticket update.
 
 - Why it matters: A main event for winning warehousing and logistics clients: packaging, labelling, logistics, automation and robotics, with equipment makers and integration partners to be found.
 - Who goes, in what role: We both visit, as warehousing operator and software supplier, or assess a joint exhibit.
-- Registration and deadlines: The visitor form still has placeholder dates. Exhibitor enquiries are separate.
-- Cost: Early rates of both €0 and €9 appear. Allow for a paid ticket.
+- Registration and deadlines: Trade visitor registration is open; exhibiting is arranged separately.
+- Cost: The four-day trade ticket shows an early price of €0 until 2 April. The registration page still has an unfilled deadline placeholder, so go by the price at checkout.
 - Next step: Check the current checkout price and arrange meetings with equipment makers and integrators.
 - People to meet: Packaging equipment makers, warehouse automation integrators, logistics operations and IT managers.
 - What to demo: Labelling, inspection, goods-in, picking and goods-out records joined end to end.
 - Opening question: How does the data produced by your equipment get into the stock and order systems today?
 - Pilot scope: Start by connecting the data from one label type or one machine; assess the interface documentation, on-site commissioning and the limits of maintenance.
-- Sources and checks: From issue 5 of 14 December.
+- Sources and checks: From issue 6 of 21 December.
 
 [Hispack · Register](https://www.hispack.com/en/register/) · [Event website](https://www.hispack.com/en/) · [Exhibitor contact page](https://www.hispack.com/en/participation-form/)
 
@@ -877,7 +939,7 @@ Goals: funding, visibility. Status: applications open in December. Update: carri
 ### Transports & Logistics Intralogistics 360
 
 18–20 May 2027 · Netherlands · Amsterdam · Beurs van Berlage · B (attend if conditions are met)
-Goals: clients, partnerships. Status: trade visitors subject to approval. Update: new this issue.
+Goals: clients, partnerships. Status: trade visitors subject to approval. Update: carried forward.
 
 - Why it matters: One-to-one meetings on warehouse and transport procurement. Trade visitors may apply for free entry. Software suppliers should request stand and meeting prices.
 - Sources and checks: From issue 5 of 14 December.
@@ -898,7 +960,7 @@ Goals: clients, partnerships. Status: ticketing published. Update: carried forwa
 ### CRECE · Concours Régional des Étudiants Créateurs d’Entreprises
 
 25 May 2027 · France · Toulouse · Palais Consulaire de Toulouse · A (act now)
-Goals: funding, visibility. Status: final confirmed, applications pending. Update: new this issue.
+Goals: funding, visibility. Status: final confirmed, applications pending. Update: carried forward.
 
 - Why it matters: The 26th edition runs from January to the final on 25 May. The total prize pool exceeds €20,000 with no individual award guaranteed.
 - Eligibility: Students and recent graduates at partner institutions may enter individually or in teams, before or after incorporation. Check MIAGE M1 and SNEE eligibility with UT Capitole.
@@ -910,17 +972,17 @@ Goals: funding, visibility. Status: final confirmed, applications pending. Updat
 ### Expo FoodTech / Food 4 Future World Summit
 
 26–27 May 2027 · Spain · Bilbao · Bilbao Exhibition Centre, Hall 2 · A (act now)
-Goals: visibility, partnerships. Status: call for speakers open. Update: carried forward.
+Goals: visibility, partnerships. Status: 2027 speaker form published, deadline to be checked. Update: status update.
 
-- Why it matters: Use working stock, inspection and catalogue examples to discuss digitalisation for food SMEs. Prepare measured outcomes. Speaker eligibility, costs and deadline remain to be confirmed.
-- Sources and checks: From the 30 November report (issue 3).
+- Why it matters: Inventory, quality control and supplier catalogues already in use can illustrate digitisation for small food businesses. Prepare a case with measurable indicators. The speaker guidelines page still shows a 2026 deadline, which cannot be reused.
+- Sources and checks: From issue 6 of 21 December.
 
 [Expo FoodTech](https://www.expofoodtech.com/congress/call-for-speakers-application/) · [Bilbao Exhibition Centre](https://bilbaoexhibitioncentre.com/en/eventos/food-4-future-2027/)
 
 ### Advanced Engineering
 
 26–27 May 2027 · Belgium · Ghent · Flanders Expo · B (attend if conditions are met)
-Goals: partnerships. Status: free entry unconfirmed. Update: new this issue.
+Goals: partnerships. Status: free entry unconfirmed. Update: carried forward.
 
 - Why it matters: Find partners in sensors, embedded software and prototyping for robot arms, hardware testing and industrial vision. The site mixes in material from 2025 and 2026.
 - Sources and checks: From issue 5 of 14 December.
@@ -941,7 +1003,7 @@ Goals: clients, partnerships. Status: exhibitor list published. Update: carried 
 ### DELIVER Europe
 
 2–3 Jun 2027 · Netherlands · Amsterdam area · TAETS Art & Event Park · B (attend if conditions are met)
-Goals: clients, visibility, partnerships. Status: request sponsorship pricing. Update: new this issue.
+Goals: clients, visibility, partnerships. Status: request sponsorship pricing. Update: carried forward.
 
 - Why it matters: Prearranged meetings with retail, e-commerce and supply chain decision makers. Show warehouse inspections, inventory sync, order handling and product data extraction.
 - Eligibility: Free Hosted Buyer places require retail buying authority and a budget. Overseas warehouse experience alone does not qualify for travel benefits.
@@ -953,12 +1015,27 @@ Goals: clients, visibility, partnerships. Status: request sponsorship pricing. U
 ### EPHJ
 
 8–11 Jun 2027 · Switzerland · Geneva · Palexpo · B (attend if conditions are met)
-Goals: partnerships, clients. Status: tickets and directory expected in March. Update: new this issue.
+Goals: partnerships, clients. Status: tickets and directory expected in March. Update: carried forward.
 
 - Why it matters: Seek partners for visual inspection, equipment tests and traceability in precision engineering, microtechnology, watchmaking and medical devices.
 - Sources and checks: From issue 5 of 14 December.
 
 [EPHJ · Visit](https://www.ephj.ch/en/visit/) · [EPHJ · Exposer](https://www.ephj.ch/exposer/)
+
+### VivaTech 2027 · Occitanie pavilion
+
+16–19 Jun 2027 · France · Paris · Paris Expo Porte de Versailles · A (act now)
+Goals: visibility, partnerships, clients. Status: company applications open, subject to review. Update: new this issue.
+
+- Why it matters: Région Occitanie and AD’OCC run a regional pavilion with business preparation before the show. Worth more than buying a VivaTech ticket alone.
+- Who goes, in what role: Apply as a company representative authorised by REX. The form does not list shareholding as a condition.
+- Registration and deadlines: The form asks: exhibitor or visitor, one day or several, prototype or marketed solution, whether there are first French clients, and whether you seek investors, clients, partners or international markets. It also asks for the innovation, maturity, target clients and startup network; “none of the listed networks” is an option, so incubator membership is not a general requirement. No deadline was found; space is limited, so apply early.
+- Cost: Exhibiting is paid; prices not yet published.
+- Next step: Pick one lead product: AI catalogue digitisation (real client project) or warehouse and inspection management (in internal use). Automated device testing and the AI video storyboard tool still need validation; general website and software development is not the thing to put forward.
+- People to meet: AD’OCC: Anne Baraillé-Combe (anne.baraille@agence-adocc.com), Vincent Vigié (vincent.vigie@agence-adocc.com).
+- Sources and checks: From issue 6 of 21 December; the actual application form was reviewed.
+
+[AD’OCC · VivaTech 2027](https://www.agence-adocc.com/-evenements-/viva-technology-2027/) · [Application form](https://form.jotform.com/263373488083365)
 
 ### German industrial B2B platform
 
@@ -983,10 +1060,10 @@ Goals: partnerships. Status: business partnership request. Update: carried forwa
 ### German industrial AI security pilot
 
 Business partnership request · Germany · Online · C (keep watching)
-Goals: partnerships. Status: business partnership request. Update: carried forward.
+Goals: partnerships. Status: expressions of interest closed on 18 December. Update: status update.
 
 - Why it matters: Industrial SMEs in France and Germany can pilot the tools. Technology providers need mature components. EU or EEA establishment and control requirements apply. Expressions of interest close on 18 December.
-- Sources and checks: From the 7 December report (issue 4).
+- Sources and checks: From issue 6 of 21 December.
 
 [EEN](https://een.ec.europa.eu/partnering-opportunities/german-sme-seeks-industrial-smes-france-and-germany-pilot-users)
 
@@ -1008,7 +1085,7 @@ Goals: partnerships. Status: business partnership request. Update: carried forwa
 - Why it matters: TRDE20260723020. The firm wants to preserve the know-how of retiring technicians. A successful pilot could extend to three other companies.
 - Eligibility: Hands-free capture, German transcription and retrieval, office integration and interchangeable European models. Workers approve material before release. Avoid continuous recording.
 - Pilot scope: Use one authorised repair sample to demonstrate capture, transcription, employee review and retrieval. Seek a wearable hardware partner. Budget and purchase commitment unconfirmed.
-- Sources and checks: From issue 5 of 14 December.
+- Sources and checks: Issue 6 confirmed again that the profile is still valid and accepts an MVP or prototype ready for first tests.
 
 [EEN](https://een.ec.europa.eu/partnering-opportunities/northern-german-company-machinery-maintenance-sector-seeking-digital) · [EEN GalacteaPlus](https://www.galacteaplus.es/servicios/detalle.php?ceneo=TRDE20260723020)
 
@@ -1025,7 +1102,7 @@ Goals: partnerships. Status: business partnership request. Update: carried forwa
 ### Swiss agrifood supply chain R&D · RDRCH20261102001
 
 Expressions of interest by 31 Dec 2026 · Switzerland · Online · A (act now)
-Goals: partnerships. Status: joint Eurostars research. Update: new this issue.
+Goals: partnerships. Status: joint Eurostars research. Update: carried forward.
 
 - Why it matters: A Swiss SME is modelling the cost of reducing emissions across crop and livestock supply chains, including production costs and prices. This is a partner search with no order secured.
 - Eligibility: The team needs farm economists or partners able to license real farm, cost and supply chain data and validate the model. Software skills alone are insufficient.
@@ -1036,7 +1113,7 @@ Goals: partnerships. Status: joint Eurostars research. Update: new this issue.
 ### Italian environmental monitoring for farms and industry
 
 Response deadline to confirm · Italy · Online · B (attend if conditions are met)
-Goals: partnerships. Status: commercial and integration partners sought. Update: new this issue.
+Goals: partnerships. Status: commercial and integration partners sought. Update: carried forward.
 
 - Why it matters: An Italian SME seeks distributors and integrators for modular environmental monitoring in agriculture, livestock, food processing and industry.
 - Pilot scope: Explore using their hardware with REX handling APIs and software. Check French market rights, costs, installation, support and IP. No agreement is in place.
@@ -1061,12 +1138,44 @@ Goals: clients, partnerships, visibility. Status: to be confirmed. Update: carri
 ### Breakbulk Europe
 
 Speaker deadline unconfirmed · To confirm · To confirm · B (attend if conditions are met)
-Goals: visibility. Status: speaking opportunity to confirm. Update: new this issue.
+Goals: visibility. Status: speaking opportunity to confirm. Update: carried forward.
 
 - Why it matters: Explore a talk on international logistics workflows. Check call status, dates and submission terms.
 - Sources and checks: From issue 5 of 14 December.
 
 [Breakbulk · Agenda](https://europe.breakbulk.com/live-agenda)
+
+### Austrian energy company seeks device interoperability · TRAT20261214041
+
+Published 14 Dec 2026, valid until 14 Dec 2027 · Austria · Online · B (attend if conditions are met)
+Goals: partnerships. Status: business partnership request. Update: new this issue.
+
+- Why it matters: Needs a common data and control interface for solar panels, batteries, heat pumps and EV chargers from different brands: system integration, protocol conversion and secure control.
+- Eligibility: Involves industrial communication, electrical equipment and control safety. REX could look at the software interface and data management; for now, REX should not offer to deliver a full control system on its own.
+- Sources and checks: From issue 6 of 21 December.
+
+[EEN](https://een.ec.europa.eu/partnering-opportunities/austrian-energy-utility-seeks-interoperable-technology-secure-integration)
+
+### Dutch AI education startup seeks audiovisual and education partners · TRNL20261207049
+
+Business partnership request · Netherlands · Online · B (attend if conditions are met)
+Goals: partnerships, funding. Status: EIT proposals due 25 January. Update: new this issue.
+
+- Why it matters: Plans two EIT Culture & Creativity proposals closing 25 January 2027 and seeks education, audiovisual and technology partners; France is a target country. Possible topics: content production, structuring of teaching material and personalised learning.
+- Eligibility: They already have AI tutor technology. Ask which capability they lack before offering anything, to avoid rebuilding their product.
+- Sources and checks: From issue 6 of 21 December.
+
+[EEN](https://een.ec.europa.eu/partnering-opportunities/dutch-ai-start-seeks-audio-visual-and-education-partners-two-eit-culture)
+
+### ENGAGE.EU Entrepreneurial Pathways · Vienna
+
+To be announced · Austria · Vienna · C (keep watching)
+Goals: visibility, partnerships. Status: no open call. Update: new this issue.
+
+- Why it matters: The official page currently shows no open applications. Keep watching for a Vienna window.
+- Sources and checks: From issue 6 of 21 December.
+
+[ENGAGE.EU](https://www.engageuniversity.eu/engage-eu-entrepreneurial-pathways/)
 
 ## Full research prompt
 

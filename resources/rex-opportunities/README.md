@@ -53,15 +53,20 @@ Before replacing a dated snapshot, retain its events, report and prompt under
 `archive/YYYY-MM-DD/`, then update `issue` in `locales.mjs` (priorities, calendar,
 plans, clashes, materials, archive rows) for the three languages.
 
-Issue 5 covers 14 December 2026 to 14 June 2027. The Chinese archive has
-the issue 4 snapshot and the issue 5 research notes. Of 77 entries, 23 are
-new since issue 4, and eight are published partnership requests. Of 30 dated
-reminders, 12 have `focus: true` for the editorial checklist (`?due=focus#deadlines`).
-The submitted count reflects the report date. Opening dates are separate from
-application deadlines. For calls without a meeting, the labelled submission
-deadline is used for sorting. The regular weekly prompt remains unchanged.
-For EEN calls, `type: "partnership"` enables the business requests filter. Keep
-the event date empty and distinguish a response deadline from profile validity.
+Issue 6 covers 21 December 2026 to 21 June 2027. The Chinese archive has
+the issue 5 snapshot (`archive/2026-12-14/`) and the issue 6 research notes
+(`archive/2026-12-21/research.md`, a cleaned copy of the weekly report with the
+tile client anonymised and tracking parameters removed). Of 84 entries, 12 are
+new since issue 5, and ten are published partnership requests. Of 31 dated
+reminders, 9 have `focus: true` for the checklist (`?due=focus#deadlines`): the
+application deadlines up to 15 January. Events dated before the report date are
+dropped; undated partnership requests stay with their status updated. A request
+without a link to its original notice (the Romanian glass recycler in issue 6)
+is not listed. Opening dates are separate from application deadlines. For calls
+without a meeting, the labelled submission deadline is used for sorting. The
+regular weekly prompt remains unchanged. For EEN calls, `type: "partnership"`
+enables the business requests filter. Keep the event date empty and distinguish
+a response deadline from profile validity.
 
 The prompt removes the 300 km limit, preserves actual eligibility boundaries, and
 records the existing Monday 08:00 Europe/Paris research plan. This static page does not
@@ -100,7 +105,7 @@ GUIDE_URL=http://127.0.0.1:4328 GUIDE_PLAYWRIGHT_MODULE=<playwright module> \
 `public/`): overflow with everything collapsed and expanded, theme toggle and
 persistence, filters, accent-insensitive search, favourites, reminder ranges, prompt
 download equality, language switching with state, the legacy root URL and a no-JavaScript
-pass. On 2026-12-14 it passed 144 checks with Playwright 1.65 and Chromium headless shell 1254.
+pass. On 2026-12-21 it passed 144 checks with Playwright 1.65 and Chromium headless shell 1254.
 
 `scripts/tests/rex-opportunities-browser.js` is the earlier in-page test function for
 the Chinese page (evaluate its source in a preview tab).
