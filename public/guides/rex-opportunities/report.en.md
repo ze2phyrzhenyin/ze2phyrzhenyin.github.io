@@ -6,7 +6,7 @@ Scope: Business meetings, technology challenges, trade fairs, calls for speakers
 
 Issue 6 adds 12 entries since 14 December. Sales effort goes to four lines: catalogue AI and e-commerce for tile makers (Time of Spain, VivaTech), warehouse and inspection software (LogiMAT, SITL, Global Industrie), AI video (ISE), and industrial automation and device testing (Hannover, Advanced Factories). The tile trade is the best place to repeat a paid project; AI video and the robot arm move forward through prototypes and specific partnerships. An A rating calls for early action. Travel depends on confirmed meetings.
 
-Based on the 21 December report; registration pages and some actual forms were checked for the main events. The MWC challenge texts, some exhibitor prices and eligibility terms have not all been verified, and the Hispack page still shows placeholder text. Older entries retain their source dates. Travel, lodging and entry conditions remain unverified.
+Based on the 21 December report; registration pages and some actual forms were checked for the main events. The MWC challenge texts, some exhibitor prices and eligibility terms have not all been verified. Two corrections on 24 December: the Hispack early-bird ticket is €30, not €0, and the Digital 113 breakfast in Toulouse is on 14 January, not 12 January. Older entries retain their source dates. Travel, lodging and entry conditions remain unverified.
 
 The report mentions a Romanian glass recycler (automated sorting, contaminant detection, rated C) without a link to the original notice, so it is not listed. No new French public software tender is recommended for immediate action. No registrations, purchases or outreach were made. The weekly research schedule is unchanged.
 
@@ -41,7 +41,7 @@ A: act now; B: attend if conditions are met; C: keep watching. Prices are in eur
 - 2027-01-07 · Event · JS&Co · Tech PAF. Free, Toulouse tech contacts. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#js-tech-paf)
 - 2027-01-10 · Deadline · ★ Devoxx France · CFP. Prepare the technical demo abstract and a case cleared for public use. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#devoxx)
 - 2027-01-10 23:59 · Deadline · ★ Salon Data & IA · CFP. Get the client’s permission; state extraction errors and human review costs. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#salon-data-ia)
-- 2027-01-12 08:30–10:30 · Event · Digital 113. Free for non-members. Confirm the venue at registration. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#digital113)
+- 2027-01-14 08:30–10:30 · Event · Digital 113. Free for non-members, registration required. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#digital113)
 - 2027-01-14 18:30–23:30 · Event · CCI Toulouse · Soirée des Vœux. Confirm availability and cost. Bring three working demos. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#cci-voeux)
 - 2027-01-15 23:59 · Deadline · ★ Ambassadeurs IA 2027–2028. Secure organisational consent and submit a volunteer outreach plan. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#ambassadeurs-ia)
 - 2027-01-15 · Deadline · ★ tech&pitch. Apply only if the deeptech criteria are met. [Event details](https://zhaoyang.fr/guides/rex-opportunities/en/#tech-pitch)
@@ -160,14 +160,14 @@ Goals: clients, partnerships. Status: free registration. Update: priority update
 
 ### Digital 113 · Quoi de neuf cluster : spécial plan d’action 2027
 
-12 Jan 2027 · 08:30–10:30 · France · Toulouse · A (act now)
+14 Jan 2027 · 08:30–10:30 · France · Toulouse · 12 rue Louis Courtois de Viçose · A (act now)
 Goals: clients, partnerships. Status: free for members and guests. Update: carried forward.
 
 - Why it matters: At this breakfast on the 2027 programme, explore introductions, industry projects and technical partnerships before joining the cluster.
-- Registration and deadlines: Check the venue when registering. The members’ event on 26 January is separate.
-- Sources and checks: From issue 5 of 14 December.
+- Registration and deadlines: The Toulouse breakfast is on 14 January. The one on 12 January is in Montpellier, with its own registration page. The members’ event on 26 January is listed separately.
+- Sources and checks: Organiser’s registration page checked on 24 December.
 
-[Digital 113 · Inscription](https://www.digital113.fr/event/quoi-de-neuf-cluster-special-plan-daction-2027-188/register)
+[Digital 113 · Inscription](https://www.digital113.fr/event/quoi-de-neuf-cluster-special-plan-daction-2027-187/register)
 
 ### Agriflanders
 
@@ -274,7 +274,7 @@ Goals: clients, partnerships. Status: visitor terms to check. Update: carried fo
 26 Jan 2027 · 12:00–14:00 · France · Toulouse · C (keep watching)
 Goals: visibility, partnerships. Status: members only. Update: carried forward.
 
-- Why it matters: New members can pitch. Non-members should choose the open breakfast on 12 January.
+- Why it matters: New members can pitch. Non-members should choose the open breakfast on 14 January.
 - Sources and checks: From issue 5 of 14 December.
 
 [Digital 113](https://www.digital113.fr/event/digital-apero-des-voeux-a-toulouse-178/register)
@@ -906,18 +906,18 @@ Goals: clients, partnerships. Status: matchmaking open. Update: carried forward.
 ### Hispack
 
 4–7 May 2027 · Spain · Barcelona · A (act now)
-Goals: clients, partnerships, visibility. Status: trade registration open, early price shows €0. Update: ticket update.
+Goals: clients, partnerships, visibility. Status: trade registration open, early-bird ticket €30. Update: ticket update.
 
 - Why it matters: A main event for winning warehousing and logistics clients: packaging, labelling, logistics, automation and robotics, with equipment makers and integration partners to be found.
 - Who goes, in what role: We both visit, as warehousing operator and software supplier, or assess a joint exhibit.
 - Registration and deadlines: Trade visitor registration is open; exhibiting is arranged separately.
-- Cost: The four-day trade ticket shows an early price of €0 until 2 April. The registration page still has an unfilled deadline placeholder, so go by the price at checkout.
+- Cost: The four-day trade ticket costs €60 incl. VAT, or €30 until 2 April.
 - Next step: Check the current checkout price and arrange meetings with equipment makers and integrators.
 - People to meet: Packaging equipment makers, warehouse automation integrators, logistics operations and IT managers.
 - What to demo: Labelling, inspection, goods-in, picking and goods-out records joined end to end.
 - Opening question: How does the data produced by your equipment get into the stock and order systems today?
 - Pilot scope: Start by connecting the data from one label type or one machine; assess the interface documentation, on-site commissioning and the limits of maintenance.
-- Sources and checks: From issue 6 of 21 December.
+- Sources and checks: Organiser’s registration page checked on 24 December.
 
 [Hispack · Register](https://www.hispack.com/en/register/) · [Event website](https://www.hispack.com/en/) · [Exhibitor contact page](https://www.hispack.com/en/participation-form/)
 

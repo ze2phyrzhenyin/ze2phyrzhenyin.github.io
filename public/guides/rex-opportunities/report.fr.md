@@ -6,7 +6,7 @@ Périmètre : Rencontres professionnelles, défis technologiques, salons, appel
 
 Le n° 6 ajoute 12 fiches depuis le 14 décembre. L’effort commercial porte sur quatre axes : IA de catalogue et e-commerce pour les fabricants de carrelage (Time of Spain, VivaTech), logiciels d’entrepôt et de contrôle (LogiMAT, SITL, Global Industrie), vidéo par IA (ISE), automatisation industrielle et test d’appareils (Hanovre, Advanced Factories). Le carrelage est le secteur où un projet payant se reproduit le plus facilement ; la vidéo par IA et le bras robotisé avancent par prototypes et partenariats ciblés. La note A invite à agir rapidement. Les déplacements dépendent des rendez-vous.
 
-Synthèse du rapport du 21 décembre ; pages d’inscription et certains formulaires consultés pour les événements principaux. Les textes des défis MWC, certains tarifs exposants et conditions n’ont pas tous été vérifiés, et la page Hispack garde un texte provisoire. Les fiches reprises conservent leur date de référence. Transport, hébergement et formalités d’entrée restent à vérifier.
+Synthèse du rapport du 21 décembre ; pages d’inscription et certains formulaires consultés pour les événements principaux. Les textes des défis MWC, certains tarifs exposants et conditions n’ont pas tous été vérifiés. Deux corrections le 24 décembre : le tarif anticipé d’Hispack est de 30 €, et non 0 € ; le petit déjeuner Digital 113 de Toulouse a lieu le 14 janvier, et non le 12. Les fiches reprises conservent leur date de référence. Transport, hébergement et formalités d’entrée restent à vérifier.
 
 Le rapport cite un recycleur de verre roumain (tri automatisé, détection des contaminants, note C) sans lien vers l’annonce d’origine : il n’est pas repris. Aucun nouveau marché public français de logiciels ne justifie une démarche immédiate. Aucune inscription, aucun achat ni contact. Le calendrier de recherche hebdomadaire est maintenu.
 
@@ -41,7 +41,7 @@ A : à traiter en priorité ; B : à envisager sous conditions ; C : à s
 - 2027-01-07 · Événement · JS&Co · Tech PAF. Gratuit, réseau tech toulousain. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#js-tech-paf)
 - 2027-01-10 · Date limite · ★ Devoxx France · CFP. Préparer le résumé de la démo et un cas autorisé à la diffusion. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#devoxx)
 - 2027-01-10 23:59 · Date limite · ★ Salon Data & IA · CFP. Obtenir l’accord du client ; indiquer erreurs de lecture et coût du contrôle humain. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#salon-data-ia)
-- 2027-01-12 08:30–10:30 · Événement · Digital 113. Gratuit pour les non-adhérents. Vérifier l’adresse à l’inscription. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#digital113)
+- 2027-01-14 08:30–10:30 · Événement · Digital 113. Gratuit pour les non-adhérents, sur inscription. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#digital113)
 - 2027-01-14 18:30–23:30 · Événement · CCI Toulouse · Soirée des Vœux. Confirmer les places et le coût. Préparer trois démonstrations. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#cci-voeux)
 - 2027-01-15 23:59 · Date limite · ★ Ambassadeurs IA 2027–2028. Obtenir l’accord de la structure et présenter son projet de sensibilisation bénévole. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#ambassadeurs-ia)
 - 2027-01-15 · Date limite · ★ tech&pitch. Candidater seulement si les critères deeptech sont remplis. [Fiche de l’événement](https://zhaoyang.fr/guides/rex-opportunities/fr/#tech-pitch)
@@ -160,14 +160,14 @@ Objectifs : prospection, partenariats. Statut : inscription gratuite. Évoluti
 
 ### Digital 113 · Quoi de neuf cluster : spécial plan d’action 2027
 
-12 janv. 2027 · 08:30–10:30 · France · Toulouse · A (à traiter en priorité)
+14 janv. 2027 · 08:30–10:30 · France · Toulouse · 12 rue Louis Courtois de Viçose · A (à traiter en priorité)
 Objectifs : prospection, partenariats. Statut : gratuit, ouvert aux non-adhérents. Évolution : suivi des éditions précédentes.
 
 - Intérêt : Au petit déjeuner sur le plan 2027, se renseigner sur les mises en relation, les projets industriels et les partenariats techniques avant d’adhérer.
-- Inscription et dates limites : Confirmer l’adresse à l’inscription. La rencontre des adhérents du 26 janvier est distincte.
-- Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
+- Inscription et dates limites : Le petit déjeuner de Toulouse a lieu le 14 janvier. Celui du 12 janvier se tient à Montpellier, avec sa propre page d’inscription. La rencontre des adhérents du 26 janvier a sa propre fiche.
+- Sources et vérifications : Page d’inscription de l’organisateur vérifiée le 24 décembre.
 
-[Digital 113 · Inscription](https://www.digital113.fr/event/quoi-de-neuf-cluster-special-plan-daction-2027-188/register)
+[Digital 113 · Inscription](https://www.digital113.fr/event/quoi-de-neuf-cluster-special-plan-daction-2027-187/register)
 
 ### Agriflanders
 
@@ -274,7 +274,7 @@ Objectifs : prospection, partenariats. Statut : conditions visiteurs à vérif
 26 janv. 2027 · 12:00–14:00 · France · Toulouse · C (à surveiller)
 Objectifs : visibilité, partenariats. Statut : réservé aux adhérents. Évolution : suivi des éditions précédentes.
 
-- Intérêt : Les nouveaux adhérents présentent leur activité. Pour les non-adhérents, privilégier le petit déjeuner du 12 janvier.
+- Intérêt : Les nouveaux adhérents présentent leur activité. Pour les non-adhérents, privilégier le petit déjeuner du 14 janvier.
 - Sources et vérifications : D’après le rapport n° 5 du 14 décembre.
 
 [Digital 113](https://www.digital113.fr/event/digital-apero-des-voeux-a-toulouse-178/register)
@@ -906,18 +906,18 @@ Objectifs : prospection, partenariats. Statut : rencontres ouvertes. Évolutio
 ### Hispack
 
 4–7 mai 2027 · Espagne · Barcelone · A (à traiter en priorité)
-Objectifs : prospection, partenariats, visibilité. Statut : inscription professionnelle ouverte, tarif anticipé affiché à 0 €. Évolution : billetterie actualisée.
+Objectifs : prospection, partenariats, visibilité. Statut : inscription professionnelle ouverte, tarif anticipé à 30 €. Évolution : billetterie actualisée.
 
 - Intérêt : Rendez-vous important pour la prospection dans l’entreposage et la logistique : emballage, étiquetage, logistique, automatisation et robotique ; on y trouve des fabricants d’équipements et des intégrateurs.
 - Qui y va, à quel titre : Nous visitons à deux, comme exploitant d’entrepôt et comme fournisseur de logiciels, ou nous étudions une présence commune.
 - Inscription et dates limites : L’inscription des visiteurs professionnels est ouverte ; la participation comme exposant se traite à part.
-- Tarifs : Le billet professionnel quatre jours affiche 0 € en tarif anticipé jusqu’au 2 avril. La page d’inscription garde un champ de date non rempli : seul le prix final à l’inscription fait foi.
+- Tarifs : Le billet professionnel quatre jours coûte 60 € TTC, ou 30 € jusqu’au 2 avril.
 - Prochaine étape : Vérifier le tarif final de cette édition et contacter les équipementiers et intégrateurs.
 - Interlocuteurs à rencontrer : Fabricants de matériel d’emballage, intégrateurs d’automatisation d’entrepôt, responsables d’exploitation logistique et d’informatique.
 - Démonstration : Étiquetage, contrôle, entrée en stock, préparation de commandes et sortie, enchaînés dans un même suivi.
 - Question d’accroche : Comment les données produites par vos équipements arrivent-elles aujourd’hui dans les systèmes de stock et de commande ?
 - Périmètre du pilote : Commencer par raccorder les données d’un type d’étiquette ou d’une machine ; évaluer la documentation d’interface, la mise au point sur site et les limites de la maintenance.
-- Sources et vérifications : D’après le rapport n° 6 du 21 décembre.
+- Sources et vérifications : Page d’inscription de l’organisateur vérifiée le 24 décembre.
 
 [Hispack · Register](https://www.hispack.com/en/register/) · [Site de l’événement](https://www.hispack.com/en/) · [Contact exposants](https://www.hispack.com/en/participation-form/)
 

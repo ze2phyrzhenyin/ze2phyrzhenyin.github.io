@@ -6,7 +6,7 @@
 
 第六期对照 12 月 14 日第五期，新增 12 项。销售资源集中在四个方向：瓷砖行业的目录 AI 与电商（Time of Spain、VivaTech），仓储与质检软件（LogiMAT、SITL、Global Industrie），AI 视频（ISE），工业自动化与设备检测（汉诺威、Advanced Factories）。瓷砖行业最有条件复制已有付费案例，AI 视频和机械臂通过原型与专项合作推进。A 级表示值得尽快申请、预约或准备，是否出行取决于实际会谈。
 
-本期按 12 月 21 日周报整理，重点活动查看了报名页和部分实际表单。MWC 各企业挑战正文、部分参展价格和资格条款尚未完整核实；Hispack 注册页仍有占位文字。往期资料保留来源日期。差旅、住宿及入境条件未核实。
+本期按 12 月 21 日周报整理，重点活动查看了报名页和部分实际表单。MWC 各企业挑战正文、部分参展价格和资格条款尚未完整核实。12 月 24 日更正两处：Hispack 早鸟票是 30 €，不是 0 €；Digital 113 图卢兹场在 1 月 14 日，不是 12 日。往期资料保留来源日期。差旅、住宿及入境条件未核实。
 
 周报提到的罗马尼亚玻璃回收企业（自动分拣、污染物识别，评 C）没有附原始公告链接，本期未收录。未发现适合立即推荐的新增法国政府软件采购标书。没有代办报名、购票或联系企业，每周研究安排不变。
 
@@ -41,7 +41,7 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 - 2027-01-07 · 活动 · JS&Co · Tech PAF。免费，图卢兹技术人脉。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#js-tech-paf)
 - 2027-01-10 · 截止 · ★ Devoxx France · CFP。准备技术演示摘要和可公开的案例。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#devoxx)
 - 2027-01-10 23:59 · 截止 · ★ Salon Data & IA · CFP。取得客户授权，写明识别误差和人工审核成本。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#salon-data-ia)
-- 2027-01-12 08:30–10:30 · 活动 · Digital 113。非会员可免费参加。报名时核对地址。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#digital113)
+- 2027-01-14 08:30–10:30 · 活动 · Digital 113。非会员可免费参加，需先报名。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#digital113)
 - 2027-01-14 18:30–23:30 · 活动 · CCI Toulouse · Soirée des Vœux。提前核实名额与费用，准备三个可演示的业务案例。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#cci-voeux)
 - 2027-01-15 23:59 · 截止 · ★ Ambassadeurs IA 2027–2028。取得机构同意，提交个人公益分享计划。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#ambassadeurs-ia)
 - 2027-01-15 · 截止 · ★ tech&pitch。只在符合 Deeptech 条件时申请。 [活动详情](https://zhaoyang.fr/guides/rex-opportunities/zh/#tech-pitch)
@@ -160,14 +160,14 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 
 ### Digital 113 · Quoi de neuf cluster : spécial plan d’action 2027
 
-2027/01/12 · 08:30–10:30 · 法国 · 图卢兹 · A 优先行动
+2027/01/14 · 08:30–10:30 · 法国 · 图卢兹 · 12 rue Louis Courtois de Viçose · A 优先行动
 目标：获客、合作。状态：免费，向非会员开放。本期：往期跟进。
 
 - 参与价值：年度计划早餐会。了解产业项目和企业引荐渠道，交流技术合作需求，再评估是否加入集群。
-- 入口与截止：报名时确认具体地址。1 月 26 日的会员场次另列。
-- 资料来源与复核：依据 12 月 14 日第五期周报。
+- 入口与截止：图卢兹场在 1 月 14 日。1 月 12 日的同名早餐会在蒙彼利埃，两场分开报名。1 月 26 日的会员场次另列。
+- 资料来源与复核：12 月 24 日核对主办方报名页。
 
-[Digital 113 · Inscription](https://www.digital113.fr/event/quoi-de-neuf-cluster-special-plan-daction-2027-188/register)
+[Digital 113 · Inscription](https://www.digital113.fr/event/quoi-de-neuf-cluster-special-plan-daction-2027-187/register)
 
 ### Agriflanders
 
@@ -274,7 +274,7 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 2027/01/26 · 12:00–14:00 · 法国 · 图卢兹 · C 持续观察
 目标：展示、合作。状态：仅限会员。本期：往期跟进。
 
-- 参与价值：新会员可参与路演。非会员优先选择 1 月 12 日的开放早餐会。
+- 参与价值：新会员可参与路演。非会员优先选择 1 月 14 日的开放早餐会。
 - 资料来源与复核：依据 12 月 14 日第五期周报。
 
 [Digital 113](https://www.digital113.fr/event/digital-apero-des-voeux-a-toulouse-178/register)
@@ -906,18 +906,18 @@ A：优先行动；B：有条件参加；C：持续观察。HT 未税，TTC 含�
 ### Hispack
 
 2027/05/04–07 · 西班牙 · 巴塞罗那 · A 优先行动
-目标：获客、合作、展示。状态：专业观众注册开放，早鸟显示 0 €。本期：票务更新。
+目标：获客、合作、展示。状态：专业观众注册开放，早鸟票 30 €。本期：票务更新。
 
 - 参与价值：仓储与物流获客重点，包装、标签、物流、自动化和机器人，可寻找设备商及集成伙伴。
 - 身份与分工：两人以仓储业务参与者和软件供应商身份参观或评估联合展示。
 - 入口与截止：专业观众注册已开放，参展咨询另办。
-- 费用：四日专业观众票在 4 月 2 日前的早鸟价显示 0 €。注册页仍有一处未填写的截止日期占位，以实际注册结果为准。
+- 费用：四日专业观众票含税 60 €，4 月 2 日前早鸟价 30 €。
 - 下一步：核对本届结算价格，先约包装设备商与集成商。
 - 建议接触：包装设备商、仓储自动化集成商、物流运营及 IT 负责人。
 - 演示案例：标签、检测、入库、拣货与出库记录衔接。
 - 交流问题：设备产出的数据现在怎样进入库存和订单系统？
 - 试点方向：先对接一种标签或一台设备的数据；评估接口文档、现场调试和维护边界。
-- 资料来源与复核：依据 12 月 21 日第六期周报。
+- 资料来源与复核：12 月 24 日核对主办方报名页。
 
 [Hispack · Register](https://www.hispack.com/en/register/) · [活动官网](https://www.hispack.com/en/) · [展商联系入口](https://www.hispack.com/en/participation-form/)
 
