@@ -175,7 +175,8 @@ ${nav('in-top')}
 <div class="hero-copy">
 <h1>${hero.title}</h1>
 <p class="hero-decision">${hero.decision}</p>
-<p class="hero-meta">${hero.meta}</p>
+<p class="hero-meta">${hero.meta}</p>${hero.more ? `
+<p class="hero-more"><a class="btn-line" href="${ROUTE}/${lang}/${hero.more[0]}/">${hero.more[1]}</a></p>` : ''}
 <p class="hero-ver">${hero.ver.map(x => `<span>${x}</span>`).join('')}<span>${u.ver.replace('{n}', VERSION)} · ${u.up} ${esc(up)}</span></p>
 </div>
 ${log}

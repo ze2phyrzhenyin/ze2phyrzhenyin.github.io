@@ -1,0 +1,154 @@
+{
+ "0_先打_试件": {
+  "material": "PETG",
+  "grams": 31,
+  "hours": 1.1,
+  "plates": 1,
+  "parts": [
+   [
+    "00_fit_coupon",
+    1
+   ]
+  ]
+ },
+ "1_底座": {
+  "material": "PLA",
+  "grams": 219,
+  "hours": 5.4,
+  "plates": 1,
+  "parts": [
+   [
+    "01_base",
+    1
+   ]
+  ]
+ },
+ "2_围框": {
+  "material": "PLA",
+  "grams": 482,
+  "hours": 10.1,
+  "plates": 1,
+  "parts": [
+   [
+    "03_shell",
+    1
+   ]
+  ]
+ },
+ "3_盖": {
+  "material": "PLA",
+  "grams": 182,
+  "hours": 3.9,
+  "plates": 1,
+  "parts": [
+   [
+    "04_lid",
+    1
+   ]
+  ]
+ },
+ "4_底板": {
+  "material": "PLA",
+  "grams": 117,
+  "hours": 2.4,
+  "plates": 1,
+  "parts": [
+   [
+    "02_bottom",
+    1
+   ]
+  ]
+ },
+ "5_盖板": {
+  "material": "PLA",
+  "grams": 100,
+  "hours": 2.3,
+  "plates": 1,
+  "parts": [
+   [
+    "05_lid_cover",
+    1
+   ],
+   [
+    "15_mic_rest",
+    2
+   ]
+  ]
+ },
+ "6_喇叭箱": {
+  "material": "PLA",
+  "grams": 232,
+  "hours": 5.0,
+  "plates": 1,
+  "parts": [
+   [
+    "13_pod",
+    2
+   ],
+   [
+    "12_driver_plate_frs8",
+    2
+   ]
+  ]
+ },
+ "7_隔板": {
+  "material": "PLA",
+  "grams": 35,
+  "hours": 1.0,
+  "plates": 1,
+  "parts": [
+   [
+    "14_divider",
+    1
+   ],
+   [
+    "16_fill_plug",
+    9
+   ]
+  ]
+ },
+ "8_耳座与耦合腔_PETG": {
+  "material": "PETG",
+  "grams": 181,
+  "hours": 5.6,
+  "plates": 1,
+  "parts": [
+   [
+    "06_coupler",
+    2
+   ],
+   [
+    "07_seat_pro_M",
+    2
+   ],
+   [
+    "08_seat_open",
+    2
+   ],
+   [
+    "09_core_pin",
+    1
+   ],
+   [
+    "10_arm_post",
+    2
+   ],
+   [
+    "11_arm",
+    2
+   ]
+  ]
+ },
+ "9_充电盒座_Pro2": {
+  "material": "PLA",
+  "grams": 104,
+  "hours": 3.3,
+  "plates": 1,
+  "parts": [
+   [
+    "17_dock_pro2",
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,550 @@
+{
+ "date": "2026-12-22",
+ "rate": 7.19,
+ "totals": {
+  "one": 481.3,
+  "two": 652.07,
+  "two_cheapest": 511.72,
+  "ship": 45.0,
+  "both_fr": 435.35,
+  "both_cn": 493.4
+ },
+ "rows": [
+  {
+   "group": "声学",
+   "name": "声卡 Behringer UMC404HD",
+   "spec": "4 路话筒带 48 V，4 路输出，一台带两个机位",
+   "q1": 1,
+   "q2": 1,
+   "unit": "台",
+   "fr": {
+    "price": 95,
+    "shop": "Thomann",
+    "url": "https://www.thomann.fr/behringer_umc404hd.htm",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 153,
+    "shop": "1688，另加集运",
+    "url": "https://tw.1688.com/item/-B0D9C1E9B4EFC9F9BFA8.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "法国便宜 58 €，保修 3 年"
+  },
+  {
+   "group": "声学",
+   "name": "测量话筒 Behringer ECM8000",
+   "spec": "XLR，48 V。一只耳机一支。买同一批，到货先量麦颈直径",
+   "q1": 2,
+   "q2": 4,
+   "unit": "支",
+   "fr": {
+    "price": 18.9,
+    "shop": "Woodbrass",
+    "url": "https://woodbrass.com/products/behringer-ecm8000-20623",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 54,
+    "shop": "1688，另加集运",
+    "url": "https://detail.1688.com/offer/822366094624.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "国内价约为法国的三倍"
+  },
+  {
+   "group": "声学",
+   "name": "喇叭 Visaton FRS 8，8 Ω",
+   "spec": "3.3 寸全频，方框 78 mm，螺孔圆 83 mm。喇叭板按它开孔",
+   "q1": 2,
+   "q2": 4,
+   "unit": "只",
+   "fr": {
+    "price": 16.9,
+    "shop": "Audiophonics",
+    "url": "https://www.audiophonics.fr/fr/medium-bas-medium-large-bande/visaton-frs-8-haut-parleur-large-bande-30w-8-ohm-82db-100hz-20khz-o-83cm-p-9398.html",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 6.3,
+    "shop": "AliExpress，2 寸 4 Ω，一对 12.59 €",
+    "url": "https://fr.aliexpress.com/item/1005009185793075.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "有厂家图纸，孔位对得上。国内那款要先量再改喇叭板"
+  },
+  {
+   "group": "声学",
+   "name": "功放板 Wondom AB32231",
+   "spec": "TPA3110，固定增益 26 dB，一块带一个机位。出厂就是立体声、单端输入，拨码不用动",
+   "q1": 1,
+   "q2": 2,
+   "unit": "块",
+   "fr": {
+    "price": 12.9,
+    "shop": "Audiophonics",
+    "url": "https://www.audiophonics.fr/fr/modules-amplificateurs/wondom-aa-ab32231-module-amplificateur-tpa3110-class-d-2-x-8-watts-4-ohms-p-10050.html",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 2.65,
+    "shop": "AliExpress，XH-A232",
+    "url": "https://fr.aliexpress.com/item/1005007002334749.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "和喇叭同店，凑满免邮。买国内板别选带音量旋钮的，旋钮一动基准就废"
+  },
+  {
+   "group": "声学",
+   "name": "电源 12 V 5 A",
+   "spec": "一个带两块功放板",
+   "q1": 1,
+   "q2": 1,
+   "unit": "个",
+   "fr": {
+    "price": 15.9,
+    "shop": "Audiophonics",
+    "url": "https://www.audiophonics.fr/fr/adaptateurs-secteur/adaptateur-secteur-alimentation-100-240v-ac-vers-12v-5a-dc-p-16538.html",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 3.62,
+    "shop": "1688",
+    "url": "https://detail.1688.com/offer/1004925153398.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "接市电的东西在法国买"
+  },
+  {
+   "group": "声学",
+   "name": "12 V 一分二线，5.5 × 2.1 mm",
+   "spec": "只做一个机位不用买",
+   "q1": 0,
+   "q2": 1,
+   "unit": "根",
+   "fr": {
+    "price": 1.9,
+    "shop": "Audiophonics",
+    "url": "https://www.audiophonics.fr/fr/accessoires-alimentation/doubleur-cable-d-alimentation-jack-2x-55-21mm-05m-p-6964.html",
+    "basis": "摘要"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "线材",
+   "name": "XLR 公母线 1.5 m，sssnake SK233",
+   "spec": "话筒到声卡",
+   "q1": 2,
+   "q2": 4,
+   "unit": "根",
+   "fr": {
+    "price": 5.4,
+    "shop": "Thomann",
+    "url": "https://www.thomann.fr/behringer_umc404hd.htm",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 5.05,
+    "shop": "AliExpress，长度未写",
+    "url": "https://www.aliexpress.com/w/wholesale-xlr-cable-male-to-female.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "差 0.35 €，跟声卡一起到"
+  },
+  {
+   "group": "线材",
+   "name": "双 6.35 转双 RCA 线 3 m，sssnake SPR2030",
+   "spec": "声卡输出到功放，剪掉 RCA 头，接功放板 J4、J8 螺丝端子",
+   "q1": 1,
+   "q2": 2,
+   "unit": "根",
+   "fr": {
+    "price": 5.3,
+    "shop": "Thomann",
+    "url": "https://www.thomann.fr/the_sssnake_spr2030.htm",
+    "basis": "摘要"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "线材",
+   "name": "喇叭线 2 × 1.5 mm²",
+   "spec": "每机位 2 m",
+   "q1": 2,
+   "q2": 4,
+   "unit": "m",
+   "fr": {
+    "price": 2.5,
+    "shop": "Audiophonics",
+    "url": "https://www.audiophonics.fr/fr/cables-hautparleur-conducteurs/hicon-ergonomic-cable-haut-parleur-cuivre-ofc-2x15mm-p-8758.html",
+    "basis": "页面"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "密封与吸声",
+   "name": "自粘泡棉条 12 × 3 mm，10 m",
+   "spec": "RS 0567963。盖口、围框底、喇叭板、背箱、耦合腔四周，压到约 1.5 mm",
+   "q1": 1,
+   "q2": 2,
+   "unit": "卷",
+   "fr": {
+    "price": 7.44,
+    "shop": "RS",
+    "url": "https://fr.rs-online.com/web/p/rubans-mousse/0567963",
+    "basis": "摘要"
+   },
+   "cn": {
+    "price": 2.51,
+    "shop": "AliExpress，EPDM 10 m，选 3 mm 厚",
+    "url": "https://fr.aliexpress.com/item/1005013515886972.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "国内便宜 5 €，不值得单等"
+  },
+  {
+   "group": "密封与吸声",
+   "name": "自粘聚酯吸声板 9 到 10 mm，30 × 30 cm，12 片",
+   "spec": "贴侧墙、中隔板两面、盖内。一包够两个机位。页面打不开，没读到价格和厚度，买前核对。20 mm 的太厚，手伸不进去",
+   "q1": 1,
+   "q2": 1,
+   "unit": "包",
+   "fr": {
+    "price": 25,
+    "shop": "Leroy Merlin",
+    "url": "https://www.leroymerlin.fr/produits/12-panneaux-isolation-phonique-panneaux-muraux-insonorisants-diy-stickers-muraux-decoratifs-autocollants-30-cm-x-30-cm-72302037.html",
+    "basis": "预估"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "密封与吸声",
+   "name": "密封胶和双组份环氧胶",
+   "spec": "密封胶：盖板接缝、灌沙孔塞、线孔。环氧胶：搭扣螺丝孔",
+   "q1": 1,
+   "q2": 1,
+   "unit": "套",
+   "fr": {
+    "price": 12,
+    "shop": "五金店",
+    "url": "",
+    "basis": "预估"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "密封与吸声",
+   "name": "O 形圈 12.42 × 1.78 NBR，10 只",
+   "spec": "RS 243-4108。放进耦合腔后孔的槽，密封麦颈",
+   "q1": 1,
+   "q2": 1,
+   "unit": "包",
+   "fr": {
+    "price": 1.76,
+    "shop": "RS",
+    "url": "https://fr.rs-online.com/web/p/joints-et-joints-toriques/2434108",
+    "basis": "摘要"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "密封与吸声",
+   "name": "O 形圈 14 × 1.78 NBR，10 只",
+   "spec": "RS 243-4115。耳座与耦合腔之间。没查到标价，按上一行估",
+   "q1": 1,
+   "q2": 1,
+   "unit": "包",
+   "fr": {
+    "price": 1.76,
+    "shop": "RS",
+    "url": "https://fr.rs-online.com/web/p/joints-et-joints-toriques/2434115",
+    "basis": "预估"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "密封与吸声",
+   "name": "双组份硅胶泥 Alumilite，A + B",
+   "spec": "翻耳座，每只约 16 ml。买铂金固化的",
+   "q1": 1,
+   "q2": 1,
+   "unit": "套",
+   "fr": {
+    "price": 25,
+    "shop": "Feroca（西班牙）",
+    "url": "https://feroca.com/en/siliconas-para-moldes/1235-masilla-de-silicona-alumilite.html",
+    "basis": "摘要"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": "国内没查到标价，搜「铂金 硅胶泥 翻模 AB」"
+  },
+  {
+   "group": "五金",
+   "name": "M3 热熔铜螺母 100 只",
+   "spec": "每机位 34 只，长度选 5.7 mm",
+   "q1": 1,
+   "q2": 1,
+   "unit": "包",
+   "fr": {
+    "price": 10.99,
+    "shop": "Prusa",
+    "url": "https://www.prusa3d.com/fr/produit/inserts-filetes-m3-standard-100-pcs/",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 3.89,
+    "shop": "AliExpress，选 M3",
+    "url": "https://fr.aliexpress.com/item/1005006838108683.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "急用就一起下单。能等三周可从中国买"
+  },
+  {
+   "group": "五金",
+   "name": "M4 热熔铜螺母 50 只",
+   "spec": "每机位 6 只，长度选 8.1 mm",
+   "q1": 1,
+   "q2": 1,
+   "unit": "包",
+   "fr": {
+    "price": 11.99,
+    "shop": "Prusa",
+    "url": "https://www.prusa3d.com/fr/produit/inserts-filetes-m4-standard-50-pcs/",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 3.89,
+    "shop": "AliExpress，选 M4",
+    "url": "https://fr.aliexpress.com/item/1005006838108683.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "同上"
+  },
+  {
+   "group": "五金",
+   "name": "M3 不锈钢螺丝盒 340 件",
+   "spec": "要用到 M3 × 8、10、16、20、25。缺的长度单配",
+   "q1": 1,
+   "q2": 1,
+   "unit": "盒",
+   "fr": {
+    "price": 9.9,
+    "shop": "studioSPORT",
+    "url": "https://www.studiosport.fr/products/ensemble-de-vis-m3-en-acier-inoxydable-340-pieces",
+    "basis": "页面"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "五金",
+   "name": "M3 沉头螺丝 × 8 和 × 12，各 20 颗，配螺母",
+   "spec": "底板每机位 6 颗 × 8，喇叭每机位 8 颗 × 12",
+   "q1": 1,
+   "q2": 1,
+   "unit": "套",
+   "fr": {
+    "price": 6,
+    "shop": "五金店",
+    "url": "",
+    "basis": "预估"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "五金",
+   "name": "零碎：硅脂、M3 胶帽、搭扣用自攻螺丝、拉绳、填充棉",
+   "spec": "硅脂抹 O 形圈，胶帽套压头，填充棉塞背箱和底座",
+   "q1": 1,
+   "q2": 1,
+   "unit": "套",
+   "fr": {
+    "price": 8,
+    "shop": "五金店",
+    "url": "",
+    "basis": "预估"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "五金",
+   "name": "M4 M5 M6 螺丝螺母盒 500 件",
+   "spec": "围框 M4 × 12，铰链 M5 × 30。缺的长度单配",
+   "q1": 1,
+   "q2": 1,
+   "unit": "盒",
+   "fr": {
+    "price": 9.95,
+    "shop": "Pearl",
+    "url": "https://www.pearl.fr/article/NX5355/assortiment-de-vis-a-tete-hexagonale-ecrous-et-rondelles-475-pieces",
+    "basis": "页面"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "五金",
+   "name": "M12 六角螺母和平垫",
+   "spec": "压臂配重，每只压臂 1 颗螺母，不够重再加 1 片平垫",
+   "q1": 2,
+   "q2": 4,
+   "unit": "颗",
+   "fr": {
+    "price": 0.8,
+    "shop": "五金店散买",
+    "url": "",
+    "basis": "预估"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "五金",
+   "name": "可调搭扣，不锈钢 75–90 mm",
+   "spec": "盖子前沿",
+   "q1": 1,
+   "q2": 2,
+   "unit": "个",
+   "fr": {
+    "price": 14.25,
+    "shop": "H2R",
+    "url": "https://www.h2r-equipements.com/charniere-de-coffre-porte-pour-bateau/3977-4051-seaworld-fermeture-a-levier-reglable.html",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 1.65,
+    "shop": "AliExpress，8 个 13.19 €",
+    "url": "https://fr.aliexpress.com/item/1005004942167776.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "国内 8 个的总价比法国 1 个还低，能等就买国内的"
+  },
+  {
+   "group": "五金",
+   "name": "自粘脚垫 80 片",
+   "spec": "盒子、话筒尾托底下都贴同一种，高度才一致",
+   "q1": 1,
+   "q2": 1,
+   "unit": "包",
+   "fr": {
+    "price": 3.79,
+    "shop": "Brico Dépôt",
+    "url": "https://www.bricodepot.fr/p/3663602992622/lot-de-80-patins-auto-adhesif-noir",
+    "basis": "页面"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "打印与填料",
+   "name": "PLA Basic 1 kg 带盘",
+   "spec": "一个机位 1.37 kg，两个机位加充电盒座 2.84 kg，多一盘留给打坏重打",
+   "q1": 2,
+   "q2": 4,
+   "unit": "kg",
+   "fr": {
+    "price": 19.99,
+    "shop": "Bambu EU",
+    "url": "https://eu.store.bambulab.com/products/pla-basic-filament",
+    "basis": "页面"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "打印与填料",
+   "name": "PETG Basic 1 kg 带盘",
+   "spec": "耦合腔、耳座、压臂。能用酒精擦",
+   "q1": 1,
+   "q2": 1,
+   "unit": "kg",
+   "fr": {
+    "price": 18.99,
+    "shop": "Bambu EU",
+    "url": "https://eu.store.bambulab.com/products/petg-basic",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 12.59,
+    "shop": "AliExpress，Geeetech",
+    "url": "https://fr.aliexpress.com/item/1005002374895224.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "国内便宜 6 €，和 PLA 一起买省一次等"
+  },
+  {
+   "group": "打印与填料",
+   "name": "干石英砂 25 kg",
+   "spec": "一个机位灌 2.2 kg。灌的时候戴口罩，砂里有游离二氧化硅",
+   "q1": 1,
+   "q2": 1,
+   "unit": "袋",
+   "fr": {
+    "price": 7.9,
+    "shop": "Castorama",
+    "url": "https://www.castorama.fr/sable-de-quartz-sec-decapage-facade-25kg/8437011742209_CAFR.prd",
+    "basis": "页面"
+   },
+   "cn": null,
+   "pick": "法国",
+   "why": ""
+  },
+  {
+   "group": "充电检查",
+   "name": "USB-C 电流表 FNIRSI FNB58",
+   "spec": "记录充电盒电流。可以第二步再买",
+   "q1": 1,
+   "q2": 1,
+   "unit": "个",
+   "fr": {
+    "price": 48.5,
+    "shop": "Elektor",
+    "url": "https://www.elektor.com/products/fnirsi-fnb58-usb-tester-with-bluetooth",
+    "basis": "页面"
+   },
+   "cn": {
+    "price": 41.39,
+    "shop": "AliExpress",
+    "url": "https://fr.aliexpress.com/item/1005004665244812.html",
+    "basis": "页面"
+   },
+   "pick": "法国",
+   "why": "国内价加关税和手续费后基本持平。厂家软件不支持 Mac，用开源 OpenFNB58"
+  }
+ ]
+}

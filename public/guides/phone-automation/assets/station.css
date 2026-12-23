@@ -1,0 +1,61 @@
+/* AirPods station tutorial. Loaded after app.css and report.css. */
+html[data-boxes="1"] :is(.q2,.only2),html[data-boxes="2"] .q1{display:none!important}
+.b-page main{padding:calc(var(--top) + 28px) var(--pad) 0}
+.b-page .ch{padding:0;margin:88px 0 0;max-width:var(--wide)}
+.b-page .ch h2{font-size:clamp(26px,3vw,36px);line-height:1.25;margin:0 0 20px}
+.b-page .ch>p{max-width:var(--text)}
+.b-hero{max-width:1240px}
+.b-copy{display:grid;gap:14px 48px;align-items:end;margin-bottom:22px}
+@media (min-width:900px){.b-copy{grid-template-columns:minmax(0,1fr) minmax(0,380px)}}
+.b-copy h1{font-size:clamp(32px,4.6vw,58px);line-height:1.12;letter-spacing:-.03em;margin:0;text-wrap:balance}
+.b-copy p{margin:0;font-size:15px;line-height:1.65;color:var(--ink2)}
+.b-stage{position:relative;background:var(--panel);border:1px solid var(--line)}
+.b-hero .b-stage{height:clamp(380px,62vh,640px)}
+.b-view{position:absolute;inset:0;display:flex;flex-direction:column}
+.b-gl{position:relative;flex:1;min-height:0}.b-gl>*{position:absolute;inset:0;width:100%;height:100%;display:block}
+.b-gl img{object-fit:contain}.live .b-gl img{visibility:hidden}
+.b-view canvas{cursor:grab;touch-action:pan-y}.b-view canvas:active{cursor:grabbing}
+.b-part{position:absolute;top:12px;left:16px;margin:0;font-size:14px;line-height:1.5;color:var(--ink2);pointer-events:none}
+.b-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 14px;border-top:1px solid var(--line);background:var(--panel);font-size:13.5px}
+.b-ctl label{display:flex;gap:10px;align-items:center;flex:1 1 170px;white-space:nowrap}
+.b-ctl input{flex:1;min-width:60px;accent-color:var(--acc)}
+.b-ctl [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.b-ol{margin:0 0 1.4em;padding:0 0 0 1.5em;max-width:var(--text)}.b-ol li{padding:4px 0 4px 4px}.b-ol li::marker{font:500 .85em var(--mono);color:var(--acc-ink)}
+/* shopping */
+.b-bar{position:sticky;z-index:5;top:var(--top);display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding:12px 0;background:var(--paper);border-bottom:1px solid var(--line2)}
+#print .b-bar{position:static;border:0}
+.b-sum{display:flex;gap:26px;margin:0}.b-sum dt{font-size:12px;line-height:1.4;color:var(--mute)}.b-sum dd{margin:0;font:500 18px/1.3 var(--mono);white-space:nowrap}.b-sum div:last-child dd{color:var(--acc-ink)}
+.b-batch>h3{font-size:19px;margin:38px 0 6px}
+.b-shop{padding:16px 0 4px;border-top:1px solid var(--line2);margin-top:14px;display:grid;gap:4px 28px}
+@media (min-width:820px){.b-shop{grid-template-columns:170px minmax(0,1fr)}}
+.b-shop h4{font-size:16px;line-height:1.5}.b-shop h4 span{display:block;font:500 13.5px var(--mono);color:var(--mute)}
+.b-shop ul{list-style:none;margin:0;padding:0}
+.b-shop li{display:grid;grid-template-columns:minmax(0,1fr) auto 92px;gap:0 18px;padding:9px 0 11px;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
+.b-shop li:first-child{border-top:0;padding-top:0}
+.b-shop li label{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;cursor:pointer;font-weight:600}
+.b-page input[type=checkbox]{width:18px;height:18px;margin:3px 0 0;accent-color:var(--acc);cursor:pointer}
+.b-q,.b-p{font:500 14px/1.7 var(--mono);white-space:nowrap;text-align:right}.b-p b{font-weight:500}
+.b-shop li p{grid-column:1/-1;margin:2px 0 0 28px;font-size:14px;line-height:1.6;color:var(--ink2);display:flex;flex-wrap:wrap;gap:0 14px}
+.b-shop li i{font-style:normal;color:var(--blocked)}.b-cn{color:var(--mute)}
+li:has(input:checked) .b-name{color:var(--mute);text-decoration:line-through;text-decoration-thickness:1px}
+@media (max-width:560px){.b-shop li{grid-template-columns:minmax(0,1fr) auto;}.b-p{grid-column:2}.b-q{grid-column:2;grid-row:1}.b-shop li p{grid-column:1/-1}.b-shop li label{grid-row:1/3}.b-sum{gap:18px}.b-sum dd{font-size:15px}}
+.b-file{margin:1.2em 0;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;max-width:none!important}
+.b-file a{background:var(--ink);color:var(--paper);text-decoration:none;border-radius:999px;padding:9px 20px;font-size:15px;line-height:1.4}.b-file a:hover{background:var(--acc-ink)}
+.b-file span{font-size:13.5px;color:var(--mute)}
+.b-print .sum>*{color:var(--ink);font-weight:650}.b-print tbody th{width:auto;min-width:56px;font-family:var(--mono)}.b-print td:nth-child(2){font-family:var(--sans)}.b-print td:last-child{font-family:var(--mono)}
+@media (max-width:760px){.b-page .tbl td:empty{display:none}.b-print tr{display:grid;grid-template-columns:repeat(4,1fr);gap:4px 10px}.b-print tr.q1,.b-print tr.q2{display:grid}.b-print tbody th{grid-column:1/-1}.b-print td:nth-child(2){grid-column:1/-1}}
+/* assembly: the model stays in view, the steps scroll */
+.b-page #build{max-width:1240px}
+.b-asm{display:grid;gap:0 36px}
+.b-asm .b-stage{position:sticky;top:var(--top);z-index:4;height:44vh;min-height:300px}
+.b-steps{list-style:none;margin:0;padding:0}
+.b-steps li{display:grid;grid-template-columns:44px minmax(0,1fr);padding:26px 0;border-top:1px solid var(--line);scroll-margin-top:calc(var(--top) + 46vh)}
+.b-steps .st-n{font:500 28px/1.15 var(--mono);color:var(--mute)}.b-steps li.on .st-n{color:var(--acc-ink)}
+.b-steps li>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:start}
+.b-steps h3{font-size:19px;line-height:1.5}.b-steps label{grid-area:1/2}.b-steps p{grid-column:1/-1;margin:0;color:var(--ink2);font-size:16px}
+.b-steps .btn-line{justify-self:start;margin-top:8px}
+.b-steps li:has(input:checked) h3{color:var(--mute)}
+@media (min-width:1000px){.b-asm{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.b-asm .b-stage{top:calc(var(--top) + 16px);height:calc(100vh - var(--top) - 40px);max-height:720px}.b-steps li{scroll-margin-top:0}.b-steps li:first-child{border-top:0;padding-top:0}}
+@media (max-width:999px){.b-asm .b-ctl{padding:6px 10px}.b-asm .b-ctl [data-cut],.b-asm .b-ctl [data-reset]{display:none}}
+@media (max-height:560px){.b-asm .b-stage{position:relative;top:0}}
+@media print{.top,.toc,.b-stage,.b-file,.btn-line,.b-boxes,.foot{display:none!important}main{margin:0!important}.b-bar{position:static}}
