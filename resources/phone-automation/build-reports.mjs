@@ -1,10 +1,10 @@
 // Builds the two later reports of this guide: /guides/phone-automation/<lang>/{gantry,airpods}/.
-//   node build-reports.mjs [--uploaded ISO] [--version 1]
+//   node build-reports.mjs [--uploaded ISO] [--version 1] [--only gantry|airpods]
 // Text: reports/<report>.<lang>.md (chapters, see reports/TRANSLATE.md). Figures, labels: reports/strings.mjs. Parts list: data/bom.<lang>.json.
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import S, { SERIES } from './reports/strings.mjs';
+import S, { SERIES, PAGES } from './reports/strings.mjs';
 import { plan, PLAN_BOX, section, signal, beltPath } from './src/draw.js';
 
 const here = dirname(fileURLToPath(import.meta.url)), out = join(here, '../../public/guides/phone-automation'), ROUTE = '/guides/phone-automation', LANGS = ['zh', 'en', 'fr'];
@@ -133,7 +133,7 @@ function page(report, lang) {
     body += `${mark}<div class="dock"><div class="dock-text">${seq}</div><div class="dock-view"><div class="dock-sticky" data-slot="${c.dock}"><p class="dock-hint">${hint}</p></div></div></div>\n`;
   }
   const toc = Object.entries(T.parts).map(([p, n]) => `<li class="toc-part"><span>${n}</span><ol>${chs.map((c, i) => [c, i]).filter(([c]) => c.part === p).map(([c, i]) => `<li><a href="#${c.id}"><span>${n2(i)}</span>${inline(c.nav)}</a></li>`).join('')}</ol></li>`).join('');
-  const series = SERIES[lang], nav = cls => `<nav class="series ${cls}" aria-label="${series.label}">${['phone', 'gantry', 'airpods'].map(k => `<a href="${ROUTE}/${lang}/${k === 'phone' ? '' : k + '/'}"${k === report ? ' aria-current="page"' : ''}>${series[k]}</a>`).join('')}</nav>`;
+  const series = SERIES[lang], nav = cls => `<nav class="series ${cls}" aria-label="${series.label}">${PAGES.map(([k, path]) => `<a href="${ROUTE}/${lang}/${path}"${k === report ? ' aria-current="page"' : ''}>${series[k]}</a>`).join('')}</nav>`;
   const up = new Intl.DateTimeFormat(HTML_LANG[lang] === 'en' ? 'en-GB' : HTML_LANG[lang], { timeZone: 'Europe/Paris', year: 'numeric', month: lang === 'zh' ? 'numeric' : 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(UPLOADED);
   const log = report === 'gantry'
     ? `<div class="runlog rl45"><p class="rl-head">${T.log.head}<span data-o="n">0 / 45</span></p><div class="rl-grid" aria-hidden="true">${'<i></i>'.repeat(45)}</div><dl>${['x', 'y', 'a', 'b'].map(k => `<div><dt>${T.log[k]}</dt><dd data-o="${k}">0</dd></div>`).join('')}</dl><p class="rl-note">${T.log.note}</p><p class="rl-end">${T.log.end}</p><button type="button" class="btn-line rl-replay" hidden>${u.replay}</button></div>`
@@ -191,7 +191,7 @@ ${body}</main>
 }
 for (const f of ['corexy.js', 'draw.js']) copyFileSync(join(here, 'src', f), join(out, 'assets', f));
 for (const l of LANGS) {
-  for (const r of ['gantry', 'airpods']) page(r, l);
+  for (const r of arg('--only') ? [arg('--only')] : ['gantry', 'airpods']) page(r, l);
   const b = S.gantry[l].bom, q = v => `"${String(v ?? '').replace(/"/g, '""')}"`, h = ['#', b.scope, b.spec, b.qty, '', `${b.cn} ¥`, `${b.fr} €`, b.frItem, b.note, b.buyCn, b.buyFr];
   writeFileSync(join(out, 'files', `REX-corexy-parts-${l}.csv`), '\uFEFF' + [h.map(q).join(','), ...[...BOM[l].rows, ...BOM[l].kit].map(r => [r.id, r.name, r.spec, r.qty, r.unit, r.cnIn ? b.incl.replace('{id}', r.cnIn) : r.cn, r.fr, r.frItem, r.note, r.cnUrl.join(' '), r.frUrl].map(q).join(','))].join('\r\n'));
 }

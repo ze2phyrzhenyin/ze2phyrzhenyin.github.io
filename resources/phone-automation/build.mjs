@@ -5,7 +5,9 @@
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { SERIES } from './reports/strings.mjs';
+import { SERIES, PAGES } from './reports/strings.mjs';
+import { section as airpods, toc as airpodsToc, jump } from './station/section.mjs';
+import { asset } from './station/render.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '../..');
@@ -127,7 +129,7 @@ function block(b, ch, T, data, lang) {
 }
 
 // the two later reports live beside this page, see build-reports.mjs
-const series = (lang, cls) => `<nav class="series ${cls}" aria-label="${SERIES[lang].label}">${['phone', 'gantry', 'airpods'].map(k => `<a href="${ROUTE}/${lang}/${k === 'phone' ? '' : k + '/'}"${k === 'phone' ? ' aria-current="page"' : ''}>${SERIES[lang][k]}</a>`).join('')}</nav>`;
+const series = (lang, cls) => `<nav class="series ${cls}" aria-label="${SERIES[lang].label}">${PAGES.map(([k, path]) => `<a href="${ROUTE}/${lang}/${path}"${k === 'phone' ? ' aria-current="page"' : ''}>${SERIES[lang][k]}</a>`).join('')}</nav>`;
 
 function chapter(ch, i, T, data, lang) {
   const n = String(i + 1).padStart(2, '0');
@@ -185,7 +187,7 @@ function page(lang) {
     const langLinks = LANGS.map(l => `<a href="${ROUTE}/${l}/" hreflang="${l === 'zh' ? 'zh-Hans' : l}" lang="${l === 'zh' ? 'zh-CN' : l}"${l === lang ? ' aria-current="page"' : ''}>${l === 'zh' ? '中文' : l.toUpperCase()}</a>`).join('');
     const alt = LANGS.map(l => `<link rel="alternate" hreflang="${l === 'zh' ? 'zh-Hans' : l}" href="https://zhaoyang.fr${ROUTE}/${l}/">`).join('') + `<link rel="alternate" hreflang="x-default" href="https://zhaoyang.fr${ROUTE}/en/">`;
     const doc = `<!doctype html>
-<html lang="${T.htmlLang}" data-locale="${lang}" data-guide="phone-automation">
+<html lang="${T.htmlLang}" data-locale="${lang}" data-guide="phone-automation" data-boxes="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -197,7 +199,8 @@ function page(lang) {
 <link rel="canonical" href="https://zhaoyang.fr${ROUTE}/${lang}/">${alt}
 <meta property="og:title" content="${attr(T.meta.ogTitle)}"><meta property="og:description" content="${attr(T.meta.description)}"><meta property="og:type" content="article"><meta property="og:url" content="https://zhaoyang.fr${ROUTE}/${lang}/">
 <link rel="icon" href="/guides/favicon.svg" type="image/svg+xml"><link rel="icon" href="/guides/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/guides/apple-touch-icon.png">
-<link rel="stylesheet" href="${ROUTE}/assets/app.css?${ASSET_V}">
+<link rel="stylesheet" href="${ROUTE}/assets/app.css?${ASSET_V}"><link rel="stylesheet" href="${asset('station.css')}">
+<script type="module" src="${asset('kit.js')}"></script>
 <script type="module" src="${ROUTE}/assets/app.js?${ASSET_V}"></script>
 </head>
 <body>
@@ -210,18 +213,20 @@ ${series(lang, 'in-top')}
 <button type="button" class="top-theme" data-label-dark="${attr(T.ui.themeDark)}" data-label-light="${attr(T.ui.themeLight)}" data-text-dark="${attr(T.ui.textDark)}" data-text-light="${attr(T.ui.textLight)}"></button>
 <div class="top-progress" aria-hidden="true"><i></i></div>
 </header>
-<nav class="toc" id="toc" aria-label="${attr(T.ui.toc)}">${series(lang, 'in-toc')}<ol>${toc}</ol></nav>
+<nav class="toc" id="toc" aria-label="${attr(T.ui.toc)}">${series(lang, 'in-toc')}<ol>${airpodsToc(lang)}${toc}</ol></nav>
 <main id="main">
 <section class="hero" id="top">
 <div class="hero-slot" data-slot="hero"><svg class="hero-fallback" viewBox="0 0 800 520" aria-hidden="true"></svg><p class="hero-how">${html(T.ui.howto3d)}</p></div>
 <div class="hero-copy">
 <h1>${html(T.hero.title)}</h1>
 <p class="hero-decision">${html(T.hero.decision)}</p>
+${jump(lang)}
 <p class="hero-meta">${html(T.hero.meta)}</p>
 <p class="hero-ver"><span>${T.ui.basedate}</span><span>${T.ui.countries}</span><span>${T.ui.version} · ${T.ui.uploaded} ${esc(up)}</span></p>
 </div>
 <div class="runlog" aria-live="off"><p class="rl-head">${html(T.hero.log.head)}</p><ol>${T.hero.log.lines.map(([k, d, c]) => `<li data-step="${k}"><code>${k}</code><span>${html(d)}</span><code class="rc rc-${c}">${c}</code></li>`).join('')}</ol><p class="rl-end">${html(T.hero.log.end)}</p><button type="button" class="btn-line rl-replay" hidden>${T.ui.replay}</button></div>
 </section>
+${airpods(lang)}
 ${bodyHtml}
 </main>
 <footer class="foot"><p>REX SAS · Toulouse · ${T.ui.basedate}</p><p><a data-guide-home href="/guides/${lang}/">${T.ui.back}</a></p></footer>

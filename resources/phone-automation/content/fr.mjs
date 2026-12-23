@@ -30,7 +30,7 @@ export default {
     moreFields: 'Équipements, demande d’accès et preuves',
     primary: 'Source principale', secondary: 'Source complémentaire', other: 'Autres sources',
     csv: 'Exporter cette liste en CSV',
-    version: 'Version 2',
+    version: 'Version 3',
     uploaded: 'Mis en ligne le',
     basedate: 'Date de référence : 15 décembre 2026',
     countries: 'France · Espagne · Allemagne · Belgique · Italie',

@@ -3,10 +3,11 @@ const gantryFiles = (belts, dummy, xlsx, csv, zip, page45, guide, lic) => [
   ['files/REX-touch-gantry-kit.zip', zip], ['files/REX-corexy-parts.xlsx', xlsx], ['@csv', csv], ['files/REX-belts-A4.pdf', belts], ['files/REX-dummy-liner-A4.pdf', dummy], ['files/REX-touch45.html', page45], ['files/REX-touch45-guide-zh.txt', guide], ['files/PhysiClaw-LICENSE.txt', lic]];
 
 export const SERIES = {
-  zh: { label: '检测台系列', phone: '手机检测', gantry: '触控滑轨', airpods: 'AirPods 工位' },
-  en: { label: 'Bench series', phone: 'Phone bench', gantry: 'Touch gantry', airpods: 'AirPods station' },
-  fr: { label: 'Série des bancs', phone: 'Banc téléphones', gantry: 'Portique tactile', airpods: 'Poste AirPods' },
+  zh: { label: '检测台系列', phone: '手机检测', gantry: '触控滑轨', airpods: 'AirPods 工位', build: '自制 AirPods 工位' },
+  en: { label: 'Bench series', phone: 'Phone bench', gantry: 'Touch gantry', airpods: 'AirPods station', build: 'Build the AirPods box' },
+  fr: { label: 'Série des bancs', phone: 'Banc téléphones', gantry: 'Portique tactile', airpods: 'Poste AirPods', build: 'Construire le poste AirPods' },
 };
+export const PAGES = [['phone', ''], ['gantry', 'gantry/'], ['airpods', 'airpods/'], ['build', 'airpods-build/']];
 
 export default {
   gantry: {
