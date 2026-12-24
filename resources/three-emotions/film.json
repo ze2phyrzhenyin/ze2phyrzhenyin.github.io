@@ -102,9 +102,9 @@
    "cam": "window",
    "size": "mid",
    "see": {
-    "zh": "窗外阴天，天快黑了，对面几户亮了灯。玻璃是干的。",
-    "en": "Overcast dusk outside; a few windows across the street are lit. The glass is dry.",
-    "fr": "Dehors, un crépuscule couvert ; quelques fenêtres s’allument en face. La vitre est sèche."
+    "zh": "窗外阴天，天快黑了，路灯刚亮，对面楼里几户开了灯。马路通畅，玻璃是干的。",
+    "en": "Overcast and nearly dark. The street lamps have just come on, and a few windows across the road. Traffic moves; the glass is dry.",
+    "fr": "Ciel couvert, presque nuit. Les réverbères viennent de s’allumer, quelques fenêtres aussi. La route roule ; la vitre est sèche."
    },
    "hear": {
     "zh": "远处一声闷雷",
@@ -125,9 +125,9 @@
    "cam": "stove",
    "size": "mid",
    "see": {
-    "zh": "灶上一口红锅，蓝火，盖边冒汽。",
-    "en": "A red pot on the hob, blue flame, steam at the lid.",
-    "fr": "Une cocotte rouge sur le feu, flamme bleue, vapeur au bord du couvercle."
+    "zh": "灶上一口旧铝锅，蓝火，盖边冒汽。旁边是炒完菜的锅。",
+    "en": "An old aluminium pot on a blue flame, steam at the lid. Beside it, the wok that has just been used.",
+    "fr": "Une vieille marmite en aluminium sur la flamme bleue, de la vapeur au couvercle. À côté, le wok qui vient de servir."
    },
    "hear": {
     "zh": "汤滚，锅盖轻轻磕",
@@ -172,9 +172,9 @@
    "cam": "table",
    "size": "top",
    "see": {
-    "zh": "餐桌：两只空碗，两双筷子，一盘菜扣着盖，盖边冒汽。",
-    "en": "The table: two empty bowls, two pairs of chopsticks, one covered dish steaming at the rim.",
-    "fr": "La table : deux bols vides, deux paires de baguettes, un plat couvert qui fume."
+    "zh": "餐桌：两只空碗，两双筷子，两盘菜罩在纱罩里，冒着热气。",
+    "en": "The table: two empty bowls, two pairs of chopsticks, two dishes steaming under a gauze cover.",
+    "fr": "La table : deux bols vides, deux paires de baguettes, deux plats qui fument sous une cloche en gaze."
    },
    "hear": {
     "zh": "碗底碰桌面，椅子拉开又推回",
@@ -195,9 +195,9 @@
    "cam": "door",
    "size": "low",
    "see": {
-    "zh": "门口一双拖鞋，歪着。门缝是黑的。",
-    "en": "A pair of slippers by the door, crooked. The gap under the door is dark.",
-    "fr": "Une paire de pantoufles devant la porte, de travers. Le bas de la porte est noir."
+    "zh": "门口。鞋柜底下塞着平时穿的鞋，地垫上一双拖鞋，歪着。门缝是黑的。",
+    "en": "The front door. Everyday shoes under the cabinet; on the mat, a pair of slippers, crooked. No light under the door.",
+    "fr": "L’entrée. Les chaussures de tous les jours sous le meuble ; sur le tapis, une paire de pantoufles, de travers. Rien sous la porte."
    },
    "hear": {
     "zh": "屋里拖鞋声走近",
@@ -218,9 +218,9 @@
    "cam": "hook",
    "size": "cu",
    "see": {
-    "zh": "门边两个挂钩，一个挂着钥匙，一个空着。",
-    "en": "Two hooks by the door: keys on one, nothing on the other.",
-    "fr": "Deux crochets près de la porte : des clés sur l’un, rien sur l’autre."
+    "zh": "门边一排挂钩：外套、布包、一串钥匙，最外面那个空着。",
+    "en": "A row of hooks by the door: a jacket, a cloth bag, a set of keys, and the last one empty.",
+    "fr": "Une rangée de crochets près de la porte : une veste, un sac en toile, un trousseau, et le dernier, vide."
    },
    "hear": {
     "zh": "鞋底在地板上轻轻一蹭",
@@ -228,9 +228,9 @@
     "fr": "Une semelle qui frotte le parquet"
    },
    "why": {
-    "zh": "空着的那个，是还没回来的人的。蹭地声交代了下一镜。",
-    "en": "The empty hook belongs to whoever is still out. The sound prepares the next shot.",
-    "fr": "Le crochet vide est celui de l’absent. Le son prépare le plan suivant."
+    "zh": "空着的那个，是还没回来的人挂钥匙的地方。蹭地声交代了下一镜。",
+    "en": "The empty one is where the missing person hangs their keys. The scrape sets up the next shot.",
+    "fr": "Le crochet vide est celui de la personne qui n’est pas rentrée. Le frottement prépare le plan suivant."
    }
   },
   {
@@ -383,9 +383,9 @@
    "cam": "window",
    "size": "mid",
    "see": {
-    "zh": "大雨打在玻璃上。楼下马路两排红色尾灯，一动不动。",
-    "en": "Heavy rain on the glass. In the street below, two rows of red tail lights, not moving.",
-    "fr": "Une grosse pluie sur la vitre. Dans la rue, deux files de feux rouges, immobiles."
+    "zh": "大雨打在玻璃上。楼下马路两个方向都堵着，尾灯一动不动。",
+    "en": "Heavy rain on the glass. Below, the road is jammed both ways and the tail lights do not move.",
+    "fr": "Grosse pluie sur la vitre. En bas, la route est bouchée dans les deux sens, les feux ne bougent pas."
    },
    "hear": {
     "zh": "雨，远处喇叭",
@@ -406,9 +406,9 @@
    "cam": "table",
    "size": "top",
    "see": {
-    "zh": "餐桌同一画面，盖子还扣着，不冒汽了，碗还是空的。",
-    "en": "The table, same frame: still covered, no more steam, bowls still empty.",
-    "fr": "La table, même cadre : toujours couverte, plus de vapeur, bols toujours vides."
+    "zh": "餐桌同一画面，纱罩还罩着，不冒汽了，碗还是空的。",
+    "en": "Same view of the table. The cover is still on, the steam has gone, the bowls are still empty.",
+    "fr": "Même vue de la table. La cloche est toujours là, plus de vapeur, les bols sont vides."
    },
    "hear": {
     "zh": "雨声隔着窗",
@@ -429,14 +429,14 @@
    "cam": "phone",
    "size": "cu",
    "see": {
-    "zh": "柜子上的手机正在拨号，屏幕上没有名字。断了，又拨一次，又断了。",
-    "en": "A phone on the cabinet is calling, no name on screen. It drops. It calls again and drops again.",
-    "fr": "Sur le meuble, un téléphone appelle, sans nom affiché. Ça coupe. Il rappelle, ça coupe encore."
+    "zh": "鞋柜上的手机正在拨号，屏幕上是「阿宁」。断了，又拨一次，又断了。",
+    "en": "The phone on the shoe cabinet is dialling “A Ning”. It ends. A second try, and it ends again.",
+    "fr": "Le téléphone sur le meuble appelle « A Ning ». L’appel s’arrête. Un second essai, il s’arrête encore."
    },
    "hear": {
-    "zh": "没有响铃，直接三声短促的忙音，两次",
-    "en": "No ringing, straight to three short beeps, twice",
-    "fr": "Aucune sonnerie, trois bips brefs, deux fois"
+    "zh": "没有响铃，直接是录音「您拨打的电话已关机」，两次",
+    "en": "No ringing, only the recording: the phone you are calling is switched off. Twice",
+    "fr": "Pas de sonnerie, seulement l’annonce : le téléphone de votre correspondant est éteint. Deux fois"
    },
    "why": {
     "zh": "打过了，打不通。对方手机关着，原因在 C09。",
@@ -571,9 +571,9 @@
    "cam": "hook",
    "size": "cu",
    "see": {
-    "zh": "挂钩，还是空着一个。",
-    "en": "The hooks. One is still empty.",
-    "fr": "Les crochets. L’un est toujours vide."
+    "zh": "挂钩，最外面那个还是空着。",
+    "en": "The hooks. The last one is still empty.",
+    "fr": "Les crochets. Le dernier est toujours vide."
    },
    "hear": {
     "zh": "雨，秒针",
@@ -595,8 +595,8 @@
    "size": "mid",
    "see": {
     "zh": "雨快停了，玻璃上只剩水珠。楼下马路空了，车能走了。",
-    "en": "The rain is almost over, drops left on the glass. The street below has cleared.",
-    "fr": "La pluie s’arrête, il reste des gouttes sur la vitre. La rue s’est dégagée."
+    "en": "The rain is almost over, only drops left on the glass. The road below has emptied and cars can move.",
+    "fr": "La pluie s’arrête presque, il ne reste que des gouttes. En bas la route s’est vidée, on roule."
    },
    "hear": {
     "zh": "屋檐滴水，一辆车开过积水",
@@ -645,9 +645,9 @@
     "fr": "La lumière de l’escalier, pour la troisième fois."
    },
    "hear": {
-    "zh": "脚步慢，鞋里有水，伞尖磕在台阶上",
-    "en": "Slow, waterlogged steps; an umbrella tip on the stairs",
-    "fr": "Des pas lents, gorgés d’eau ; la pointe d’un parapluie sur les marches"
+    "zh": "脚步慢，鞋里有水，伞上的水滴在台阶上",
+    "en": "Slow steps, water in the shoes, an umbrella dripping on the stairs",
+    "fr": "Des pas lents, de l’eau dans les chaussures, un parapluie qui goutte sur les marches"
    },
    "why": {
     "zh": "声音和前两次不同：这个人是从雨里回来的。",
@@ -734,9 +734,9 @@
    "cam": "door",
    "size": "low",
    "see": {
-    "zh": "拖鞋不见了。原来的地方是一双湿雨靴，墙边靠着一把滴水的伞。",
-    "en": "The slippers are gone. In their place, wet boots; a dripping umbrella leans on the wall.",
-    "fr": "Les pantoufles ont disparu. À leur place, des bottes mouillées ; un parapluie goutte contre le mur."
+    "zh": "拖鞋不见了。原来的地方是一双湿透的鞋，墙角立着一把滴水的折叠伞，双肩包放在鞋柜边。",
+    "en": "The slippers are gone. In their place, a pair of soaked shoes; a folding umbrella drips in the corner, a rucksack sits by the cabinet.",
+    "fr": "Plus de pantoufles. À leur place, une paire de chaussures trempées ; un parapluie pliant goutte dans le coin, un sac à dos est posé contre le meuble."
    },
    "hear": {
     "zh": "水滴在地板上，屋里拖鞋声走远",
@@ -757,9 +757,9 @@
    "cam": "hook",
    "size": "cu",
    "see": {
-    "zh": "两个挂钩都挂着钥匙，右边那串还在晃。",
-    "en": "Keys on both hooks; the ones on the right are still swinging.",
-    "fr": "Des clés aux deux crochets ; celles de droite balancent encore."
+    "zh": "空着的挂钩上多了一串钥匙，还在晃。",
+    "en": "A set of keys on the hook that was empty, still swinging.",
+    "fr": "Un trousseau sur le crochet qui était vide ; il balance encore."
    },
    "hear": {
     "zh": "钥匙碰着墙，慢慢停住",
@@ -767,9 +767,9 @@
     "fr": "Les clés tintent contre le mur puis se calment"
    },
    "why": {
-    "zh": "接 A07、B11：空着的钩子有东西了。",
-    "en": "Closes A07 and B11: the empty hook is no longer empty.",
-    "fr": "Referme A07 et B11 : le crochet vide ne l’est plus."
+    "zh": "接 A07、B11：空着的那个有东西了。",
+    "en": "Answers A07 and B11: the empty hook is taken.",
+    "fr": "Répond à A07 et B11 : le crochet vide est pris."
    }
   },
   {
@@ -780,9 +780,9 @@
    "cam": "phone",
    "size": "cu",
    "see": {
-    "zh": "两部手机并排。一部插着线，屏幕上是见底的电量。",
-    "en": "Two phones side by side. One is plugged in, its battery empty.",
-    "fr": "Deux téléphones côte à côte. L’un est branché, batterie à plat."
+    "zh": "鞋柜上两部手机并排。一部刚插上线，黑屏上一个红圈和一道闪电。",
+    "en": "Two phones side by side on the cabinet. One has just been plugged in: a red ring and a bolt on a black screen.",
+    "fr": "Deux téléphones côte à côte sur le meuble. L’un vient d’être branché : un cercle rouge et un éclair sur l’écran noir."
    },
    "hear": {
     "zh": "接上电的一声轻响",
@@ -803,9 +803,9 @@
    "cam": "table",
    "size": "top",
    "see": {
-    "zh": "盖子揭了，菜冒着热气，两碗米饭。",
-    "en": "The lid is off, the dish is steaming, two bowls of rice.",
-    "fr": "Le couvercle est ôté, le plat fume, deux bols de riz."
+    "zh": "纱罩收走了，汤锅端上了桌，菜冒着热气，两碗米饭。",
+    "en": "The cover is gone, the soup pot is on the table, the dishes steam, two bowls of rice.",
+    "fr": "La cloche est partie, la marmite est sur la table, les plats fument, deux bols de riz."
    },
    "hear": {
     "zh": "两把椅子拉开，筷子碰碗",
@@ -849,9 +849,9 @@
    "cam": "door",
    "size": "low",
    "see": {
-    "zh": "屋里的灯关了，窗外的光照着门口的伞和靴子。",
-    "en": "The lamp goes off. Light from the street falls on the umbrella and boots.",
-    "fr": "La lampe s’éteint. La lueur de la rue tombe sur le parapluie et les bottes."
+    "zh": "屋里的灯关了，窗外的光照着门口的湿鞋、伞和包。",
+    "en": "The room light is off. The street lights the wet shoes, the umbrella and the bag.",
+    "fr": "La lampe est éteinte. La rue éclaire les chaussures mouillées, le parapluie et le sac."
    },
    "hear": {
     "zh": "开关一声，脚步走远，安静",

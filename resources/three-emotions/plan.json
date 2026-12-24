@@ -1,5 +1,9 @@
-{"done": 1,
- "text": {"zh": "分镜，34 镜｜已经能看\n会动的分镜，带声音｜24 日 08:30 前后（北京 15:30）\n可以转动的三维场景｜24 日 10:30 前后（北京 17:30）\n成片｜24 日晚 20:00 前后（北京 25 日 03:00）",
-  "en": "Storyboard, 34 shots｜Ready\nMoving storyboard with sound｜24 Dec, about 08:30 Paris\n3D set you can turn around｜24 Dec, about 10:30 Paris\nFinished film｜24 Dec, about 20:00 Paris",
-  "fr": "Storyboard, 34 plans｜Visible\nStoryboard animé avec le son｜24 déc. vers 8 h 30\nDécor 3D à faire tourner｜24 déc. vers 10 h 30\nFilm fini｜24 déc. vers 20 h"},
- "video": null}
+{
+ "done": 1,
+ "text": {
+  "zh": "分镜，34 镜｜已经能看，画面照真实住家重做过\n第二轮改细节：菜罩、门缝、窗外、楼道｜24 日 11:00 前后（北京 18:00）\n会动的分镜，带声音｜24 日 11:30 前后（北京 18:30）\n成片｜24 日 17:00 前后（北京 25 日 00:00）",
+  "en": "Storyboard, 34 shots｜Ready, pictures redone to match real homes\nSecond round on details: food cover, door gap, street, stairwell｜24 Dec, about 11:00 Paris\nMoving storyboard with sound｜24 Dec, about 11:30 Paris\nFinished film｜24 Dec, about 17:00 Paris",
+  "fr": "Storyboard, 34 plans｜Visible, images refaites d’après de vrais logements\nDeuxième passe sur les détails : cloche, bas de porte, rue, escalier｜24 déc. vers 11 h\nStoryboard animé avec le son｜24 déc. vers 11 h 30\nFilm fini｜24 déc. vers 17 h"
+ },
+ "video": null
+}

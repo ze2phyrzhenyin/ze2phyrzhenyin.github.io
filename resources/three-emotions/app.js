@@ -67,16 +67,21 @@
     const ul = el('ul'), rows = list.reverse();
     for (const e of full ? rows : rows.slice(0, 8)) {
       const li = el('li'), d = el('div'); li.append(el('time', '', when(e.t)), el('span', 'st', stage(e.stage)), d); d.append(el('p', '', e.pack && e.files.length > 1 && e.stage === '分镜' ? box.dataset.pics : word(e.text)));
-      const pics = (e.files || []).filter(f => f.sha256); if (pics.length) { const g = el('div', 'pic'); for (const f of pics) { const v = f.mime === 'video/mp4', m = el(v ? 'video' : 'img'); m.src = `${base.replace(/\/films\/.*/, '')}/blob/${f.sha256}`; if (v) { m.controls = true; m.preload = 'metadata'; } else { m.loading = 'lazy'; m.alt = ''; } g.append(m); } d.append(g); }
+      const pics = (e.files || []).filter(f => f.sha256); if (pics.length) { const g = el('div', 'pic'); for (const f of pics) { const v = f.mime === 'video/mp4', m = el(v ? 'video' : 'img'); m.src = `${base.replace(/\/films\/.*/, '')}/blob/${f.sha256}`; if (v) { m.controls = true; m.preload = 'metadata'; } else { m.loading = 'lazy'; m.alt = ''; m.onerror = () => m.remove(); } g.append(m); } d.append(g); }
       ul.append(li);
     }
     box.append(ul);
     if (!full && rows.length > 8) { const b = el('button', 'more', box.dataset.older); b.type = 'button'; b.addEventListener('click', () => { full = true; draw(); }); box.append(b); }
   }
+  // a picture redone in the studio replaces the one printed in the page
+  function newest() {
+    const last = new Map(); for (const e of all) if (e.kind === 'artifact' && e.task && e.task.startsWith('pic:') && e.files && e.files[0] && e.files[0].sha256) last.set(e.task.slice(4), e.files[0].sha256);
+    const root = base.replace(/\/films\/.*/, ''); $$('img[data-pic]').forEach(i => { const sha = last.get(i.dataset.pic), u = `${root}/blob/${sha}`; if (!sha || i.getAttribute('src') === u || i.dataset.want === u) return; i.dataset.want = u; const t = new Image(); t.onload = () => { if (i.dataset.want === u) i.src = u; }; t.src = u; });
+  }
   async function pull() {
     let more = true, fresh = false;
     while (more) { const r = await fetch(`${base}/events?after=${after}&limit=200`); if (!r.ok) throw r.status; const j = await r.json(), ev = j.events || []; if (ev.length) { after = ev[ev.length - 1].seq; all = all.concat(ev); fresh = true; } more = Boolean(j.more) && ev.length > 0; }
-    if (fresh) draw();
+    if (fresh) { newest(); draw(); }
   }
   const tick = () => { if (document.hidden) return; pull().catch(() => { if (!all.length) box.replaceChildren(el('p', '', box.dataset.none)); }); };
   tick(); setInterval(tick, 20000); document.addEventListener('visibilitychange', tick);
