@@ -64,10 +64,11 @@ function plan(l) {
   return `<svg viewBox="0 0 418 692" class="plan" role="group" aria-label="${esc(ui[l].plan)}">${s}${c}</svg>`;
 }
 
+const ready = steps.done >= steps.text.zh.split('\n').length;    // the finished film is up: it comes first, the plan moves to the end
 function page(l) {
   const u = ui[l], name = p => p.name[l];
   const door = film.door.map(([n, w]) => ({ n, t: byN[n].t, p: byN[n].p, w: w[l], pic: byN[n].pic, see: byN[n].see[l], hear: byN[n].hear[l] }));
-  const nav = Object.entries(u.nav).filter(([k]) => k !== 'film' || steps.video).sort(([a], [b]) => (a === 'film' && b === 'board' ? -1 : 0)).map(([k, w]) => `<a href="#${k}">${esc(w)}</a>`).join('');
+  const nav = (ready ? ['film', 'board', 'night', 'set', 'why', 'refs', 'plan', 'making'] : ['plan', ...(steps.video ? ['film'] : []), 'board', 'night', 'set', 'why', 'refs', 'making']).map(k => `<a href="#${k}">${esc(u.nav[k])}</a>`).join('');
   const hero = `<header class="top" id="top"><div class="stage" data-stage>
 <div class="frames">${door.map((d, i) => `<img src="${src(d.pic)}" data-pic="${d.pic}" alt="${esc(d.see)}" width="960" height="540" data-i="${i}"${i ? '' : ' class="on" fetchpriority="high"'} decoding="async">`).join('')}</div>
 <div class="stage-t" aria-live="polite"><time data-time>${door[0].t}</time><p><b data-word>${esc(door[0].w)}</b><span data-hear>${esc(door[0].hear)}</span></p></div></div>
@@ -75,8 +76,9 @@ function page(l) {
 <ol aria-label="${esc(u.door)}">${door.map((d, i) => `<li><button type="button" data-go="${i}" class="p-${d.p}"${i ? '' : ' aria-current="true"'}><time>${d.t}</time><span>${esc(d.w)}</span></button></li>`).join('')}</ol></div>
 <div class="title"><h1>${esc(film.title[l])}</h1><p class="syn">${esc(why[l][0][1][0])}</p><p class="whyshort">${esc(short[l])}</p><ul class="facts">${u.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul></div></header>`;
 
-  const planS = `<section id="plan" class="sec first"><div class="sec-h"><h2>${esc(u.nav.plan)}</h2><p class="upd" data-upd="${esc(u.updated)}"></p></div><ol class="steps" data-plan data-see="${esc(u.see)}">${steps.text[l].split('\n').map((x, i) => { const [a, w] = x.split('｜'); return `<li${i < steps.done ? ' class="ok"' : ''}><b>${esc(a)}</b><span>${esc(w)}</span></li>`; }).join('')}</ol><div data-now-box data-now="${esc(u.now)}"></div></section>`;
-  const filmS = steps.video ? `<section id="film" class="sec"><h2>${esc(u.nav.film)}</h2>${steps.video.map(x => `<figure class="vid"><video controls preload="metadata" playsinline poster="${src(x.poster)}" src="${x.src}"></video><figcaption><span>${esc(x.name[l])}</span>${x.get ? `<a class="get" href="${x.get}" download>${esc(u.get)}<small>${esc(x.size)}</small></a>` : ''}</figcaption></figure>`).join('')}</section>` : '';
+  const planS = `<section id="plan" class="sec${ready ? '' : ' first'}"><div class="sec-h"><h2>${esc(u.nav.plan)}</h2><p class="upd" data-upd="${esc(u.updated)}"></p></div><ol class="steps" data-plan data-see="${esc(u.see)}">${steps.text[l].split('\n').map((x, i) => { const [a, w] = x.split('｜'); return `<li${i < steps.done ? ' class="ok"' : ''}><b>${esc(a)}</b><span>${esc(w)}</span></li>`; }).join('')}</ol><div data-now-box data-now="${esc(u.now)}"></div></section>`;
+  const vid = x => `<figure class="vid"><video controls preload="metadata" playsinline poster="${src(x.poster)}" src="${x.src}"></video><figcaption><span>${esc(x.name[l])}</span>${x.get ? `<a class="get" href="${x.get}" download>${esc(u.get)}<small>${esc(x.size[l])}</small></a>` : ''}</figcaption></figure>`;
+  const filmS = steps.video ? `<section id="film" class="sec${ready ? ' first' : ''}"><h2>${esc(u.nav.film)}</h2>${steps.video.filter(x => !ready || x.get).map(vid).join('')}</section>` : '';
   const whyS = `<section id="why" class="sec"><h2>${esc(u.nav.why)}</h2><div class="why">${why[l].slice(1).map(([h, ps]) => `<div><h3>${esc(h)}</h3>${ps.map(p => `<p>${esc(p)}</p>`).join('')}</div>`).join('')}</div></section>`;
   const refS = `<section id="refs" class="sec"><h2>${esc(u.nav.refs)}</h2><ul class="refs">${refs.map(r => `<li><a href="${r.url}" rel="noopener" target="_blank">${esc(r.t[l])}</a><p>${esc(r.how[l])}</p><p class="use">${esc(r.use[l])}</p></li>`).join('')}</ul>
 <h3 class="real-h" id="real">${esc(u.real)}</h3><ul class="real">${real.map(r => `<li><b>${esc(r.t[l])}</b><p>${esc(r.how[l])}</p><p class="src">${r.src.map(([n, h]) => `<a href="${esc(h)}" rel="noopener" target="_blank">${esc(n)}</a>`).join('')}</p></li>`).join('')}</ul>
@@ -103,9 +105,9 @@ ${p.id === 'c' ? `<tr class="blackrow"><td class="c-n"></td><td></td><td class="
   const order = Object.keys(cams).sort((a, b) => film.shots.filter(s => s.cam === b).length - film.shots.filter(s => s.cam === a).length);
   const pick = { door: 'door-3', handle: 'handle-1', hook: 'hook-1', stairs: 'stairs-1', clock: 'clock-2', window: 'window-2', table: 'table-1', stove: 'stove-1', phone: 'phone-1' };
   const set = `<section id="set" class="sec"><h2>${esc(u.nav.set)}</h2><div class="set">${plan(l)}<ul class="cams">${order.map(c => `<li data-cam="${c}"><button type="button">${img(pick[c], cams[c].name[l])}<b>${esc(cams[c].name[l])}</b><span>${cams[c].mm} mm　${esc(u.height)} ${String(cams[c].h).replace('.', l === 'fr' ? ',' : '.')} m　${esc(u.locked)}</span><span class="used">${film.shots.filter(s => s.cam === c).map(s => s.n).join(' ')}</span></button></li>`).join('')}</ul></div>
-${files.grey ? `<figure class="grey"><figcaption><h3>${esc(u.greyTitle)}</h3></figcaption>${`<img src="${src('grey')}" alt="${esc(u.greyAlt)}" width="1280" height="800" loading="lazy" decoding="async">`}</figure>` : ''}
+${files.grey ? `<figure class="grey"><figcaption><h3>${esc(u.greyTitle)}</h3><p>${esc(u.greyNote)}</p></figcaption>${`<img src="${src('grey')}" alt="${esc(u.greyAlt)}" width="1440" height="900" loading="lazy" decoding="async">`}</figure>` : ''}
 <div class="notes">${note[l].map(([h, ps]) => `<div><h3>${esc(h)}</h3><ul>${ps.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>`).join('')}</div></section>`;
-  const making = `<section id="making" class="sec"><h2>${esc(u.nav.making)}</h2><div class="feed" data-feed="${STORE}/films/three-emotions" data-none="${esc(u.none)}" data-pics="${esc(u.pics)}" data-older="${esc(u.older)}"><noscript><p>${esc(u.none)}</p></noscript></div></section>`;
+  const making = `<section id="making" class="sec"><h2>${esc(u.nav.making)}</h2>${ready ? steps.video.filter(x => !x.get).map(vid).join('') : ''}<div class="feed" data-feed="${STORE}/films/three-emotions" data-none="${esc(u.none)}" data-pics="${esc(u.pics)}" data-older="${esc(u.older)}"><noscript><p>${esc(u.none)}</p></noscript></div></section>`;
 
   const url = `https://zhaoyang.fr/guides/three-emotions/${l}/`, title = card[l][0], hl = { zh: 'zh-Hans', en: 'en', fr: 'fr' };
   return `<!doctype html>
@@ -136,14 +138,13 @@ ${L.map(k => `<link rel="alternate" hreflang="${hl[k]}" href="https://zhaoyang.f
 <nav class="bar guide-navigation"><a class="home" href="/guides/${l}/" data-guide-home>${esc(u.home)}</a><div class="links">${nav}</div><div class="right">${L.map(k => `<a href="/guides/three-emotions/${k}/" hreflang="${hl[k]}" lang="${hl[k]}"${k === l ? ' aria-current="page"' : ''}>${{ zh: '中', en: 'EN', fr: 'FR' }[k]}</a>`).join('')}<button type="button" data-theme-toggle data-l="${esc(u.theme.join('|'))}" aria-label="${esc(u.theme[0])}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.500a6.500 6.500 0 1 0 0 13z" fill="currentColor"/><circle cx="8" cy="8" r="6.500" fill="none" stroke="currentColor" stroke-width="1.300"/></svg></button></div></nav>
 <main id="main">
 ${hero}
-${planS}
-${filmS}
+${ready ? filmS : planS + '\n' + filmS}
 ${board}
 ${night}
 ${set}
 ${whyS}
 ${refS}
-${making}
+${ready ? planS + '\n' : ''}${making}
 </main>
 <dialog class="zoom"><button type="button" data-close aria-label="×">×</button><div data-zoom-in></div></dialog>
 <script id="door" type="application/json">${JSON.stringify(door.map(({ t, p, w, hear }) => ({ t, p, w, hear }))).replace(/</g, '\\u003c')}</script>

@@ -46,7 +46,7 @@
   const stage = s => s && lang !== 'zh' && stages[s] ? stages[s][lang === 'en' ? 0 : 1] : s || '';
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
   let full = false; const nowBox = $('[data-now-box]'), planBox = $('[data-plan]'), upd = $('[data-upd]');
-  const isDone = w => /^(已经能看|Ready|Visible)/.test(w);
+  const isDone = w => /^(已经能|Ready|Visible|Disponible)/.test(w);
   function draw() {
     const open = new Map(), list = [];
     for (const e of all) {

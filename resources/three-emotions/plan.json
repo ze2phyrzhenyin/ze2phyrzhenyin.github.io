@@ -1,18 +1,33 @@
 {
- "done": 2,
+ "done": 4,
  "text": {
-  "zh": "分镜，34 镜｜已经能看，菜罩、门缝、窗外、楼道都照真实照片改过\n会动的分镜，带声音｜已经能看，3 分 40 秒\n成片｜24 日 17:00 前后（北京 25 日 00:00）\n下载｜成片放上来就能下载",
-  "en": "Storyboard, 34 shots｜Ready, food cover, door gap, street and stairwell corrected from photographs\nMoving storyboard with sound｜Ready, 3 min 40 s\nFinished film｜24 Dec, about 17:00 Paris\nDownload｜As soon as the finished film is up",
-  "fr": "Storyboard, 34 plans｜Visible, cloche, bas de porte, rue et escalier corrigés d’après des photos\nStoryboard animé avec le son｜Visible, 3 min 40 s\nFilm fini｜24 déc. vers 17 h\nTéléchargement｜Dès que le film fini est en ligne"
+  "zh": "分镜，34 镜｜已经能看\n会动的分镜，带声音｜已经能看，3 分 40 秒\n成片｜已经能看，3 分 40 秒\n下载｜已经能下载，1080p",
+  "en": "Storyboard, 34 shots｜Ready\nMoving storyboard with sound｜Ready, 3 min 40 s\nFinished film｜Ready, 3 min 40 s\nDownload｜Ready, 1080p",
+  "fr": "Storyboard, 34 plans｜Visible\nStoryboard animé avec le son｜Visible, 3 min 40 s\nFilm fini｜Visible, 3 min 40 s\nTéléchargement｜Disponible, 1080p"
  },
  "video": [
+  {
+   "src": "/guides/three-emotions/film/slippers-720p.mp4",
+   "get": "/guides/three-emotions/film/slippers-1080p.mp4",
+   "size": {
+    "zh": "1080p，59 MB",
+    "en": "1080p, 59 MB",
+    "fr": "1080p, 59 Mo"
+   },
+   "poster": "door-3",
+   "name": {
+    "zh": "《一双拖鞋》成片，3 分 40 秒，建议戴耳机",
+    "en": "A Pair of Slippers, the finished film, 3 min 40 s. Headphones recommended",
+    "fr": "Une paire de pantoufles, le film fini, 3 min 40 s. Casque conseillé"
+   }
+  },
   {
    "src": "/guides/three-emotions/film/slippers-draft.mp4",
    "poster": "door-2",
    "name": {
-    "zh": "会动的分镜，画面还是单张图，长短、灯光变化和声音已经是成片的样子",
-    "en": "Moving storyboard. The pictures are still single frames; lengths, lights and sound are those of the film",
-    "fr": "Storyboard animé. Les images sont encore fixes ; les durées, les lumières et le son sont ceux du film"
+    "zh": "会动的分镜，先用单张图排长短、灯光和声音",
+    "en": "Moving storyboard: still pictures, used to set lengths, lights and sound",
+    "fr": "Storyboard animé : images fixes, pour régler durées, lumières et son"
    }
   }
  ]
