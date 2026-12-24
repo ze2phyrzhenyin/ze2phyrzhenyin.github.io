@@ -1,0 +1,20 @@
+export default {
+  title: 'Réussir le code de la route', h1: 'L’examen du code de la route', desc: 'Préparer l’examen du code de la route en France : vingt-deux leçons, des intersections en 3D, des questions écrites pour ce guide, des programmes de 7, 21 et 42 jours, l’inscription, le centre d’examen et des témoignages. Règles vérifiées le 24 décembre 2026.',
+  lead: ['Le permis se passe en deux temps : le code, puis l’épreuve de conduite. Au code, quarante questions à choix multiples, et 35 bonnes réponses pour réussir.', 'Changez le panneau de cette intersection, et l’ordre des trois voitures change. La bleue, c’est vous.'],
+  first: 'Première leçon', planLink: 'Faire mon programme',
+  factsName: 'L’examen en bref',
+  facts: [['40 questions', '35 bonnes réponses pour réussir. Vous avez 20 secondes après la lecture, sans retour en arrière.{c2-format-40-35 c2-twenty-seconds c2-no-going-back}'], ['30 €', 'À payer à chaque passage. En cas d’échec, on peut repasser l’examen dès le lendemain.{c1-fee-30 c1-retake-anytime}'], ['58,9 %', 'de réussite au premier passage en 2025, et 38,9 % aux suivants.{c10-fr-base-rates-2025}'], ['5 ans', 'La durée de validité du code, pour passer l’épreuve pratique.{c1-who-skips-code}']],
+  stepsName: 'Les six étapes',
+  steps: [
+    ['Examen ou échange', 'Certains permis étrangers s’échangent directement, mais vous n’avez qu’un an pour le demander.', '/inscription#fork'],
+    ['Demander le numéro NEPH', 'C’est votre numéro de candidat, obligatoire pour réserver. En ligne, gratuit, un mois d’attente en moyenne. Apprenez en attendant.', '/inscription#neph'],
+    ['Suivre les vingt-deux leçons', 'Quatorze sur les règles de circulation, avec une intersection en 3D où l’on change les panneaux et les voitures, et huit sur le conducteur et la voiture. Chacune finit par trois à cinq questions.', '/regles'],
+    ['Répondre à des questions chaque jour', 'Reprenez les questions ratées après 1, 3 et 7 jours. Apprenez les mots en même temps que les règles.', '/questions'],
+    ['Réserver quand le niveau est atteint', 'Sur vos cinq dernières séries jamais vues, 37 de moyenne et aucune sous 35.', '/plan#ready'],
+    ['Passer l’examen', 'Venez avec l’original de votre pièce d’identité, 20 minutes en avance. Le résultat arrive après 24 heures, puis viennent les leçons de conduite.', '/examen'],
+  ],
+  landsName: 'Quatorze leçons sur les règles de circulation', landsNote: 'Passez la souris sur une leçon : ses voitures démarrent.', landsNotePhone: 'Faites défiler : les voitures de la leçon affichée démarrent.',
+  restName: 'Huit leçons sur le conducteur et la voiture', restNote: 'Panneaux, intersections, dépassement et stationnement ne font que 6 à 8 questions par série. Les autres portent sur le conducteur, la voiture, les autres usagers et l’environnement.{c2-family1-six-to-eight}',
+  moreName: 'Les autres pages',
+  more: [['panneaux', 'Lire les formes, vingt paires à ne pas confondre, la liste complète'], ['lexique', '200 mots, d’abord les 41 qui trompent le plus'], ['materiel', 'Gratuits et payants : prix, défauts, résiliation'], ['experiences', 'Réussites et échecs, jours de préparation et scores'], ['nouveautes', 'Les règles changées de 2024 à 2026, avant et après'], ['sources', 'La source de chaque règle']],
+};

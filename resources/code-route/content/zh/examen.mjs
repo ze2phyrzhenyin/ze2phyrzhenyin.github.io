@@ -1,0 +1,21 @@
+export default {
+  title: '考试', desc: '考场当天的次序、一道题在屏幕上的样子、怎么算分、没过怎么办、历年通过率，还有几条传得很广的谣言。',
+  intro: '一人一台平板，一副耳机，大约半小时。',
+  good: '对。', bad: '不对。',
+  screenName: '题目界面', screen: { pic: 'pieton-1', how: 'Une réponse', q: 'Je m’arrête pour laisser passer ce piéton :', o: ['OUI', 'NON'], time: '18', notes: [['写明要选几个', '「Une réponse」选一个，「Plusieurs réponses」选两个或三个。四个全选一定不对。{c2-single-or-multiple-shown c2-at-least-one-false}'], ['照片从驾驶座拍', '题里说的车用黄框圈出来。画面上有黄色小人时，站到那个行人或骑车人的位置回答。{c2-bank-2023-rewrite c9-yellow-pictogram}'], ['题和选项会念出来', '念完才开始算 20 秒，时间到自动往下走。之前可以随便改，不能回头。{c2-countdown-after-reading c2-answer-locks-at-zero c2-no-going-back}'], ['一道题里常有两问', '两问都对才有分，没有半分。{c2-double-question}'], ['视频只放一遍', '放完才出题。一套大约四道。{c2-video-plays-once c2-video-count-four}']] },
+  readName: '读题的办法', read: [['先看图，再读题和每个选项', '看到一个对的就急着走，会漏掉第二个。{c9-multi-answer-habit}'], ['分清「可以」和「必须」', '_Je peux rouler à_ 问的是允许：限 90 的路上，80 和 90 都对。问限速是多少，才只选一个。{c9-je-peux-speed}'], ['「La signalisation indique」要看牌子，也要看地上的线', '漏一样就丢分。{c9-signalisation-ground}'], ['题里没写新手，就按老司机答', '高速答 130，不答 110。{c2-default-not-probationary}'], ['有具体的理由就改答案', '发现漏读了一个词，改。只是心慌，不改。{c10-change-answer c10-first-answer-tip}'], ['拿不准也要选', '空着一定没分，选错不倒扣。{c2-no-knockout-no-coef}']],
+  dayName: '考前一晚和当天', day: [['前一晚', '证件原件和考试通知放进包里，地图上看好门口。有的考点在邮局后面的楼里，不好找。{c2-bring-original-id c9-find-the-center}'], ['早上', '别再做整套。有人考前错了七道，更慌。{c9-morning-mock}'], ['提前 20 分钟到', '迟到不让进，30 欧也不退。{c2-arrive-20-min c2-late-refused}'], ['查证件', '要原件，复印件和照片不收。法国人带身份证或护照，过期不满 5 年也行；外国人带有效的护照或居留卡。在线提交后的 _confirmation de dépôt_ 不收。手机关机，和手表一起存包。{c1-id-list c1-id-original-only c2-room-rules}'], ['试平板和耳机', '看说明，做几道不算分的试练题。声音小、屏幕不动，这时就举手。{c2-day-steps c2-tablet-headset}'], ['答题', '没有考官同意不能离开座位。平板坏了或太吵，交平板以前当场说。{c2-stay-until-end c9-report-before-leaving}'], ['24 小时以后收邮件', '写着过没过、几分、错在哪些主题，不写错了哪道题。La Poste 写最晚 72 小时，周末不算。成绩单的 PDF 自己存一份：有人几年后被怀疑作假，要靠它。{c2-result-after-24h c2-attestation-content c2-no-wrong-question-list c1-fraud-revoked-later}']],
+  countName: '计分', count: ['40 题，每题 1 分，35 分过。没有一票否决的题，也没有加分题。{c2-format-40-35 c2-no-knockout-no-coef}', '标志、路口、超车、停车这一类 6 到 8 道，是唯一公布了数的一类。网上那张「驾驶人 10 题、机械 4 题」的表是商家写的，商家自己也注明不作保证。{c2-family1-six-to-eight c2-seller-quota-not-guaranteed}', '有人一道罚款题都没抽到，官方没有公布这类有几道。先记该怎么做，罚款的数字放到最后一周背。{c8-penalties-not-first}'],
+  failName: '没过以后', fail: [['先看差几分', '写明分数的 31 次没过的考试，都在 30 到 34 分。差得远的人多半不写。{c9-stat-near-miss c8-stat-fail-30-34}'], ['照成绩单上的主题练', '一位连挂两次的人，只练丢分的几个主题，五天后错 3 道过了。{c9-retry-weak-themes}'], ['一到两周内再考', '趁还记得。隔天就能再约，每次 30 欧。{c2-retake-no-wait c9-retry-34-one-week}'], ['连着没过，换办法', '有人每天四小时练四个月，考了 34、34、33。过了的人多半换了题库，或者把错题一道道弄懂。{c9-stuck-more-hours c9-three-fails-changed}']],
+  thenName: '过了以后', then: ['五年之内考过路考就行，路考次数不限。{c1-who-skips-code c2-valid-five-years}', '接着学车，再约路考。第一次考驾照的，手动挡至少上 20 小时课，自动挡至少 13 小时。{c1-road-lessons c1-road-lessons-auto}'],
+  rateName: '历年通过率', rate: { first: '第一次考', all: '全部人次', note: '每年的官方年报。第一次考的数从 2019 年起才有。 {c2-pass-rate-2025 c2-pass-rate-2024 c2-pass-rate-2021 c2-pass-rate-decade}', years: [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], a: [60, 50.5, 50.2, 54.7, 56.6, 53.5, 50.7, 49.3], f: [null, 57.5, 57.5, 62.8, 64.5, 61.6, 59.6, 58.9] },
+  mythName: '不实说法', myths: { head: ['说法', '实际'], rows: [
+    ['2026 年起只能错三道', '还是五道。2026 年 4 月改的是考场的组织办法。{c2-three-faults-rumour}'],
+    ['2026 年换了题库', '没有，还是 2023 年 9 月 12 日那一套。{c2-bank-2026-unchanged}'],
+    ['不告诉你要选几个', '2023 年 9 月起每题都写。{c2-single-or-multiple-shown}'],
+    ['结果来得快就是没过', '有人三小时就收到通过。现在都要等满 24 小时。{c9-fast-result-myth c2-result-after-24h}'],
+    ['选项里有 toujours 就是错的', '官方样题里就有一道，答案是 OUI。{c10-toujours-not-false}'],
+    ['路考五次不过，code 作废', '旧规定。2023 年 9 月起不算次数，只看五年。有些驾校网页还没改。{c2-valid-five-years c2-old-rule-five-road-tests}'],
+    ['换个省考会容易', '题是全国统一抽的。{c2-same-difficulty-everywhere c2-rate-by-department}']] },
+  cheatName: '考试作弊', cheat: ['最高三年监禁、9 000 欧，成绩作废，靠它拿到的驾照几年后也会收回。说「不用去考场也能过」的都是这一类。{c2-fraud-penalty-9000 c2-fraud-result-void c7-fraud-sellers}'],
+};

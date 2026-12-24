@@ -1,0 +1,8 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { may, reaction, braking, impact } from '../src/rules.js'; import { limitAt } from '../src/limits.js'; import { spotAt, PARTS } from '../src/kerb.js'; import { seen } from '../src/mirrors.js';
+test('solid line: only a bicycle may be passed', () => { assert.equal(may('velo', 'solid').ok, true); assert.equal(may('auto', 'solid').ok, false); assert.equal(may('tract', 'mixedno').ok, false); assert.equal(may('auto', 'mixed').ok, true); });
+test('official stopping distances, dry road, one second', () => { for (const [v, d] of [[50, 28], [80, 57], [110, 97], [130, 129]]) assert.ok(Math.abs(reaction(v) + braking(v, 7) - d) < 1, `${v}`); });
+test('obstacle at 57 m: 80 stops, 90 hits at 48', () => { assert.equal(Math.round(impact(80, 57.6, 7)), 0); assert.equal(Math.round(impact(90, 57, 7)), 48); assert.equal(impact(50, 10, 7), 50); });
+test('limits along the road', () => assert.deepEqual([10, 70, 160, 210, 280, 300, 340].map(limitAt), [80, 50, 30, 50, 80, 70, 80]));
+test('kerb: each part gives its own answer, gaps are free', () => { for (const p of PARTS) if (p.id !== 'bay') assert.equal(spotAt((p.a + p.b) / 2 - 1, (p.a + p.b) / 2 + 1).id, p.id); assert.equal(spotAt(13, 17.1).id, 'bay'); assert.equal(spotAt(56.2, 60.3).id, 'free'); assert.equal(spotAt(50, 54).fine, 135); });
+test('blind boxes beside the car, not behind it', () => { assert.equal(seen('car', 2, 2.5), 'blind'); assert.equal(seen('car', 2, -2.5), 'blind'); assert.equal(seen('car', 20, 3), 'mirror'); assert.equal(seen('car', 20, 0), 'mirror'); assert.equal(seen('lorry', 0.5, 3.4), 'blind'); assert.equal(seen('lorry', 12, 0), 'blind'); assert.equal(seen('lorry', -2, 0), 'mirror'); });

@@ -1,0 +1,3 @@
+.combos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3vw,48px)}.combos section{display:grid;gap:10px;align-content:start;border-top:3px solid var(--ink);padding-top:14px}.cost{font-size:28px;font-weight:700;line-height:1.2}.combos .plain{padding-left:0;list-style:none}.combos .plain li{border-top:1px solid var(--line);padding:9px 0}
+.mat .tbl td:nth-child(2){min-width:112px;padding-right:22px}.mat .tbl td:nth-child(3){width:34%}
+@media (max-width:959px){.combos{grid-template-columns:1fr;gap:28px}}@media (max-width:699px){.mat .tbl td:nth-child(2){min-width:0}.mat .tbl td:nth-child(3){width:auto}}

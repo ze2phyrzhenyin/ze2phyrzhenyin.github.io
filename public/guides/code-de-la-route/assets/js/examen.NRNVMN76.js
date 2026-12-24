@@ -1,0 +1,1 @@
+import"./c.YAQWPHYN.js";var a=document.querySelector(".tablet"),t=a.querySelector(".tb-a"),r=[...a.querySelectorAll(".tb-q button")];for(let e of r)e.addEventListener("click",()=>{for(let o of r)o.setAttribute("aria-pressed",o===e);t.querySelector("b").textContent=e.dataset.ok==="true"?t.dataset.good:t.dataset.bad,t.hidden=!1});

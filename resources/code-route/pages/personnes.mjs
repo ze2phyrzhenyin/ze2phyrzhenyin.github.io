@@ -1,0 +1,20 @@
+import { md, esc } from '../lib/text.mjs'; import { lesson } from './regles.mjs'; import * as D from '../src/site/draw.js';
+const f = (s, o) => String(s).replace(/\{(\w+)\}/g, (_, k) => o[k] ?? ''), range = (name, label, min, max, step, value) => `<label class="sl"><span>${esc(label)}</span><input type="range" name="${name}" min="${min}" max="${max}" step="${step}" value="${value}"></label>`;
+const cap = t => `<figcaption>${esc(t)}</figcaption>`;
+export const FIG = {
+  alcool: (t, l) => `${cap(t.name)}<div class="draw">${D.alcool(0.25, l, t)}</div>${range('g', t.slider, 0, 1.2, 0.05, 0.25)}<p class="big"><span><b data-o="g">${D.num(l, 0.25, 2)}</b> g/L ${esc(t.blood)}</span><span><b data-o="mg">${D.num(l, 0.125, 3)}</b> mg/L ${esc(t.breath)}</span></p><dl><div><dt>${esc(t.all)}</dt><dd data-o="all" data-v="ok">${esc(t.ok)}</dd></div><div><dt>${esc(t.young)}</dt><dd data-o="young" data-v="fine">${esc(t.fine)}</dd></div></dl><p data-o="gone">${esc(f(t.gone, { a: D.num(l, 1.7, 1), b: D.num(l, 2.5, 1) }))}</p>`,
+  regard: (t, l) => `${cap(t.name)}<div class="draw">${D.regard(50)}</div>${range('v', t.slider, 30, 130, 10, 50)}<p class="big"><span><b data-o="v">50</b> km/h</span><span><b data-o="m">${esc(f(t.out, { m: 69 }))}</b></span></p><p data-o="n">${esc(f(t.cars, { n: 17 }))}</p>`,
+  siege: t => `${cap(t.name)}<div class="draw tall">${D.siege(76)}</div>${range('h', t.slider, 55, 165, 1, 76)}<p class="big"><span><b data-o="h">76</b> cm</span><span><b data-o="k">${esc(t.back)}</b></span></p><p data-o="more">${esc(t.backMore)}</p>`,
+  pneu: (t, l) => `${cap(t.name)}<div class="draw">${D.pneu(5, l)}</div>${range('d', t.slider, 0.5, 8, 0.1, 5)}<p class="big"><span><b data-o="d">${D.num(l, 5, 1)}</b> mm</span><span><b data-o="k" data-v="ok">${esc(t.ok)}</b></span></p>`,
+  remorque: (t, l) => `${cap(t.name)}<div class="draw">${D.remorque(1600, 1200, l)}</div>${range('c', t.car, 1000, 3500, 50, 1600).replace('</span>', ` <b data-o="cv">${D.thousand(l, 1600)} kg</b></span>`)}${range('t', t.trailer, 250, 3700, 50, 1200).replace('</span>', ` <b data-o="tv">${D.thousand(l, 1200)} kg</b></span>`)}<p class="big"><b data-o="k">${esc(t.B)}</b></p><p data-o="sum">${esc(f(t.sum, { n: D.thousand(l, 2800) }))}</p>`,
+  critair: t => `${cap(t.name)}<ul class="crit">${t.rows.map(([a, b, c]) => `<li><b class="c${a}">${a === '0' ? 'E' : a}</b><span><i>${esc(b)}</i>${esc(c)}</span></li>`).join('')}</ul><p>${esc(t.none)}</p>`,
+  gestes: t => `${cap(t.name)}<div class="draw">${D.gestes(0)}</div><p class="big"><span><b data-o="c" aria-live="off">${esc(f(t.push, { n: 1 }))}</b></span></p><p class="btns"><button type="button" data-go>${esc(t.beat)}</button><button type="button" data-kid="30" aria-pressed="true">${esc(t.adult)}</button><button type="button" data-kid="15" aria-pressed="false">${esc(t.child)}</button></p>`,
+  points: (t, l) => `${cap(t.name)}<div class="draw">${D.points(l, t)}</div>`,
+};
+const lamps = c => `<div class="lamps">${Object.entries(D.LAMPS).map(([k, ids]) => `<div class="lp lp-${k}"><b>${esc(c.lamps[k])}</b><ul>${ids.map(i => `<li>${D.LAMP[i]}<span>${esc(c.lamps.names[i])}</span></li>`).join('')}</ul></div>`).join('')}</div>`;
+export default function render(c, ctx) {
+  const start = 14; return `<main id="main" class="man"><header class="head"><h1>${md(c.title, ctx)}</h1><p>${md(c.intro, ctx)}</p><nav class="jump" aria-label="${esc(ctx.ui.lessons)}"><ol start="${start + 1}">${c.lessons.map(l => `<li><a href="#${l.id}">${md(l.name, ctx)}</a></li>`).join('')}</ol></nav></header>
+${c.lessons.map((l, i) => { const x = { ...l, steps: l.steps.map(s => s.html === 'lamps' ? { ...s, html: lamps(c) } : s) }; return `<div class="pair">${lesson(x, start + i + 1, ctx, ctx.practice?.(l.id) ?? '')}<div class="side"><figure class="fig" data-fig="${l.fig}">${FIG[l.fig](c.figs[l.fig], ctx.lang)}</figure></div></div>`; }).join('\n')}
+<script type="application/json" id="figs">${JSON.stringify(c.figs).replace(/</g, '\\u003c')}</script></main>`;
+}
+export const need = { css: ['regles', 'personnes', 'quiz'], js: ['personnes'] };

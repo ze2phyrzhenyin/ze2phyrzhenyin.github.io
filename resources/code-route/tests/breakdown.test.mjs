@@ -1,0 +1,8 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { STEPS, BACK, needsTriangle, phone, stepAt } from '../src/breakdown.js';
+const before = (l, a, b) => assert.ok(l.indexOf(a) >= 0 && l.indexOf(a) < l.indexOf(b), `${a} before ${b}`);
+test('the vest goes on in the car, before anybody gets out', () => { for (const l of Object.values(STEPS)) { before(l, 'hazard', 'vest'); before(l, 'vest', 'out'); } });
+test('motorway: behind the barrier, then the telephone, no triangle', () => { const l = STEPS.autoroute; before(l, 'out', 'over'); before(l, 'over', 'walk'); before(l, 'walk', 'call'); assert.ok(!l.includes('carry') && !l.includes('place')); assert.equal(needsTriangle({ onCarriageway: false, motorway: true }), false); assert.equal(needsTriangle({ onCarriageway: true, motorway: true }), false); });
+test('ordinary road: triangle 30 m behind a car that stands on the road', () => { assert.equal(needsTriangle({ onCarriageway: true }), true); assert.equal(needsTriangle({ onCarriageway: true, dangerous: true }), false); assert.equal(BACK, 30); before(STEPS.route, 'place', 'away'); });
+test('the arrows show the nearest telephone, one kilometre away at most', () => { assert.deepEqual(phone(4300), { to: 4000, dir: -1, m: 300 }); assert.deepEqual(phone(5700), { to: 6000, dir: 1, m: 300 }); for (let x = 0; x < 6000; x += 37) assert.ok(phone(x).m <= 1000); });
+test('the step follows the clock both ways', () => { const m = { pull: 0, hazard: 3, vest: 5, out: 7, carry: 9, place: 20, away: 24 }; assert.equal(stepAt('route', m, 0), 'pull'); assert.equal(stepAt('route', m, 6), 'vest'); assert.equal(stepAt('route', m, 30), 'away'); assert.equal(stepAt('route', m, 6), 'vest'); });

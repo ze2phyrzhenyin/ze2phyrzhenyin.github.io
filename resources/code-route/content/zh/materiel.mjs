@@ -1,0 +1,25 @@
+export default {
+  title: '教材', desc: '免费和付费的法国 code 题库、书、强化班，每样写明价钱、评分、缺点，还有退订办法。2026 年 12 月 24 日查。',
+  intro: '正式考题不公开，道路安全局只放出一小部分，Je repasse le code 里有 120 道。别家写着「questions officielles」的，是照着样题自己编的。{c7-no-official-questions c10-free-module-120}',
+  comboName: '三种搭配', combos: [
+    { n: '不花钱', cost: '0 欧', items: ['[En Voiture Simone](https://www.envoituresimone.com/code-de-la-route)：课和 50 套题全免费', '[Je repasse le code](https://www.securite-routiere.gouv.fr/passer-son-permis-de-conduire/preparation-de-lexamen-du-code-de-la-route/se-preparer-lexamen-du)：道路安全局的 120 道官方样题', '[Code en poche](https://www.codeenpoche.fr)：最后两周换口味，16 套'], why: '两家不同的题库，再加官方样题看题面。{c7-simone-free c10-free-module-120 c7-codeenpoche}' },
+    { n: '一次付清，用一年', cost: '17 到 19 欧', items: ['[Codeclic](https://www.codeclic.com) 17 欧，或 [Le Permis Libre](https://www.lepermislibre.fr/code-de-la-route) 19 欧，用一年，不自动续费', '加任何一家免费的题库，当作没见过的题'], why: '比按周收费的 app 便宜。{c7-codeclic-17 c7-lpl-19 c7-weekly-price}' },
+    { n: '法语弱，想看书', cost: '5 到 20 欧', items: ['Code Rousseau 2027 年版 19.90 欧，或 Pour les Nuls 电子版 4.99 欧', '一家免费题库', '中文讲题视频，用来听懂题目在问什么'], why: '书把规则成体系讲一遍，可以慢慢查词。视频停在 2022 年，罚款和扣分按新规核对。{c7-book-rousseau c7-book-nathan-nuls c7-zh-youtube}' }],
+  tableName: '网站和 app', table: { head: ['', '价钱', '优点', '缺点'], rows: [
+    ['[En Voiture Simone](https://www.envoituresimone.com/code-de-la-route)', '0 欧', '不限时间，能离线，有错题本。App Store 4.77 分', '题绕，比别家难。有人别处 34 分，这里 25。{c7-simone-rating c7-simone-harder}'],
+    ['[Stych Code Eco](https://www.stych.fr/code-de-la-route)', '0 欧', '题多，有视频课。App Store 4.67 分', '照片糊、加载慢。付费档题库和免费档一样。{c7-stych-eco c7-stych-rating}'],
+    ['[Je repasse le code](https://www.securite-routiere.gouv.fr/passer-son-permis-de-conduire/preparation-de-lexamen-du-code-de-la-route/se-preparer-lexamen-du)', '0 欧', '题面和考场一样，有 17 道视频题', '只有 120 道。{c10-free-module-120}'],
+    ['[Code en poche](https://www.codeenpoche.fr)', '0 欧', '不放广告，照顾阅读障碍', '16 套。一位只用它的人说，考场上只有五道眼熟。{c7-codeenpoche-not-enough}'],
+    ['[Passe Ton Code](https://www.passetoncode.fr)', '0 欧', '网页直接做，可以按主题', '题数没有写。{c7-passetoncode}'],
+    ['[Codeclic](https://www.codeclic.com)', '17 欧一年', '一次付清，约 3 000 题，先免费做 240 题', '「94%」在一页是满意率，另一页成了通过率。{c7-codeclic-free c7-codeclic-94}'],
+    ['[Le Permis Libre](https://www.lepermislibre.fr/code-de-la-route)', '19 欧一年', '3 000 题以上，14 天内能退', '手机 app 差，按网页版打算。{c7-lpl-withdrawal c7-lpl-app-weak}'],
+    ['[Ornikar](https://apps.apple.com/fr/app/id1612432450)', '3 欧一个月，15 欧半年', '付费 app 里口碑最稳，App Store 4.58 分', '自动续费；有人觉得比考场容易。{c7-ornikar-price c7-ornikar-rating c7-ornikar-too-easy}'],
+    ['Appagon、Canopée、MWM 等按周收费的', '5 到 8 欧一周', '商店总分 4.5 上下', '最近 250 条文字评论里，Appagon 有 169 条一星，约一半的低分评论说到收费扣款；Canopée 65 条，MWM 86 条。{c7-appagon-gap c7-canopee-weekly c7-mwm-digischool-app}'],
+    ['驾校发的 Kopilote', '驾校定', '老师看得到进度', 'App Store 1.92 分。出版社自己建议改用电脑。{c7-kopilote c7-kopilote-pc}']] },
+  pickName: '挑选标准', pick: ['更新到 2023 年 9 月以后没有：题里会写明选几个，有黄色小人。{c7-official-bank-1037 c9-outdated-app}', '解释写不写理由，能不能单独重做错题。', '评论按「最近」排，只看一星和两星。有 app 逼人先打五星才能注册。{c7-codego-five-stars}', '自报的通过率不能和官方比：有的只算考过一两次的人，有的把满意率写成通过率。{c7-pass-rate-compare c7-stych-rate-method}', '题量不用比。官方题库只有一千来道，有平台写五六千。{c7-question-count}'],
+  bookName: '书', books: { head: ['', '价钱', '出版'], rows: [['Code Rousseau de la route B 2027', '19.90 欧', '2026 年 8 月 {c7-book-rousseau}'], ['Le code de la route Michelin 2027', '15.95 欧', '2026 年 6 月 {c7-book-michelin}'], ['Pour les Nuls 2026-2027', '14.95 欧，电子版 4.99 欧', '2026 年 1 月 {c7-book-nathan-nuls}'], ['Nathan 2026-2027', '14.90 欧', '2026 年 1 月 {c7-book-nathan-nuls}'], ['Activ Permis 2027', '9.90 欧', '2026 年 7 月 {c7-book-activpermis}'], ['Apprendre le français du code de la route，教外国人读懂题里的法语', '20.89 欧', '没标日期 {c10-fle-book-labaule}']] },
+  bookNote: '179 欧的《Code de la route 2027, commenté》是给律师看的法条汇编，考试用不上。{c7-book-argus}',
+  langName: '带中文、带英文的', lang: ['[小狗子陈皮](https://www.youtube.com/@chenpicode/videos)：普通话讲了几十套法语题，最近的是四年前。{c7-zh-youtube}', '[Code de la Route 2027 Permis](https://apps.apple.com/fr/app/id6794101743)：中文界面，点一下切回法语，买断 24.99 欧。[14 langues](https://apps.apple.com/fr/app/id6846194604)：法语题下面带中文，698 题。两个都很新，评分没几条。{c7-zh-app-11 c7-zh-app-14}', '英文：[Ganny](https://www.youtube.com/@codedeleroutewithganny/videos) 的视频还在更新；[Fehrenbach](https://www.frenchlicense.eu/highway-code-book/) 的英文规则书 25 欧，只有 77 页。{c7-en-youtube c7-en-fehrenbach}', '翻译只在前期用，考前两周停掉。{c9-drop-translation}'],
+  courseName: '强化班', course: ['两到四天，约 300 欧，适合法语听得懂、已经学过一遍规则的人。法语弱的人一天塞几百条，会听漏。没有官方通过率，广告里的百分比都是自己算的。{c7-crash-course c7-crash-claims}'],
+  stopName: '退订和退钱', stop: [['删掉 app 不会停扣款', '有人卸载两个月以后被扣 29.99 欧。苹果在「设置」里点自己的名字，进「订阅」；安卓在 Google Play 里取消订阅。{c7-trial-charge c7-apple-cancel c7-google-cancel}'], ['试用', '开始试用后马上去取消，剩下的天数照样能用完。{c7-appagon-renew}'], ['被误扣', '苹果到 reportaproblem.apple.com 申请，24 到 48 小时有答复。{c7-apple-refund}'], ['网上买的，14 天内可以反悔', '付款页那个「马上开始」的勾，勾了就等于放弃。先别勾。{c7-law-14-days c7-law-digital-withdrawal}'], ['网站找不到解约的地方', '法律要求网上签的合同必须能在网上解约。写邮件引 L215-1-1，再去 SignalConso 投诉。{c7-law-3-clics}']],
+};

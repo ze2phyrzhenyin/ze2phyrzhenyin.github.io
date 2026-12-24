@@ -1,0 +1,16 @@
+import { md, esc } from '../lib/text.mjs'; import { doc, table, ol, paras, bullets } from '../lib/doc.mjs'; import { Q } from '../content/questions.mjs';
+/** Two lines over the years, each named above its highest point. */
+function rate(r, lang) {
+  const W = 720, H = 340, L = 66, R = 40, T = 18, B = 34, x = i => L + i * (W - L - R) / (r.years.length - 1), y = v => T + (70 - v) * (H - T - B) / 30, num = v => String(v).replace('.', lang === 'en' ? '.' : lang === 'fr' ? ',' : '.'), pc = lang === 'fr' ? '\u202f%' : '%';
+  const path = a => a.map((v, i) => v == null ? '' : `${a[i - 1] == null ? 'M' : 'L'}${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join(''), last = r.years.length - 1, line = (a, k, name) => `<path class="${k}" d="${path(a)}"/>${a.map((v, i) => v == null ? '' : `<circle class="${k}" cx="${x(i).toFixed(1)}" cy="${y(v).toFixed(1)}" r="4"/>`).join('')}${[a.findIndex(v => v != null), last].map(i => `<text class="v" x="${x(i)}" y="${y(a[i]) - 12}" text-anchor="middle">${num(a[i])}${pc}</text>`).join('')}<text class="n ${k}" x="${x(4)}" y="${y(a[4]) - 16}" text-anchor="middle">${esc(name)}</text>`;
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(r.first)} ${r.years.map((n, i) => r.f[i] == null ? '' : `${n}: ${num(r.f[i])}${pc}`).filter(Boolean).join(', ')}. ${esc(r.all)} ${r.years.map((n, i) => `${n}: ${num(r.a[i])}${pc}`).join(', ')}">${[40, 50, 60, 70].map(v => `<path class="g" d="M${L} ${y(v)}H${x(last)}"/><text x="${L - 10}" y="${y(v) + 5}" text-anchor="end">${v}${pc}</text>`).join('')}${r.years.map((n, i) => `<text x="${x(i)}" y="${H - 8}" text-anchor="middle">${n}</text>`).join('')}${line(r.f, 'f', r.first)}${line(r.a, 'a', r.all)}</svg>`;
+}
+export default function render(c, ctx) {
+  const s = c.screen, q = Q.find(x => x[0] === s.pic), why = ctx.lang === 'zh' ? q[7] : ctx.lang === 'en' ? ctx.en?.[s.pic]?.[1] : q[5], screen = `<div class="exam"><figure class="tablet"><div class="tb-bar"><span>12 / 40</span><span class="tb-t"><i></i></span><span>${s.time} s</span></div><img src="${ctx.assets}/q/${s.pic}.webp" width="960" height="640" alt=""><div class="tb-q" lang="fr"><p><b>${esc(s.how)}</b></p><p>${esc(s.q)}</p><ul>${s.o.map((o, i) => `<li><button type="button" aria-pressed="false" data-ok="${q[1].includes('ABCD'[i])}"><b>${'ABCD'[i]}</b>${esc(o)}</button></li>`).join('')}</ul></div><p class="tb-a" role="status" hidden data-good="${esc(c.good)}" data-bad="${esc(c.bad)}"><b></b> ${esc(why)}</p></figure><dl class="notes">${s.notes.map(([a, b]) => `<div><dt>${md(a, ctx)}</dt><dd>${md(b, ctx)}</dd></div>`).join('')}</dl></div>`;
+  return doc(c, ctx, [
+    ['ecran', c.screenName, screen, 'wide'], ['lire', c.readName, ol(c.read, ctx)], ['jour', c.dayName, ol(c.day, ctx)], ['points', c.countName, paras(c.count, ctx)],
+    ['echec', c.failName, ol(c.fail, ctx)], ['taux', c.rateName, `<figure class="rate">${rate(c.rate, ctx.lang)}<figcaption>${md(c.rate.note, ctx)}</figcaption></figure>`],
+    ['apres', c.thenName, bullets(c.then, ctx)], ['on-dit', c.mythName, table(c.myths, ctx).replace('class="tbl"', 'class="tbl stack"')], ['fraude', c.cheatName, paras(c.cheat, ctx)],
+  ], { cls: 'ex' });
+}
+export const need = { css: ['doc', 'examen'], js: ['examen'] };

@@ -1,0 +1,34 @@
+export default {
+  title: 'Schedule', desc: 'Three schedules of 7, 21 and 42 days. Enter a start date to see what to study each day and how many questions to do. When to book: your last five mock tests average 37 or more, with none below 35.',
+  intro: 'There is no official figure for how long it takes to pass. The three lengths draw on the days reported by 88 candidates, the gaps between reviews follow research on learning, and the number of questions is our own choice. {c10-fr-no-duration-data c8-stat-prep-time c9-stat-prep-time}',
+  calName: 'What to do each day', nDays: '{n} days', chooseName: 'Choose a schedule',
+  bankNote: 'Do new questions and mock tests in [the question bank you chose](/materiel). The 78 questions written for this guide go with the lessons, three to five for each.', start: 'Start date', lens: [
+    { n: 7, who: 'You can read the questions in French and already drive', load: '3 hours a day, about 480 questions' },
+    { n: 21, who: 'Most people', load: '60 to 75 minutes a day, about 550 questions' },
+    { n: 42, who: 'Weak French, or you have never driven', load: '45 to 60 minutes a day, about 770 questions' }],
+  nephAsk: 'NEPH number', nephHave: ['I have one', 'Not yet'], loadNote: 'The times assume you can read the questions. If you still look words up, a set can take three or four hours at first. When the first week does not fit, move on a day later, or choose 42 days. {c8-first-set-hours}',
+  nephNote: 'No NEPH number yet? Choose “Not yet” above: the application goes into day 1, and the last day says what to do while you wait. It takes a month on average, and you can study in the meantime. {c1-neph-delay-operator}',
+  day: 'Day {n}', today: 'today', exam: 'Exam', doneOf: 'Done {a} of {b}', wipe: 'Clear my record', wipeAsk: 'This deletes both the schedule and your practice record. Clear everything?', cell: { hold: 'Wait', set: 'Mock', last: 'Redo', go: 'Exam', mixed: 'Mixed', book: 'Book' }, cellKey: 'Numbers are lessons. “Mixed” is questions from all lessons, “Mock” a full set of 40, “Book” the day to book your slot.', week: ['M', 'T', 'W', 'T', 'F', 'S', 'S'],
+  t: {
+    hold: 'You are ready to book. Until the number arrives, do one mock test a day and the mistakes that are due. Book 48 hours after you receive it', neph: 'Apply for your [NEPH number](/inscription#neph). It takes a month on average',
+    old: 'Old questions and mistakes first: {n}', lessons: 'Learn: {x}', fresh: 'New questions in [your question bank](/materiel): {n}', words: 'Words, {n}: {x}', signs: '[Signs](/panneaux): shapes and look-alikes', set: 'Unseen mock tests in [your question bank](/materiel): {n}. Read the explanations afterwards', fix: 'Sort your mistakes into four kinds: a word you did not know, a rule you did not know, a detail missed in the picture, an answer given too fast', mixed: 'New questions in [your question bank](/materiel), all lessons mixed: {n}', weak: 'Count which two lessons cost you most and study them again',
+    book: 'Look at your last five mock tests. If they average 37 or more with none below 35, book the exam. If not, practise for another week', last: 'Go through your mistakes only. Early to bed, no new questions', readZh: 'Understand the rules in your own language first, and still read the questions in French', bring: 'Get your ID (the original) and your exam notice ready', go: 'Exam. Arrive 20 minutes early', other: 'Take a mock test from a question bank you have not used',
+  },
+  shut: 'Exam day falls on {d}, when the centres are closed. Move the start date by one day.',
+  wordsGroups: ['Words that mislead', 'Roads and lanes', 'Actions', 'Junctions and priority', 'Signs, markings and signals', 'Speed and distance', 'Stopping and parking', 'People and vehicles', 'Lights and weather', 'The car and its parts', 'The driver', 'Accidents and first aid', 'Environment and paperwork'],
+  readyName: 'When to book', ready: ['Look at your last five mock tests, made of questions you had never seen: an average of 37 or more, with none below 35. {c10-ready-37}', 'Someone whose real level is exactly 35 has only about a 60% chance of passing at one sitting. With two points more it is about 90%.', 'You can book as late as the day before. The best time to sit the exam is 1 to 3 days after you reach that level. {c10-book-after-ready c10-nl-until-last-day}'],
+  chart: { name: 'Usual mock score and chance of passing', x: 'Usual score out of 40', y: 'Chance of passing', note: 'Calculated as if each question were independent of the others. Real scores vary more.', rows: [['34', 43], ['35', 62], ['36', 79], ['37', 92], ['38', 99]] },
+  howName: 'Study method', how: [
+    ['Old questions before new ones', 'Do the ones you got wrong while your mind is fresh. The same number of repetitions sticks better spread over several days than done in one go. {c10-spaced-vs-massed c10-plan-old-before-new}'],
+    ['Questions straight after the lesson', 'Close the page and answer. You remember more than by reading again, and after a day the difference is larger. {c10-testing-after-one-day}'],
+    ['Note three things for each mistake', 'Why you got it wrong, the rule in one sentence, and the day you will do it again. Cross it out only after three correct answers on separate days. {c10-error-log-dates c10-dont-drop-cards}'],
+    ['Questions in French from day one', 'You can learn the rules in the language you know best, but read the questions in French. In the last two weeks, do not use a translated question bank. {c10-language-switch}'],
+    ['Headphones on, sound on, against the clock', 'In the exam the questions are read out, and you do not control the time either. {c10-listen-and-read}'],
+    ['In a mock test, explanations at the end', 'When you learn a new lesson, check after each question. In a mock test, read everything at the end. {c10-feedback-now-or-later}'],
+    ['Enough sleep', 'If you do not sleep after studying, you lose part of what you learnt. Staying up late before the exam costs even more. {c10-sleep}']],
+  stuckName: 'When you are stuck', stuck: [
+    ['Always six or seven mistakes', 'Stop the mock tests for now. Count the mistakes in your last five by lesson, study the two worst lessons again, then come back. {c10-plateau-stop-sets}'],
+    ['High scores that fall with a different question bank', 'You have learnt the first bank by heart. Test yourself with another one two or three weeks before the exam, and not on the last day. {c9-eve-new-app c8-bank-switch-drop}'],
+    ['Three or four hours for one mock test', 'Many people start like this. Do only ten questions at first, and understand each one. {c8-first-set-hours}'],
+    ['Several weeks without studying', 'Start with your mistakes. You do not need to go back to lesson 1. Book an exam three weeks away, then move the date if you have to. {c9-anxiety-year}']],
+};

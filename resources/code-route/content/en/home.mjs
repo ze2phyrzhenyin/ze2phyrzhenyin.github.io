@@ -1,0 +1,20 @@
+export default {
+  title: 'The French theory test (code de la route)', h1: 'The French driving theory test', desc: 'How to prepare for the French driving theory exam (code de la route): twenty-two lessons, 3D models, questions written for this guide, schedules of 7, 21 and 42 days, registering, exam day and real stories. Rules checked on 24 December 2026.',
+  lead: ['A French licence takes two tests: the theory, _code de la route_ or “the code” for short, and then the driving test. The code is forty multiple-choice questions in French, and you need 35 right.', 'Put a different sign at this junction and the order of the three cars changes. The blue car is you.'],
+  first: 'Start with lesson 1', planLink: 'Check your foreign licence',
+  factsName: 'The exam in figures',
+  facts: [['40 questions', '35 correct to pass. After each question is read out you have 20 seconds, and you cannot go back. {c2-format-40-35 c2-twenty-seconds c2-no-going-back}'], ['€30', 'Paid each time you sit it. If you fail, you can sit it again the next day. {c1-fee-30 c1-retake-anytime}'], ['58.9%', 'Share of first-time candidates who passed in 2025. For those retaking it, 38.9%. {c10-fr-base-rates-2025}'], ['Five years', 'How long a pass stays valid. The driving test has to be passed within that time. {c1-who-skips-code}']],
+  stepsName: 'Six steps from start to finish',
+  steps: [
+    ['Exam or exchange', 'Some foreign licences can be exchanged directly, and you have only one year to do it.', '/inscription#fork'],
+    ['Apply for a NEPH number', 'The NEPH is your candidate number, and you cannot book without it. Online, free, about a month on average. Study while you wait.', '/inscription#neph'],
+    ['Study the twenty-two lessons', 'Fourteen on the rules of the road, with a 3D junction where you change the signs and the cars, and eight on the driver and the car. Three to five questions follow each one.', '/regles'],
+    ['Do questions every day', 'Go back to your mistakes after 1 day, 3 days and 7 days. Learn the French words along with the rules.', '/questions'],
+    ['Book when your mock scores are high enough', 'Your last five unseen mock tests average 37 or more, with none below 35.', '/plan#ready'],
+    ['Sit the exam', 'Bring your ID, the original and not a copy, and arrive 20 minutes early. The result comes after 24 hours. If you pass, go on with your driving lessons.', '/examen'],
+  ],
+  landsName: 'Road rules, fourteen lessons', landsNote: 'Point at a lesson and its cars move.', landsNotePhone: 'Scroll to a lesson and its cars move.',
+  restName: 'Driver and car, eight lessons', restNote: 'A test has only 6 to 8 questions on signs, junctions, overtaking and parking. The others are about the driver, the car, other road users and the environment. {c2-family1-six-to-eight}',
+  moreName: 'The other pages',
+  more: [['panneaux', 'How to read the shapes, twenty pairs that look alike, all the signs'], ['lexique', '200 words; the first 41 mislead most often'], ['materiel', 'Free and paid, with prices, weak points and how to cancel'], ['experiences', 'People who passed and people who failed: days of preparation and scores'], ['nouveautes', 'What changed from 2024 to 2026, before and after'], ['sources', 'Where every rule comes from']],
+};
