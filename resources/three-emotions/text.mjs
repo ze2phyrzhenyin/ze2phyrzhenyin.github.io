@@ -90,17 +90,17 @@ export const card = {
 };
 export const note = {
   zh: [
-    ['道具', ['蓝灰色毛绒拖鞋一双，摆在地垫上，等的就是它。', '鞋柜底下和旁边四双鞋，是屋里的人平时穿的。', '湿透的运动鞋、折叠伞、双肩包，只在 C07 以后出现。', '四个挂钩，两串钥匙。', '旧铝锅、炒锅、纱罩、两盘菜、两副碗筷。', '手机两部，一部存着「阿宁」，一部没电。']],
+    ['道具', ['蓝灰色毛绒拖鞋一双，摆在地垫上，等的就是它。', '鞋柜底下和旁边六双鞋，两个人平时穿的。', '湿透的运动鞋、折叠伞、双肩包，只在 C07 以后出现。', '四个挂钩，两串钥匙。', '旧铝锅、炒锅、纱罩、红烧豆腐、炒青菜、番茄蛋汤、两副碗筷。', '手机两部，一部存着「阿宁」，一部没电。']],
     ['光', ['屋里只有餐桌那头一盏吸顶灯，全片不换。', '楼道灯是冷一点的白光，只从门底进来。', '窗外的光只在 C12 关灯以后照到门口。']],
     ['声音', ['室内底噪铺满全片。', '脚步分三套：邻居的、快的、鞋里有水的。', '雨分三种：没下、大雨、屋檐滴水。', '「您拨打的电话已关机」是话筒里的机器提示音，用电脑合成。', '没有配乐，没有旁白。']],
   ],
   en: [
-    ['Props', ['One pair of blue-grey felt slippers on the mat. They are what waits.', 'Four pairs of shoes under and beside the cabinet, worn by whoever is inside.', 'Soaked trainers, a folding umbrella and a rucksack, seen only from C07 on.', 'Four hooks, two sets of keys.', 'An old aluminium pot, a wok, a gauze cover, two dishes, two bowls and chopsticks.', 'Two phones: one has “A Ning” saved, the other is flat.']],
+    ['Props', ['One pair of blue-grey felt slippers on the mat. They are what waits.', 'Six pairs of shoes under and beside the cabinet, the ones the two of them wear.', 'Soaked trainers, a folding umbrella and a rucksack, seen only from C07 on.', 'Four hooks, two sets of keys.', 'An old aluminium pot, a wok, a gauze cover, braised tofu, fried greens, tomato and egg soup, two bowls and chopsticks.', 'Two phones: one has “A Ning” saved, the other is flat.']],
     ['Light', ['One ceiling light at the table end of the room, the same all through.', 'The stairwell light is a cooler white and enters only under the door.', 'Street light reaches the doorway only in C12, after the light goes off.']],
     ['Sound', ['Room tone runs under the whole film.', 'Three sets of footsteps: the neighbour, the quick ones, the waterlogged ones.', 'Three kinds of rain: not yet, heavy, dripping eaves.', 'The “switched off” line is the automatic message in the earpiece, made with a computer voice.', 'No music, no narration.']],
   ],
   fr: [
-    ['Accessoires', ['Une paire de pantoufles en feutre bleu-gris sur le tapis. C’est elle qui attend.', 'Quatre paires de chaussures sous le meuble et à côté, celles de la personne à la maison.', 'Des baskets trempées, un parapluie pliant et un sac à dos, visibles à partir de C07.', 'Quatre crochets, deux trousseaux de clés.', 'Une vieille marmite en aluminium, un wok, une cloche en gaze, deux plats, deux bols et des baguettes.', 'Deux téléphones : l’un a « A Ning » en mémoire, l’autre est déchargé.']],
+    ['Accessoires', ['Une paire de pantoufles en feutre bleu-gris sur le tapis. C’est elle qui attend.', 'Six paires de chaussures sous le meuble et à côté, celles qu’ils portent tous les deux.', 'Des baskets trempées, un parapluie pliant et un sac à dos, visibles à partir de C07.', 'Quatre crochets, deux trousseaux de clés.', 'Une vieille marmite en aluminium, un wok, une cloche en gaze, du tofu braisé, des légumes verts sautés, une soupe tomate et œuf, deux bols et des baguettes.', 'Deux téléphones : l’un a « A Ning » en mémoire, l’autre est déchargé.']],
     ['Lumière', ['Un seul plafonnier, côté table, le même tout du long.', 'La lumière du palier, d’un blanc plus froid, n’entre que sous la porte.', 'La lueur de la rue n’atteint l’entrée qu’en C12, une fois la lampe éteinte.']],
     ['Son', ['Le fond sonore de la pièce court sous tout le film.', 'Trois jeux de pas : le voisin, les pas rapides, les pas gorgés d’eau.', 'Trois états de pluie : pas encore, forte, gouttières.', 'La phrase « éteint » est le message automatique dans l’écouteur, fait avec une voix de synthèse.', 'Ni musique ni narration.']],
   ],

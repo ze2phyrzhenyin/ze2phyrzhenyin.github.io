@@ -1,9 +1,19 @@
 {
- "done": 1,
+ "done": 2,
  "text": {
-  "zh": "分镜，34 镜｜已经能看，画面照真实住家重做过\n第二轮改细节：菜罩、门缝、窗外、楼道｜24 日 11:00 前后（北京 18:00）\n会动的分镜，带声音｜24 日 11:30 前后（北京 18:30）\n成片｜24 日 17:00 前后（北京 25 日 00:00）",
-  "en": "Storyboard, 34 shots｜Ready, pictures redone to match real homes\nSecond round on details: food cover, door gap, street, stairwell｜24 Dec, about 11:00 Paris\nMoving storyboard with sound｜24 Dec, about 11:30 Paris\nFinished film｜24 Dec, about 17:00 Paris",
-  "fr": "Storyboard, 34 plans｜Visible, images refaites d’après de vrais logements\nDeuxième passe sur les détails : cloche, bas de porte, rue, escalier｜24 déc. vers 11 h\nStoryboard animé avec le son｜24 déc. vers 11 h 30\nFilm fini｜24 déc. vers 17 h"
+  "zh": "分镜，34 镜｜已经能看，菜罩、门缝、窗外、楼道都照真实照片改过\n会动的分镜，带声音｜已经能看，3 分 40 秒\n成片｜24 日 17:00 前后（北京 25 日 00:00）\n下载｜成片放上来就能下载",
+  "en": "Storyboard, 34 shots｜Ready, food cover, door gap, street and stairwell corrected from photographs\nMoving storyboard with sound｜Ready, 3 min 40 s\nFinished film｜24 Dec, about 17:00 Paris\nDownload｜As soon as the finished film is up",
+  "fr": "Storyboard, 34 plans｜Visible, cloche, bas de porte, rue et escalier corrigés d’après des photos\nStoryboard animé avec le son｜Visible, 3 min 40 s\nFilm fini｜24 déc. vers 17 h\nTéléchargement｜Dès que le film fini est en ligne"
  },
- "video": null
+ "video": [
+  {
+   "src": "/guides/three-emotions/film/slippers-draft.mp4",
+   "poster": "door-2",
+   "name": {
+    "zh": "会动的分镜，画面还是单张图，长短、灯光变化和声音已经是成片的样子",
+    "en": "Moving storyboard. The pictures are still single frames; lengths, lights and sound are those of the film",
+    "fr": "Storyboard animé. Les images sont encore fixes ; les durées, les lumières et le son sont ceux du film"
+   }
+  }
+ ]
 }
