@@ -1,0 +1,598 @@
+{
+"pictures": [
+{
+"n": "woodcut1591",
+"by": {
+"zh": "周曰校刊本",
+"en": "Zhou Yuejiao edition",
+"fr": "Édition Zhou Yuejiao"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://commons.wikimedia.org/wiki/File:新刊校正古本大字音释三国志通俗演义_明万历十九年书林周曰校刊本_084.jpg"
+},
+{
+"n": "kuniyoshi",
+"by": {
+"zh": "歌川国芳，大都会艺术博物馆",
+"en": "Utagawa Kuniyoshi, The Metropolitan Museum of Art",
+"fr": "Utagawa Kuniyoshi, The Metropolitan Museum of Art"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://www.metmuseum.org/art/collection/search/893320"
+},
+{
+"n": "yoshitoshi",
+"by": {
+"zh": "月冈芳年，洛杉矶郡立美术馆",
+"en": "Tsukioka Yoshitoshi, LACMA",
+"fr": "Tsukioka Yoshitoshi, LACMA"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://commons.wikimedia.org/wiki/File:Zhang_Fei_on_the_Long_Sloped_Bridge_Turning_Away_One_Million_Wei_Troops_with_a_Powerful_Stare_LACMA_M.84.31.42a-c.jpg"
+},
+{
+"n": "newyear",
+"by": {
+"zh": "《Le théâtre chinois》，巴黎，1922",
+"en": "Le théâtre chinois, Paris, 1922",
+"fr": "Le théâtre chinois, Paris, 1922"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://archive.org/details/lethatrechinoi00chucuoft/page/n57/mode/1up"
+},
+{
+"n": "album-zhaoyun",
+"by": {
+"zh": "大都会艺术博物馆",
+"en": "The Metropolitan Museum of Art",
+"fr": "The Metropolitan Museum of Art"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://www.metmuseum.org/art/collection/search/51581"
+},
+{
+"n": "now-robe",
+"by": {
+"zh": "陈文（univers-finder），上海，2015",
+"en": "Chen Wen (univers-finder), Shanghai, 2015",
+"fr": "Chen Wen (univers-finder), Shanghai, 2015"
+},
+"lic": {
+"zh": "CC BY 2.0（缩小，转成 WebP）",
+"en": "CC BY 2.0 (resized, converted to WebP)",
+"fr": "CC BY 2.0 (redimensionné, converti en WebP)"
+},
+"u": "https://www.flickr.com/photos/univers-finder/19364268113/"
+},
+{
+"n": "now-arrow",
+"by": {
+"zh": "陈文（univers-finder），上海，2015",
+"en": "Chen Wen (univers-finder), Shanghai, 2015",
+"fr": "Chen Wen (univers-finder), Shanghai, 2015"
+},
+"lic": {
+"zh": "CC BY 2.0（缩小，转成 WebP）",
+"en": "CC BY 2.0 (resized, converted to WebP)",
+"fr": "CC BY 2.0 (redimensionné, converti en WebP)"
+},
+"u": "https://www.flickr.com/photos/univers-finder/19989931401/"
+},
+{
+"n": "now-zhangfei",
+"by": {
+"zh": "陈文（univers-finder），上海，2015",
+"en": "Chen Wen (univers-finder), Shanghai, 2015",
+"fr": "Chen Wen (univers-finder), Shanghai, 2015"
+},
+"lic": {
+"zh": "CC BY 2.0（缩小，转成 WebP）",
+"en": "CC BY 2.0 (resized, converted to WebP)",
+"fr": "CC BY 2.0 (redimensionné, converti en WebP)"
+},
+"u": "https://www.flickr.com/photos/univers-finder/19958359036/"
+},
+{
+"n": "now-flip",
+"by": {
+"zh": "陈文（univers-finder），上海，2015",
+"en": "Chen Wen (univers-finder), Shanghai, 2015",
+"fr": "Chen Wen (univers-finder), Shanghai, 2015"
+},
+"lic": {
+"zh": "CC BY 2.0（缩小，转成 WebP）",
+"en": "CC BY 2.0 (resized, converted to WebP)",
+"fr": "CC BY 2.0 (redimensionné, converti en WebP)"
+},
+"u": "https://www.flickr.com/photos/univers-finder/19989625571/"
+},
+{
+"n": "court",
+"by": "Yinweiaiqing",
+"lic": {
+"zh": "CC BY-SA 4.0（缩小，转成 WebP）",
+"en": "CC BY-SA 4.0 (resized, converted to WebP)",
+"fr": "CC BY-SA 4.0 (redimensionné, converti en WebP)"
+},
+"u": "https://commons.wikimedia.org/wiki/File:《玉堂春·三堂會審》@Flushing_Town_Hall.jpg"
+},
+{
+"n": "laoshaohuan",
+"by": {
+"zh": "《Le théâtre chinois》，巴黎，1922",
+"en": "Le théâtre chinois, Paris, 1922",
+"fr": "Le théâtre chinois, Paris, 1922"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://archive.org/details/lethatrechinoi00chucuoft/page/n60/mode/1up"
+},
+{
+"n": "wall1918",
+"by": {
+"zh": "雅科夫列夫，《Le théâtre chinois》，巴黎，1922",
+"en": "Alexandre Jacovleff, Le théâtre chinois, Paris, 1922",
+"fr": "Alexandre Jacovleff, Le théâtre chinois, Paris, 1922"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://archive.org/details/lethatrechinoi00chucuoft/page/n38/mode/1up"
+},
+{
+"n": "tree1918",
+"by": {
+"zh": "雅科夫列夫，《Le théâtre chinois》，巴黎，1922",
+"en": "Alexandre Jacovleff, Le théâtre chinois, Paris, 1922",
+"fr": "Alexandre Jacovleff, Le théâtre chinois, Paris, 1922"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://archive.org/details/lethatrechinoi00chucuoft/page/n48/mode/1up"
+},
+{
+"n": "stage1918",
+"by": {
+"zh": "雅科夫列夫，《Le théâtre chinois》，巴黎，1922",
+"en": "Alexandre Jacovleff, Le théâtre chinois, Paris, 1922",
+"fr": "Alexandre Jacovleff, Le théâtre chinois, Paris, 1922"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://archive.org/details/lethatrechinoi00chucuoft/page/n50/mode/1up"
+},
+{
+"n": "box1918",
+"by": {
+"zh": "雅科夫列夫，《Le théâtre chinois》，巴黎，1922",
+"en": "Alexandre Jacovleff, Le théâtre chinois, Paris, 1922",
+"fr": "Alexandre Jacovleff, Le théâtre chinois, Paris, 1922"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://archive.org/details/lethatrechinoi00chucuoft/page/n18/mode/1up"
+},
+{
+"n": "band1918",
+"by": {
+"zh": "雅科夫列夫，《Le théâtre chinois》，巴黎，1922",
+"en": "Alexandre Jacovleff, Le théâtre chinois, Paris, 1922",
+"fr": "Alexandre Jacovleff, Le théâtre chinois, Paris, 1922"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://archive.org/details/lethatrechinoi00chucuoft/page/n24/mode/1up"
+},
+{
+"n": "balcony1918",
+"by": {
+"zh": "雅科夫列夫，私人收藏",
+"en": "Alexandre Jacovleff, private collection",
+"fr": "Alexandre Jacovleff, collection particulière"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://commons.wikimedia.org/wiki/File:Loge_de_Theatre_a_Pekin_by_A._Yakovlev_(1918).jpg"
+},
+{
+"n": "theatre1925",
+"by": {
+"zh": "A. E. Zucker，《The Chinese Theater》，波士顿，1925",
+"en": "A. E. Zucker, The Chinese Theater, Boston, 1925",
+"fr": "A. E. Zucker, The Chinese Theater, Boston, 1925"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://archive.org/details/chinesetheater00zuckuoft/page/n258/mode/1up"
+},
+{
+"n": "troupe1874",
+"by": {
+"zh": "Adolf Boyarsky，世界数字图书馆",
+"en": "Adolf Boyarsky, World Digital Library",
+"fr": "Adolf Boyarsky, Bibliothèque numérique mondiale"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://commons.wikimedia.org/wiki/File:Actors_of_the_Chinese_Theater_in_Costume._Beijing,_1874_WDL1932.png"
+},
+{
+"n": "daluo",
+"by": {
+"zh": "大都会艺术博物馆",
+"en": "The Metropolitan Museum of Art",
+"fr": "The Metropolitan Museum of Art"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://www.metmuseum.org/art/collection/search/500584"
+},
+{
+"n": "xiaoluo",
+"by": {
+"zh": "大都会艺术博物馆",
+"en": "The Metropolitan Museum of Art",
+"fr": "The Metropolitan Museum of Art"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://www.metmuseum.org/art/collection/search/500585"
+},
+{
+"n": "naobo",
+"by": {
+"zh": "大都会艺术博物馆",
+"en": "The Metropolitan Museum of Art",
+"fr": "The Metropolitan Museum of Art"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://www.metmuseum.org/art/collection/search/500589"
+},
+{
+"n": "bangu",
+"by": {
+"zh": "大都会艺术博物馆",
+"en": "The Metropolitan Museum of Art",
+"fr": "The Metropolitan Museum of Art"
+},
+"lic": {
+"zh": "公有领域",
+"en": "Public domain",
+"fr": "Domaine public"
+},
+"u": "https://www.metmuseum.org/art/collection/search/500604"
+}
+],
+"sounds": [
+{
+"n": {
+"zh": "大锣、小锣、铙钹、板鼓",
+"en": "Gongs, cymbals, drum",
+"fr": "Gongs, cymbales, tambour"
+},
+"by": "ajaysm",
+"lic": {
+"zh": "CC BY 4.0（裁剪、调过音量）",
+"en": "CC BY 4.0 (trimmed, level adjusted)",
+"fr": "CC BY 4.0 (coupé, niveau ajusté)"
+},
+"u": "https://zenodo.org/records/1285212"
+},
+{
+"n": {
+"zh": "河水",
+"en": "River",
+"fr": "Fleuve"
+},
+"by": "dobroide",
+"lic": {
+"zh": "CC BY 4.0（裁剪、调过音量）",
+"en": "CC BY 4.0 (trimmed, level adjusted)",
+"fr": "CC BY 4.0 (coupé, niveau ajusté)"
+},
+"u": "https://freesound.org/people/dobroide/sounds/234451/"
+},
+{
+"n": {
+"zh": "风",
+"en": "Wind",
+"fr": "Vent"
+},
+"by": "pcaeldries",
+"lic": {
+"zh": "CC BY 4.0（裁剪、调过音量）",
+"en": "CC BY 4.0 (trimmed, level adjusted)",
+"fr": "CC BY 4.0 (coupé, niveau ajusté)"
+},
+"u": "https://freesound.org/people/pcaeldries/sounds/123718/"
+},
+{
+"n": {
+"zh": "井",
+"en": "Well",
+"fr": "Puits"
+},
+"by": "MacFerret_20",
+"lic": "CC0",
+"u": "https://freesound.org/people/MacFerret_20/sounds/147644/"
+},
+{
+"n": {
+"zh": "墙倒",
+"en": "Falling wall",
+"fr": "Mur qui tombe"
+},
+"by": "SieuAmThanh",
+"lic": "CC0",
+"u": "https://freesound.org/people/SieuAmThanh/sounds/693397/"
+},
+{
+"n": {
+"zh": "墙倒",
+"en": "Falling wall",
+"fr": "Mur qui tombe"
+},
+"by": "craigsmith",
+"lic": "CC0",
+"u": "https://freesound.org/people/craigsmith/sounds/675899/"
+},
+{
+"n": {
+"zh": "孩子哭",
+"en": "Child crying",
+"fr": "Pleurs d’enfant"
+},
+"by": "kevp888",
+"lic": {
+"zh": "CC BY 4.0（裁剪、调过音量）",
+"en": "CC BY 4.0 (trimmed, level adjusted)",
+"fr": "CC BY 4.0 (coupé, niveau ajusté)"
+},
+"u": "https://freesound.org/people/kevp888/sounds/753414/"
+},
+{
+"n": {
+"zh": "马群",
+"en": "Horses",
+"fr": "Chevaux"
+},
+"by": "gurek",
+"lic": "CC0",
+"u": "https://freesound.org/people/gurek/sounds/547967/"
+},
+{
+"n": {
+"zh": "远处的马",
+"en": "Distant horses",
+"fr": "Chevaux au loin"
+},
+"by": "craigsmith",
+"lic": "CC0",
+"u": "https://freesound.org/people/craigsmith/sounds/437104/"
+},
+{
+"n": {
+"zh": "马上桥",
+"en": "Horse on a wooden bridge",
+"fr": "Cheval sur un pont de bois"
+},
+"by": "craigsmith",
+"lic": "CC0",
+"u": "https://freesound.org/people/craigsmith/sounds/479700/"
+},
+{
+"n": {
+"zh": "马蹄踩木板",
+"en": "Hooves on planks",
+"fr": "Sabots sur les planches"
+},
+"by": "craigsmith",
+"lic": "CC0",
+"u": "https://freesound.org/people/craigsmith/sounds/479722/"
+},
+{
+"n": {
+"zh": "三军答应",
+"en": "Soldiers’ answer",
+"fr": "Réponse des soldats"
+},
+"by": "ShangusBurger",
+"lic": "CC0",
+"u": "https://freesound.org/people/ShangusBurger/sounds/763822/"
+},
+{
+"n": {
+"zh": "三军答应",
+"en": "Soldiers’ answer",
+"fr": "Réponse des soldats"
+},
+"by": "WelvynZPorterSamples",
+"lic": "CC0",
+"u": "https://freesound.org/people/WelvynZPorterSamples/sounds/621326/"
+},
+{
+"n": {
+"zh": "喊声",
+"en": "Shouting",
+"fr": "Clameur"
+},
+"by": "klankbeeld",
+"lic": {
+"zh": "CC BY 4.0（裁剪、调过音量）",
+"en": "CC BY 4.0 (trimmed, level adjusted)",
+"fr": "CC BY 4.0 (coupé, niveau ajusté)"
+},
+"u": "https://freesound.org/people/klankbeeld/sounds/189268/"
+},
+{
+"n": {
+"zh": "椅子吱呀",
+"en": "Chair creak",
+"fr": "Grincement de chaise"
+},
+"by": "rightpurdy",
+"lic": "CC0",
+"u": "https://freesound.org/people/rightpurdy/sounds/159645/"
+},
+{
+"n": {
+"zh": "铜环",
+"en": "Curtain rings",
+"fr": "Anneaux de rideau"
+},
+"by": "shelbyshark",
+"lic": "CC0",
+"u": "https://freesound.org/people/shelbyshark/sounds/521218/"
+},
+{
+"n": {
+"zh": "拉幕",
+"en": "Curtain drawn",
+"fr": "Rideau tiré"
+},
+"by": "n2p5",
+"lic": {
+"zh": "CC BY 4.0（裁剪、调过音量）",
+"en": "CC BY 4.0 (trimmed, level adjusted)",
+"fr": "CC BY 4.0 (coupé, niveau ajusté)"
+},
+"u": "https://freesound.org/people/n2p5/sounds/28220/"
+},
+{
+"n": {
+"zh": "抖布",
+"en": "Cloth",
+"fr": "Tissu"
+},
+"by": "IENBA",
+"lic": "CC0",
+"u": "https://freesound.org/people/IENBA/sounds/701647/"
+},
+{
+"n": {
+"zh": "地板",
+"en": "Floorboards",
+"fr": "Plancher"
+},
+"by": "TheBuilder15",
+"lic": "CC0",
+"u": "https://freesound.org/people/TheBuilder15/sounds/367050/"
+},
+{
+"n": {
+"zh": "灯泡",
+"en": "Bulb",
+"fr": "Ampoule"
+},
+"by": "ST303",
+"lic": "CC0",
+"u": "https://freesound.org/people/ST303/sounds/201788/"
+},
+{
+"n": {
+"zh": "拉线开关",
+"en": "Pull switch",
+"fr": "Interrupteur à tirette"
+},
+"by": "TiesWijnen",
+"lic": "CC0",
+"u": "https://freesound.org/people/TiesWijnen/sounds/456033/"
+}
+],
+"things": [
+{
+"n": {
+"zh": "手的模型 generic-hand",
+"en": "Hand model generic-hand",
+"fr": "Modèle de main generic-hand"
+},
+"by": "WebXR Input Profiles, Amazon",
+"lic": "MIT",
+"u": "https://github.com/immersive-web/webxr-input-profiles"
+},
+{
+"n": {
+"zh": "木板、毛毯、灰墙、绸布、粗布的贴图",
+"en": "Wood, carpet, plaster, satin and linen textures",
+"fr": "Textures de bois, tapis, plâtre, satin et lin"
+},
+"by": "Poly Haven",
+"lic": "CC0",
+"u": "https://polyhaven.com/textures"
+},
+{
+"n": "Noto Serif CJK SC Black",
+"by": "Google, Adobe",
+"lic": "SIL OFL 1.1",
+"u": "https://github.com/notofonts/noto-cjk"
+},
+{
+"n": "three.js",
+"by": "three.js authors",
+"lic": "MIT",
+"u": "https://threejs.org/"
+},
+{
+"n": "Blender",
+"by": "Blender Foundation",
+"lic": "GPL",
+"u": "https://www.blender.org/"
+}
+]
+}

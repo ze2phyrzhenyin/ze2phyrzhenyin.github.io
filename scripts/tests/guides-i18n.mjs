@@ -202,7 +202,7 @@ try {
           await page.waitForURL(origin+`/guides/${lang}/`);
           continue;
         }
-        if(/^\/guides\/(java-poo|eye-trials|gestion-projet|rex-pitch|creative-hosting|three-emotions)\//.test(href)){
+        if(/^\/guides\/(java-poo|eye-trials|gestion-projet|rex-pitch|creative-hosting|three-emotions|changbanpo)\//.test(href)){
           // Own builds with their own language sets (java-poo zh/fr, eye-trials and creative-hosting zh only).
           const response=await page.goto(origin+href,{waitUntil:'domcontentloaded'});
           assert.equal(response.status(),200,href);
