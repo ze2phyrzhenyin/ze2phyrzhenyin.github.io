@@ -10,7 +10,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 // story: the picture follows the text
 { const p = $$('.see img'), o = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) p.forEach((x, i) => x.classList.toggle('on', i === +e.target.dataset.step)); }), { rootMargin: '-45% 0px -45%' }); $$('[data-step]').forEach(x => o.observe(x)); if (p[0]?.offsetParent) p.forEach(x => { x.loading = 'eager'; }); }
 // recording: chapters
-{ const v = $('[data-film]'); $$('[data-at]').forEach(b => b.onclick = () => { v.currentTime = +b.dataset.at; v.play(); }); }
+{ const v = $('[data-film]'); $$('[data-at]').forEach(b => b.onclick = () => { v.currentTime = +b.dataset.at; v.play().catch(() => { }); }); }
 // enlarge
 { const d = $('.zoom'), im = $('img', d), c = $('figcaption', d); $$('[data-zoom]').forEach(b => b.onclick = () => { const i = $('img', b); im.src = i.currentSrc || i.src; im.alt = i.alt; c.textContent = i.alt; d.showModal(); }); d.onclick = e => { if (e.target !== im) d.close(); }; }
 // one table, two chairs
