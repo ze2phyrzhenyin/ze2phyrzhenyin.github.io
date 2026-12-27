@@ -18,6 +18,7 @@ node resources/replistage-contacts/import.mjs        # CSV files -> content/2026
 node resources/replistage-contacts/parse.mjs china   # source.china.zh.md -> content/china/{blocks,strings.zh}.json
 # translate/records.{en,fr}.json and translate/china.{en,fr}.json: same keys (sha1 of the Chinese string, 10 hex);
 # translate/records.zh.json: Chinese strings reworded for the page
+# translate/fixes.json: {key: {zh, en, fr}}, corrections made after the translation; applied last
 node resources/replistage-contacts/build.mjs         # -> the six pages, index.html, map.svg, map-china.svg
 GUIDE_URL=http://127.0.0.1:4329 GUIDE_PLAYWRIGHT_MODULE=<module exporting chromium> \
   node resources/replistage-contacts/browser-check.mjs   # about 20 s; GUIDE_URL defaults to production
