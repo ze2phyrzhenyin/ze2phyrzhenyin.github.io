@@ -70,7 +70,7 @@ function inline(s, { fr = lang === 'fr' } = {}) {
   let v = s.replace(/⟦([^⟧]+)⟧/g, (_, zh) => slot(`<span lang="zh">${esc(zh)}</span>`));
   v = v.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, (_, text, url) => slot(link(url, esc(typo(text)))));
   v = v.replace(MAIL, m => slot(mailChip(m)));
-  v = v.replace(/https?:\/\/[^\s<>（）()，；]+[^\s<>（）()，；.。,]/g, u => slot(link(u, esc(shortUrl(u)))));
+  v = v.replace(/https?:\/\/[^\s<>（）()，；。、]+[^\s<>（）()，；。、.,]/g, u => slot(link(u, esc(shortUrl(u)))));
   v = esc(typo(v)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>');
   while (/\u0000\d+\u0000/.test(v)) v = v.replace(/\u0000(\d+)\u0000/g, (_, i) => slots[+i]);
   return v;

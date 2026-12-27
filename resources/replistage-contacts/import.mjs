@@ -32,6 +32,11 @@ function csv(file) {
 }
 const split = s => s.split(/\s*\|\s*/).map(x => x.trim()).filter(Boolean);
 
+// Pages that moved when the company rebuilt its site (read again on 27 December).
+const MOVED = {
+  'https://theatre-aymare.com/annuaire/': 'https://www.theatre-aymare.com/l-%C3%A9quipe',
+  'https://theatre-aymare.com/ateliers-mjc-gourdon-saison-25-26/': 'https://www.theatre-aymare.com/ateliers-mjc-gourdon',
+};
 const records = csv('Proscenium_contacts_2026-12-27.csv').map(r => {
   const dates = split(r['来源日期与适用范围']);
   return {
@@ -40,7 +45,7 @@ const records = csv('Proscenium_contacts_2026-12-27.csv').map(r => {
     role: S(r['使用组织转介与决策角色']), verified: S(r['已核实角色与实践']), why: S(r['推荐原因']),
     ask: S(r['第一封具体请求'].replace('用户提供的灯控', '开发者提供的灯控')), contact: S(r['公开职业联系入口']), kind: S(r['入口性质']),
     wave: S(r['建议波次']), evidence: S(r['证据说明'].replace(/^(强|A|B)：/, '')), limits: S(r['限制与待确认项']),
-    sources: split(r['原始来源URL']).map((url, i) => ({ url: url.replace('https://www.abcd-theatre.be/', 'http://www.abcd-theatre.be/'), note: S(dates[i] || '') })),
+    sources: split(r['原始来源URL']).map((url, i) => ({ url: MOVED[url] || url.replace('https://www.abcd-theatre.be/', 'http://www.abcd-theatre.be/'), note: S(dates[i] || '') })),
   };
 });
 const old47 = csv('Proscenium_old47_migration_2026-12-27.csv').map(r => ({
