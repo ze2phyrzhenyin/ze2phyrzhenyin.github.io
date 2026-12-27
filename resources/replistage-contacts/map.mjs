@@ -1,6 +1,6 @@
 // Europe base map for /guides/replistage-contacts/ (inline SVG in the three pages).
 //   cd <folder with node_modules: world-atlas@2.0.2 topojson-client@3.1.0 d3-geo@3.1.1>
-//   node <repo>/resources/replistage-contacts/map.mjs <repo>/resources/replistage-contacts/content/map.json
+//   node <repo>/resources/replistage-contacts/map.mjs <repo>/resources/replistage-contacts/content/2026-12-27/map.json
 //   node <repo>/resources/replistage-contacts/map.mjs <repo>/resources/replistage-contacts/content/china/map.json china
 // Natural Earth 1:50m via world-atlas (public domain). The China map draws land and coast only, no borders.
 import { createRequire } from 'node:module';
@@ -15,7 +15,7 @@ const china = process.argv[3] === 'china';
 export const W = 640, H = 600;
 const proj = (china
   ? geoConicConformal().parallels([25, 45]).rotate([-115, 0]).fitExtent([[0, 0], [W, H]], { type: 'MultiPoint', coordinates: [[105.5, 20], [124.5, 20], [105.5, 42.5], [124.5, 42.5]] })
-  : geoConicConformal().parallels([40, 62]).rotate([-10, 0]).fitExtent([[0, 0], [W, H]], { type: 'MultiPoint', coordinates: [[-5.5, 40.6], [13.5, 40.6], [-5.5, 55.2], [13.5, 55.2]] }))
+  : geoConicConformal().parallels([43, 51]).rotate([-2.5, 0]).fitExtent([[0, 0], [W, H]], { type: 'MultiPoint', coordinates: [[-5.3, 42.2], [8.6, 42.2], [-5.3, 51.7], [8.6, 51.7]] }))
   .clipExtent([[-2, -2], [W + 2, H + 2]]);
 
 // Path writer that rounds to 0.1 px and drops points closer than 0.8 px to the last kept one.
@@ -40,21 +40,18 @@ const CITIES = china ? {
   guangzhou: [113.264, 23.129, '广州', 'Guangzhou', 'Canton', 'l'],
   hongkong: [114.169, 22.319, '香港', 'Hong Kong', 'Hong Kong', 'r'],
 } : {
-  toulouse: [1.444, 43.605, '图卢兹', 'Toulouse', 'Toulouse', 'l'],
-  montpellier: [3.877, 43.611, '蒙彼利埃', 'Montpellier', 'Montpellier', 'r'],
+  toulouse: [1.444, 43.605, '图卢兹一带', 'Toulouse area', 'Toulouse et environs', 'b'],
+  castres: [2.24, 43.606, '卡斯特尔', 'Castres', 'Castres', 'r'],
+  auch: [0.587, 43.646, '欧什', 'Auch', 'Auch', 'l'],
+  gourdon: [1.383, 44.737, '古尔东', 'Gourdon', 'Gourdon', 'l'],
   lyon: [4.835, 45.764, '里昂', 'Lyon', 'Lyon', 'l'],
-  paris: [2.352, 48.857, '巴黎地区', 'Paris area', 'Île-de-France', 't'],
-  nantes: [-1.553, 47.218, '南特', 'Nantes', 'Nantes', 'l'],
-  rennes: [-1.678, 48.117, '雷恩', 'Rennes', 'Rennes', 'l'],
-  strasbourg: [7.752, 48.573, '斯特拉斯堡', 'Strasbourg', 'Strasbourg', 'r'],
   grenoble: [5.724, 45.188, '格勒诺布尔', 'Grenoble', 'Grenoble', 'r'],
-  brussels: [4.352, 50.847, '布鲁塞尔', 'Brussels', 'Bruxelles', 'r'],
-  lausanne: [6.633, 46.52, '洛桑', 'Lausanne', 'Lausanne', 'r'],
-  zurich: [8.541, 47.377, '苏黎世', 'Zurich', 'Zurich', 'r'],
-  barcelona: [2.173, 41.385, '巴塞罗那', 'Barcelona', 'Barcelone', 'r'],
-  london: [-0.128, 51.507, '伦敦', 'London', 'Londres', 'l'],
-  leeds: [-1.549, 53.801, '利兹', 'Leeds', 'Leeds', 'l'],
-  helsinki: [24.938, 60.17, '赫尔辛基', 'Helsinki', 'Helsinki', 'l'],
+  paris: [2.352, 48.857, '巴黎地区', 'Paris area', 'Île-de-France', 'r'],
+  rennes: [-1.678, 48.117, '雷恩', 'Rennes', 'Rennes', 'r'],
+  brest: [-4.486, 48.39, '布雷斯特', 'Brest', 'Brest', 'b'],
+  brussels: [4.352, 50.847, '布鲁塞尔', 'Brussels', 'Bruxelles', 'l'],
+  lausanne: [6.633, 46.52, '洛桑', 'Lausanne', 'Lausanne', 't'],
+  geneva: [6.143, 46.204, '日内瓦', 'Geneva', 'Genève', 'l'],
 };
 const cities = Object.fromEntries(Object.entries(CITIES).map(([k, [lon, lat, zh, en, fr, side]]) => {
   const [x, y] = proj([lon, lat]);

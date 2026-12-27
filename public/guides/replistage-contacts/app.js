@@ -106,10 +106,12 @@
 
   /* Open a record from a link (#T03), clearing filters that would hide it. */
   function openRecord(id, scroll = true) {
-    const r = document.getElementById(id);
-    if (!r || !r.classList.contains('rec')) return;
+    const r = document.getElementById(ui.moved[id] || id);
+    if (!r) return;
+    const old = r.closest('.oldg');
+    if (old) old.open = true;
     if (r.hidden) { for (const k of Object.keys(state)) state[k] = ''; q.value = ''; apply(); }
-    r.open = true;
+    if (r.classList.contains('rec')) r.open = true;
     r.classList.add('flash'); setTimeout(() => r.classList.remove('flash'), 1800);
     if (scroll) r.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
@@ -138,7 +140,7 @@
   });
   show(tabs[0].getAttribute('aria-controls'));
 
-  /* 14-day plan: mark today (Paris date) when it falls inside the window. */
+  /* Plan: mark today (Paris date) when it falls inside the window. */
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date());
   const day = $(`.days [data-day="${today}"]`);
   if (day) { day.classList.add('today'); day.title = ui.today; }

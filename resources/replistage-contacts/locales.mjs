@@ -1,182 +1,139 @@
-// Interface text and record metadata for /guides/replistage-contacts/. The report text itself comes from
-// content/strings.zh.json (Chinese source) and translate/{en,fr}.json.
+// Interface text and record metadata for /guides/replistage-contacts/. Page text: text.mjs. Records:
+// content/2026-12-27/ (46, from import.mjs) and content/china/ (archive of 8 December, from parse.mjs).
 export const LANGS = ['zh', 'en', 'fr'];
 export const HTML_LANG = { zh: 'zh-CN', en: 'en', fr: 'fr' };
 export const HREFLANG = { zh: 'zh-Hans', en: 'en', fr: 'fr' };
 
 export const ui = {
   zh: {
-    pageTitle: 'RepliStage 合作联系',
-    metaDescription: '2026 年 12 月 8 日核验。法国与欧洲 47 条戏剧、舞美、舞台灯光评估者与合作入口：先联系的十个、完整档案、14 天行动和可直接改写的邮件。',
-    back: '攻略总览', brand: 'RepliStage', brandSub: '合作联系', skip: '跳到正文',
+    product: '走台', productSub: 'Proscenium',
+    title: { eu: '走台推广联系人', cn: '走台推广联系人：中国' },
+    meta: {
+      eu: '2026 年 12 月 27 日核验。法国、比利时与瑞士法语区 37 条业余剧团导演、戏剧教师和转介机构：联系顺序、按城市筛选的名单、四周安排、30 分钟试用和法语邮件。',
+      cn: '2026 年 12 月 27 日核验 9 条导演与表演教学联系人，另存 12 月 8 日舞美与灯光档案 36 条：联系顺序、名单、中文邀请和试用安排。',
+    },
+    back: '攻略总览', brand: '走台', brandSub: '推广联系人', skip: '跳到正文',
     theme: '切换深浅色', themeDark: '深色', themeLight: '浅色', langs: '语言',
-    nav: { first: '先联系谁', product: '产品与验证', reading: '名单说明', directory: '完整名单', students: '学生与博士', routes: '去哪找', plan: '14 天行动', session: '30 分钟评估', mails: '邮件', open: '待确认' },
-    batch1: '第一批', batch2: '第二批', record: '档案',
-    copy: '复制', copied: '已复制', copyMail: '复制邮箱', copyLetter: '复制全文', copyLine: '复制这句', copyQuery: '复制检索式',
-    search: '搜索姓名、机构、城市、邮箱', all: '全部', group: '分组', priority: '优先级', kind: '入口', city: '城市',
-    noCity: '全国网络或城市未核实', shown: (n, t) => `显示 ${n} / ${t} 条`, clear: '清除筛选', none: '没有符合条件的记录。',
+    regionLabel: '地区', region: { eu: '法国、比利时、瑞士', cn: '中国' },
+    nav: {
+      eu: { first: '先联系谁', order: '对象与顺序', directory: '名单', routes: '继续寻找', plan: '四周安排', session: '30 分钟试用', letters: '法语材料', claims: '对外介绍', market: '同类工具', old: '旧名单' },
+      cn: { first: '先联系谁', letters: '中文邀请', directory: '名单', merge: '合并联系', routes: '继续寻找', session: '30 分钟试用', plan: '四周安排', fixes: '档案更正' },
+    },
+    merge: '同一机构一次只联系一人',
+    record: '档案', copy: '复制', copied: '已复制', copyMail: '复制邮箱', copyLetter: '复制全文', copyLine: '复制这段', copyQuery: '复制检索式',
+    search: '搜索姓名、机构、城市、邮箱', all: '全部', group: '分组', priority: '优先级', kind: '入口',
+    noCity: '全国网络或城市未核实', shown: (n, t) => `显示 ${n} / ${t} 条`, clear: '清除筛选', none: '没有符合条件的记录',
     openAll: '全部展开', closeAll: '全部收起',
-    groups: { toulouse: '图卢兹与 Occitanie', france: '法国舞美、灯光与行业', research: '数字戏剧与研究', europe: '欧洲其他地区' },
-    kinds: { own: '本人职业邮箱', office: '机构或协会转介', form: '联系表' },
-    prio: { A: 'A', B: 'B', C: 'C' },
-    fields: { '机构/地区': '机构/地区', '已核实身份': '已核实身份', '匹配判断': '匹配判断', '首次请求': '首次请求', '公开联系入口': '公开联系入口', '入口性质': '入口性质', '证据与局限': '证据与局限' },
-    sources: '来源', merge: '合并联系', mapLabel: '按城市筛选的地图', mapHint: '点城市只看那里的记录，再点一次取消。',
-    offMap: '地图外', day: d => `12月${d}日`, today: '今天', min: '分钟', letter: '模板', subject: '主题',
-    mergeRules: {
-      ensatt: 'ENSATT 四条记录合并为一次转介',
-      tns: 'TNS 两个专业先从同一学校入口协调',
-      manufacture: 'La Manufacture 教师和 Lou 先用一封办公室转介',
-      cite: 'Théâtre de la Cité 先联系 Cyril',
-      ut2j: 'UT2J 先 Flore，再按反馈决定是否转向 Élise / Monique',
-      research: '研究线 Rémi / Axel / AFIT 避免发送几乎相同的重复请求',
-      vents: '13 vents 同一 CDN 体系，不宜重复群发',
-    },
-    footer: '数据核验于 2026 年 12 月 8 日（Europe/Paris）。邮箱未做投递测试；名单排序是研究判断，不代表对方已同意参与。',
-    updated: '更新',
+    groups: { toulouse: '图卢兹与 Occitanie', france: '法国其他地区', belch: '比利时与瑞士', stage: '导演与表演教学', yrd: '上海与长三角', beijing: '北京院校', practice: '从业者与行业网络', research: '数字表演研究', hk: '香港' },
+    archive: '12 月 8 日档案，未重验',
+    kinds: { own: '本人工作邮箱', office: '剧团或机构邮箱', phone: '办公电话', form: '联系表或官方页面' },
+    f: { ask: '第一封信的请求', contact: '公开入口', role: '角色', verified: '已核实', why: '推荐原因', wave: '安排', limits: '证据与限制', sources: '来源', old: '旧编号' },
+    fOld: { '已核实身份': '已核实', '匹配判断': '推荐原因', '首次请求': '第一步请求', '公开联系入口': '公开入口', '入口性质': '入口性质', '证据与局限': '局限' },
+    mapLabel: '按城市筛选的地图', mapHint: '选择城市查看当地记录，再选一次取消。',
+    day: (m, d) => `${m}月${d}日`, today: '今天', min: '分钟', say: '法语问法', opening: '开场', closing: '结束', during: '操作时', covers: '涉及', orderL: '顺序',
+    noteL: '使用说明', short: '一句话', long: '简短介绍', dataL: '数据说明', objection: '对方', evidence: '依据',
+    footer: '公开资料核验于 2026 年 12 月 27 日。邮箱未做投递测试，电话未拨打。排序为调研判断，不代表对方同意参与。',
   },
   en: {
-    pageTitle: 'RepliStage contacts',
-    metaDescription: 'Checked 8 December 2026. 47 theatre, scenography and stage lighting reviewers and partner contacts in France and Europe: the ten to write to first, full records, a 14-day plan and mail drafts.',
-    back: 'All guides', brand: 'RepliStage', brandSub: 'Contacts', skip: 'Skip to content',
+    product: 'Proscenium', productSub: '',
+    title: { eu: 'Proscenium contacts', cn: 'Proscenium contacts: China' },
+    meta: {
+      eu: 'Checked on 27 December 2026. 37 amateur directors, theatre teachers and support centres in France, Belgium and French-speaking Switzerland: who to write to first, records by city, a four-week plan, a 30-minute session and French letters.',
+      cn: '9 directing and acting teachers in China checked on 27 December 2026, plus 36 scenography and lighting records of 8 December: who to write to first, records, Chinese drafts and the trial plan.',
+    },
+    back: 'All guides', brand: 'Proscenium', brandSub: 'contacts', skip: 'Skip to content',
     theme: 'Switch light or dark', themeDark: 'Dark', themeLight: 'Light', langs: 'Language',
-    nav: { first: 'Who first', product: 'Product', reading: 'Reading the list', directory: 'All records', students: 'Students & PhDs', routes: 'Where to look', plan: '14-day plan', session: '30-min session', mails: 'Mails', open: 'To confirm' },
-    batch1: 'First batch', batch2: 'Second batch', record: 'Record',
-    copy: 'Copy', copied: 'Copied', copyMail: 'Copy address', copyLetter: 'Copy the mail', copyLine: 'Copy this line', copyQuery: 'Copy query',
-    search: 'Search names, institutions, cities, addresses', all: 'All', group: 'Group', priority: 'Priority', kind: 'Contact', city: 'City',
-    noCity: 'National network or city not checked', shown: (n, t) => `${n} of ${t} records`, clear: 'Clear filters', none: 'No record matches.',
+    regionLabel: 'Region', region: { eu: 'France, Belgium, Switzerland', cn: 'China' },
+    nav: {
+      eu: { first: 'Who first', order: 'Order', directory: 'Records', routes: 'Where to look', plan: 'Four-week plan', session: '30-minute session', letters: 'French letters', claims: 'What can be said', market: 'Similar tools', old: 'Old list' },
+      cn: { first: 'Who first', letters: 'Chinese drafts', directory: 'Records', merge: 'One mail per school', routes: 'Where to look', session: '30-minute session', plan: 'Four-week plan', fixes: 'Corrections' },
+    },
+    merge: 'One line of contact per institution',
+    record: 'Record', copy: 'Copy', copied: 'Copied', copyMail: 'Copy address', copyLetter: 'Copy the text', copyLine: 'Copy this passage', copyQuery: 'Copy query',
+    search: 'Search names, institutions, cities, addresses', all: 'All', group: 'Group', priority: 'Priority', kind: 'Contact',
+    noCity: 'National network or city not checked', shown: (n, t) => `${n} of ${t} records`, clear: 'Clear filters', none: 'No matching records',
     openAll: 'Open all', closeAll: 'Close all',
-    groups: { toulouse: 'Toulouse & Occitanie', france: 'French scenography & lighting', research: 'Digital theatre research', europe: 'Rest of Europe' },
-    kinds: { own: 'Own work address', office: 'Via an institution', form: 'Contact form' },
-    prio: { A: 'A', B: 'B', C: 'C' },
-    fields: { '机构/地区': 'Institution / place', '已核实身份': 'Checked role', '匹配判断': 'Why them', '首次请求': 'First ask', '公开联系入口': 'Public contact', '入口性质': 'Kind of contact', '证据与局限': 'Evidence and limits' },
-    sources: 'Sources', merge: 'One mail for', mapLabel: 'Map that filters by city', mapHint: 'Tap a city to see only its records; tap again to clear.',
-    offMap: 'off map', day: d => `${d} Dec`, today: 'today', min: 'min', letter: 'Draft', subject: 'Subject',
-    mergeRules: {
-      ensatt: 'ENSATT: the four records go through one referral',
-      tns: 'TNS: both programmes through one school contact first',
-      manufacture: 'La Manufacture: one mail to the office for the teacher and Lou',
-      cite: 'Théâtre de la Cité: Cyril first',
-      ut2j: 'UT2J: Flore first, then Élise or Monique depending on her answer',
-      research: 'Research line Rémi / Axel / AFIT: no near-identical repeat requests',
-      vents: '13 vents: same CDN, do not send the same mail twice',
-    },
-    footer: 'Data checked on 8 December 2026 (Europe/Paris). Addresses were not test-mailed; the order is a research judgement and no one has agreed to take part.',
-    updated: 'Updated',
+    groups: { toulouse: 'Toulouse and Occitanie', france: 'Rest of France', belch: 'Belgium and Switzerland', stage: 'Directing and acting teachers', yrd: 'Shanghai and Yangtze delta', beijing: 'Beijing schools', practice: 'Practitioners and networks', research: 'Digital performance research', hk: 'Hong Kong' },
+    archive: 'records of 8 December, not rechecked',
+    kinds: { own: 'Own work address', office: 'Company or institution', phone: 'Office phone', form: 'Form or official page' },
+    f: { ask: 'Ask of the first mail', contact: 'Public contact', role: 'Role', verified: 'Checked facts', why: 'Why them', wave: 'Timing', limits: 'Evidence and limits', sources: 'Sources', old: 'Old number' },
+    fOld: { '已核实身份': 'Checked facts', '匹配判断': 'Why them', '首次请求': 'First ask', '公开联系入口': 'Public contact', '入口性质': 'Kind of contact', '证据与局限': 'Limits' },
+    mapLabel: 'Map that filters by city', mapHint: 'Choose a city to see its records; choose it again to clear.',
+    day: (m, d) => `${d} ${['Jan', 'Feb'][m - 1]}`, today: 'today', min: 'min', say: 'In French', opening: 'Opening', closing: 'Closing', during: 'During the task', covers: 'Covers', orderL: 'Order',
+    noteL: 'How to use', short: 'One sentence', long: 'Short description', dataL: 'Data', objection: 'They say', evidence: 'Evidence',
+    footer: 'Public sources checked on 27 December 2026. Addresses were not test-mailed and no phone was called. The order is a research judgement; nobody has agreed to take part.',
   },
   fr: {
-    pageTitle: 'RepliStage, contacts',
-    metaDescription: 'Vérifié le 8 décembre 2026. 47 contacts en France et en Europe pour évaluer RepliStage en théâtre, scénographie et lumière : les dix à écrire d’abord, les fiches, un plan sur 14 jours et des modèles de mail.',
-    back: 'Tous les guides', brand: 'RepliStage', brandSub: 'Contacts', skip: 'Aller au contenu',
+    product: 'Proscenium', productSub: '',
+    title: { eu: 'Proscenium : contacts', cn: 'Proscenium : contacts en Chine' },
+    meta: {
+      eu: 'Vérifié le 27 décembre 2026. 37 contacts en France, en Belgique et en Suisse romande : mise en scène amateur, enseignement, accompagnement. À qui écrire d’abord, fiches par ville, plan sur quatre semaines, séance de 30 minutes et courriers.',
+      cn: '9 contacts d’enseignement de la mise en scène et du jeu en Chine vérifiés le 27 décembre 2026, plus 36 fiches de scénographie et de lumière du 8 décembre : ordre, fiches, modèles en chinois et essais.',
+    },
+    back: 'Tous les guides', brand: 'Proscenium', brandSub: 'contacts', skip: 'Aller au contenu',
     theme: 'Thème clair ou sombre', themeDark: 'Sombre', themeLight: 'Clair', langs: 'Langue',
-    nav: { first: 'Qui d’abord', product: 'Le produit', reading: 'Lire la liste', directory: 'Toutes les fiches', students: 'Étudiants et doctorants', routes: 'Où chercher', plan: 'Plan sur 14 jours', session: 'Séance de 30 min', mails: 'Mails', open: 'À confirmer' },
-    batch1: 'Premier envoi', batch2: 'Second envoi', record: 'Fiche',
-    copy: 'Copier', copied: 'Copié', copyMail: 'Copier l’adresse', copyLetter: 'Copier le mail', copyLine: 'Copier la phrase', copyQuery: 'Copier la requête',
-    search: 'Chercher un nom, une institution, une ville, une adresse', all: 'Tout', group: 'Groupe', priority: 'Priorité', kind: 'Contact', city: 'Ville',
-    noCity: 'Réseau national ou ville non vérifiée', shown: (n, t) => `${n} fiches sur ${t}`, clear: 'Effacer les filtres', none: 'Aucune fiche ne correspond.',
-    openAll: 'Tout ouvrir', closeAll: 'Tout fermer',
-    groups: { toulouse: 'Toulouse et Occitanie', france: 'Scénographie et lumière en France', research: 'Recherche en théâtre numérique', europe: 'Reste de l’Europe' },
-    kinds: { own: 'Adresse pro personnelle', office: 'Via une institution', form: 'Formulaire' },
-    prio: { A: 'A', B: 'B', C: 'C' },
-    fields: { '机构/地区': 'Institution / lieu', '已核实身份': 'Fonction vérifiée', '匹配判断': 'Pourquoi cette personne', '首次请求': 'Première demande', '公开联系入口': 'Contact public', '入口性质': 'Nature du contact', '证据与局限': 'Preuves et limites' },
-    sources: 'Sources', merge: 'Un seul mail', mapLabel: 'Carte qui filtre par ville', mapHint: 'Touchez une ville pour ne voir que ses fiches ; touchez-la encore pour revenir à tout.',
-    offMap: 'hors carte', day: d => `${d} déc.`, today: 'aujourd’hui', min: 'min', letter: 'Modèle', subject: 'Objet',
-    mergeRules: {
-      ensatt: 'ENSATT : les quatre fiches passent par un seul relais',
-      tns: 'TNS : les deux formations d’abord par un seul contact de l’école',
-      manufacture: 'La Manufacture : un mail au secrétariat pour l’enseignante et Lou',
-      cite: 'Théâtre de la Cité : Cyril d’abord',
-      ut2j: 'UT2J : Flore d’abord, puis Élise ou Monique selon sa réponse',
-      research: 'Recherche Rémi / Axel / AFIT : pas de demandes presque identiques',
-      vents: '13 vents : même CDN, ne pas envoyer deux fois le même mail',
+    regionLabel: 'Région', region: { eu: 'France, Belgique, Suisse', cn: 'Chine' },
+    nav: {
+      eu: { first: 'Par qui commencer', order: 'Ordre', directory: 'Fiches', routes: 'Où chercher', plan: 'Quatre semaines', session: 'Séance de 30 min', letters: 'Courriers', claims: 'Ce qu’on peut dire', market: 'Outils proches', old: 'Ancienne liste' },
+      cn: { first: 'Par qui commencer', letters: 'Modèles en chinois', directory: 'Fiches', merge: 'Un mail par école', routes: 'Où chercher', session: 'Séance de 30 min', plan: 'Quatre semaines', fixes: 'Corrections' },
     },
-    footer: 'Données vérifiées le 8 décembre 2026 (Europe/Paris). Les adresses n’ont pas été testées par envoi ; l’ordre est un jugement de recherche et personne n’a encore accepté de participer.',
-    updated: 'Mis à jour',
+    merge: 'Une seule démarche par établissement',
+    record: 'Fiche', copy: 'Copier', copied: 'Copié', copyMail: 'Copier l’adresse', copyLetter: 'Copier le texte', copyLine: 'Copier ce passage', copyQuery: 'Copier la requête',
+    search: 'Chercher un nom, une structure, une ville, une adresse', all: 'Tout', group: 'Groupe', priority: 'Priorité', kind: 'Contact',
+    noCity: 'Réseau national ou ville non vérifiée', shown: (n, t) => `${n} fiches sur ${t}`, clear: 'Effacer les filtres', none: 'Aucune fiche ne correspond',
+    openAll: 'Tout ouvrir', closeAll: 'Tout fermer',
+    groups: { toulouse: 'Toulouse et Occitanie', france: 'Reste de la France', belch: 'Belgique et Suisse', stage: 'Mise en scène et jeu', yrd: 'Shanghai et delta du Yangtsé', beijing: 'Écoles de Pékin', practice: 'Praticiens et réseaux', research: 'Recherche en performance numérique', hk: 'Hong Kong' },
+    archive: 'fiches du 8 décembre, non revérifiées',
+    kinds: { own: 'Adresse professionnelle', office: 'Troupe ou structure', phone: 'Téléphone du bureau', form: 'Formulaire ou page officielle' },
+    f: { ask: 'Demande du premier mail', contact: 'Contact public', role: 'Rôle', verified: 'Faits vérifiés', why: 'Pourquoi ce contact', wave: 'Moment', limits: 'Preuves et limites', sources: 'Sources', old: 'Ancien numéro' },
+    fOld: { '已核实身份': 'Faits vérifiés', '匹配判断': 'Pourquoi ce contact', '首次请求': 'Première demande', '公开联系入口': 'Contact public', '入口性质': 'Nature du contact', '证据与局限': 'Limites' },
+    mapLabel: 'Carte qui filtre par ville', mapHint: 'Choisir une ville pour voir ses fiches ; la choisir à nouveau pour revenir à tout.',
+    day: (m, d) => `${d} ${['janv.', 'févr.'][m - 1]}`, today: 'aujourd’hui', min: 'min', say: 'À dire', opening: 'Ouverture', closing: 'Conclusion', during: 'Pendant la tâche', covers: 'Concerne', orderL: 'Ordre',
+    noteL: 'Mode d’emploi', short: 'En une phrase', long: 'Présentation courte', dataL: 'Données', objection: 'Réaction', evidence: 'Preuve',
+    footer: 'Sources publiques vérifiées le 27 décembre 2026. Aucune adresse testée par envoi, aucun numéro appelé. L’ordre relève de l’étude ; personne n’a accepté de participer.',
   },
 };
 
-// Record metadata the report states in prose: city on the map (null = national network or city not
-// checked), kind of public contact, and the "one mail" rule from section 3.
+// 46 records of 27 December: [city on the map (null = national or not checked), kind of contact].
 export const RECORDS = {
-  T01: ['toulouse', 'form'], T02: ['toulouse', 'own', 'ut2j'], T03: ['toulouse', 'own', 'ut2j'], T04: ['toulouse', 'own', 'ut2j'],
-  T05: ['toulouse', 'own', 'cite'], T06: ['toulouse', 'office', 'cite'], T07: ['toulouse', 'own'], T08: ['toulouse', 'own'],
-  T09: ['toulouse', 'own'], T10: ['toulouse', 'office'], T11: ['montpellier', 'office', 'vents'], T12: ['montpellier', 'own', 'vents'],
-  FR01: ['nantes', 'own'], FR02: ['lyon', 'office', 'ensatt'], FR03: ['lyon', 'office', 'ensatt'], FR04: ['strasbourg', 'form', 'tns'],
-  FR05: ['strasbourg', 'form', 'tns'], FR06: ['paris', 'own'], FR07: [null, 'own'], FR08: [null, 'office'], FR09: ['paris', 'own'],
-  FR10: [null, 'office'], FR11: [null, 'form'], FR12: ['paris', 'own'], FR13: ['paris', 'office'], FR14: ['lyon', 'office', 'ensatt'],
-  FR15: ['lyon', 'office', 'ensatt'],
-  R01: ['grenoble', 'own', 'research'], R02: ['paris', 'office', 'research'], R03: ['paris', 'office'], R04: ['rennes', 'own'],
-  R05: ['rennes', 'own'], R06: [null, 'office', 'research'], R07: [null, 'own'],
-  EU01: ['brussels', 'own'], EU02: ['brussels', 'own'], EU03: ['barcelona', 'office'], EU04: ['lausanne', 'office', 'manufacture'],
-  EU05: ['lausanne', 'office', 'manufacture'], EU06: ['zurich', 'form'], EU07: ['helsinki', 'own'], EU08: ['helsinki', 'own'],
-  EU09: ['leeds', 'own'], EU10: ['london', 'own'], EU11: ['london', 'office'], EU12: [null, 'office'], EU13: [null, 'form'],
+  OC01: ['toulouse', 'own'], OC02: ['toulouse', 'own'], OC03: ['toulouse', 'office'], OC04: ['castres', 'own'], OC05: ['toulouse', 'own'],
+  OC06: ['toulouse', 'office'], OC07: ['toulouse', 'office'], OC08: ['auch', 'office'], OC09: ['gourdon', 'own'], OC10: [null, 'office'],
+  OC11: ['toulouse', 'form'], OC12: ['toulouse', 'own'], OC13: ['toulouse', 'own'], OC14: ['toulouse', 'office'],
+  PF01: ['brest', 'own'], PF02: ['rennes', 'office'], PF03: ['paris', 'own'], PF04: ['paris', 'office'], PF05: ['paris', 'office'], PF06: ['lyon', 'office'],
+  PF07: ['lyon', 'own'], PF08: ['paris', 'office'], PF09: ['paris', 'office'], PF10: ['paris', 'own'], PF11: [null, 'own'], PF12: ['grenoble', 'own'],
+  EF01: ['brussels', 'office'], EF02: ['lausanne', 'office'], EF03: ['geneva', 'office'], EF04: ['brussels', 'office'], EF05: [null, 'form'],
+  EF06: ['lausanne', 'own'], EF07: ['brussels', 'office'], EF08: ['brussels', 'office'], EF09: ['lausanne', 'office'], EF10: ['brussels', 'office'], EF11: ['brussels', 'own'],
+  CN01: ['shanghai', 'own'], CN02: ['shanghai', 'own'], CN03: ['shanghai', 'own'], CN04: ['shanghai', 'phone'], CN05: ['shanghai', 'office'],
+  CN06: ['beijing', 'own'], CN07: ['beijing', 'office'], CN08: ['beijing', 'office'], CN09: ['nanjing', 'office'],
 };
-export const GROUP_KEYS = ['toulouse', 'france', 'research', 'europe'];
-// Section 1 rows → the records they refer to.
-export const TOP_TEN = [['T03'], ['T05'], ['T01'], ['FR01'], ['FR02', 'FR03', 'FR14', 'FR15'], ['FR06'], ['R01', 'R02'], ['EU01'], ['EU07'], ['EU09']];
-// Section 7: day ranges of the 14-day plan, day 1 = 8 December 2026.
-export const PLAN_DAYS = [[1, 2], [3, 4], [5, 7], [8, 11], [12, 14]];
-export const PLAN_START = '2026-12-08';
-// Section 9 targeted lines → records.
-export const LINE_RECORDS = ['T03', 'T05', 'T01', 'FR01', 'FR02', 'FR06', 'R01', 'EU07'];
+export const GROUP_OF = { OC: 'toulouse', PF: 'france', EF: 'belch', CN: 'stage' };
 
-// ---- China page (/guides/replistage-contacts/{lang}/china/) ----
-const regions = {
-  zh: { regionEU: '法国与欧洲', regionCN: '中国', regionLabel: '地区' },
-  en: { regionEU: 'France & Europe', regionCN: 'China', regionLabel: 'Region' },
-  fr: { regionEU: 'France et Europe', regionCN: 'Chine', regionLabel: 'Région' },
-};
-for (const l of LANGS) Object.assign(ui[l], regions[l]);
-
-export const uiCN = {
-  zh: {
-    pageTitle: 'RepliStage 中国合作联系',
-    metaDescription: '2026 年 12 月 8 日核验。中国大陆与香港 39 条话剧、舞美、舞台灯光评估者与合作入口：先联系的十二条、按城市筛选的完整档案、14 天行动和可直接改名使用的中文联系材料。',
-    nav: { first: '先联系谁', product: '产品介绍', merge: '合并联系', directory: '完整名单', students: '学生与青年设计师', routes: '去哪找', plan: '14 天行动', session: '30 分钟评估', mails: '中文材料', path: '合作路径', sources: '来源与更正', log: '进度记录' },
-    groups: { yrd: '上海与长三角', beijing: '北京院校', practice: '从业者与行业网络', research: '数字表演研究', hk: '香港补充' },
-    kinds: { own: '本人公开邮箱', office: '机构或系办转介', phone: '仅办公电话', form: '官方页面入口' },
-    fields: { '机构/地区': '机构／城市', '已核实身份': '已核实的专业事实', '匹配判断': '为什么适合（判断）', '首次请求': '第一步请求', '公开联系入口': '公开联系入口', '入口性质': '入口性质', '证据与局限': '局限／需确认' },
-    nua: '南京艺术学院数字艺术学院：杨杉与孙宗健合并一次联系',
-    covers: '覆盖', recruit: '转发文案', note: '使用说明',
-    footer: '公开资料核验于 2026 年 12 月 8 日。电话未实拨，邮箱未做投递测试；排序是研究判断，不代表对方已同意合作。',
-  },
-  en: {
-    pageTitle: 'RepliStage contacts in China',
-    metaDescription: 'Checked 8 December 2026. 39 theatre, scenography and stage lighting reviewers and partner contacts in mainland China and Hong Kong: the twelve to contact first, full records by city, a 14-day plan and Chinese mail drafts.',
-    nav: { first: 'Who first', product: 'Pitch', merge: 'One mail per school', directory: 'All records', students: 'Students & young designers', routes: 'Where to look', plan: '14-day plan', session: '30-min session', mails: 'Chinese drafts', path: 'Towards a partnership', sources: 'Sources & corrections', log: 'Contact log' },
-    groups: { yrd: 'Shanghai & Yangtze delta', beijing: 'Beijing schools', practice: 'Practitioners & networks', research: 'Digital performance research', hk: 'Hong Kong' },
-    kinds: { own: 'Own public address', office: 'Via an institution', phone: 'Office phone only', form: 'Official web page' },
-    fields: ui.en.fields,
-    nua: 'Nanjing University of the Arts, School of Digital Art: one contact for Yang Shan and Sun Zongjian',
-    covers: 'Covers', recruit: 'Text to forward', note: 'How to use',
-    footer: 'Public sources checked on 8 December 2026. Phones were not called and addresses were not test-mailed; the order is a research judgement and no one has agreed to take part.',
-  },
-  fr: {
-    pageTitle: 'RepliStage, contacts en Chine',
-    metaDescription: 'Vérifié le 8 décembre 2026. 39 contacts en Chine continentale et à Hong Kong pour évaluer RepliStage en théâtre, scénographie et lumière : les douze à contacter d’abord, les fiches par ville, un plan sur 14 jours et des modèles de mail en chinois.',
-    nav: { first: 'Qui d’abord', product: 'Présentation', merge: 'Un mail par école', directory: 'Toutes les fiches', students: 'Étudiants et jeunes concepteurs', routes: 'Où chercher', plan: 'Plan sur 14 jours', session: 'Séance de 30 min', mails: 'Modèles en chinois', path: 'Vers une collaboration', sources: 'Sources et corrections', log: 'Suivi des contacts' },
-    groups: { yrd: 'Shanghai et delta du Yangtsé', beijing: 'Écoles de Pékin', practice: 'Praticiens et réseaux', research: 'Recherche en performance numérique', hk: 'Hong Kong' },
-    kinds: { own: 'Adresse publique personnelle', office: 'Via une institution', phone: 'Téléphone du secrétariat', form: 'Page officielle' },
-    fields: ui.fr.fields,
-    nua: 'Université des arts de Nankin, école des arts numériques : un seul contact pour Yang Shan et Sun Zongjian',
-    covers: 'Concerne', recruit: 'Texte à faire suivre', note: 'Mode d’emploi',
-    footer: 'Sources publiques vérifiées le 8 décembre 2026. Aucun numéro appelé, aucune adresse testée par envoi ; l’ordre est un jugement de recherche et personne n’a encore accepté de participer.',
-  },
-};
+// Archive of 8 December: [city, kind, « one mail » chain]. Chains 0–8 are the rows of that report's merge
+// table; 'nua' comes from CNE10/CNE11. CNE01, CNE12 and CNP05 are now CN01 and CN05.
+export const REPLACED_CN = { CNE01: 'CN01', CNE12: 'CN01', CNP05: 'CN05' };
 export const GROUP_KEYS_CN = ['yrd', 'beijing', 'practice', 'research', 'hk'];
-// [city, contact kind, « one mail » chain]. Chains 0–8 are the rows of the report's merge table; 'nua' comes from CNE10/CNE11.
 export const RECORDS_CN = {
-  CNE01: ['shanghai', 'own', 0], CNE02: ['nanjing', 'own'], CNE03: ['shanghai', 'own', 1], CNE04: ['shanghai', 'office', 1],
+  CNE02: ['nanjing', 'own'], CNE03: ['shanghai', 'own', 1], CNE04: ['shanghai', 'office', 1],
   CNE05: ['shanghai', 'office', 1], CNE06: ['shanghai', 'phone', 2], CNE07: ['shanghai', 'office', 2], CNE08: ['shanghai', 'phone', 2],
-  CNE09: ['shanghai', 'office', 1], CNE10: ['nanjing', 'phone', 'nua'], CNE11: ['nanjing', 'phone', 'nua'], CNE12: ['shanghai', 'office', 0],
-  CNE13: ['shanghai', 'own', 0],
+  CNE09: ['shanghai', 'office', 1], CNE10: ['nanjing', 'phone', 'nua'], CNE11: ['nanjing', 'phone', 'nua'], CNE13: ['shanghai', 'own', 0],
   CNB01: ['beijing', 'own', 3], CNB02: ['beijing', 'office', 3], CNB03: ['beijing', 'office', 3], CNB04: ['beijing', 'office'],
   CNB05: ['beijing', 'office', 3], CNB06: ['beijing', 'office', 4], CNB07: ['beijing', 'office', 4], CNB08: ['beijing', 'office', 4],
   CNB09: ['beijing', 'office', 4], CNB10: ['beijing', 'office'],
   CNP01: ['shanghai', 'office', 5], CNP02: ['shanghai', 'office', 5], CNP03: ['shanghai', 'office', 5], CNP04: ['shanghai', 'office', 6],
-  CNP05: ['shanghai', 'office', 6], CNP06: ['beijing', 'office'], CNP07: ['beijing', 'office'], CNP08: ['shanghai', 'phone'],
+  CNP06: ['beijing', 'office'], CNP07: ['beijing', 'office'], CNP08: ['shanghai', 'phone'],
   CNP09: ['beijing', 'phone'], CNP10: ['guangzhou', 'office'],
   CNR01: ['beijing', 'own', 7], CNR02: ['beijing', 'own', 7],
   CNP11: ['hongkong', 'own'], CNR03: ['hongkong', 'form', 8], CNR04: ['hongkong', 'form', 8], CNR05: ['hongkong', 'form', 8],
 };
-// Rows of « 前12条联系链 » → records.
-export const TOP_CN = [['CNE01'], ['CNE02'], ['CNB01'], ['CNE03', 'CNE04', 'CNE05'], ['CNP01', 'CNP02'], ['CNB06'], ['CNE06', 'CNE07', 'CNE08'], ['CNP05'], ['CNE10', 'CNE11'], ['CNR01'], ['CNP07'], ['CNP11']];
+// New records that belong to a chain of the old table.
+export const CHAIN_NEW = { 0: ['CN01'], 6: ['CN05'] };
+export const CHAINS_EXTRA = [
+  { name: { zh: '上海戏剧学院', en: 'Shanghai Theatre Academy', fr: 'Académie de théâtre de Shanghai' }, covers: { zh: '导演系教学团队', en: 'Directing department', fr: 'Département de mise en scène' },
+    order: { zh: '先联系 CN04；舞美系与艺术科技学院留到专业评审', en: 'CN04 first; scenography and the school of arts technology wait for the expert review', fr: 'CN04 d’abord ; la scénographie et l’école des technologies de l’art attendent l’avis d’experts' }, ids: ['CN04'] },
+  { name: { zh: '中央戏剧学院', en: 'Central Academy of Drama', fr: 'Académie centrale d’art dramatique' }, covers: { zh: '导演系排演教学团队', en: 'Directing department', fr: 'Département de mise en scène' },
+    order: { zh: '先联系 CN07；舞美系留到专业评审', en: 'CN07 first; scenography waits for the expert review', fr: 'CN07 d’abord ; la scénographie attend l’avis d’experts' }, ids: ['CN07'] },
+  { name: { zh: '上海交通大学', en: 'Shanghai Jiao Tong University', fr: 'Université Jiao Tong de Shanghai' }, covers: { zh: '刘东麟、田嘉辉', en: 'Liu Donglin, Tian Jiahui', fr: 'Liu Donglin, Tian Jiahui' },
+    order: { zh: '学生团排练先写刘东麟；导演方法或中法比较写田嘉辉。首次只选一位', en: 'Liu Donglin for student rehearsals, Tian Jiahui for directing method or Chinese and French comparison. One of them first', fr: 'Liu Donglin pour les répétitions étudiantes, Tian Jiahui pour la méthode ou la comparaison entre théâtres chinois et français. Un seul au départ' }, ids: ['CN02', 'CN03'] },
+  { name: { zh: '南京艺术学院数字艺术学院', en: 'Nanjing University of the Arts, School of Digital Art', fr: 'Université des arts de Nankin, école des arts numériques' }, covers: { zh: '杨杉、孙宗健', en: 'Yang Shan, Sun Zongjian', fr: 'Yang Shan, Sun Zongjian' },
+    order: { zh: '合并为一次办公室转介', en: 'One referral through the office', fr: 'Un seul relais par le secrétariat' }, ids: ['CNE10', 'CNE11'] },
+];

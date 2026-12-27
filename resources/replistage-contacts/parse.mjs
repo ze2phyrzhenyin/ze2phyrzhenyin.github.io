@@ -1,5 +1,5 @@
 // Reads a Chinese report and writes its structure and the strings to translate.
-//   node resources/replistage-contacts/parse.mjs            # source.zh.md       -> content/blocks.json, content/strings.zh.json
+//   (the first European report, now in source-20261208/, was parsed without the argument)
 //   node resources/replistage-contacts/parse.mjs china      # source.china.zh.md -> content/china/blocks.json, content/china/strings.zh.json
 // Every text segment that contains Chinese is keyed by a short hash; English and French live in
 // translate/{en,fr}.json (Europe) and translate/china.{en,fr}.json (China) under the same keys.

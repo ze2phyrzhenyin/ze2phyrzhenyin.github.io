@@ -42,3 +42,12 @@ Order follows the reader: who first (12 picks in two batches) → pitch → one 
 → 39 records with map (Shanghai, Nanjing, Beijing, Guangzhou, Hong Kong) and filters (group 8.1–8.5,
 priority, contact kind incl. office phone only) → students → where to look + search queries → 14 days →
 30-minute session → Chinese drafts (tabs) → towards a partnership → sources → contact log.
+
+## Version of 27 December 2026
+
+New research for the renamed product: directors of amateur companies and teachers of practice come first,
+scenography and lighting experts later. Same look, new content. Europe: who first (12 in two batches) → order and
+findings → 37 records → where to look → four weeks (4 to 31 January 2027) → 30-minute session with the French
+wording → French letters → what can be said → similar tools → what became of the 47 old records. China: who first
+(9) → Chinese drafts → 9 new records and the archive of 36 → one mail per school → where to look → session → plan
+→ corrections to the archive.

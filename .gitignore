@@ -32,6 +32,7 @@ resources/gestion-projet/translate/src/
 # RepliStage contacts guide: the reports, parsed content and translations hold contact addresses in clear;
 # they stay on the Mac (this repository is public). The published pages carry them encoded only.
 resources/replistage-contacts/source*.md
+resources/replistage-contacts/source-*/
 resources/replistage-contacts/content/
 resources/replistage-contacts/translate/
 resources/rural-ai/source.zh.md
