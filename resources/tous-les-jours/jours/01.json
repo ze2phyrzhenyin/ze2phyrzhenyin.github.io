@@ -1,0 +1,836 @@
+{
+ "id": "01",
+ "titre": {
+  "zh": "去大使馆取护照",
+  "fr": "Une journée à l’ambassade"
+ },
+ "mots": [
+  {
+   "fr": "le passeport",
+   "lemme": "passeport",
+   "zh": "护照",
+   "ex": "J’ai mon passeport avec moi.",
+   "exzh": "我带着护照。",
+   "ipa": "lə paspɔʁ",
+   "rang": 2156
+  },
+  {
+   "fr": "l’ambassade",
+   "lemme": "ambassade",
+   "genre": "f",
+   "zh": "大使馆",
+   "ex": "L’ambassade ferme à seize heures.",
+   "exzh": "大使馆下午四点关门。",
+   "ipa": "lɑ̃basad",
+   "rang": 4098
+  },
+  {
+   "fr": "la gare",
+   "lemme": "gare",
+   "zh": "火车站",
+   "ex": "Je suis arrivé(e) à la gare à onze heures.",
+   "exzh": "我十一点到了火车站。",
+   "ipa": "la ɡaʁ",
+   "rang": 1497
+  },
+  {
+   "fr": "le train",
+   "lemme": "train",
+   "zh": "火车",
+   "ex": "Ce train est en retard.",
+   "exzh": "这班火车晚点了。",
+   "ipa": "lə tʁɛ̃",
+   "rang": 356,
+   "src": 11594123
+  },
+  {
+   "fr": "le quai",
+   "lemme": "quai",
+   "zh": "站台",
+   "ex": "Le train arrive au quai numéro deux.",
+   "exzh": "火车到达二号站台。",
+   "ipa": "lə kɛ",
+   "rang": 3219
+  },
+  {
+   "fr": "le billet",
+   "lemme": "billet",
+   "zh": "票",
+   "ex": "Quel est le prix d’un billet ?",
+   "exzh": "一张票多少钱？",
+   "ipa": "lə bijɛ",
+   "rang": 854,
+   "src": 11153620
+  },
+  {
+   "fr": "le retard",
+   "lemme": "retard",
+   "zh": "晚点，迟到",
+   "ex": "J’ai été en retard.",
+   "exzh": "我迟到了。",
+   "ipa": "lə ʁətaʁ",
+   "rang": 630,
+   "src": 4681742
+  },
+  {
+   "fr": "la minute",
+   "lemme": "minute",
+   "zh": "分钟",
+   "ex": "Donne-moi une minute.",
+   "exzh": "给我一分钟。",
+   "ipa": "la minyt",
+   "rang": 284,
+   "src": 661433
+  },
+  {
+   "fr": "l’aide",
+   "lemme": "aide",
+   "genre": "f",
+   "zh": "帮助",
+   "ex": "J’ai besoin de ton aide.",
+   "exzh": "我需要你的帮助。",
+   "ipa": "lɛd",
+   "rang": 484,
+   "src": 6611
+  },
+  {
+   "fr": "la question",
+   "lemme": "question",
+   "zh": "问题",
+   "ex": "J’ai une question.",
+   "exzh": "我有一个问题。",
+   "ipa": "la kɛstjɔ̃",
+   "rang": 254,
+   "src": 182757
+  },
+  {
+   "fr": "la règle",
+   "lemme": "règle",
+   "zh": "规定",
+   "ex": "Nous n’avons pas de règles.",
+   "exzh": "我们没有规定。",
+   "ipa": "la ʁɛɡl",
+   "rang": 890,
+   "src": 10718106
+  },
+  {
+   "fr": "l’empreinte",
+   "lemme": "empreinte",
+   "genre": "f",
+   "zh": "指纹，印迹",
+   "ex": "Je donnerai mes empreintes le douze janvier.",
+   "exzh": "我一月十二日去录指纹。",
+   "ipa": "lɑ̃pʁɛ̃t",
+   "rang": 1500
+  },
+  {
+   "fr": "la journée",
+   "lemme": "journée",
+   "zh": "一天，白天",
+   "ex": "J’ai été occupé toute la journée.",
+   "exzh": "我忙了一整天。",
+   "ipa": "la ʒuʁne",
+   "rang": 486,
+   "src": 237206
+  },
+  {
+   "fr": "annuler",
+   "lemme": "annuler",
+   "zh": "取消",
+   "temps": [
+    "j’annule",
+    "j’ai annulé",
+    "j’annulerai"
+   ],
+   "ex": "J’annulerai.",
+   "exzh": "我会取消。",
+   "ipa": "anyle",
+   "rang": 1499,
+   "anim": {
+    "scene": "gare",
+    "temps": [
+     {
+      "t": "futur",
+      "h": "10 h 30",
+      "fr": "Ils annuleront le train.",
+      "v": "annuleront",
+      "zh": "他们会取消这班火车。"
+     },
+     {
+      "t": "présent",
+      "h": "10 h 45",
+      "fr": "Ils annulent le train.",
+      "v": "annulent",
+      "zh": "他们正在取消这班火车。"
+     },
+     {
+      "t": "passé composé",
+      "h": "10 h 50",
+      "fr": "Ils ont annulé le train.",
+      "v": "ont annulé",
+      "zh": "他们取消了这班火车。"
+     }
+    ]
+   },
+   "src": 4678881
+  },
+  {
+   "fr": "changer",
+   "lemme": "changer",
+   "zh": "更换，改变",
+   "temps": [
+    "je change",
+    "j’ai changé",
+    "je changerai"
+   ],
+   "ex": "Ils ne changeront pas d’avis.",
+   "exzh": "他们不会改变主意。",
+   "ipa": "ʃɑ̃ʒe",
+   "rang": 253,
+   "src": 10709911
+  },
+  {
+   "fr": "garder",
+   "lemme": "garder",
+   "zh": "保留",
+   "temps": [
+    "je garde",
+    "j’ai gardé",
+    "je garderai"
+   ],
+   "ex": "Gardez ma place, s’il vous plaît.",
+   "exzh": "请保留我的位置。",
+   "ipa": "ɡaʁde",
+   "rang": 286,
+   "src": 14940
+  },
+  {
+   "fr": "partir",
+   "lemme": "partir",
+   "zh": "出发，离开",
+   "temps": [
+    "je pars",
+    "je suis parti(e)",
+    "je partirai"
+   ],
+   "ex": "Ils sont partis.",
+   "exzh": "他们离开了。",
+   "ipa": "paʁtiʁ",
+   "rang": 116,
+   "anim": {
+    "scene": "gare",
+    "temps": [
+     {
+      "t": "futur",
+      "h": "11 h 50",
+      "fr": "Le train partira à midi.",
+      "v": "partira",
+      "zh": "火车中午开。"
+     },
+     {
+      "t": "présent",
+      "h": "12 h",
+      "fr": "Le train part.",
+      "v": "part",
+      "zh": "火车正在开走。"
+     },
+     {
+      "t": "passé composé",
+      "h": "12 h 10",
+      "fr": "Le train est parti.",
+      "v": "est parti",
+      "zh": "火车已经开走了。"
+     }
+    ]
+   },
+   "src": 4729360
+  },
+  {
+   "fr": "arriver",
+   "lemme": "arriver",
+   "zh": "到达",
+   "temps": [
+    "j’arrive",
+    "je suis arrivé(e)",
+    "j’arriverai"
+   ],
+   "ex": "Elle est arrivée en voiture.",
+   "exzh": "她坐汽车来的。",
+   "ipa": "aʁive",
+   "rang": 107,
+   "anim": {
+    "scene": "gare",
+    "temps": [
+     {
+      "t": "futur",
+      "h": "11 h 50",
+      "fr": "Le train arrivera à midi.",
+      "v": "arrivera",
+      "zh": "火车中午到。"
+     },
+     {
+      "t": "présent",
+      "h": "12 h",
+      "fr": "Le train arrive.",
+      "v": "arrive",
+      "zh": "火车正在进站。"
+     },
+     {
+      "t": "passé composé",
+      "h": "12 h 10",
+      "fr": "Le train est arrivé.",
+      "v": "est arrivé",
+      "zh": "火车已经到了。"
+     }
+    ]
+   },
+   "src": 181450
+  },
+  {
+   "fr": "signer",
+   "lemme": "signer",
+   "zh": "签字",
+   "temps": [
+    "je signe",
+    "j’ai signé",
+    "je signerai"
+   ],
+   "ex": "J’ai signé le chèque.",
+   "exzh": "我签了支票。",
+   "ipa": "siɲe",
+   "rang": 774,
+   "src": 3260199
+  },
+  {
+   "fr": "fermer",
+   "lemme": "fermer",
+   "zh": "关闭",
+   "temps": [
+    "je ferme",
+    "j’ai fermé",
+    "je fermerai"
+   ],
+   "ex": "J’ai fermé la fenêtre.",
+   "exzh": "我关上了窗户。",
+   "ipa": "fɛʁme",
+   "rang": 378,
+   "src": 7726949
+  },
+  {
+   "fr": "habiter",
+   "lemme": "habiter",
+   "zh": "居住",
+   "temps": [
+    "j’habite",
+    "j’ai habité",
+    "j’habiterai"
+   ],
+   "ex": "J’habite ici.",
+   "exzh": "我住在这里。",
+   "ipa": "abite",
+   "rang": 619,
+   "src": 800534
+  },
+  {
+   "fr": "revenir",
+   "lemme": "revenir",
+   "zh": "再来，回来",
+   "temps": [
+    "je reviens",
+    "je suis revenu(e)",
+    "je reviendrai"
+   ],
+   "ex": "Je suis revenu.",
+   "exzh": "我回来了。",
+   "ipa": "ʁəvəniʁ",
+   "rang": 187,
+   "src": 591724
+  },
+  {
+   "fr": "refuser",
+   "lemme": "refuser",
+   "zh": "拒绝",
+   "temps": [
+    "je refuse",
+    "j’ai refusé",
+    "je refuserai"
+   ],
+   "ex": "J’ai refusé la proposition.",
+   "exzh": "我拒绝了这个提议。",
+   "ipa": "ʁəfyze",
+   "rang": 567,
+   "src": 9707500
+  },
+  {
+   "fr": "perdre",
+   "lemme": "perdre",
+   "zh": "丢失，浪费（时间）",
+   "temps": [
+    "je perds",
+    "j’ai perdu",
+    "je perdrai"
+   ],
+   "ex": "J’ai perdu la clé.",
+   "exzh": "我把钥匙弄丢了。",
+   "ipa": "pɛʁdʁ",
+   "rang": 206,
+   "src": 6571
+  },
+  {
+   "fr": "prochain, prochaine",
+   "lemme": "prochain",
+   "zh": "下一个",
+   "ex": "Attends l’année prochaine.",
+   "exzh": "等到明年吧。",
+   "ipa": "pʁɔʃɛ̃, pʁɔʃɛn",
+   "rang": 521,
+   "src": 9953290
+  },
+  {
+   "fr": "pratique",
+   "lemme": "pratique",
+   "zh": "方便，实用",
+   "ex": "Ce n’est pas pratique pour moi.",
+   "exzh": "这对我来说不方便。",
+   "ipa": "pʁatik",
+   "rang": 3376
+  },
+  {
+   "fr": "loin",
+   "lemme": "loin",
+   "zh": "远",
+   "ex": "C’est loin d’ici ?",
+   "exzh": "离这儿远吗？",
+   "ipa": "lwɛ̃",
+   "rang": 370,
+   "src": 3470
+  },
+  {
+   "fr": "déjà",
+   "lemme": "déjà",
+   "zh": "已经",
+   "ex": "Je parle déjà français.",
+   "exzh": "我已经会说法语了。",
+   "ipa": "deʒa",
+   "rang": 176,
+   "src": 5829959
+  },
+  {
+   "fr": "ensuite",
+   "lemme": "ensuite",
+   "zh": "然后，接着",
+   "ex": "Qu’est-ce que tu as fait ensuite ?",
+   "exzh": "你接下来做了什么？",
+   "ipa": "ɑ̃sɥit",
+   "rang": 621,
+   "src": 524951
+  },
+  {
+   "fr": "vers",
+   "lemme": "vers",
+   "zh": "大约（几点），朝着",
+   "ex": "Je me suis levé vers cinq heures.",
+   "exzh": "我五点左右起的床。",
+   "ipa": "vɛʁ",
+   "rang": 391,
+   "src": 237252
+  }
+ ],
+ "phrases": [
+  {
+   "fr": "J’ai rendez-vous à quatorze heures.",
+   "cle": "j'ai rendez-vous",
+   "zh": "我约了下午两点。",
+   "use": "说明自己有预约",
+   "ppm": 6.3,
+   "ipa": "ʒe ʁɑ̃devu a katɔʁz œʁ"
+  },
+  {
+   "fr": "Qu’est-ce que je peux faire ?",
+   "cle": "qu'est-ce que je peux faire",
+   "zh": "我该怎么办？",
+   "use": "遇到问题，请对方给办法",
+   "ppm": 3.6,
+   "ipa": "kɛs kə ʒə pø fɛʁ"
+  },
+  {
+   "fr": "Je suis en retard.",
+   "cle": "en retard",
+   "zh": "我迟到了。",
+   "use": "人或车没有按时到",
+   "ppm": 73.2,
+   "ipa": "ʒə sɥiz‿ɑ̃ ʁətaʁ"
+  },
+  {
+   "fr": "Pas de problème.",
+   "cle": "pas de problème",
+   "zh": "没问题。",
+   "use": "表示可以、不要紧",
+   "ppm": 45.3,
+   "ipa": "pa də pʁɔblɛm",
+   "src": 237220
+  },
+  {
+   "fr": "À tout à l’heure.",
+   "cle": "tout à l'heure",
+   "zh": "一会儿见。",
+   "use": "当天还会再见面时道别",
+   "ppm": 37.2,
+   "ipa": "a tut‿a lœʁ"
+  },
+  {
+   "fr": "Qu’est-ce qui s’est passé ?",
+   "cle": "qu'est-ce qui s'est passé",
+   "zh": "发生了什么事？",
+   "use": "请对方讲述经过",
+   "ppm": 18.6,
+   "ipa": "kɛs ki sɛ pase"
+  },
+  {
+   "fr": "À mon avis, ce n’est pas pratique.",
+   "cle": "à mon avis",
+   "zh": "依我看，这不方便。",
+   "use": "提出自己的看法",
+   "ppm": 8.6,
+   "ipa": "a mɔ̃n‿avi sə nɛ pa pʁatik"
+  },
+  {
+   "fr": "Je trouve que c’est dommage.",
+   "cle": "je trouve que",
+   "zh": "我觉得很可惜。",
+   "use": "提出自己的感受和评价",
+   "ppm": 8.3,
+   "ipa": "ʒə tʁuv kə sɛ dɔmaʒ"
+  },
+  {
+   "fr": "Je ne suis pas d’accord.",
+   "cle": "pas d'accord",
+   "zh": "我不同意。",
+   "use": "表示不同意",
+   "ppm": 13.3,
+   "ipa": "ʒə nə sɥi pa dakɔʁ",
+   "src": 414461
+  },
+  {
+   "fr": "La prochaine fois, je partirai plus tôt.",
+   "cle": "la prochaine fois",
+   "zh": "下次我会早点出发。",
+   "use": "说下一次的打算，后面用将来时",
+   "ppm": 31.6,
+   "ipa": "la pʁɔʃɛn fwa ʒə paʁtiʁe ply to"
+  }
+ ],
+ "voix": {
+  "agente": "agente",
+  "annonce": "annonce",
+  "employe": "employe",
+  "lea": "lea",
+  "moi": "moi"
+ },
+ "personnes": {
+  "agente": {
+   "zh": "车站工作人员",
+   "fr": "L’agente"
+  },
+  "annonce": {
+   "zh": "车站广播",
+   "fr": "L’annonce"
+  },
+  "employe": {
+   "zh": "大使馆工作人员",
+   "fr": "L’employé"
+  },
+  "lea": {
+   "zh": "Léa",
+   "fr": "Léa"
+  },
+  "moi": {
+   "zh": "你",
+   "fr": "Vous"
+  }
+ },
+ "scenes": [
+  {
+   "id": "gare",
+   "zh": "火车取消",
+   "fr": "À la gare",
+   "heure": "10 h 50",
+   "image": "gare",
+   "calques": [
+    "moi-guichet"
+   ],
+   "moi": "moi-guichet",
+   "tableau": [
+    [
+     "11 h 05",
+     "Paris",
+     "supprimé"
+    ],
+    [
+     "11 h 20",
+     "Paris",
+     "à l’heure"
+    ]
+   ],
+   "tours": [
+    {
+     "qui": "moi",
+     "but": "告诉工作人员火车取消了，问该怎么办",
+     "fr": "Bonjour madame. Mon train est annulé. Qu’est-ce que je peux faire ?",
+     "zh": "您好，我的火车取消了。我该怎么办？"
+    },
+    {
+     "qui": "agente",
+     "fr": "Bonjour. Vous allez à Paris ?",
+     "zh": "您好。您去巴黎吗？"
+    },
+    {
+     "qui": "moi",
+     "but": "回答是，说明下午两点在大使馆有预约",
+     "fr": "Oui. J’ai rendez-vous à l’ambassade à quatorze heures.",
+     "zh": "是的。我下午两点在大使馆有预约。"
+    },
+    {
+     "qui": "agente",
+     "fr": "Il y a un autre train à onze heures vingt.",
+     "zh": "十一点二十还有一班车。"
+    },
+    {
+     "qui": "moi",
+     "but": "问是否需要换票",
+     "fr": "Est-ce que je dois changer mon billet ?",
+     "zh": "我需要换票吗？"
+    },
+    {
+     "qui": "agente",
+     "fr": "Non, vous gardez le même billet. Le train partira du quai numéro deux.",
+     "zh": "不用，还是用原来的票。火车从二号站台出发。"
+    },
+    {
+     "qui": "moi",
+     "but": "道谢",
+     "fr": "D’accord. Merci beaucoup pour votre aide.",
+     "zh": "好的。非常感谢您的帮助。"
+    }
+   ],
+   "situ": "你在火车站的服务台。去巴黎的 11 h 05 列车取消了。"
+  },
+  {
+   "id": "quai",
+   "zh": "第二班晚点",
+   "fr": "Sur le quai",
+   "heure": "11 h 25",
+   "image": "gare",
+   "calques": [
+    "moi-quai"
+   ],
+   "moi": "moi-quai",
+   "tableau": [
+    [
+     "11 h 05",
+     "Paris",
+     "supprimé"
+    ],
+    [
+     "11 h 20",
+     "Paris",
+     "retard 40 min"
+    ]
+   ],
+   "tours": [
+    {
+     "qui": "annonce",
+     "fr": "Le train de onze heures vingt pour Paris aura quarante minutes de retard.",
+     "zh": "十一点二十开往巴黎的列车将晚点四十分钟。"
+    },
+    {
+     "qui": "employe",
+     "tel": true,
+     "fr": "Ambassade, bonjour.",
+     "zh": "大使馆，您好。"
+    },
+    {
+     "qui": "moi",
+     "but": "打电话说明火车晚点，大约两点半到",
+     "fr": "Bonjour monsieur. Mon train est en retard. J’arriverai vers quatorze heures trente.",
+     "zh": "您好，我的火车晚点了。我大约两点半到。"
+    },
+    {
+     "qui": "employe",
+     "tel": true,
+     "fr": "Vous avez rendez-vous à quelle heure ?",
+     "zh": "您约的是几点？"
+    },
+    {
+     "qui": "moi",
+     "but": "说预约时间和要办的事",
+     "fr": "À quatorze heures. Je viens chercher mon passeport.",
+     "zh": "下午两点。我来取护照。"
+    },
+    {
+     "qui": "employe",
+     "tel": true,
+     "fr": "Pas de problème. Nous fermons à seize heures.",
+     "zh": "没问题。我们下午四点关门。"
+    },
+    {
+     "qui": "moi",
+     "but": "道谢，并说一会儿见",
+     "fr": "Merci, monsieur. À tout à l’heure.",
+     "zh": "谢谢您。一会儿见。"
+    }
+   ],
+   "situ": "你在二号站台等第二班车。"
+  },
+  {
+   "id": "ambassade",
+   "zh": "录指纹被拒",
+   "fr": "À l’ambassade",
+   "heure": "14 h 30",
+   "image": "ambassade",
+   "calques": [
+    "moi",
+    "passeport"
+   ],
+   "moi": "moi",
+   "calendrier": "30 décembre",
+   "tours": [
+    {
+     "qui": "employe",
+     "fr": "Bonjour. Voici votre passeport. Vous pouvez signer ici ?",
+     "zh": "您好。这是您的护照。请在这里签字，好吗？"
+    },
+    {
+     "qui": "moi",
+     "but": "答应，并说自己还有一个问题",
+     "fr": "Oui, bien sûr. J’ai aussi une question.",
+     "zh": "好的。我还有一个问题。"
+    },
+    {
+     "qui": "employe",
+     "fr": "Je vous écoute.",
+     "zh": "请讲。"
+    },
+    {
+     "qui": "moi",
+     "but": "说明一月十二日有录指纹的预约，问今天能不能录",
+     "fr": "J’ai un autre rendez-vous le douze janvier, pour mes empreintes. Est-ce que je peux les donner aujourd’hui ?",
+     "zh": "我一月十二日还有一个录指纹的预约。今天可以录吗？"
+    },
+    {
+     "qui": "employe",
+     "fr": "Je suis désolé, ce n’est pas possible. Il faut venir le jour du rendez-vous.",
+     "zh": "很抱歉，不行。必须在预约当天来。"
+    },
+    {
+     "qui": "moi",
+     "but": "说自己已经来了，而且住得远",
+     "fr": "Mais je suis déjà là, et j’habite loin.",
+     "zh": "可是我已经在这里了，而且我住得很远。"
+    },
+    {
+     "qui": "employe",
+     "fr": "Je comprends, mais c’est la règle.",
+     "zh": "我理解，但这是规定。"
+    },
+    {
+     "qui": "moi",
+     "but": "接受，说自己一月十二日再来",
+     "fr": "D’accord. Je reviendrai le douze janvier.",
+     "zh": "好吧。我一月十二日再来。"
+    }
+   ],
+   "situ": "你到了大使馆二号窗口。"
+  },
+  {
+   "id": "cafe",
+   "zh": "讲给朋友听",
+   "fr": "Le soir, avec Léa",
+   "heure": "19 h",
+   "image": "cafe",
+   "calques": [],
+   "moi": "moi",
+   "tours": [
+    {
+     "qui": "lea",
+     "fr": "Alors, tu as eu ton passeport ?",
+     "zh": "怎么样，拿到护照了吗？"
+    },
+    {
+     "qui": "moi",
+     "but": "说拿到了，但这一天很漫长",
+     "fr": "Oui, mais la journée a été longue.",
+     "zh": "拿到了，不过这一天很漫长。"
+    },
+    {
+     "qui": "lea",
+     "fr": "Qu’est-ce qui s’est passé ?",
+     "zh": "发生了什么事？"
+    },
+    {
+     "qui": "moi",
+     "but": "按顺序讲两班火车的事",
+     "fr": "D’abord, mon train a été annulé. Ensuite, le deuxième est parti avec quarante minutes de retard.",
+     "zh": "先是我的火车取消了，然后第二班晚了四十分钟才开。"
+    },
+    {
+     "qui": "lea",
+     "fr": "Et à l’ambassade, tout s’est bien passé ?",
+     "zh": "那在大使馆顺利吗？"
+    },
+    {
+     "qui": "moi",
+     "but": "说不太顺利，讲录指纹被拒绝的经过",
+     "fr": "Pas vraiment. J’ai voulu donner mes empreintes aujourd’hui, mais ils ont refusé.",
+     "zh": "不太顺利。我想今天就录指纹，但他们拒绝了。"
+    },
+    {
+     "qui": "lea",
+     "fr": "Et toi, qu’est-ce que tu en penses ?",
+     "zh": "你怎么看这件事？"
+    },
+    {
+     "qui": "moi",
+     "but": "说自己的看法：不方便，浪费了一天",
+     "fr": "À mon avis, ce n’est pas pratique. J’ai perdu une journée.",
+     "zh": "依我看，这不方便。我浪费了一天。"
+    },
+    {
+     "qui": "lea",
+     "fr": "Je ne suis pas d’accord. La règle est la même pour tout le monde.",
+     "zh": "我不同意。规定对所有人都一样。"
+    },
+    {
+     "qui": "moi",
+     "but": "部分同意，再说下次的打算",
+     "fr": "Tu as raison, mais je trouve que c’est dommage. La prochaine fois, je partirai plus tôt.",
+     "zh": "你说得对，但我觉得很可惜。下次我会早点出发。"
+    },
+    {
+     "qui": "lea",
+     "fr": "Bonne idée. Et moi, je viendrai avec toi.",
+     "zh": "好主意。到时候我陪你去。"
+    }
+   ],
+   "situ": "晚上，你和朋友 Léa 在咖啡馆。"
+  }
+ ],
+ "libre": {
+  "zh": "和 Léa 自由交谈",
+  "fr": "Parler librement avec Léa",
+  "sujets": [
+   {
+    "zh": "讲讲今天的经过",
+    "fr": "Raconte-moi ta journée à l’ambassade."
+   },
+   {
+    "zh": "规定应该更灵活吗",
+    "fr": "À ton avis, est-ce que l’ambassade doit changer la règle ?"
+   },
+   {
+    "zh": "你遇到过火车取消吗",
+    "fr": "Est-ce que ton train a déjà été annulé ? Raconte."
+   }
+  ]
+ }
+}

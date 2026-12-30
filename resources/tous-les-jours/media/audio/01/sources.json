@@ -1,0 +1,278 @@
+{
+"m0": {
+"t": "passeport",
+"auteur": "Lepticed7",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-passeport.wav"
+},
+"m1": {
+"t": "ambassade",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-ambassade.wav"
+},
+"m2": {
+"t": "gare",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-gare.wav"
+},
+"m3": {
+"t": "train",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-train.wav"
+},
+"x3": {
+"t": "Ce train est en retard.",
+"auteur": "Adrien_FR",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/11594123"
+},
+"m4": {
+"t": "quai",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-quai.wav"
+},
+"m5": {
+"t": "billet",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-billet.wav"
+},
+"x5": {
+"t": "Quel est le prix d'un billet ?",
+"auteur": "Adrien_FR",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/11153620"
+},
+"m6": {
+"t": "retard",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-retard.wav"
+},
+"x6": {
+"t": "J'ai été en retard.",
+"auteur": "vlecomte",
+"licence": "CC BY-SA 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/4681742"
+},
+"m7": {
+"t": "minute",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-minute.wav"
+},
+"x7": {
+"t": "Donne-moi une minute.",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/661433"
+},
+"m8": {
+"t": "aide",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-aide.wav"
+},
+"x8": {
+"t": "J'ai besoin de ton aide.",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/6611"
+},
+"m9": {
+"t": "question",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-question.wav"
+},
+"x9": {
+"t": "J'ai une question.",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/182757"
+},
+"m10": {
+"t": "règle",
+"auteur": "LoquaxFR",
+"licence": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-r%C3%A8gle.wav"
+},
+"x10": {
+"t": "Nous n'avons pas de règles.",
+"auteur": "Adrien_FR",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/10718106"
+},
+"m12": {
+"t": "journée",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-journ%C3%A9e.wav"
+},
+"x12": {
+"t": "J'ai été occupé toute la journée.",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/237206"
+},
+"m13": {
+"t": "annuler",
+"auteur": "WikiLucas00",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-annuler.wav"
+},
+"x13": {
+"t": "J'annulerai.",
+"auteur": "vlecomte",
+"licence": "CC BY-SA 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/4678881"
+},
+"m14": {
+"t": "changer",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-changer.wav"
+},
+"x14": {
+"t": "Ils ne changeront pas d'avis.",
+"auteur": "Adrien_FR",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/10709911"
+},
+"m15": {
+"t": "garder",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-garder.wav"
+},
+"x15": {
+"t": "Gardez ma place, s'il vous plaît.",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/14940"
+},
+"m16": {
+"t": "partir",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-partir.wav"
+},
+"x16": {
+"t": "Ils sont partis.",
+"auteur": "vlecomte",
+"licence": "CC BY-SA 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/4729360"
+},
+"m17": {
+"t": "arriver",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-arriver.wav"
+},
+"x17": {
+"t": "Elle est arrivée en voiture.",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/181450"
+},
+"m18": {
+"t": "signer",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-signer.wav"
+},
+"x18": {
+"t": "J'ai signé le chèque.",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/3260199"
+},
+"m19": {
+"t": "fermer",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-fermer.wav"
+},
+"x19": {
+"t": "J'ai fermé la fenêtre.",
+"auteur": "Adrien_FR",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/7726949"
+},
+"m20": {
+"t": "habiter",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-habiter.wav"
+},
+"x20": {
+"t": "J'habite ici.",
+"auteur": "vlecomte",
+"licence": "CC BY-SA 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/800534"
+},
+"x21": {
+"t": "Je suis revenu.",
+"auteur": "vlecomte",
+"licence": "CC BY-SA 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/591724"
+},
+"x22": {
+"t": "J'ai refusé la proposition.",
+"auteur": "Adrien_FR",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/9707500"
+},
+"x23": {
+"t": "J'ai perdu la clé.",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/6571"
+},
+"x24": {
+"t": "Attends l'année prochaine.",
+"auteur": "Adrien_FR",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/9953290"
+},
+"x26": {
+"t": "C'est loin d'ici ?",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/3470"
+},
+"x27": {
+"t": "Je parle déjà français.",
+"auteur": "vlecomte",
+"licence": "CC BY-SA 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/5829959"
+},
+"x28": {
+"t": "Qu'est ce que tu as fait ensuite ?",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/524951"
+},
+"x29": {
+"t": "Je me suis levé vers cinq heures.",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/237252"
+},
+"p3": {
+"t": "Pas de problème.",
+"auteur": "vlecomte",
+"licence": "CC BY-SA 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/237220"
+},
+"p8": {
+"t": "Je ne suis pas d'accord.",
+"auteur": "Phoenix",
+"licence": "CC BY-NC 4.0",
+"url": "https://tatoeba.org/fr/sentences/show/414461"
+}
+}
