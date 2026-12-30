@@ -202,6 +202,14 @@ try {
           await page.waitForURL(origin+`/guides/${lang}/`);
           continue;
         }
+        if(/^\/guides\/(achats-publics|replistage-contacts|rural-ai|code-de-la-route)\//.test(href)){
+          // Own header, with a plain link back to the index in the same language.
+          assert(href.endsWith(`/${lang}/`));
+          await page.goto(origin+href,{waitUntil:'domcontentloaded'});
+          await page.locator(`a[href="/guides/${lang}/"]:visible`).first().click();
+          await page.waitForURL(origin+`/guides/${lang}/`);
+          continue;
+        }
         if(/^\/guides\/(java-poo|eye-trials|gestion-projet|rex-pitch|creative-hosting|three-emotions|changbanpo)\//.test(href)){
           // Own builds with their own language sets (java-poo zh/fr, eye-trials and creative-hosting zh only).
           const response=await page.goto(origin+href,{waitUntil:'domcontentloaded'});

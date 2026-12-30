@@ -68,5 +68,9 @@ click check.
   `scripts/export_web.py decks/ai-methods/deck.py zh en es`); drop new `slides/slide-NN.png` files in and
   the generator turns them into WebP. Since 2026-11-29 every `/guides/` file is stored and served on rex-cli,
   not on rex-ovh (see AGENTS.md); `siteweb-rex` publishes it there.
+- `/guides/achats-publics/{zh,en,fr}/`, new 2026-12-30: French public tenders, first issue. Generator
+  `resources/achats-publics/build.mjs` (run by hand, the published files are committed; not part of
+  `npm run build` because the pictures come from Blender renders outside the repository), notes in
+  `resources/achats-publics/README.md`, test `node scripts/tests/achats-publics.mjs`.
 
 The guide index cards link each guide in the reader's language.
