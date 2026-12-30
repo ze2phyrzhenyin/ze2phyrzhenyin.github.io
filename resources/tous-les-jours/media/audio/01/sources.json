@@ -274,5 +274,53 @@
 "auteur": "Phoenix",
 "licence": "CC BY-NC 4.0",
 "url": "https://tatoeba.org/fr/sentences/show/414461"
+},
+"m21": {
+"t": "revenir",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-revenir.wav"
+},
+"m22": {
+"t": "refuser",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-refuser.wav"
+},
+"m23": {
+"t": "perdre",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-perdre.wav"
+},
+"m24": {
+"t": "prochain",
+"auteur": "LoquaxFR",
+"licence": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-prochain.wav"
+},
+"m26": {
+"t": "loin",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-loin.wav"
+},
+"m27": {
+"t": "déjà",
+"auteur": "LoquaxFR",
+"licence": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-d%C3%A9j%C3%A0.wav"
+},
+"m28": {
+"t": "ensuite",
+"auteur": "LoquaxFR",
+"licence": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-ensuite.wav"
+},
+"m29": {
+"t": "vers",
+"auteur": "LoquaxFR",
+"licence": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-vers.wav"
 }
 }
