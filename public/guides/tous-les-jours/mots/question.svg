@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 298"><style>
+  .bras,.coude,.manche{animation:5.6s linear infinite}
+  .bulle,.eleve{animation:5.6s ease-in-out infinite}
+  .bras{animation-name:bras}
+  @keyframes bras{0%,10%{transform:rotate(174deg);animation-timing-function:ease-in}19%{transform:rotate(146deg)}24%{transform:rotate(99deg)}28%{transform:rotate(59deg);animation-timing-function:ease-out}34%{transform:rotate(30deg);animation-timing-function:ease-in-out}39%,80%{transform:rotate(33deg);animation-timing-function:ease-in}86%{transform:rotate(59deg)}89%{transform:rotate(99deg)}93%{transform:rotate(146deg);animation-timing-function:ease-out}100%{transform:rotate(174deg)}}
+  .manche{animation-name:manche}
+  @keyframes manche{0%,10%{transform:scaleY(1);animation-timing-function:ease-in}19%{transform:scaleY(0.8125)}24%{transform:scaleY(0.734375)}28%{transform:scaleY(0.84375);animation-timing-function:ease-out}34%{transform:scaleY(1);animation-timing-function:ease-in-out}39%,80%{transform:scaleY(1);animation-timing-function:ease-in}86%{transform:scaleY(0.84375)}89%{transform:scaleY(0.734375)}93%{transform:scaleY(0.8125);animation-timing-function:ease-out}100%{transform:scaleY(1)}}
+  .coude{animation-name:coude}
+  @keyframes coude{0%,10%{transform:translateY(-64px) rotate(-204deg) scaleY(0.4);animation-timing-function:ease-in}19%{transform:translateY(-52px) rotate(-151deg) scaleY(0.54)}24%{transform:translateY(-47px) rotate(-99deg) scaleY(0.86)}28%{transform:translateY(-54px) rotate(-56deg) scaleY(1);animation-timing-function:ease-out}34%{transform:translateY(-64px) rotate(-25deg) scaleY(1);animation-timing-function:ease-in-out}39%,80%{transform:translateY(-64px) rotate(-29deg) scaleY(1);animation-timing-function:ease-in}86%{transform:translateY(-54px) rotate(-56deg) scaleY(1)}89%{transform:translateY(-47px) rotate(-99deg) scaleY(0.86)}93%{transform:translateY(-52px) rotate(-151deg) scaleY(0.54);animation-timing-function:ease-out}100%{transform:translateY(-64px) rotate(-204deg) scaleY(0.4)}}
+  .eleve{animation-name:eleve}
+  @keyframes eleve{0%,14%,98%,100%{transform:none}33%,82%{transform:translateY(-5px)}}
+  .bulle{animation-name:bulle}
+  @keyframes bulle{
+    0%,30%,88%,100%{transform:scale(.15);opacity:0}
+    36%{opacity:1}41%{transform:scale(1.03)}
+    46%,79%{transform:scale(1);opacity:1}}
+  @media(prefers-reduced-motion:reduce){*{animation-delay:-3s!important}}@media(prefers-reduced-motion:reduce){*{animation-play-state:paused!important}}</style><rect width="640" height="298" fill="#f3e8d2"/>
+  <rect x="38" y="-20" width="574" height="234" rx="5" fill="#dfd0b2" />
+  <rect x="30" y="-20" width="580" height="226" rx="4" fill="#8a7358" />
+  <rect x="38" y="-20" width="564" height="219" rx="0" fill="#2f656b" />
+  <rect x="42" y="-20" width="560" height="215" rx="0" fill="#3f7f86" />
+  <path fill="#a9cde0" opacity=".09" d="M42 0H229L77 195H42Z"/>
+  <rect x="24" y="195" width="592" height="7" rx="2" fill="#cda24b" />
+  <rect x="24" y="202" width="592" height="6" rx="2" fill="#8a7358" />
+  <rect x="75" y="191" width="26" height="4" rx="2" fill="#fdfbf4" />
+  <rect x="106" y="191" width="11" height="4" rx="2" fill="#e2a32a" />
+  <rect x="532" y="182" width="43" height="13" rx="3" fill="#27384a" />
+  <rect x="532" y="182" width="40" height="8" rx="2" fill="#f3e8d2" />
+  <g transform="translate(12 176)" ><g fill="#a9cde0" color="#8cb8cf">
+    <path d="M-65 118L-59 70Q-57 50 -39 45L-16 38H16L39 45Q57 50 59 70L65 118Z"/>
+    <path fill="currentColor" d="M39 45Q57 50 59 70L65 118H46Q55 60 39 45M-43 66L-39 115H-51Z"/>
+    <rect x="-15" y="6" width="30" height="40" rx="9" fill="#e9b893" />
+    <path fill="#d79f78" d="M-15 18H15V43L6 45V36Q-5 36 -15 29Z"/>
+    <path fill="currentColor" d="M-20 39Q0 49 20 39L23 45Q0 58 -23 45Z"/></g>
+    <g fill="#8a7358" color="#2b211c">
+    <rect x="-34" y="-4" width="68" height="17" rx="8" fill="#e9b893" />
+    <rect x="26" y="-4" width="8" height="17" rx="4" fill="#d79f78" />
+    <rect x="-29" y="-28" width="58" height="57" rx="25" fill="#e9b893" />
+    <path d="M-28 3C-40 -46 36 -47 29 0L23 17Q21 27 12 27H-12Q-22 27 -24 17Z"/>
+    <path fill="currentColor" d="M12 -31Q34 -24 29 0L23 17Q21 27 12 27H-8Q18 19 18 -8Q19 -23 12 -31"/></g></g>
+  <g transform="translate(166 166)" ><g fill="#c5694c" color="#a9543a">
+    <path d="M-65 118L-59 70Q-57 50 -39 45L-16 38H16L39 45Q57 50 59 70L65 118Z"/>
+    <path fill="currentColor" d="M39 45Q57 50 59 70L65 118H46Q55 60 39 45M-43 66L-39 115H-51Z"/>
+    <rect x="-15" y="6" width="30" height="40" rx="9" fill="#e9b893" />
+    <path fill="#d79f78" d="M-15 18H15V43L6 45V36Q-5 36 -15 29Z"/>
+    <path fill="currentColor" d="M-20 39Q0 49 20 39L23 45Q0 58 -23 45Z"/></g>
+    <g fill="#8a7358" color="#2b211c">
+    <rect x="-34" y="-4" width="68" height="17" rx="8" fill="#e9b893" />
+    <rect x="26" y="-4" width="8" height="17" rx="4" fill="#d79f78" />
+    <rect x="-29" y="-28" width="58" height="57" rx="25" fill="#e9b893" />
+    <path d="M-28 3C-40 -46 36 -47 29 0L23 17Q21 27 12 27H-12Q-22 27 -24 17Z"/>
+    <path fill="currentColor" d="M12 -31Q34 -24 29 0L23 17Q21 27 12 27H-8Q18 19 18 -8Q19 -23 12 -31"/><path fill="#2b211c" d="M-30 6C-51 -58 52 -49 29 10Q23 31 0 34Q-26 30 -30 6"/>
+  <path fill="#8a7358" d="M-29 -2Q-34 -36 8 -34Q-23 -30 -29 -2"/>
+  <rect x="-17" y="15" width="37" height="20" rx="10" fill="#cda24b" />
+  <circle cy="31" r="20" fill="#2b211c"/></g></g>
+  <g transform="translate(474 162)" ><g fill="#a9cde0" color="#8cb8cf">
+    <path d="M-65 118L-59 70Q-57 50 -39 45L-16 38H16L39 45Q57 50 59 70L65 118Z"/>
+    <path fill="currentColor" d="M39 45Q57 50 59 70L65 118H46Q55 60 39 45M-43 66L-39 115H-51Z"/>
+    <rect x="-15" y="6" width="30" height="40" rx="9" fill="#e9b893" />
+    <path fill="#d79f78" d="M-15 18H15V43L6 45V36Q-5 36 -15 29Z"/>
+    <path fill="currentColor" d="M-20 39Q0 49 20 39L23 45Q0 58 -23 45Z"/></g>
+    <g fill="#cfd3cf" color="#dfd0b2">
+    <rect x="-34" y="-4" width="68" height="17" rx="8" fill="#e9b893" />
+    <rect x="26" y="-4" width="8" height="17" rx="4" fill="#d79f78" />
+    <rect x="-29" y="-28" width="58" height="57" rx="25" fill="#e9b893" />
+    <path d="M-28 3C-40 -46 36 -47 29 0L23 17Q21 27 12 27H-12Q-22 27 -24 17Z"/>
+    <path fill="currentColor" d="M12 -31Q34 -24 29 0L23 17Q21 27 12 27H-8Q18 19 18 -8Q19 -23 12 -31"/><path fill="#27384a" d="M-35 -5L-28 -7V-2L-35 -1ZM35 -5L28 -7V-2L35 -1Z"/></g></g>
+  <g transform="translate(628 180)" ><g fill="#7fa256" color="#678a43">
+    <path d="M-65 118L-59 70Q-57 50 -39 45L-16 38H16L39 45Q57 50 59 70L65 118Z"/>
+    <path fill="currentColor" d="M39 45Q57 50 59 70L65 118H46Q55 60 39 45M-43 66L-39 115H-51Z"/>
+    <rect x="-15" y="6" width="30" height="40" rx="9" fill="#e9b893" />
+    <path fill="#d79f78" d="M-15 18H15V43L6 45V36Q-5 36 -15 29Z"/>
+    <path fill="currentColor" d="M-20 39Q0 49 20 39L23 45Q0 58 -23 45Z"/></g>
+    <g fill="#2b211c" color="#26363d">
+    <rect x="-34" y="-4" width="68" height="17" rx="8" fill="#e9b893" />
+    <rect x="26" y="-4" width="8" height="17" rx="4" fill="#d79f78" />
+    <rect x="-29" y="-28" width="58" height="57" rx="25" fill="#e9b893" />
+    <path d="M-28 3C-40 -46 36 -47 29 0L23 17Q21 27 12 27H-12Q-22 27 -24 17Z"/>
+    <path fill="currentColor" d="M12 -31Q34 -24 29 0L23 17Q21 27 12 27H-8Q18 19 18 -8Q19 -23 12 -31"/><path fill="#2b211c" d="M-30 6C-51 -58 52 -49 29 10Q23 31 0 34Q-26 30 -30 6"/>
+  <path fill="#8a7358" d="M-29 -2Q-34 -36 8 -34Q-23 -30 -29 -2"/>
+  <rect x="-17" y="15" width="37" height="20" rx="10" fill="#cda24b" />
+  <circle cy="31" r="20" fill="#2b211c"/></g></g>
+  <g transform="translate(354 230)" ><g class="bras">
+  <g class="manche">
+    <path fill="#e2a32a" d="M-19 0L-16 -64A16 16 0 0 1 16 -64L19 0A19 19 0 0 1 -19 0"/>
+    <path fill="#c4871a" d="M8 -64H16L19 0H7Q11 -34 8 -64"/></g>
+  <g class="coude">
+    <g transform="translate(0 -79)" ><g transform="scale(1.38)"><g fill="#e9b893">
+  <rect x="-9" y="-25" width="19" height="30" rx="8" fill="#e9b893" />
+  <rect x="-10" y="-35" width="4.6" height="18" rx="2.3" fill="#e9b893" /><rect x="-4.5" y="-40" width="4.6" height="23" rx="2.3" fill="#e9b893" /><rect x="1" y="-38" width="4.6" height="21" rx="2.3" fill="#e9b893" /><rect x="6.5" y="-32" width="4.6" height="15" rx="2.3" fill="#e9b893" />
+  <path d="M-8 -5L-18 -21Q-19 -27 -14 -24L-5 -15Z"/>
+  <path fill="#d79f78" d="M9 -22Q8 -6 -3 3Q13 7 9 -22"/></g></g></g>
+    <rect x="-9" y="-84" width="18" height="19" rx="4" fill="#e9b893" />
+    <path fill="#e2a32a" d="M-13 -70H13L16 0A16 16 0 0 1 -16 0Z"/>
+    <path fill="#c4871a" d="M6 -70H13L16 0A16 16 0 0 1 -5 15Q8 9 8 -5Z"/>
+    <rect x="-14" y="-74" width="28" height="11" rx="3" fill="#c4871a" />
+    <rect x="-14" y="-74" width="21" height="9" rx="3" fill="#e2a32a" /></g></g></g>
+  <g transform="translate(320 176)" ><g class="eleve"><g fill="#e2a32a" color="#c4871a">
+    <path d="M-65 118L-59 70Q-57 50 -39 45L-16 38H16L39 45Q57 50 59 70L65 118Z"/>
+    <path fill="currentColor" d="M39 45Q57 50 59 70L65 118H46Q55 60 39 45M-43 66L-39 115H-51Z"/>
+    <rect x="-15" y="6" width="30" height="40" rx="9" fill="#e9b893" />
+    <path fill="#d79f78" d="M-15 18H15V43L6 45V36Q-5 36 -15 29Z"/>
+    <path fill="currentColor" d="M-20 39Q0 49 20 39L23 45Q0 58 -23 45Z"/></g>
+    <g fill="#2b211c" color="#26363d">
+    <rect x="-34" y="-4" width="68" height="17" rx="8" fill="#e9b893" />
+    <rect x="26" y="-4" width="8" height="17" rx="4" fill="#d79f78" />
+    <rect x="-29" y="-28" width="58" height="57" rx="25" fill="#e9b893" />
+    <path d="M-28 3C-40 -46 36 -47 29 0L23 17Q21 27 12 27H-12Q-22 27 -24 17Z"/>
+    <path fill="currentColor" d="M12 -31Q34 -24 29 0L23 17Q21 27 12 27H-8Q18 19 18 -8Q19 -23 12 -31"/><path fill="#2b211c" d="M-30 -3Q-35 -22 -21 -27Q-19 -34 -8 -34Q6 -40 18 -29Q-4 -14 -30 -3"/><path fill="#8a7358" d="M-26 -11Q-26 -27 -6 -29Q-22 -22 -26 -11"/></g></g></g>
+  <g transform="translate(12 253)" >
+    <rect x="-68" y="5" width="139" height="66" rx="17" fill="#27384a" />
+    <rect x="-70" y="0" width="136" height="66" rx="17" fill="#34495f" />
+    <path fill="#27384a" d="M53 1Q66 4 66 17V50H51Q59 17 53 1"/></g><g transform="translate(166 253)" >
+    <rect x="-68" y="5" width="139" height="66" rx="17" fill="#27384a" />
+    <rect x="-70" y="0" width="136" height="66" rx="17" fill="#34495f" />
+    <path fill="#27384a" d="M53 1Q66 4 66 17V50H51Q59 17 53 1"/></g><g transform="translate(320 253)" >
+    <rect x="-68" y="5" width="139" height="66" rx="17" fill="#27384a" />
+    <rect x="-70" y="0" width="136" height="66" rx="17" fill="#34495f" />
+    <path fill="#27384a" d="M53 1Q66 4 66 17V50H51Q59 17 53 1"/></g><g transform="translate(474 253)" >
+    <rect x="-68" y="5" width="139" height="66" rx="17" fill="#27384a" />
+    <rect x="-70" y="0" width="136" height="66" rx="17" fill="#34495f" />
+    <path fill="#27384a" d="M53 1Q66 4 66 17V50H51Q59 17 53 1"/></g><g transform="translate(628 253)" >
+    <rect x="-68" y="5" width="139" height="66" rx="17" fill="#27384a" />
+    <rect x="-70" y="0" width="136" height="66" rx="17" fill="#34495f" />
+    <path fill="#27384a" d="M53 1Q66 4 66 17V50H51Q59 17 53 1"/></g>
+  <g transform="translate(301 127)" ><g class="bulle">
+  <g transform="translate(-18 -62) scale(.96)">
+    <circle cx="5" cy="6" r="55" opacity=".18" fill="#26363d"/>
+    <circle r="55" fill="#cfd3cf"/>
+    <circle cx="-1" cy="-2" r="54" fill="#fdfbf4"/>
+    <path fill="#fdfbf4" d="M-10 45Q-2 60 19 65Q11 55 12 42Z"/>
+    <path fill="#2f66c0" d="M-25 -18C-24 -45 24 -46 24 -18C24 -1 7 0 7 9Q7 13 3 13H-4Q-8 13 -8 9C-8 -5 9 -7 9 -18C9 -29 -9 -29 -11 -17Q-12 -14 -15 -14H-22Q-25 -14 -25 -18"/>
+    <circle cx="-1" cy="28" r="8" fill="#2f66c0"/>
+  </g></g></g></svg>

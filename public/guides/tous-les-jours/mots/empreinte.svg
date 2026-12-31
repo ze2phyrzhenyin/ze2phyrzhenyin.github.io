@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 298"><style>
+  .doigt{animation:appui 5.5s ease-in-out infinite}
+  @keyframes appui{0%,12%{transform:translate(76px,-100px)}36%,54%{transform:none}77%,100%{transform:translate(188px,-250px)}}
+  .trace{animation:trace 5.5s infinite}
+  @keyframes trace{0%,40%{opacity:0}50%,100%{opacity:1}}
+  .led{animation:led 5.5s infinite}
+  @keyframes led{0%,68%{fill:#e2a32a}73%,100%{fill:#7fa256}}
+  .ombre{animation:ombre 5.5s infinite}
+  @keyframes ombre{0%,12%{opacity:.3}36%,54%{opacity:1}72%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation-play-state:paused!important}}</style><rect width="640" height="298" fill="#f3e8d2"/><ellipse cx="333" cy="261" rx="155" ry="15" fill="#1c2a2a" opacity=".16"/><rect x="172" y="47" width="296" height="219" rx="30" fill="#27384a" /><rect x="172" y="34" width="296" height="219" rx="30" fill="#34495f" />
+  <rect x="196" y="52" width="248" height="161" rx="17" fill="#26363d" /><rect x="201" y="58" width="238" height="133" rx="13" fill="#a9cde0" />
+  <path fill="#8cb8cf" d="M214 191L407 58H426Q439 58 439 71V178Q439 191 426 191Z"/>
+  <rect x="283" y="210" width="74" height="25" rx="13" fill="#26363d" /><rect x="288" y="215" width="64" height="15" rx="8" fill="#e2a32a" class="led"/>
+  <g transform="translate(320 125)" ><g transform="rotate(22)"><g class="trace"><path fill="none" stroke="#26363d" stroke-width="3.4" stroke-linecap="round" d="M-7 0a7 15 0 1 1 14 0q0 15 -7 15M-7 0q0 6 -2 6M-13 0a13 21 0 1 1 26 0q0 21 -13 21M-13 0q0 21 13 21M-19 0a19 27 0 1 1 38 0q0 27 -19 27M-19 0q0 27 19 27M-25 0a25 33 0 1 1 50 0q0 33 -25 33M-25 0q0 24 16 24M-31 0a31 39 0 1 1 62 0q0 39 -31 39M-31 0q0 39 31 39M-37 0a37 45 0 1 1 74 0q0 45 -37 45M-37 0q0 45 37 45M-43 0a43 51 0 1 1 86 0q0 51 -43 51M-43 0q0 42 34 42M-49 0a49 57 0 1 1 98 0q0 57 -49 57M-49 0q0 57 49 57M0 -7V6"/></g></g>
+  <g class="doigt"><g class="ombre"><ellipse cx="16" cy="23" rx="68" ry="51" fill="#1c2a2a" opacity=".16"/></g><g transform="rotate(22)"><path fill="#e9b893" d="M-65 -300H73L58 -100Q56 -74 59 -36C64 37 39 61 0 61S-63 38 -58 -24Z"/>
+<path fill="#d79f78" d="M43 -300H73L58 -100Q56 -74 59 -36C64 37 39 61 0 61Q-32 61 -47 37C15 61 47 27 40 -42Z"/>
+<path fill="#f3e8d2" d="M-40 14Q-45 -43 -28 -48Q0 -58 28 -48Q43 -43 38 14Q0 34 -40 14"/>
+<path fill="#fdfbf4" d="M-40 14V5Q0 24 38 5V14Q0 34 -40 14"/>
+<path fill="#d79f78" d="M-42 -94Q0 -108 39 -94Q0 -101 -42 -94M-29 -84Q0 -94 27 -85Q0 -88 -29 -84"/></g></g></g></svg>
