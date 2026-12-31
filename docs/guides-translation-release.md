@@ -72,5 +72,9 @@ click check.
   `resources/achats-publics/build.mjs` (run by hand, the published files are committed; not part of
   `npm run build` because the pictures come from Blender renders outside the repository), notes in
   `resources/achats-publics/README.md`, test `node scripts/tests/achats-publics.mjs`.
+- `/guides/tous-les-jours/`, new 2026-12-31: everyday French for Chinese speakers, day 1 (thirty words, one
+  picture each). One page, Chinese help with French first, `noindex`, no index card yet. Generator
+  `resources/tous-les-jours/build.mjs` (run by hand, the published files are committed). `api/` under this
+  address is a service on rex-cli and is not part of the static files.
 
 The guide index cards link each guide in the reader's language.
